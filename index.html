@@ -179,6 +179,10 @@ function replace(idx,reason){
   if(next){hand[idx]=next; fresh=new Set([next.id]); kept.delete(old.id); if(locked===old.id)locked=null;}
   render();
 }
+// Map search text: shop name + district. Adding the station name made Kakao Map
+// return nothing for shops that are not next to that station (e.g. "을밀대 망원역").
+const REGION_LABEL={'seoul-mapo':'마포'};
+function mapQuery(s){ return (s.name+' '+(REGION_LABEL[DATA.region]||'')).trim(); }
 function distText(s){
   if(s.dist_m) return `${DATA.stations[station].name}에서 직선 약 ${s.dist_m[station]}m`;
   return '거리 미확인 — 지도에서 확인';
@@ -196,7 +200,7 @@ function render(){
      <div class="meta">AI 6개 중 <b>${s.models_agreeing}개</b>가 언급 · 최근 4주 ${s.mentions_4w}회<br>
      ${distText(s)}<br>
      측정 주: ${s.week} · <a href="${s.url}" target="_blank" rel="noopener">출처: GenRank.com</a><br>
-     <a href="https://map.kakao.com/link/search/${encodeURIComponent(s.name+' '+DATA.stations[station].name)}" target="_blank" rel="noopener">카카오맵에서 보기</a></div>
+     <a href="https://map.kakao.com/link/search/${encodeURIComponent(mapQuery(s))}" target="_blank" rel="noopener">카카오맵에서 보기</a></div>
      <div class="acts">
        <button class="${kept.has(s.id)?'on':''}" onclick="toggleKeep('${s.id}')">${kept.has(s.id)?'남김 ✓':'남기기'}</button>
        <button class="${locked===s.id?'on':''}" onclick="toggleLock('${s.id}')">${locked===s.id?'잠금 ✓':'잠그기'}</button>
@@ -229,7 +233,7 @@ function renderRoute(){
   const title=purpose==='today'?`${DATA.stations[station].name} 오늘의 첫 코스`:'이번 주 나를 돌보는 3곳';
   const lines=sel.map((s,i)=>`${i+1}. [${s.cat}] ${s.name} — AI 6개 중 ${s.models_agreeing}개 언급`);
   $('#route').innerHTML=`<div class="route"><b>${title}</b>
-    <ol>${sel.map(s=>`<li>[${s.cat}] <b>${s.name}</b> · ${distText(s)} · <a href="https://map.kakao.com/link/search/${encodeURIComponent(s.name+' '+DATA.stations[station].name)}" target="_blank" rel="noopener">지도</a></li>`).join('')}</ol>
+    <ol>${sel.map(s=>`<li>[${s.cat}] <b>${s.name}</b> · ${distText(s)} · <a href="https://map.kakao.com/link/search/${encodeURIComponent(mapQuery(s))}" target="_blank" rel="noopener">지도</a></li>`).join('')}</ol>
     <p class="note">순서는 제안일 뿐이에요. 영업 여부는 지도에서 확인해 주세요.</p>
     <button class="copy" id="copyBtn">코스 복사하기</button></div>`;
   const text=title+'\n'+lines.join('\n')+'\n출처: GenRank.com';
