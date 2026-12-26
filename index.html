@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>우리 동네 첫 코스 — 처음 온 역에서 시작하는 첫 코스</title>
-<meta name="description" content="처음 온 동네에서 뭘 해야 할지 모를 때. 6개 AI가 추천한 실제 가게를 카드로 뽑아, 망원역·공덕역 첫 코스를 만들어 드립니다. 출처: GenRank.com">
+<meta name="description" content="처음 온 동네에서 뭘 해야 할지 모를 때. 6개 AI가 언급한 마포 가게를 카드로 뽑아 첫 코스를 만들어 보세요. 출처: GenRank.com">
 <meta property="og:title" content="우리 동네 첫 코스">
-<meta property="og:description" content="AI 6개가 뽑은 실제 가게 카드로 만드는 동네 첫 코스. 출처: GenRank.com">
+<meta property="og:description" content="AI가 언급한 마포 가게로 만드는 동네 첫 코스. 출처: GenRank.com">
 <meta property="og:type" content="website">
 <style>
 :root{--bg:#0b0a12;--ink:#f4f1ea;--muted:#a79fb8;--line:#2c2742;--gold:#f5c451}
@@ -17,13 +17,14 @@ background:
  radial-gradient(800px 480px at 90% 0%,rgba(228,87,46,.28),transparent 60%),
  radial-gradient(700px 600px at 50% 110%,rgba(46,125,107,.25),transparent 60%),
  var(--bg);min-height:100vh}
-.wrap{max-width:820px;margin:0 auto;padding:28px 16px 70px}
+.wrap{max-width:820px;margin:0 auto;padding:28px 16px 100px}
 .kicker{letter-spacing:.35em;font-size:11px;color:var(--gold);font-weight:700}
 h1{font-size:clamp(32px,7vw,46px);margin:6px 0 4px;line-height:1.12;
 background:linear-gradient(92deg,#fff 20%,#f5c451 55%,#ff7a59 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{color:var(--muted);margin:0 0 6px;font-size:16px}
 .credit{font-size:12px;color:var(--muted)}.credit a{color:var(--gold)}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.row[hidden]{display:none}
 .chip{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);border-radius:999px;padding:10px 18px;font-size:15px;cursor:pointer;transition:.2s}
 .chip:hover{border-color:var(--gold)}
 .chip.on{border-color:var(--gold);background:rgba(245,196,81,.14);font-weight:800;box-shadow:0 0 18px rgba(245,196,81,.25)}
@@ -85,6 +86,7 @@ animation:flipin .65s both,pulse 1.5s 0.7s infinite,spinborder 4s linear infinit
 .acts{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap;position:relative;z-index:2}
 .acts button{border:1px solid rgba(255,255,255,.28);background:rgba(0,0,0,.35);color:var(--ink);border-radius:10px;padding:8px 11px;font-size:13px;cursor:pointer;transition:.15s}
 .acts button:hover{border-color:var(--gold)}
+.acts button:disabled{opacity:.4;cursor:default}
 .acts button.on{background:#2ee6a8;color:#0b241a;border-color:#2ee6a8;font-weight:800}
 .reasons{display:none;gap:6px;margin-top:8px;flex-wrap:wrap;position:relative;z-index:2}
 .reasons.open{display:flex}
@@ -93,13 +95,17 @@ animation:flipin .65s both,pulse 1.5s 0.7s infinite,spinborder 4s linear infinit
 .route ol{margin:10px 0;padding-left:22px;line-height:2.05}
 .route a{color:var(--gold)}
 .copy{background:linear-gradient(92deg,#2ee6a8,#f5c451);color:#10241a;border:0;border-radius:12px;padding:12px 20px;font-weight:900;cursor:pointer}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:center;align-items:center;gap:14px;
+padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(11,10,18,.94);border-top:1px solid var(--line);font-size:15px}
+.bar[hidden]{display:none}
+.bar button{background:#2ee6a8;color:#0b241a;border:0;border-radius:12px;min-height:44px;padding:0 20px;font-size:15px;font-weight:900;cursor:pointer}
 footer{margin-top:38px;font-size:12px;color:var(--muted);line-height:1.75;border-top:1px solid var(--line);padding-top:16px}
 @media(max-width:560px){.cards{grid-template-columns:1fr 1fr;gap:11px}.card{min-height:230px;padding:14px}.name{font-size:17px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="kicker">AI 6개가 뽑은 동네 카드</div>
+  <div class="kicker">AI 6개에게 물어본 마포 가게</div>
   <h1>우리 동네 첫 코스</h1>
   <p class="sub">이 동네는 처음이지? 처음 온 역에서 시작하는 첫 코스.</p>
   <p class="credit">가게 데이터 출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · <span id="week"></span></p>
@@ -114,6 +120,7 @@ footer{margin-top:38px;font-size:12px;color:var(--muted);line-height:1.75;border
   <p class="note" id="status"></p>
   <div class="cards" id="cards"></div>
   <div id="route"></div>
+  <div class="bar" id="bar" hidden><span id="barText" role="status"></span><button id="barGo">코스 보기</button></div>
 
   <footer>
     <p>카드의 희귀도는 GenRank가 매주 6개 AI(ChatGPT·Claude·Gemini·Google AI Overviews·Naver AI Briefing·Naver AI Tab)에 같은 질문을 던져 기록한 언급 데이터로 정해집니다. 5~6개 AI가 언급하면 만장일치, 1개만 언급하면 숨은 카드, 2~3개면 논란 카드입니다. 품질 순위가 아닙니다.</p>
@@ -137,12 +144,13 @@ const ART={
 'cat-yoga':'<g fill="none" stroke="#c9a8ff" stroke-width="6"><circle cx="65" cy="65" r="16"/><circle cx="65" cy="65" r="32" opacity=".65"/><circle cx="65" cy="65" r="48" opacity=".4"/></g><circle cx="65" cy="65" r="6" fill="#f5c451"/>'};
 const $=s=>document.querySelector(s);
 
+function isNear(s){ return (s.dist_m&&s.dist_m[station]<=800)||s.station_hint===station; }
 function pool(){
   let items=[];
   for(const c of DATA.categories.filter(c=>c.purpose===purpose))
     for(const s of c.shops) items.push({...s,cat:c.label,leaf:c.leaf,week:c.week_start,url:`https://www.genrank.com/ko-kr/q/${c.leaf}--${DATA.region}`});
   items=items.filter(s=>!excluded.has(s.id));
-  const near=items.filter(s=>(s.dist_m&&s.dist_m[station]<=800)||s.station_hint===station);
+  const near=items.filter(isNear);
   return {near, all:items};
 }
 function pick(items,n,preferNear){
@@ -183,6 +191,7 @@ function replace(idx,reason){
 // return nothing for shops that are not next to that station (e.g. "을밀대 망원역").
 const REGION_LABEL={'seoul-mapo':'마포'};
 function mapQuery(s){ return (s.name+' '+(REGION_LABEL[DATA.region]||'')).trim(); }
+function mapUrl(s){ return 'https://map.kakao.com/link/search/'+encodeURIComponent(mapQuery(s)); }
 function distText(s){
   if(s.dist_m) return `${DATA.stations[station].name}에서 직선 약 ${s.dist_m[station]}m`;
   return '거리 미확인 — 지도에서 확인';
@@ -200,10 +209,10 @@ function render(){
      <div class="meta">AI 6개 중 <b>${s.models_agreeing}개</b>가 언급 · 최근 4주 ${s.mentions_4w}회<br>
      ${distText(s)}<br>
      측정 주: ${s.week} · <a href="${s.url}" target="_blank" rel="noopener">출처: GenRank.com</a><br>
-     <a href="https://map.kakao.com/link/search/${encodeURIComponent(mapQuery(s))}" target="_blank" rel="noopener">카카오맵에서 보기</a></div>
+     <a href="${mapUrl(s)}" target="_blank" rel="noopener">카카오맵에서 보기</a></div>
      <div class="acts">
        <button class="${kept.has(s.id)?'on':''}" onclick="toggleKeep('${s.id}')">${kept.has(s.id)?'남김 ✓':'남기기'}</button>
-       <button class="${locked===s.id?'on':''}" onclick="toggleLock('${s.id}')">${locked===s.id?'잠금 ✓':'잠그기'}</button>
+       <button class="${locked===s.id?'on':''}" ${kept.size>=3&&!kept.has(s.id)?'disabled':''} onclick="toggleLock('${s.id}')">${locked===s.id?'잠금 ✓':'잠그기'}</button>
        <button onclick="document.getElementById('r${i}').classList.toggle('open')">별로예요</button>
      </div>
      <div class="reasons" id="r${i}">
@@ -224,19 +233,41 @@ function render(){
   };
   fresh=new Set();
   renderRoute();
+  renderBar();
 }
-function toggleKeep(id){ kept.has(id)?kept.delete(id):(kept.size<3&&kept.add(id)); render(); }
-function toggleLock(id){ locked=locked===id?null:id; if(locked)kept.add(id); render(); }
+let routeSeen=false; // true while the finished course is on screen
+function renderBar(){
+  const full=kept.size===3;
+  $('#bar').hidden=!kept.size||(full&&routeSeen);
+  $('#barText').textContent=full?'3곳을 다 골랐어요':`3곳 중 ${kept.size}곳 골랐어요`;
+  $('#barGo').hidden=!full;
+}
+$('#barGo').onclick=()=>$('#route').scrollIntoView({behavior:'smooth',block:'center'});
+if('IntersectionObserver' in window)
+  new IntersectionObserver(es=>{routeSeen=es[es.length-1].intersectionRatio>=.6;renderBar();},{threshold:[0,.6]}).observe($('#route'));
+function toggleKeep(id){
+  if(kept.has(id)){ kept.delete(id); if(locked===id)locked=null; }
+  else if(kept.size<3) kept.add(id);
+  render();
+}
+function toggleLock(id){
+  if(locked===id) locked=null;
+  else if(kept.has(id)||kept.size<3){ locked=id; kept.add(id); } // locking also keeps, so never past 3
+  render();
+}
 function renderRoute(){
   const sel=hand.filter(s=>kept.has(s.id));
   if(sel.length<3){$('#route').innerHTML='';return;}
-  const title=purpose==='today'?`${DATA.stations[station].name} 오늘의 첫 코스`:'이번 주 나를 돌보는 3곳';
-  const lines=sel.map((s,i)=>`${i+1}. [${s.cat}] ${s.name} — AI 6개 중 ${s.models_agreeing}개 언급`);
+  // name the station only if all three shops are near it; otherwise name the district
+  const area=sel.every(isNear)?DATA.stations[station].name:(REGION_LABEL[DATA.region]||'');
+  const title=purpose==='today'?`${area} 오늘의 첫 코스`.trim():'이번 주 나를 돌보는 3곳';
+  const lines=sel.map((s,i)=>`${i+1}. [${s.cat}] ${s.name} — AI 6개 중 ${s.models_agreeing}개 언급\n   지도: ${mapUrl(s)}`);
   $('#route').innerHTML=`<div class="route"><b>${title}</b>
-    <ol>${sel.map(s=>`<li>[${s.cat}] <b>${s.name}</b> · ${distText(s)} · <a href="https://map.kakao.com/link/search/${encodeURIComponent(mapQuery(s))}" target="_blank" rel="noopener">지도</a></li>`).join('')}</ol>
+    <ol>${sel.map(s=>`<li>[${s.cat}] <b>${s.name}</b> · ${distText(s)} · <a href="${mapUrl(s)}" target="_blank" rel="noopener">지도</a></li>`).join('')}</ol>
     <p class="note">순서는 제안일 뿐이에요. 영업 여부는 지도에서 확인해 주세요.</p>
     <button class="copy" id="copyBtn">코스 복사하기</button></div>`;
-  const text=title+'\n'+lines.join('\n')+'\n출처: GenRank.com';
+  const weeks=[...new Set(sel.map(s=>s.week))].join(', ');
+  const text=`${title}\n${lines.join('\n')}\n\n영업 여부는 확인하지 않았어요. 가기 전에 지도에서 확인해 주세요.\n측정 주 ${weeks} · 출처: GenRank.com`;
   $('#copyBtn').onclick=function(){
     copyText(text).then(ok=>{this.textContent=ok?'복사됐어요 ✓':'복사하지 못했어요';});
   };
@@ -258,7 +289,7 @@ function setPurposeNote(){
     ?'맛집·카페·꽃집으로 오늘 바로 도는 코스예요.'
     :'헬스장·미용실·마사지·필라테스 중에서 이번 주에 갈 3곳을 정해요. 오늘 다 돌 필요 없어요.';
 }
-fetch('data/snapshot.json').then(r=>r.json()).then(d=>{
+fetch('data/snapshot.json').then(r=>{if(!r.ok)throw new Error('snapshot '+r.status);return r.json();}).then(d=>{
   DATA=d;
   const weeks=[...new Set(d.categories.map(c=>c.week_start))];
   $('#week').textContent='측정 주 '+weeks.join(', ');
@@ -276,6 +307,12 @@ fetch('data/snapshot.json').then(r=>r.json()).then(d=>{
   });
   $('#draw').onclick=draw;
   setPurposeNote(); draw();  // first screen is playable immediately
+}).catch(e=>{
+  console.error(e);
+  $('#purposes').hidden=true;
+  $('#status').textContent='가게 정보를 불러오지 못했어요. 새로고침해 주세요.';
+  $('#draw').textContent='새로고침';
+  $('#draw').onclick=()=>location.reload();
 });
 </script>
 </body>
