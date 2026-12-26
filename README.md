@@ -1,0 +1,76 @@
+# 우리 동네 첫 코스 (Our Neighborhood's First Course)
+
+A card-draw web game that turns GenRank.com AI-recommendation data into a
+first walk around an unfamiliar station neighborhood in Seoul.
+
+**Live site:** https://jiangonemm.github.io/genrank-ai-taste-quest/
+
+## Concept
+
+You just moved, or you got off at a station you have never visited. Search
+engines give you ten places scattered across five stations. This game gives
+you a course you can actually walk:
+
+1. Pick a station (망원역 Mangwon or 공덕역 Gongdeok) and a purpose:
+   - **오늘 바로 (Today)** — restaurants, cafes, florists: a course for today.
+   - **나를 돌보기 (Take care of me)** — gyms, hair salons, massage/spa,
+     pilates/yoga: a list of 3 places for this week, not a same-day route.
+2. Draw 5 cards of real shops. Each card shows how many of the 6 AI surfaces
+   GenRank measures mentioned the shop in the last 4 weeks.
+3. Keep 3, lock 1, redraw the rest once. Reject a card with a reason —
+   "too far" redraws something nearer (when coordinates are known),
+   "been there" excludes the shop.
+4. Get your course with Kakao Map search links and a copyable summary.
+
+### Rarity is AI disagreement, not quality
+
+| Card | Meaning |
+|---|---|
+| 만장일치 카드 (consensus) | 5–6 of 6 AIs mentioned it |
+| 꾸준 카드 (steady) | 4 of 6 AIs mentioned it |
+| 논란 카드 (contested) | 2–3 of 6 AIs mentioned it |
+| 숨은 카드 (hidden) | only 1 AI mentioned it |
+
+## Naming
+
+Main name **우리 동네 첫 코스**; tagline *이 동네는 처음이지? 처음 온 역에서
+시작하는 첫 코스.* We deliberately avoided "첫 단골" (first regular) in the
+name because existing local-business programs already use "단골" branding,
+which would risk confusion; "첫 코스" (first course/route) is distinctive
+and describes the product.
+
+## Data
+
+All shop data comes from the GenRank.com API (source credit: GenRank.com,
+shown on every card with the measurement week). The site is static and
+serves a snapshot in `data/snapshot.json`, which GenRank's API rules allow
+storing. Refresh it with:
+
+```bash
+GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py
+```
+
+The key is read only from the environment and never written to disk or
+committed. Optional `KAKAO_REST_API_KEY` enables Kakao Local coordinates;
+without it the script falls back to OpenStreetMap Nominatim (best effort).
+Shops without verified coordinates show no distance — distances are never
+invented. Walking time (TMAP) is planned; until a TMAP key is provisioned,
+the site shows straight-line distance (직선거리) where coordinates exist
+and map links everywhere. Per TMAP terms, TMAP results are never stored in
+the weekly snapshot (no use beyond 24 hours); walking times will be
+computed live, and on TMAP failure only a labelled estimate is shown.
+
+## Run locally
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+## AI tools disclosure
+
+Built with AI coding assistance (Muse) for the fetch script, game logic,
+and UI, per contest rules. Game design and data choices were reviewed by
+the entrant and collaborators.
+
+Source: GenRank.com

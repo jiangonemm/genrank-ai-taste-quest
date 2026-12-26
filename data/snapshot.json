@@ -1,0 +1,3829 @@
+{
+ "source": "GenRank.com",
+ "region": "seoul-mapo",
+ "fetched_at": "2026-12-26T14:45:03Z",
+ "panel": [
+  "GPT-6 Luna",
+  "Naver AI Briefing",
+  "Claude Haiku 5.5",
+  "Gemini 3.5 Flash-Lite",
+  "Google AI Overviews",
+  "Naver AI Tab"
+ ],
+ "stations": {
+  "mangwon": {
+   "name": "망원역",
+   "lat": 37.5556488,
+   "lon": 126.9106293
+  },
+  "gongdeok": {
+   "name": "공덕역",
+   "lat": 37.5444815,
+   "lon": 126.9513602
+  }
+ },
+ "categories": [
+  {
+   "leaf": "places-dining",
+   "label": "맛집",
+   "purpose": "today",
+   "question": "마포 맛집 추천해 줘",
+   "week_start": "2026-12-20",
+   "entities_total": 93,
+   "genrank_url": "https://www.genrank.com/data",
+   "shops": [
+    {
+     "id": "0bb8e362-5d0f-4fd0-a368-5298a3d2a1df",
+     "name": "굴다리식당",
+     "slug": "굴다리식당-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "GPT-6 Luna",
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 6,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "548e1e3a-8528-4283-b288-e64331467ce3",
+     "name": "두껍삼 마포직영점",
+     "slug": "두껍삼-마포직영점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "68272272-365e-42e7-a62a-45d26cc53965",
+     "name": "월화식당 마포본점",
+     "slug": "월화식당-마포본점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "298da71b-667f-49f8-b671-22b173695648",
+     "name": "일등식당",
+     "slug": "일등식당-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": 37.5605651,
+     "lon": 126.9043503,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 778,
+      "gongdeok": 4514
+     }
+    },
+    {
+     "id": "4646c9f0-d90c-46f7-9fb8-d1341a5cdaa7",
+     "name": "현래장",
+     "slug": "현래장-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": 37.5386233,
+     "lon": 126.9450214,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3575,
+      "gongdeok": 858
+     }
+    },
+    {
+     "id": "141215c6-e426-48a6-887b-9f121ae997b7",
+     "name": "빈브라더스 커피하우스 서울",
+     "slug": "빈브라더스-커피하우스-서울-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "5e4d4609-d6ce-4e06-a2a9-2449620693a8",
+     "name": "명태공 성산본점",
+     "slug": "명태공-성산본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "84764e1f-2c92-4a97-87ea-15d07e31533e",
+     "name": "구자춘참치",
+     "slug": "구자춘참치-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "00404b93-7da6-4511-a92f-477b264432b1",
+     "name": "산장물갈비",
+     "slug": "산장물갈비-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5579309,
+     "lon": 126.9246846,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1265,
+      "gongdeok": 2787
+     }
+    },
+    {
+     "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
+     "name": "을밀대",
+     "slug": "을밀대-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6d30323a-70b3-4ca4-9dbe-f86977cdd3ff",
+     "name": "제주은희네해장국",
+     "slug": "제주은희네해장국-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "7525a969-3a89-4a58-b032-f6ea4653c4c1",
+     "name": "비보피자 공덕점",
+     "slug": "비보피자-공덕점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "8adcb355-03c2-486f-88aa-be68a578f2dd",
+     "name": "아이오유 (IOU)",
+     "slug": "아이오유-iou-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "10106eaf-a239-4e6c-a3c9-427d96d811c4",
+     "name": "베이스이즈나이스",
+     "slug": "베이스이즈나이스-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "13a72df2-679d-4644-bb87-4d245975333e",
+     "name": "연남서식당",
+     "slug": "연남서식당-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5503209,
+     "lon": 126.935286,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 2253,
+      "gongdeok": 1559
+     }
+    },
+    {
+     "id": "18dd6e1f-d88d-4f34-8332-f2ed21db8e8b",
+     "name": "을밀대 평양냉면",
+     "slug": "을밀대-평양냉면-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "1c8e7e28-ba57-433f-a6fc-33005bf94919",
+     "name": "마포양지설렁탕",
+     "slug": "마포양지설렁탕-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5420365,
+     "lon": 126.9505092,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3828,
+      "gongdeok": 282
+     }
+    },
+    {
+     "id": "2895b1d4-0d20-4365-a70f-1a94d682234d",
+     "name": "종로대성식당 연남본점",
+     "slug": "종로대성식당-연남본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "3e332f0d-04d4-491b-a7a6-dd76580d5e1b",
+     "name": "이태원사랑채 합정점",
+     "slug": "이태원사랑채-합정점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "3e3d471f-70c4-426b-86bd-743c96146ef0",
+     "name": "당가원",
+     "slug": "당가원-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5673948,
+     "lon": 126.9092881,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1311,
+      "gongdeok": 4500
+     }
+    },
+    {
+     "id": "44709a64-e2a5-41db-93cf-1e86f3c82465",
+     "name": "서경도락",
+     "slug": "서경도락-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5384151,
+     "lon": 126.9476261,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3783,
+      "gongdeok": 751
+     }
+    },
+    {
+     "id": "48e45080-c102-4f78-a9cd-1746ced65b03",
+     "name": "랑게",
+     "slug": "랑게-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "4a486ef9-d93c-4cb7-b672-3dbeed779c90",
+     "name": "목포식당",
+     "slug": "목포식당-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6601b78d-6924-4039-9783-4190371b09b6",
+     "name": "김태완 스시 마포 본점",
+     "slug": "김태완-스시-마포-본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "706430bb-3f1f-4e6e-977c-56769e2df2f9",
+     "name": "일체마부시",
+     "slug": "일체마부시-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "76b778b5-026a-4de6-9ed9-324dceb9257e",
+     "name": "서강팔경",
+     "slug": "서강팔경-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "7bcf2ce0-7982-404e-9a25-16fc249b7e47",
+     "name": "숙성회 화도",
+     "slug": "숙성회-화도-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "97075586-841a-4b38-bd11-c133dfe5e6a1",
+     "name": "전주향 마포점",
+     "slug": "전주향-마포점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "a41d0184-acf8-4b1d-9500-e391a8961bd5",
+     "name": "소울한우 마포역본점",
+     "slug": "소울한우-마포역본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "abceac66-81b8-490f-84b8-60fd7b1ed7bd",
+     "name": "멕시코다이너 멕시코식당2호점",
+     "slug": "멕시코다이너-멕시코식당2호점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    }
+   ]
+  },
+  {
+   "leaf": "places-cafes",
+   "label": "카페",
+   "purpose": "today",
+   "question": "마포 카페 추천해 줘",
+   "week_start": "2026-12-20",
+   "entities_total": 102,
+   "genrank_url": "https://www.genrank.com/data",
+   "shops": [
+    {
+     "id": "92c92e56-e86f-42a9-9783-d9554d84a5a2",
+     "name": "프릳츠 도화점",
+     "slug": "프릳츠-도화점-seoul-mapo",
+     "models_agreeing": 5,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "GPT-6 Luna",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 20,
+     "in_latest_week": true,
+     "rarity": "consensus",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "77d70f5b-7008-4a87-8d5d-ac9fccfe5939",
+     "name": "채그로",
+     "slug": "채그로-seoul-mapo",
+     "models_agreeing": 4,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 8,
+     "in_latest_week": true,
+     "rarity": "steady",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "3b74975f-c900-4e49-9cb7-2bafbad72a4c",
+     "name": "만월다방 한강점",
+     "slug": "만월다방-한강점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "188afe30-f1ba-4fc1-9a01-d6b9b4be54f9",
+     "name": "더블유오앤",
+     "slug": "더블유오앤-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5519389,
+     "lon": 126.9206924,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 978,
+      "gongdeok": 2828
+     }
+    },
+    {
+     "id": "27e29730-708a-45d4-8ece-88f83ff1d10e",
+     "name": "일렉트릭쉽",
+     "slug": "일렉트릭쉽-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "85a96e89-e50e-49bc-99de-d5327f507d9f",
+     "name": "잼잼",
+     "slug": "잼잼-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "15da0c5b-8f68-4666-a2e3-164fbb58846c",
+     "name": "히포 브런치하우스",
+     "slug": "히포-브런치하우스-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "28b6f322-40c2-4e86-a78e-b4ecf142999b",
+     "name": "공명 망원책빵",
+     "slug": "공명-망원책빵-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "mangwon"
+    },
+    {
+     "id": "9c614355-510f-4321-8eae-7e79ff5c6adb",
+     "name": "커피냅로스터스 연남점",
+     "slug": "커피냅로스터스-연남점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "04b697a4-a8f6-4f6f-ba7d-942e908f3168",
+     "name": "샌드스톤 커피랩",
+     "slug": "샌드스톤-커피랩-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "087cf16a-5f63-471c-8774-25d90115a62b",
+     "name": "퍼셉션 합정",
+     "slug": "퍼셉션-합정-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "2004745a-f8c5-47f4-a21d-5c80a2361406",
+     "name": "탁트커피로스터스",
+     "slug": "탁트커피로스터스-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "25cb242e-be33-432f-b738-1592497f183e",
+     "name": "홍대카페 소각커피",
+     "slug": "홍대카페-소각커피-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "38400c0f-b23e-4a96-9d30-f14b4564db06",
+     "name": "매일 카페",
+     "slug": "매일-카페-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "40761724-749f-4d01-b1e7-849ba8095748",
+     "name": "콘피 합정점",
+     "slug": "콘피-합정점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "50c525be-ecfa-419c-a918-f83214d75e70",
+     "name": "카페꼼마 합정점",
+     "slug": "카페꼼마-합정점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "56b76dad-3399-4a56-9c0c-5972fd997269",
+     "name": "5TONE",
+     "slug": "5tone-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "b756a033-607f-4efc-b196-11393d55606c",
+     "name": "올디스",
+     "slug": "올디스-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "07d11f5c-885b-457b-b875-88db3a732d14",
+     "name": "차곡파티세리 연남점",
+     "slug": "차곡파티세리-연남점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0a76b2cd-3edf-4167-8df3-5ab2dd2b8f35",
+     "name": "루즈도어",
+     "slug": "루즈도어-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0bccca97-14c6-49ae-9697-76f45cdfdadc",
+     "name": "더 베이커스트 망원",
+     "slug": "더-베이커스트-망원-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "mangwon"
+    },
+    {
+     "id": "11719c93-bd9d-4a80-8aa3-f1d089695418",
+     "name": "문화비축기지 TANK6",
+     "slug": "문화비축기지-tank6-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "2b4ddb3f-5d15-4adb-bea9-5082fb6cfecb",
+     "name": "러프러프 베이크샵",
+     "slug": "러프러프-베이크샵-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "355a3eb1-dd72-4a02-a985-f7eb9d676c36",
+     "name": "퀜치 커피",
+     "slug": "퀜치-커피-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "496043e0-a7bf-4a88-a9af-881ac0855736",
+     "name": "오에세 ose",
+     "slug": "오에세-ose-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "4a18b137-58a5-4a0f-b9d6-18ce28e96165",
+     "name": "도화아파트먼트 마포",
+     "slug": "도화아파트먼트-마포-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "4ae9331d-8afb-470c-bd4c-457b11f15b0a",
+     "name": "피아노 카페",
+     "slug": "피아노-카페-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "99ced5ca-bff8-491a-8c94-4e21176c0c73",
+     "name": "카페 드 래빗",
+     "slug": "카페-드-래빗-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "acf86d57-8556-4320-a0a1-9e979f87cb02",
+     "name": "문식빵",
+     "slug": "문식빵-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "b1cc5ac1-70de-4f43-9306-50a1e4050afd",
+     "name": "위트윈스 망원",
+     "slug": "위트윈스-망원-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "mangwon"
+    }
+   ]
+  },
+  {
+   "leaf": "services-events-florists",
+   "label": "꽃집",
+   "purpose": "today",
+   "question": "마포 꽃집 추천해 줘",
+   "week_start": "2026-12-20",
+   "entities_total": 67,
+   "genrank_url": "https://www.genrank.com/data",
+   "shops": [
+    {
+     "id": "95d1c3b5-854e-4370-a0da-47ea3de657fa",
+     "name": "플로라운지 홍대점",
+     "slug": "플로라운지-홍대점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 8,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "66d2eb5e-6670-416e-942a-ca3588e7995d",
+     "name": "데일리플레르",
+     "slug": "데일리플레르-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "GPT-6 Luna",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 6,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "2880b004-bb22-4a92-b2c1-677cf830e5a4",
+     "name": "플랜트랩 홍대점",
+     "slug": "플랜트랩-홍대점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "f3ac7cb8-1e46-4e5f-9be9-2e412849892d",
+     "name": "리틀블룸",
+     "slug": "리틀블룸-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "58261b26-3b86-4d3f-8871-bc78d49e1220",
+     "name": "꽃피오리",
+     "slug": "꽃피오리-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "GPT-6 Luna",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0ba3ddd6-3c43-408f-ba3e-494e049b913c",
+     "name": "은촌플라워 합정역 꽃집",
+     "slug": "은촌플라워-합정역-꽃집-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "51e7773f-9c45-44ef-88f0-45c3a5aa7563",
+     "name": "레브플뢰르",
+     "slug": "레브플뢰르-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6c16b1e4-88b0-48bb-b458-39285492ea9d",
+     "name": "후유메리 상암점",
+     "slug": "후유메리-상암점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "2ccad55c-3da6-49ac-b2c1-925650ac88c2",
+     "name": "호노보노",
+     "slug": "호노보노-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "8493e9e5-57e0-4464-b3fe-457ffea18dd3",
+     "name": "플레드보네",
+     "slug": "플레드보네-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "b7be2712-ae1c-4b18-9157-3eb9e67d1c2f",
+     "name": "소호앤노호 마포점",
+     "slug": "소호앤노호-마포점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "20152dad-0d10-4f0f-8d49-78edcab21b8c",
+     "name": "나비광선",
+     "slug": "나비광선-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6ac3ad8f-cc83-4b27-a0e8-cf384dccc092",
+     "name": "수빈플라워",
+     "slug": "수빈플라워-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "7d2a8c90-da68-4e2c-97f2-290764587407",
+     "name": "바베리플라워",
+     "slug": "바베리플라워-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "815e7221-bbf2-4012-8d73-0ecc08994995",
+     "name": "킬리안플라워",
+     "slug": "킬리안플라워-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6b6ed30a-f9c1-4920-ad3c-2a43158b6788",
+     "name": "마포란원",
+     "slug": "마포란원-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0140d9e8-9674-4237-a5ff-4296554ed113",
+     "name": "헤라플레르",
+     "slug": "헤라플레르-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0387576a-b8a5-4790-bcaf-646c4aad80d3",
+     "name": "에덴화원",
+     "slug": "에덴화원-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "1528db77-5021-40ac-842f-1a832b1cb34c",
+     "name": "플로드마",
+     "slug": "플로드마-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.559593,
+     "lon": 126.925953,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1420,
+      "gongdeok": 2800
+     }
+    },
+    {
+     "id": "a5372e2b-5fa8-434e-89e9-e4ab0c476381",
+     "name": "프루티플라워",
+     "slug": "프루티플라워-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "ba9cd460-899a-4e9f-a8cc-5675526e4ecd",
+     "name": "꽃이오면 신촌점",
+     "slug": "꽃이오면-신촌점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "5e58fd64-6a4e-4f4b-8d26-b1c43b0ddcaf",
+     "name": "네잎클로버꽃집",
+     "slug": "네잎클로버꽃집-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6252d806-ca0f-4543-8eee-ab3ecfec171a",
+     "name": "이나꽃",
+     "slug": "이나꽃-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "87d3831a-8513-4b5d-95e4-9e414e6fd5d9",
+     "name": "엠와이가든",
+     "slug": "엠와이가든-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "91a46795-e6f7-41cc-9642-16bb2055a2c8",
+     "name": "미림플라워",
+     "slug": "미림플라워-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "993287f3-14d8-46ad-85ab-66f42a88b6b3",
+     "name": "금빛하나",
+     "slug": "금빛하나-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "bc1955ab-c92f-452e-8ba9-f79e77c2a7c9",
+     "name": "30년 플라워",
+     "slug": "30년-플라워-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "d40e810f-5e22-464b-959b-31487f8a4b65",
+     "name": "청사진 플라워 스튜디오",
+     "slug": "청사진-플라워-스튜디오-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "f0464c6e-4fe6-4d5a-a7f4-7e0c0f5286d7",
+     "name": "해리스 플라워 마켓",
+     "slug": "해리스-플라워-마켓-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "00ed2c4e-6852-4f2f-9a7a-17fb637ac684",
+     "name": "어 컵 오브 (A Cup Of)",
+     "slug": "어-컵-오브-a-cup-of-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    }
+   ]
+  },
+  {
+   "leaf": "services-fitness-gyms",
+   "label": "헬스장",
+   "purpose": "care",
+   "question": "마포 헬스장 추천해 줘",
+   "week_start": "2026-12-20",
+   "entities_total": 58,
+   "genrank_url": "https://www.genrank.com/data",
+   "shops": [
+    {
+     "id": "8fc956a7-275a-4333-b7ce-62d8953f173a",
+     "name": "휘트니스엠 마포점",
+     "slug": "휘트니스엠-마포점-seoul-mapo",
+     "models_agreeing": 6,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "GPT-6 Luna",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 13,
+     "in_latest_week": true,
+     "rarity": "consensus",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0abd5f2f-1ab6-494e-b0dd-5d9b1e70ff11",
+     "name": "머슬마인드짐 마포공덕점",
+     "slug": "머슬마인드짐-마포공덕점-seoul-mapo",
+     "models_agreeing": 4,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 8,
+     "in_latest_week": true,
+     "rarity": "steady",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "1e67aab3-36d4-4608-86ca-96a941c873cc",
+     "name": "바디앤짐 마포구청역점",
+     "slug": "바디앤짐-마포구청역점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 8,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "76f1260b-e316-4518-bee5-5501e847e270",
+     "name": "에이블짐 홍대입구역점",
+     "slug": "에이블짐-홍대입구역점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 8,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "f0369b9b-59a1-4108-b524-19ddb32cf634",
+     "name": "버핏그라운드 마포",
+     "slug": "버핏그라운드-마포-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 8,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "f6493fd0-9cd3-4d85-8b50-8daf8d5d51df",
+     "name": "스포애니 공덕역점",
+     "slug": "스포애니-공덕역점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 7,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "738377dd-b1c0-497f-ac0f-e71988f0ffe8",
+     "name": "버핏그라운드 합정",
+     "slug": "버핏그라운드-합정-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 6,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "3359d8ae-9b16-4108-8002-8d155f849d4d",
+     "name": "피트니스온 마포본점",
+     "slug": "피트니스온-마포본점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "c2c871ab-9e68-499b-8313-a3612192ec3d",
+     "name": "시티짐 마포점",
+     "slug": "시티짐-마포점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "486d9e0d-263b-435e-a75a-415db83c9bce",
+     "name": "원달러짐",
+     "slug": "원달러짐-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6d429ff3-71c7-4054-971a-1238a347b4d7",
+     "name": "에이블짐 신촌점",
+     "slug": "에이블짐-신촌점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5558928,
+     "lon": 126.9402449,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 2611,
+      "gongdeok": 1603
+     }
+    },
+    {
+     "id": "78eb9e2c-125b-4f95-a87f-4b8237e56dfc",
+     "name": "히트짐",
+     "slug": "히트짐-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "ec1c5728-a6a2-4b60-848a-3ce3c5b59bb4",
+     "name": "스포짐 홍대서교점",
+     "slug": "스포짐-홍대서교점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "595156b7-bfff-484b-bd21-3925588525a4",
+     "name": "짐피오 헬스&PT 마포구청점",
+     "slug": "짐피오-헬스-pt-마포구청점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "90b50bad-173e-46f5-aa24-6ecd08b52751",
+     "name": "어라운드짐 망원역점",
+     "slug": "어라운드짐-망원역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "mangwon"
+    },
+    {
+     "id": "f549a1aa-3f5e-4b81-a3a6-6ff0af7ec267",
+     "name": "신촌 피아트짐",
+     "slug": "신촌-피아트짐-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "32c5f2fd-838b-457d-8a32-539964feb67f",
+     "name": "에스짐 마포역점",
+     "slug": "에스짐-마포역점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "07b9c37c-1f08-436b-91c5-d8e6c844d9e9",
+     "name": "휘트니스피플 우먼 홍대점",
+     "slug": "휘트니스피플-우먼-홍대점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0d3929e9-cf14-4c9e-8475-89431c82b747",
+     "name": "마포365구민센터",
+     "slug": "마포365구민센터-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "2f4907be-e832-4f47-a61f-e555cf139464",
+     "name": "다짐",
+     "slug": "다짐-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "d30ae6a9-4c63-4d5f-b2aa-c9f1bf1916b0",
+     "name": "성산 JC휘트니스",
+     "slug": "성산-jc휘트니스-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "e37d0f8b-cf1b-47a4-930e-4598b8d55001",
+     "name": "부티짐",
+     "slug": "부티짐-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "f88934f9-974e-4b8d-88b5-111c1e45ce81",
+     "name": "스포애니 마포염리동점",
+     "slug": "스포애니-마포염리동점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0ff80dc7-ab7e-4e89-affa-c5fb7a1ffccf",
+     "name": "휘트니스엠 공덕 롯데캐슬점",
+     "slug": "휘트니스엠-공덕-롯데캐슬점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "37eff035-f6d5-4389-95c0-2bacf022fa66",
+     "name": "휘트니스엠 상수점",
+     "slug": "휘트니스엠-상수점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "a8306885-0cf7-4102-b0ad-05994d5e28a1",
+     "name": "합정 로얄짐 1호점",
+     "slug": "합정-로얄짐-1호점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "b079efba-b51b-4de4-914b-8415d587cfc6",
+     "name": "네이브핏 망원점",
+     "slug": "네이브핏-망원점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "mangwon"
+    },
+    {
+     "id": "cb72cd62-1466-44c6-8ff0-f4c92e6e11dc",
+     "name": "합정 로얄짐 2호점",
+     "slug": "합정-로얄짐-2호점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "d96fa41c-7248-4920-93d2-24bb17c8083c",
+     "name": "짐라이트 GYMLIGHT",
+     "slug": "짐라이트-gymlight-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0825aa95-7e6c-467e-ab59-fd976fb97525",
+     "name": "헬스보이짐 PT & 필라테스",
+     "slug": "헬스보이짐-pt-필라테스-seoul-mapo",
+     "models_agreeing": 0,
+     "model_names": [],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "steady",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    }
+   ]
+  },
+  {
+   "leaf": "services-beauty-hair",
+   "label": "미용실",
+   "purpose": "care",
+   "question": "마포 미용실 추천해 줘",
+   "week_start": "2026-12-20",
+   "entities_total": 69,
+   "genrank_url": "https://www.genrank.com/data",
+   "shops": [
+    {
+     "id": "7801ae31-77eb-4cca-9db3-ca49b8b0e3b0",
+     "name": "준오헤어 마포공덕점",
+     "slug": "준오헤어-마포공덕점-seoul-mapo",
+     "models_agreeing": 4,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 9,
+     "in_latest_week": true,
+     "rarity": "steady",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "ff062d00-27c3-43fd-90ec-f75ce93262af",
+     "name": "박승철헤어스투디오 마포점",
+     "slug": "박승철헤어스투디오-마포점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "1f649aee-a7c3-48bd-a9c0-267526a8be4b",
+     "name": "무제헤어 홍대본점",
+     "slug": "무제헤어-홍대본점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": 37.5508719,
+     "lon": 126.9196598,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 957,
+      "gongdeok": 2884
+     }
+    },
+    {
+     "id": "fd5bffbf-1abc-4872-9206-4e8515e7bbfe",
+     "name": "보그헤어 로윈마포공덕점",
+     "slug": "보그헤어-로윈마포공덕점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "8231b8b9-544b-4258-9544-2c59d4de15ef",
+     "name": "모티프헤어 공덕점",
+     "slug": "모티프헤어-공덕점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "e91024c5-ab73-4b72-b5f4-54ca007c66ee",
+     "name": "달콤헤어 마포망원점",
+     "slug": "달콤헤어-마포망원점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "GPT-6 Luna",
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "mangwon"
+    },
+    {
+     "id": "0aaac8e3-54e1-4aec-8ba8-1293031d831d",
+     "name": "카이정헤어 마포공덕역점",
+     "slug": "카이정헤어-마포공덕역점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": 37.5450887,
+     "lon": 126.950795,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3731,
+      "gongdeok": 84
+     }
+    },
+    {
+     "id": "47a1dde1-530d-42c8-b157-17b3e6788a65",
+     "name": "준오헤어 홍대서교타워점",
+     "slug": "준오헤어-홍대서교타워점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "b4b17cc7-0bd2-44e0-a412-4295fdc1b469",
+     "name": "하루헤어",
+     "slug": "하루헤어-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "9af706c4-2db3-4257-ba8c-2c3220084bec",
+     "name": "이가자헤어비스 공덕역점",
+     "slug": "이가자헤어비스-공덕역점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "c1a3cae7-8a4a-4c53-a214-23a71ba684ba",
+     "name": "준오헤어 홍대연남점",
+     "slug": "준오헤어-홍대연남점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "4457a363-d80d-4732-bd89-062619eaf918",
+     "name": "HiNEE HAiR",
+     "slug": "hinee-hair-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "ee4be2af-e622-41fc-b59c-6d68f4ef7d0c",
+     "name": "준오헤어 상암DMC점",
+     "slug": "준오헤어-상암dmc점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "25f24585-7b0d-465d-bb20-9214ff11119e",
+     "name": "준오헤어 홍대1호점",
+     "slug": "준오헤어-홍대1호점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "499675c3-dcdd-42c4-9a63-9a8dbb3ef258",
+     "name": "포트 연남점",
+     "slug": "포트-연남점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5646499,
+     "lon": 126.9217587,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1401,
+      "gongdeok": 3441
+     }
+    },
+    {
+     "id": "eba0399a-5736-4cf8-8da7-58787017d5bb",
+     "name": "차홍룸 공덕점",
+     "slug": "차홍룸-공덕점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "f861f419-2e17-4506-9f96-231e5d103e0d",
+     "name": "모어온헤어 합정점",
+     "slug": "모어온헤어-합정점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "2486da90-c72c-456c-9e76-84aaa221349c",
+     "name": "아리쉬 합정뮤즈점",
+     "slug": "아리쉬-합정뮤즈점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "5dc10a07-9107-46d6-98dd-82b7e2796c1f",
+     "name": "템드헤어룸 합정역점",
+     "slug": "템드헤어룸-합정역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "df095d04-930d-4032-a3d3-dca5c3ac3df4",
+     "name": "헤어더뷰 홍대점",
+     "slug": "헤어더뷰-홍대점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "f85acee3-b6c7-4720-8745-c26be48699f0",
+     "name": "로윈헤어 마포공덕점",
+     "slug": "로윈헤어-마포공덕점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "2320f3ae-a098-4f2b-9343-052613994fc9",
+     "name": "에이바헤어 마포역점",
+     "slug": "에이바헤어-마포역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5408735,
+     "lon": 126.9489531,
+     "address": null,
+     "coord_source": "OpenStreetMap",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3757,
+      "gongdeok": 454
+     }
+    },
+    {
+     "id": "5f390f83-831b-45b6-af7e-3a69b9a2f5bc",
+     "name": "온도살롱 신촌",
+     "slug": "온도살롱-신촌-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6e9967cb-eff2-440e-a7a4-598a5afc3b6c",
+     "name": "무드먼트 홍대점",
+     "slug": "무드먼트-홍대점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "78887478-2d9b-41c4-af33-792bf08fbe2b",
+     "name": "디샛 홍대점",
+     "slug": "디샛-홍대점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "7a7ab17d-0c70-44a4-b040-da4cb4b375b1",
+     "name": "경자 홍대페브점",
+     "slug": "경자-홍대페브점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "ad1adc4d-55e1-4ea5-8cfb-a00d163e6b3d",
+     "name": "에이노이헤어 마포연남점",
+     "slug": "에이노이헤어-마포연남점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "f8c6e170-f983-4af4-851c-51d61e3bb141",
+     "name": "준오헤어 합정메세나폴리스점",
+     "slug": "준오헤어-합정메세나폴리스점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "028e5caf-0ec3-41e3-9759-790b301dd871",
+     "name": "맨드살롱 홍대점",
+     "slug": "맨드살롱-홍대점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "06b83915-bbe7-4ca8-b9f1-dd02c901c1f8",
+     "name": "에이엠톤",
+     "slug": "에이엠톤-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    }
+   ]
+  },
+  {
+   "leaf": "services-beauty-spa",
+   "label": "마사지·스파",
+   "purpose": "care",
+   "question": "마포 마사지 잘하는 곳 추천해 줘",
+   "week_start": "2026-12-20",
+   "entities_total": 71,
+   "genrank_url": "https://www.genrank.com/data",
+   "shops": [
+    {
+     "id": "19047204-d0bc-4f58-a7eb-b49e1940a147",
+     "name": "더하노이풋앤바디 공덕롯데캐슬프레지던트점",
+     "slug": "더하노이풋앤바디-공덕롯데캐슬프레지던트점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 8,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "cc1e0f9d-d166-4cc1-8ae3-337adbec14cc",
+     "name": "행복 마사지",
+     "slug": "행복-마사지-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 7,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "8fa9ab6b-d02c-43db-ab5b-070f2467f0c2",
+     "name": "테라피하라",
+     "slug": "테라피하라-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 7,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "ddf861a9-98f3-4bd5-a1e0-7e813a6cbd7e",
+     "name": "어스니스파 마포공덕점",
+     "slug": "어스니스파-마포공덕점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 6,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "01bc9614-d1ac-4984-aae3-c19cb90fdb74",
+     "name": "마포 레옹테라피",
+     "slug": "마포-레옹테라피-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "3c2dc7fb-699f-4bc8-80ed-57252f1f035d",
+     "name": "더하노이풋앤바디 마포프레스티지자이점",
+     "slug": "더하노이풋앤바디-마포프레스티지자이점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "3c462a72-573c-4006-bc78-9d6772b11307",
+     "name": "더풋샵마사지 홍대입구역점",
+     "slug": "더풋샵마사지-홍대입구역점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "eb0dbce2-5133-4277-b741-fdf47574d62f",
+     "name": "글린타이",
+     "slug": "글린타이-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "1940b247-29f5-42eb-ade8-88e5c9fb40b8",
+     "name": "더하노이풋앤바디 마포역점",
+     "slug": "더하노이풋앤바디-마포역점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "8890e20d-8212-4214-8bde-6a1ea5043509",
+     "name": "테라피포유",
+     "slug": "테라피포유-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "21517edc-2c12-48ef-9651-c1fa9e8bedcc",
+     "name": "나우테라피 (공덕)",
+     "slug": "나우테라피-공덕-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "63b5b9f9-500e-4e67-8b60-57d5e20a83b6",
+     "name": "카시아타이마사지 홍대본점",
+     "slug": "카시아타이마사지-홍대본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "9c8382ea-14de-4ece-98a2-e0591057f11f",
+     "name": "스파 에이플로",
+     "slug": "스파-에이플로-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0f8fb4fa-3a13-4968-af39-1bb74b93590c",
+     "name": "JD스파 공덕점",
+     "slug": "jd스파-공덕점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Google AI Overviews",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "2246b914-7999-4cff-8af0-803151f1a8ce",
+     "name": "마포 꽃보다스파",
+     "slug": "마포-꽃보다스파-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "d7f0b0f3-e9ba-4263-8bb7-d00011d53898",
+     "name": "돌체 파 니엔테",
+     "slug": "돌체-파-니엔테-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "791f1d4e-9dd6-45e1-9cc8-2b4ff3a64d25",
+     "name": "다온테라피",
+     "slug": "다온테라피-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "7f5fcdec-2ad9-4faa-b646-63e5d0902117",
+     "name": "아로마 타이 스파 공덕점",
+     "slug": "아로마-타이-스파-공덕점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "6af6b64e-07d4-4f0d-af4d-1427f7a18f4f",
+     "name": "베스트마사지",
+     "slug": "베스트마사지-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "a6467888-6e79-4aa9-a11c-01ef60235c77",
+     "name": "써니스웨디시",
+     "slug": "써니스웨디시-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "e1472dae-15f9-448a-b464-0d2e7160764e",
+     "name": "더풋샵 발마사지",
+     "slug": "더풋샵-발마사지-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "0c3f8f5f-9d9b-496f-8525-f133cb5ea2a1",
+     "name": "SPA THE ZEN by Cinq Mondes",
+     "slug": "spa-the-zen-by-cinq-mondes-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "1d0d43cb-070f-483e-a426-a0a5fd28fcc3",
+     "name": "명손체형힐링마사지",
+     "slug": "명손체형힐링마사지-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "22ab71b9-3ba4-4988-a611-2f8689cf1cb6",
+     "name": "율뷰티앤힐링",
+     "slug": "율뷰티앤힐링-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "5a097fdd-719e-40d6-b0bf-eeb411f94eca",
+     "name": "MIMI BEAUTY MAPO",
+     "slug": "mimi-beauty-mapo-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "86fa9203-6303-4cad-a4a5-d6c004c9b31c",
+     "name": "모카",
+     "slug": "모카-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "ac6c16ae-f29e-4c71-8fd6-e6269a581d93",
+     "name": "로즈",
+     "slug": "로즈-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "cd44f247-6839-46f1-b88b-54be0412a1d9",
+     "name": "더킹스웨디시",
+     "slug": "더킹스웨디시-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "cf6ae375-a22f-419b-baf9-1cbdd3b6cd4f",
+     "name": "스파에반하다",
+     "slug": "스파에반하다-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "daa078c5-e9e0-488f-8a05-dafa68045ea3",
+     "name": "하나",
+     "slug": "하나-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    }
+   ]
+  },
+  {
+   "leaf": "services-fitness-yoga",
+   "label": "필라테스·요가",
+   "purpose": "care",
+   "question": "마포 필라테스 추천해 줘",
+   "week_start": "2026-12-20",
+   "entities_total": 65,
+   "genrank_url": "https://www.genrank.com/data",
+   "shops": [
+    {
+     "id": "b13cbd42-08ab-4952-8dab-465bebb2630f",
+     "name": "리본필라테스 합정&교육협회",
+     "slug": "리본필라테스-합정-교육협회-seoul-mapo",
+     "models_agreeing": 5,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "GPT-6 Luna",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 14,
+     "in_latest_week": true,
+     "rarity": "consensus",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "56457dad-43c9-4eec-9c96-a217e7de9dc9",
+     "name": "메디컬필라테스 마마 마포공덕점",
+     "slug": "메디컬필라테스-마마-마포공덕점-seoul-mapo",
+     "models_agreeing": 4,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 13,
+     "in_latest_week": true,
+     "rarity": "steady",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "31c5eb84-6edf-4dba-a041-ab8d9b7f147e",
+     "name": "핏인라이프 마포공덕점",
+     "slug": "핏인라이프-마포공덕점-seoul-mapo",
+     "models_agreeing": 5,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite",
+      "Google AI Overviews",
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 7,
+     "in_latest_week": true,
+     "rarity": "consensus",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "9ec39843-2321-4e17-a238-f2b85a532adf",
+     "name": "필라마인드 마포공덕점",
+     "slug": "필라마인드-마포공덕점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 5,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "0728edba-89bc-4dbb-bb3c-b791b2e71007",
+     "name": "머슬케어필라테스 공덕본원",
+     "slug": "머슬케어필라테스-공덕본원-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "6599ddbf-0c4f-41f8-a716-308e2bfb4ef1",
+     "name": "러브필라테스 마포점",
+     "slug": "러브필라테스-마포점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "608f6bbc-30e8-4a63-9463-1cb010ad1d88",
+     "name": "메디앤컬필라테스 마포역점",
+     "slug": "메디앤컬필라테스-마포역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "6c4d5590-94c2-40b3-b06c-ee665d8e0316",
+     "name": "피어리 필라테스 홍대점",
+     "slug": "피어리-필라테스-홍대점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 4,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "42f70d5a-5ff4-405f-a14a-ee8d702cce99",
+     "name": "바시 필라테스 공덕점",
+     "slug": "바시-필라테스-공덕점-seoul-mapo",
+     "models_agreeing": 3,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Google AI Overviews",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "3bc3e716-3a0f-4b43-8707-ff835727c251",
+     "name": "메디컬 필라테스 마마 공덕본점",
+     "slug": "메디컬-필라테스-마마-공덕본점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "4ee85f81-e18e-4ad7-825b-39aa08fdc94a",
+     "name": "뉴얼라인 필라테스 마포점",
+     "slug": "뉴얼라인-필라테스-마포점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Claude Haiku 5.5",
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "9ba524be-d0e9-4470-b585-9c89aaec6712",
+     "name": "필라테스케밍 마포점",
+     "slug": "필라테스케밍-마포점-seoul-mapo",
+     "models_agreeing": 2,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite",
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 3,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "6009cad3-674c-462e-8610-add279f5fa2a",
+     "name": "에스짐 헬스&PT&필라테스 공덕역점",
+     "slug": "에스짐-헬스-pt-필라테스-공덕역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "777eb061-4295-4141-875a-e13db2733d76",
+     "name": "마포구민체육센터",
+     "slug": "마포구민체육센터-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "ba48dd18-f267-46da-a29b-26a4033b8450",
+     "name": "페블필라테스 마포 공덕점",
+     "slug": "페블필라테스-마포-공덕점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "02a0fa69-2df7-4bef-9958-9eb5a7821260",
+     "name": "필라24 합정",
+     "slug": "필라24-합정-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "1f3d62ce-2385-4e04-98c4-d32afd3f0560",
+     "name": "이움필라테스&플라잉요가 공덕",
+     "slug": "이움필라테스-플라잉요가-공덕-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "24e5f46e-8a32-41c2-83d8-7a7a24ca1faa",
+     "name": "핏인라이프 공덕점",
+     "slug": "핏인라이프-공덕점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "4a8386a2-79b5-46bd-92ab-5af1155117ed",
+     "name": "마루필라테스",
+     "slug": "마루필라테스-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "517646d0-5268-47ec-a69b-eff35e822af3",
+     "name": "아이필라테스 신촌본점",
+     "slug": "아이필라테스-신촌본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "56896ccd-c9ce-4239-92bc-df0d257406fd",
+     "name": "라인필라테스 공덕점",
+     "slug": "라인필라테스-공덕점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "7624738f-c74d-46ad-9e51-6fbac7d9db4d",
+     "name": "M요가&필라테스스튜디오 마포점",
+     "slug": "m요가-필라테스스튜디오-마포점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "86566809-6bcf-4983-816b-efbd6d78f96a",
+     "name": "리바레 필라테스 공덕점",
+     "slug": "리바레-필라테스-공덕점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    },
+    {
+     "id": "87829c41-4d12-4971-a2a2-3f6f260b3551",
+     "name": "쉐어필라테스 마포점",
+     "slug": "쉐어필라테스-마포점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "a1e5c12c-2dd8-4188-b12a-e0c021edf9d9",
+     "name": "포에이치필라테스",
+     "slug": "포에이치필라테스-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "a868e9dc-224e-4908-a193-32960b124f5a",
+     "name": "원더웰 필라테스 스튜디오 홍대점",
+     "slug": "원더웰-필라테스-스튜디오-홍대점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "b35998af-d99b-4012-8241-c80f656cae8c",
+     "name": "블로썸바디필라테스앤자이로토닉",
+     "slug": "블로썸바디필라테스앤자이로토닉-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "b7233ccb-9382-4ccd-8fa2-df41f469f345",
+     "name": "필라테스욜로 더 베이직",
+     "slug": "필라테스욜로-더-베이직-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "bdbad09a-5404-4579-ab89-2236355e4c8e",
+     "name": "제이핏필라테스 상암점",
+     "slug": "제이핏필라테스-상암점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": null
+    },
+    {
+     "id": "c50895ea-842b-4127-a8b7-224a0bd850e5",
+     "name": "BM필라테스&PT 마포공덕점",
+     "slug": "bm필라테스-pt-마포공덕점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
+     "station_hint": "gongdeok"
+    }
+   ]
+  }
+ ]
+}
