@@ -1,6 +1,6 @@
 # 우리 동네 첫 코스 (Our Neighborhood's First Course)
 
-A card-draw web game that turns GenRank.com AI-recommendation data into a
+A ticket-draw web game that turns GenRank.com AI-recommendation data into a
 first walk around an unfamiliar station neighborhood in Seoul.
 
 **Live site:** https://jiangonemm.github.io/genrank-ai-taste-quest/
@@ -15,16 +15,19 @@ you a course you can actually walk:
    - **오늘 바로 (Today)** — restaurants, cafes, florists: a course for today.
    - **나를 돌보기 (Take care of me)** — gyms, hair salons, massage/spa,
      pilates/yoga: a list of 3 places for this week, not a same-day route.
-2. Draw 5 cards of real shops. Each card shows how many of the 6 AI surfaces
+2. Pull 5 tickets of real shops out of the machine. Each ticket shows how many of the 6 AI surfaces
    GenRank measures mentioned the shop in the last 4 weeks.
-3. Keep 3, lock 1, redraw the rest once. Reject a card with a reason —
+3. Keep 3 and redraw the rest once. Swap a ticket with a reason —
    "too far" redraws something nearer (when coordinates are known),
    "been there" excludes the shop.
 4. Get your course with Kakao Map search links and a copyable summary.
 
 ### Rarity is AI disagreement, not quality
 
-| Card | Meaning |
+The ticket prints the count itself (for example "AI 6개 중 2개"). The snapshot also
+stores these groups:
+
+| Group | Meaning |
 |---|---|
 | 만장일치 카드 (consensus) | 5–6 of 6 AIs mentioned it |
 | 꾸준 카드 (steady) | 4 of 6 AIs mentioned it |
@@ -42,7 +45,7 @@ and describes the product.
 ## Data
 
 All shop data comes from the GenRank.com API (source credit: GenRank.com,
-shown on every card with the measurement week). The site is static and
+shown on every screen with the measurement week). The site is static and
 serves a snapshot in `data/snapshot.json`, which GenRank's API rules allow
 storing. Refresh it with:
 
@@ -77,10 +80,12 @@ Source: GenRank.com
 
 ## Visual design
 
-Dark, premium card-game presentation. Each of the seven venue categories has its
-own color/texture/SVG motif (맛집 flame red, 카페 coffee brown, 꽃집 pink-green
-petals, 헬스장 electric blue, 미용실 rose-gold geometry, 마사지·스파 teal waves,
-필라테스·요가 purple breathing rings). Rarity is shown as escalating glow:
-꾸준 (calm) → 만장일치 (green pulse) → 논란 (orange pulse) → 숨은 카드
-(rotating rainbow-gold border, strongest). Cards flip in with a stagger; the
-six AI mentions are shown as six dots. Pure CSS/SVG, no emoji icons, no images.
+A subway ticket machine. Brushed steel is the page, an orange enamel plate holds
+the title, and every shop is a paper ticket with fine security lines. Ticket color
+means category (one color per category, seven in total); black means "press this"
+or "chosen". Keeping a ticket punches a hole in it, and three kept tickets become
+one course ticket stamped with the measurement week. The route drawing shows order
+only, not real positions, because most shops have no verified coordinates.
+
+Illustrations are inline SVG; paper and steel textures are drawn once in the browser
+with canvas, so there are no image files. Fonts: Do Hyeon and Gothic A1 (Google Fonts).
