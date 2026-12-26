@@ -137,7 +137,7 @@ def main():
             "leaf": leaf, "label": label, "purpose": purpose,
             "question": d["question"]["text"], "week_start": d.get("week_start"),
             "entities_total": len(d.get("entities", [])),
-            "genrank_url": f"https://www.genrank.com/data",
+            "genrank_url": f"https://www.genrank.com/ko-kr/q/{leaf}--{REGION}",
             "shops": shops,
         })
         print(leaf, "week", d.get("week_start"), "entities", len(d.get("entities", [])),

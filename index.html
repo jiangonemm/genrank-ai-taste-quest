@@ -55,6 +55,11 @@ animation:flipin .65s cubic-bezier(.2,.8,.3,1.2) both;transition:transform .2s}
 background:linear-gradient(160deg,color-mix(in srgb,var(--c1) 34%,#141126),#100e1e 62%) padding-box,
 conic-gradient(from var(--a,0deg),#f5c451,#ff5ea8,#7b4bb7,#2ee6a8,#f5c451) border-box;
 animation:flipin .65s both,pulse 1.5s 0.7s infinite,spinborder 4s linear infinite}
+/* cards already on screen do not flip in again, so their buttons stay clickable */
+.card.still{animation:none}
+.r-consensus.still{animation:pulse 2.6s infinite}
+.r-contested.still{animation:pulse 1.8s infinite}
+.r-hidden.still{animation:pulse 1.5s infinite,spinborder 4s linear infinite}
 @property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
 @keyframes spinborder{to{--a:360deg}}
 /* category themes */
@@ -119,6 +124,7 @@ footer{margin-top:38px;font-size:12px;color:var(--muted);line-height:1.75;border
 <script>
 let DATA=null, station='mangwon', purpose='today';
 let hand=[], kept=new Set(), locked=null, redrawsLeft=1, excluded=new Set(), farLimit=null;
+let fresh=new Set(); // ids of cards that just arrived; only these play the flip-in
 const RARITY={consensus:['만장일치 카드','b-consensus'],hidden:['숨은 카드','b-hidden'],contested:['논란 카드','b-contested'],steady:['꾸준 카드','b-steady']};
 const THEME={'places-dining':'cat-dining','places-cafes':'cat-cafes','services-events-florists':'cat-florists','services-fitness-gyms':'cat-gyms','services-beauty-hair':'cat-hair','services-beauty-spa':'cat-spa','services-fitness-yoga':'cat-yoga'};
 const ART={
@@ -134,7 +140,7 @@ const $=s=>document.querySelector(s);
 function pool(){
   let items=[];
   for(const c of DATA.categories.filter(c=>c.purpose===purpose))
-    for(const s of c.shops) items.push({...s,cat:c.label,leaf:c.leaf,week:c.week_start,url:c.genrank_url});
+    for(const s of c.shops) items.push({...s,cat:c.label,leaf:c.leaf,week:c.week_start,url:`https://www.genrank.com/ko-kr/q/${c.leaf}--${DATA.region}`});
   items=items.filter(s=>!excluded.has(s.id));
   const near=items.filter(s=>(s.dist_m&&s.dist_m[station]<=800)||s.station_hint===station);
   return {near, all:items};
@@ -153,6 +159,7 @@ function draw(){
   const {near,all}=pool();
   const base=near.length>=5?near:all;
   hand=pick(base,5,false); kept=new Set(); locked=null; redrawsLeft=1; farLimit=null;
+  fresh=new Set(hand.map(s=>s.id));
   $('#status').textContent=(near.length>=5
     ? `${DATA.stations[station].name} 800m 안·역 이름이 붙은 가게 ${near.length}곳 중에서 뽑았어요.`
     : `역 근처로 확인된 가게가 ${near.length}곳뿐이라 마포 전역 ${all.length}곳에서 뽑았어요. 거리 표시는 좌표가 확인된 가게만 나와요.`)
@@ -169,7 +176,7 @@ function replace(idx,reason){
     if(nearer.length)cands=nearer;
   }
   const next=pick(cands,1,reason==='far')[0];
-  if(next){hand[idx]=next; kept.delete(old.id); if(locked===old.id)locked=null;}
+  if(next){hand[idx]=next; fresh=new Set([next.id]); kept.delete(old.id); if(locked===old.id)locked=null;}
   render();
 }
 function distText(s){
@@ -181,7 +188,7 @@ function render(){
    const theme=THEME[s.leaf]||'cat-cafes';
    const dots=Array.from({length:6},(_,k)=>`<i class="${k<s.models_agreeing?'on':''}"></i>`).join('');
    return `
-   <div class="card ${theme} r-${s.rarity} ${kept.has(s.id)?'kept':''} ${locked===s.id?'locked':''}" style="animation-delay:${i*0.09}s">
+   <div class="card ${theme} r-${s.rarity} ${kept.has(s.id)?'kept':''} ${locked===s.id?'locked':''} ${fresh.has(s.id)?'':'still'}"${fresh.has(s.id)?` style="animation-delay:${i*0.09}s"`:''}>
      <svg class="art" viewBox="0 0 130 130" aria-hidden="true">${ART[theme]}</svg>
      <span class="badge ${RARITY[s.rarity][1]}">${RARITY[s.rarity][0]}</span><span class="cat">${s.cat}</span>
      <div class="name">${s.name}</div>
@@ -207,9 +214,11 @@ function render(){
     hand=hand.map((s,i)=>(kept.has(s.id)||locked===s.id)?s:null);
     const {near,all}=pool();
     const cands=(near.length>=5?near:all).filter(s=>!hand.some(h=>h&&h.id===s.id));
-    const fresh=pick(cands,hand.filter(h=>!h).length,false);
-    hand=hand.map(h=>h||fresh.shift()); render();
+    const drawn=pick(cands,hand.filter(h=>!h).length,false);
+    fresh=new Set(drawn.map(s=>s.id));
+    hand=hand.map(h=>h||drawn.shift()); render();
   };
+  fresh=new Set();
   renderRoute();
 }
 function toggleKeep(id){ kept.has(id)?kept.delete(id):(kept.size<3&&kept.add(id)); render(); }
@@ -222,7 +231,23 @@ function renderRoute(){
   $('#route').innerHTML=`<div class="route"><b>${title}</b>
     <ol>${sel.map(s=>`<li>[${s.cat}] <b>${s.name}</b> · ${distText(s)} · <a href="https://map.kakao.com/link/search/${encodeURIComponent(s.name+' '+DATA.stations[station].name)}" target="_blank" rel="noopener">지도</a></li>`).join('')}</ol>
     <p class="note">순서는 제안일 뿐이에요. 영업 여부는 지도에서 확인해 주세요.</p>
-    <button class="copy" onclick="navigator.clipboard.writeText(${JSON.stringify(title+'\n'+lines.join('\n')+'\n출처: GenRank.com')}).then(()=>this.textContent='복사됐어요 ✓')">코스 복사하기</button></div>`;
+    <button class="copy" id="copyBtn">코스 복사하기</button></div>`;
+  const text=title+'\n'+lines.join('\n')+'\n출처: GenRank.com';
+  $('#copyBtn').onclick=function(){
+    copyText(text).then(ok=>{this.textContent=ok?'복사됐어요 ✓':'복사하지 못했어요';});
+  };
+}
+function copyText(text){
+  if(navigator.clipboard&&window.isSecureContext)
+    return navigator.clipboard.writeText(text).then(()=>true,()=>legacyCopy(text));
+  return Promise.resolve(legacyCopy(text));
+}
+function legacyCopy(text){
+  const ta=document.createElement('textarea');
+  ta.value=text; ta.setAttribute('readonly',''); ta.style.cssText='position:fixed;top:0;left:0;opacity:0';
+  document.body.appendChild(ta); ta.select();
+  let ok=false; try{ok=document.execCommand('copy');}catch(e){}
+  ta.remove(); return ok;
 }
 function setPurposeNote(){
   $('#purposeNote').textContent=purpose==='today'
