@@ -74,3 +74,13 @@ and UI, per contest rules. Game design and data choices were reviewed by
 the entrant and collaborators.
 
 Source: GenRank.com
+
+## Visual design
+
+Dark, premium card-game presentation. Each of the seven venue categories has its
+own color/texture/SVG motif (맛집 flame red, 카페 coffee brown, 꽃집 pink-green
+petals, 헬스장 electric blue, 미용실 rose-gold geometry, 마사지·스파 teal waves,
+필라테스·요가 purple breathing rings). Rarity is shown as escalating glow:
+꾸준 (calm) → 만장일치 (green pulse) → 논란 (orange pulse) → 숨은 카드
+(rotating rainbow-gold border, strongest). Cards flip in with a stagger; the
+six AI mentions are shown as six dots. Pure CSS/SVG, no emoji icons, no images.

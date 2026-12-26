@@ -101,3 +101,13 @@ Local when `KAKAO_REST_API_KEY` is set, else OpenStreetMap Nominatim
   (`entities_total`).
 - Deployed URL and repository are linked from the README; the snapshot's
   `fetched_at` and per-category `week_start` show data provenance.
+
+## Visual layer
+
+Presentation only; game logic and snapshot data are unchanged. Category themes
+are keyed by GenRank leaf (`THEME` map in `index.html`) driving CSS variables,
+texture gradients and an inline SVG motif per venue type. Rarity classes
+(`r-steady/consensus/contested/hidden`) escalate glow intensity; the hidden
+card uses a conic-gradient border animated via `@property --a`. Flip-in uses
+CSS 3D transforms with per-card stagger. No external assets, fonts or images,
+so first paint stays instant on mobile.
