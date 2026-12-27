@@ -5,13 +5,16 @@ Usage:
   GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py
 
 The key is read only from the environment and never written to disk.
-Optional: KAKAO_REST_API_KEY for shop coordinates (Kakao Local search).
-Without it, coordinates fall back to OpenStreetMap Nominatim (best effort,
-rate-limited); shops without coordinates are kept and labelled as such.
+Shop locations come from data/verified-coords.json (public data, checked by
+hand), so a refresh does not lose them. To apply that file again without
+calling GenRank (no key needed):
+  python3 scripts/fetch_data.py --coords-only
 GenRank data may be stored per its API rules; the snapshot keeps the
 measurement week and source credit.
 """
-import json, math, os, sys, time, urllib.parse, urllib.request
+import json, math, os, sys, time, urllib.request
+
+import build_pages
 
 BASE = "https://www.genrank.com/api/v2"
 REGION = "seoul-mapo"
@@ -31,7 +34,9 @@ LEAVES = {  # leaf key -> (label, purpose)
     "services-fitness-yoga": ("필라테스·요가", "care"),
 }
 TOP_N = 30          # entities kept per leaf
-GEOCODE_N = 15      # entities we try to geocode per leaf
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+OUT = os.path.join(DATA_DIR, "snapshot.json")
+COORDS = os.path.join(DATA_DIR, "verified-coords.json")
 
 
 def get(path, key):
@@ -48,35 +53,48 @@ def haversine_m(a_lat, a_lon, b_lat, b_lon):
     return round(2 * R * math.asin(math.sqrt(h)))
 
 
-def geocode_kakao(name, kakao_key):
-    q = urllib.parse.quote(name + " 마포구")
-    req = urllib.request.Request(
-        f"https://dapi.kakao.com/v2/local/search/keyword.json?query={q}&size=1",
-        headers={"Authorization": "KakaoAK " + kakao_key})
-    with urllib.request.urlopen(req, timeout=8) as r:
-        docs = json.loads(r.read()).get("documents", [])
-    if docs:
-        return float(docs[0]["y"]), float(docs[0]["x"]), docs[0].get("road_address_name") or docs[0].get("address_name")
-    return None
+def apply_verified_coords(snapshot):
+    """Set locations from data/verified-coords.json and clear all others.
+
+    The site draws only from shops with a location, so an unchecked geocoder
+    guess must not get in. Shops not in the file keep no location.
+    """
+    with open(COORDS, encoding="utf-8") as f:
+        verified = json.load(f)
+    by_id = {s["id"]: s for s in verified["shops"]}
+    used = set()
+    for cat in snapshot["categories"]:
+        for shop in cat["shops"]:
+            shop.pop("dist_m", None)
+            v = by_id.get(shop["id"])
+            if not v:
+                shop.update(lat=None, lon=None, address=None, coord_source=None)
+                continue
+            used.add(shop["id"])
+            shop.update(lat=v["lat"], lon=v["lon"], address=v["address"],
+                        coord_source=verified["source"])
+            shop["dist_m"] = {k: haversine_m(st["lat"], st["lon"], v["lat"], v["lon"])
+                              for k, st in snapshot["stations"].items()}
+    print("locations applied:", len(used), "| in file but not in snapshot:", len(by_id) - len(used))
 
 
-def geocode_osm(name):
-    q = urllib.parse.quote(name + " 마포구 서울")
-    req = urllib.request.Request(
-        f"https://nominatim.openstreetmap.org/search?format=json&limit=1&q={q}",
-        headers={"User-Agent": "uri-dongne-first-course/1.0 (GenRank contest entry)"})
-    with urllib.request.urlopen(req, timeout=8) as r:
-        docs = json.loads(r.read())
-    if docs:
-        return float(docs[0]["lat"]), float(docs[0]["lon"]), None
-    return None
+def write_snapshot(snapshot):
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(snapshot, f, ensure_ascii=False, indent=1)
+    print("wrote", OUT)
+    build_pages.main()  # the pages list shops from the snapshot
 
 
 def main():
+    if "--coords-only" in sys.argv[1:]:
+        with open(OUT, encoding="utf-8") as f:
+            snapshot = json.load(f)
+        apply_verified_coords(snapshot)
+        write_snapshot(snapshot)
+        return
     key = os.environ.get("GENRANK_API_KEY") or os.environ.get("GEN_RANK")
     if not key:
         sys.exit("Set GENRANK_API_KEY in the environment first.")
-    kakao_key = os.environ.get("KAKAO_REST_API_KEY")
     models = get("/models?language=ko", key)["models"]
     model_names = {m["model_id"]: m["name"] for m in models}
     snapshot = {
@@ -120,19 +138,6 @@ def main():
                                       if any(h in ent["name"] for h in v["hints"])), None),
             })
         shops.sort(key=lambda s: (-s['mentions_4w'], -s['models_agreeing']))
-        # coordinates (best effort, never invented)
-        for shop in shops[:GEOCODE_N]:
-            try:
-                found = geocode_kakao(shop["name"], kakao_key) if kakao_key else geocode_osm(shop["name"])
-            except Exception:
-                found = None
-            if found:
-                shop["lat"], shop["lon"], shop["address"] = found
-                shop["coord_source"] = "Kakao Local" if kakao_key else "OpenStreetMap"
-                shop["dist_m"] = {s: haversine_m(v["lat"], v["lon"], shop["lat"], shop["lon"])
-                                  for s, v in STATIONS.items()}
-            if not kakao_key:
-                time.sleep(1.1)  # Nominatim usage policy: max 1 req/s
         snapshot["categories"].append({
             "leaf": leaf, "label": label, "purpose": purpose,
             "question": d["question"]["text"], "week_start": d.get("week_start"),
@@ -141,12 +146,10 @@ def main():
             "shops": shops,
         })
         print(leaf, "week", d.get("week_start"), "entities", len(d.get("entities", [])),
-              "kept", len(shops), "geocoded", sum(1 for s in shops if s["lat"]))
+              "kept", len(shops))
         time.sleep(2)
-    out = os.path.join(os.path.dirname(__file__), "..", "data", "snapshot.json")
-    with open(out, "w", encoding="utf-8") as f:
-        json.dump(snapshot, f, ensure_ascii=False, indent=1)
-    print("wrote", out)
+    apply_verified_coords(snapshot)
+    write_snapshot(snapshot)
 
 
 if __name__ == "__main__":

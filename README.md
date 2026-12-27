@@ -54,14 +54,30 @@ GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py
 ```
 
 The key is read only from the environment and never written to disk or
-committed. Optional `KAKAO_REST_API_KEY` enables Kakao Local coordinates;
-without it the script falls back to OpenStreetMap Nominatim (best effort).
-Shops without verified coordinates show no distance — distances are never
+committed. Shop locations come from `data/verified-coords.json`: 62 shops
+within 1.2 km of the two stations, taken from the public dataset
+소상공인시장진흥공단 상가(상권)정보 (2026-09-30) and checked by address. The
+script applies the file on every refresh; `--coords-only` applies it without a
+GenRank key. Shops without verified coordinates show no distance — distances are never
 invented. Walking time (TMAP) is planned; until a TMAP key is provisioned,
 the site shows straight-line distance (직선거리) where coordinates exist
 and map links everywhere. Per TMAP terms, TMAP results are never stored in
 the weekly snapshot (no use beyond 24 hours); walking times will be
 computed live, and on TMAP failure only a labelled estimate is shown.
+
+## Pages
+
+Each station and purpose has its own address, title, description, preview image
+and shop list in the HTML: `/mangwon/`, `/mangwon/care/`, `/gongdeok/`,
+`/gongdeok/care/`. They are generated from `index.html`, so edit only that file
+and then run:
+
+```bash
+python3 scripts/build_pages.py
+```
+
+`fetch_data.py` runs it after every refresh. Preview images are in `og/`; they name
+no shops, so a data refresh does not make them out of date.
 
 ## Run locally
 
@@ -80,12 +96,14 @@ Source: GenRank.com
 
 ## Visual design
 
-A subway ticket machine. Brushed steel is the page, an orange enamel plate holds
-the title, and every shop is a paper ticket with fine security lines. Ticket color
-means category (one color per category, seven in total); black means "press this"
-or "chosen". Keeping a ticket punches a hole in it, and three kept tickets become
-one course ticket stamped with the measurement week. The route drawing shows order
-only, not real positions, because most shops have no verified coordinates.
+A pocket ticket machine. Brushed steel is the page, a dot-matrix sign shows the
+station, and a real shop ticket hangs out of the slot before the first press. Ticket
+color means category (one color per category, seven in total); orange means "press
+this", and a black check means "kept". Three kept tickets become one course ticket
+stamped with the measurement week. Its map places the shops by their real direction
+and rough distance from the station on a plain grid (the grid step is written under
+the map). It is not a street map, and the line shows order only; the button opens
+the walking route in KakaoMap.
 
 Illustrations are inline SVG; paper and steel textures are drawn once in the browser
-with canvas, so there are no image files. Fonts: Do Hyeon and Gothic A1 (Google Fonts).
+with canvas, so there are no image files. Fonts: Gothic A1 and Oswald (Google Fonts).
