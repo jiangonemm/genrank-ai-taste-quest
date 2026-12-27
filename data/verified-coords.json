@@ -1,0 +1,814 @@
+{
+ "source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+ "source_url": "https://www.data.go.kr/data/15083033/fileData.do",
+ "checked": "2026-12-27",
+ "note": "Road-name address matched against Kakao Map by shop name. Opening status not checked. dist_m is straight-line metres.",
+ "shops": [
+  {
+   "id": "0bb8e362-5d0f-4fd0-a368-5298a3d2a1df",
+   "name": "굴다리식당",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 새창로 8-1",
+   "lat": 37.5421195,
+   "lon": 126.9508123,
+   "dist_m": {
+    "mangwon": 3849,
+    "gongdeok": 267
+   }
+  },
+  {
+   "id": "548e1e3a-8528-4283-b288-e64331467ce3",
+   "name": "두껍삼 마포직영점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 독막로 331",
+   "lat": 37.5430019,
+   "lon": 126.949386,
+   "dist_m": {
+    "mangwon": 3695,
+    "gongdeok": 240
+   }
+  },
+  {
+   "id": "68272272-365e-42e7-a62a-45d26cc53965",
+   "name": "월화식당 마포본점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 도화길 29",
+   "lat": 37.5408935,
+   "lon": 126.9491498,
+   "dist_m": {
+    "mangwon": 3772,
+    "gongdeok": 444
+   }
+  },
+  {
+   "id": "298da71b-667f-49f8-b671-22b173695648",
+   "name": "일등식당",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 방울내로 82",
+   "lat": 37.5605705,
+   "lon": 126.9043507,
+   "dist_m": {
+    "mangwon": 778,
+    "gongdeok": 4514
+   }
+  },
+  {
+   "id": "5e4d4609-d6ce-4e06-a2a9-2449620693a8",
+   "name": "명태공 성산본점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 월드컵로30길 5",
+   "lat": 37.5615087,
+   "lon": 126.9057756,
+   "dist_m": {
+    "mangwon": 780,
+    "gongdeok": 4442
+   }
+  },
+  {
+   "id": "84764e1f-2c92-4a97-87ea-15d07e31533e",
+   "name": "구자춘참치",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 토정로32길 17",
+   "lat": 37.5397362,
+   "lon": 126.9405965,
+   "dist_m": {
+    "mangwon": 3180,
+    "gongdeok": 1086
+   }
+  },
+  {
+   "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
+   "name": "을밀대",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 숭문길 22-3",
+   "lat": 37.5474962,
+   "lon": 126.9456147,
+   "dist_m": {
+    "mangwon": 3215,
+    "gongdeok": 607
+   }
+  },
+  {
+   "id": "7525a969-3a89-4a58-b032-f6ea4653c4c1",
+   "name": "비보피자 공덕점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 백범로 152",
+   "lat": 37.5447494,
+   "lon": 126.9482645,
+   "dist_m": {
+    "mangwon": 3532,
+    "gongdeok": 275
+   }
+  },
+  {
+   "id": "3e332f0d-04d4-491b-a7a6-dd76580d5e1b",
+   "name": "이태원사랑채 합정점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 양화로6길 73",
+   "lat": 37.5486248,
+   "lon": 126.9183076,
+   "dist_m": {
+    "mangwon": 1034,
+    "gongdeok": 2950
+   }
+  },
+  {
+   "id": "48e45080-c102-4f78-a9cd-1746ced65b03",
+   "name": "랑게",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 독막로31길 10",
+   "lat": 37.5476913,
+   "lon": 126.9390964,
+   "dist_m": {
+    "mangwon": 2661,
+    "gongdeok": 1139
+   }
+  },
+  {
+   "id": "4a486ef9-d93c-4cb7-b672-3dbeed779c90",
+   "name": "목포식당",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 동교로12길 21",
+   "lat": 37.5534681,
+   "lon": 126.9126778,
+   "dist_m": {
+    "mangwon": 302,
+    "gongdeok": 3554
+   }
+  },
+  {
+   "id": "6601b78d-6924-4039-9783-4190371b09b6",
+   "name": "김태완 스시 마포 본점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 삼개로 7",
+   "lat": 37.5396946,
+   "lon": 126.9478041,
+   "dist_m": {
+    "mangwon": 3727,
+    "gongdeok": 618
+   }
+  },
+  {
+   "id": "97075586-841a-4b38-bd11-c133dfe5e6a1",
+   "name": "전주향 마포점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 토정로 315",
+   "lat": 37.5399452,
+   "lon": 126.9441492,
+   "dist_m": {
+    "mangwon": 3432,
+    "gongdeok": 812
+   }
+  },
+  {
+   "id": "a41d0184-acf8-4b1d-9500-e391a8961bd5",
+   "name": "소울한우 마포역본점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 삼개로 16",
+   "lat": 37.5392889,
+   "lon": 126.9472726,
+   "dist_m": {
+    "mangwon": 3707,
+    "gongdeok": 681
+   }
+  },
+  {
+   "id": "abceac66-81b8-490f-84b8-60fd7b1ed7bd",
+   "name": "멕시코다이너 멕시코식당2호점",
+   "category": "맛집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 토정로3안길 33",
+   "lat": 37.5460192,
+   "lon": 126.9159454,
+   "dist_m": {
+    "mangwon": 1169,
+    "gongdeok": 3127
+   }
+  },
+  {
+   "id": "28b6f322-40c2-4e86-a78e-b4ecf142999b",
+   "name": "공명 망원책빵",
+   "category": "카페",
+   "purpose": "today",
+   "address": "서울특별시 마포구 월드컵로13길 22-3",
+   "lat": 37.5556996,
+   "lon": 126.9087254,
+   "dist_m": {
+    "mangwon": 168,
+    "gongdeok": 3960
+   }
+  },
+  {
+   "id": "2004745a-f8c5-47f4-a21d-5c80a2361406",
+   "name": "탁트커피로스터스",
+   "category": "카페",
+   "purpose": "today",
+   "address": "서울특별시 마포구 삼개로3길 9",
+   "lat": 37.5387486,
+   "lon": 126.9480763,
+   "dist_m": {
+    "mangwon": 3799,
+    "gongdeok": 700
+   }
+  },
+  {
+   "id": "40761724-749f-4d01-b1e7-849ba8095748",
+   "name": "콘피 합정점",
+   "category": "카페",
+   "purpose": "today",
+   "address": "서울특별시 마포구 양화로 66",
+   "lat": 37.5505874,
+   "lon": 126.9160874,
+   "dist_m": {
+    "mangwon": 740,
+    "gongdeok": 3183
+   }
+  },
+  {
+   "id": "50c525be-ecfa-419c-a918-f83214d75e70",
+   "name": "카페꼼마 합정점",
+   "category": "카페",
+   "purpose": "today",
+   "address": "서울특별시 마포구 포은로 49",
+   "lat": 37.5519499,
+   "lon": 126.9067608,
+   "dist_m": {
+    "mangwon": 534,
+    "gongdeok": 4019
+   }
+  },
+  {
+   "id": "b756a033-607f-4efc-b196-11393d55606c",
+   "name": "올디스",
+   "category": "카페",
+   "purpose": "today",
+   "address": "서울특별시 마포구 마포대로4길 30",
+   "lat": 37.5384416,
+   "lon": 126.9465943,
+   "dist_m": {
+    "mangwon": 3703,
+    "gongdeok": 792
+   }
+  },
+  {
+   "id": "4a18b137-58a5-4a0f-b9d6-18ce28e96165",
+   "name": "도화아파트먼트 마포",
+   "category": "카페",
+   "purpose": "today",
+   "address": "서울특별시 마포구 도화2길 27",
+   "lat": 37.5395421,
+   "lon": 126.9494901,
+   "dist_m": {
+    "mangwon": 3866,
+    "gongdeok": 573
+   }
+  },
+  {
+   "id": "b1cc5ac1-70de-4f43-9306-50a1e4050afd",
+   "name": "위트윈스 망원",
+   "category": "카페",
+   "purpose": "today",
+   "address": "서울특별시 마포구 월드컵로13길 55-26",
+   "lat": 37.5542562,
+   "lon": 126.9064977,
+   "dist_m": {
+    "mangwon": 396,
+    "gongdeok": 4102
+   }
+  },
+  {
+   "id": "f3ac7cb8-1e46-4e5f-9be9-2e412849892d",
+   "name": "리틀블룸",
+   "category": "꽃집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 잔다리로 30-11",
+   "lat": 37.5518424,
+   "lon": 126.9199337,
+   "dist_m": {
+    "mangwon": 923,
+    "gongdeok": 2889
+   }
+  },
+  {
+   "id": "2ccad55c-3da6-49ac-b2c1-925650ac88c2",
+   "name": "호노보노",
+   "category": "꽃집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 양화로 156",
+   "lat": 37.5561065,
+   "lon": 126.9234489,
+   "dist_m": {
+    "mangwon": 1131,
+    "gongdeok": 2779
+   }
+  },
+  {
+   "id": "6ac3ad8f-cc83-4b27-a0e8-cf384dccc092",
+   "name": "수빈플라워",
+   "category": "꽃집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 월드컵북로7길 52",
+   "lat": 37.5577497,
+   "lon": 126.9152532,
+   "dist_m": {
+    "mangwon": 470,
+    "gongdeok": 3508
+   }
+  },
+  {
+   "id": "6252d806-ca0f-4543-8eee-ab3ecfec171a",
+   "name": "이나꽃",
+   "category": "꽃집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 월드컵북로9길 41",
+   "lat": 37.5585785,
+   "lon": 126.9150712,
+   "dist_m": {
+    "mangwon": 509,
+    "gongdeok": 3562
+   }
+  },
+  {
+   "id": "91a46795-e6f7-41cc-9642-16bb2055a2c8",
+   "name": "미림플라워",
+   "category": "꽃집",
+   "purpose": "today",
+   "address": "서울특별시 마포구 마포대로 63-8",
+   "lat": 37.5422534,
+   "lon": 126.9478136,
+   "dist_m": {
+    "mangwon": 3601,
+    "gongdeok": 399
+   }
+  },
+  {
+   "id": "1e67aab3-36d4-4608-86ca-96a941c873cc",
+   "name": "바디앤짐 마포구청역점",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 월드컵로 155",
+   "lat": 37.5613819,
+   "lon": 126.9049268,
+   "dist_m": {
+    "mangwon": 812,
+    "gongdeok": 4504
+   }
+  },
+  {
+   "id": "f0369b9b-59a1-4108-b524-19ddb32cf634",
+   "name": "버핏그라운드 마포",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 토정로 282",
+   "lat": 37.5415653,
+   "lon": 126.9407534,
+   "dist_m": {
+    "mangwon": 3083,
+    "gongdeok": 990
+   }
+  },
+  {
+   "id": "3359d8ae-9b16-4108-8002-8d155f849d4d",
+   "name": "피트니스온 마포본점",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 토정로32길 4",
+   "lat": 37.54107,
+   "lon": 126.9412856,
+   "dist_m": {
+    "mangwon": 3152,
+    "gongdeok": 966
+   }
+  },
+  {
+   "id": "c2c871ab-9e68-499b-8313-a3612192ec3d",
+   "name": "시티짐 마포점",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 삼개로 20",
+   "lat": 37.538514,
+   "lon": 126.9472166,
+   "dist_m": {
+    "mangwon": 3746,
+    "gongdeok": 757
+   }
+  },
+  {
+   "id": "595156b7-bfff-484b-bd21-3925588525a4",
+   "name": "짐피오 헬스&PT 마포구청점",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 방울내로 79",
+   "lat": 37.5607145,
+   "lon": 126.9040788,
+   "dist_m": {
+    "mangwon": 807,
+    "gongdeok": 4542
+   }
+  },
+  {
+   "id": "90b50bad-173e-46f5-aa24-6ecd08b52751",
+   "name": "어라운드짐 망원역점",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 월드컵로 73",
+   "lat": 37.5554215,
+   "lon": 126.9103554,
+   "dist_m": {
+    "mangwon": 35,
+    "gongdeok": 3814
+   }
+  },
+  {
+   "id": "07b9c37c-1f08-436b-91c5-d8e6c844d9e9",
+   "name": "휘트니스피플 우먼 홍대점",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 양화로 164",
+   "lat": 37.5565394,
+   "lon": 126.9240596,
+   "dist_m": {
+    "mangwon": 1188,
+    "gongdeok": 2755
+   }
+  },
+  {
+   "id": "e37d0f8b-cf1b-47a4-930e-4598b8d55001",
+   "name": "부티짐",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 포은로 75",
+   "lat": 37.5538501,
+   "lon": 126.9055702,
+   "dist_m": {
+    "mangwon": 489,
+    "gongdeok": 4169
+   }
+  },
+  {
+   "id": "b079efba-b51b-4de4-914b-8415d587cfc6",
+   "name": "네이브핏 망원점",
+   "category": "헬스장",
+   "purpose": "care",
+   "address": "서울특별시 마포구 월드컵로13길 34",
+   "lat": 37.5556542,
+   "lon": 126.9082614,
+   "dist_m": {
+    "mangwon": 209,
+    "gongdeok": 3997
+   }
+  },
+  {
+   "id": "ff062d00-27c3-43fd-90ec-f75ce93262af",
+   "name": "박승철헤어스투디오 마포점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 마포대로 44",
+   "lat": 37.5399736,
+   "lon": 126.9470911,
+   "dist_m": {
+    "mangwon": 3657,
+    "gongdeok": 627
+   }
+  },
+  {
+   "id": "0aaac8e3-54e1-4aec-8ba8-1293031d831d",
+   "name": "카이정헤어 마포공덕역점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 마포대로 109",
+   "lat": 37.5450658,
+   "lon": 126.9508443,
+   "dist_m": {
+    "mangwon": 3735,
+    "gongdeok": 79
+   }
+  },
+  {
+   "id": "b4b17cc7-0bd2-44e0-a412-4295fdc1b469",
+   "name": "하루헤어",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 어울마당로5길 36",
+   "lat": 37.5497243,
+   "lon": 126.9187138,
+   "dist_m": {
+    "mangwon": 971,
+    "gongdeok": 2937
+   }
+  },
+  {
+   "id": "9af706c4-2db3-4257-ba8c-2c3220084bec",
+   "name": "이가자헤어비스 공덕역점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 백범로 199",
+   "lat": 37.5434899,
+   "lon": 126.9529048,
+   "dist_m": {
+    "mangwon": 3965,
+    "gongdeok": 175
+   }
+  },
+  {
+   "id": "eba0399a-5736-4cf8-8da7-58787017d5bb",
+   "name": "차홍룸 공덕점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 백범로31길 7",
+   "lat": 37.5452631,
+   "lon": 126.9487055,
+   "dist_m": {
+    "mangwon": 3550,
+    "gongdeok": 250
+   }
+  },
+  {
+   "id": "f861f419-2e17-4506-9f96-231e5d103e0d",
+   "name": "모어온헤어 합정점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 독막로3길 45",
+   "lat": 37.5503001,
+   "lon": 126.9175928,
+   "dist_m": {
+    "mangwon": 855,
+    "gongdeok": 3046
+   }
+  },
+  {
+   "id": "2486da90-c72c-456c-9e76-84aaa221349c",
+   "name": "아리쉬 합정뮤즈점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 양화로6길 9-14",
+   "lat": 37.5496318,
+   "lon": 126.9153303,
+   "dist_m": {
+    "mangwon": 787,
+    "gongdeok": 3228
+   }
+  },
+  {
+   "id": "5dc10a07-9107-46d6-98dd-82b7e2796c1f",
+   "name": "템드헤어룸 합정역점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 양화로8길 13",
+   "lat": 37.5502271,
+   "lon": 126.9162689,
+   "dist_m": {
+    "mangwon": 781,
+    "gongdeok": 3159
+   }
+  },
+  {
+   "id": "f85acee3-b6c7-4720-8745-c26be48699f0",
+   "name": "로윈헤어 마포공덕점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 도화길 42-1",
+   "lat": 37.5415518,
+   "lon": 126.9504732,
+   "dist_m": {
+    "mangwon": 3847,
+    "gongdeok": 335
+   }
+  },
+  {
+   "id": "5f390f83-831b-45b6-af7e-3a69b9a2f5bc",
+   "name": "온도살롱 신촌",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 숭문길 98",
+   "lat": 37.5502718,
+   "lon": 126.9466085,
+   "dist_m": {
+    "mangwon": 3228,
+    "gongdeok": 768
+   }
+  },
+  {
+   "id": "78887478-2d9b-41c4-af33-792bf08fbe2b",
+   "name": "디샛 홍대점",
+   "category": "미용실",
+   "purpose": "care",
+   "address": "서울특별시 마포구 독막로3길 28-17",
+   "lat": 37.5497596,
+   "lon": 126.9177066,
+   "dist_m": {
+    "mangwon": 904,
+    "gongdeok": 3024
+   }
+  },
+  {
+   "id": "8fa9ab6b-d02c-43db-ab5b-070f2467f0c2",
+   "name": "테라피하라",
+   "category": "마사지·스파",
+   "purpose": "care",
+   "address": "서울특별시 마포구 삼개로 20",
+   "lat": 37.538514,
+   "lon": 126.9472166,
+   "dist_m": {
+    "mangwon": 3746,
+    "gongdeok": 757
+   }
+  },
+  {
+   "id": "3c2dc7fb-699f-4bc8-80ed-57252f1f035d",
+   "name": "더하노이풋앤바디 마포프레스티지자이점",
+   "category": "마사지·스파",
+   "purpose": "care",
+   "address": "서울특별시 마포구 대흥로24길 24",
+   "lat": 37.5539303,
+   "lon": 126.9476584,
+   "dist_m": {
+    "mangwon": 3270,
+    "gongdeok": 1100
+   }
+  },
+  {
+   "id": "d7f0b0f3-e9ba-4263-8bb7-d00011d53898",
+   "name": "돌체 파 니엔테",
+   "category": "마사지·스파",
+   "purpose": "care",
+   "address": "서울특별시 마포구 만리재로 93",
+   "lat": 37.5488352,
+   "lon": 126.9593404,
+   "dist_m": {
+    "mangwon": 4360,
+    "gongdeok": 854
+   }
+  },
+  {
+   "id": "7f5fcdec-2ad9-4faa-b646-63e5d0902117",
+   "name": "아로마 타이 스파 공덕점",
+   "category": "마사지·스파",
+   "purpose": "care",
+   "address": "서울특별시 마포구 독막로 320",
+   "lat": 37.5429652,
+   "lon": 126.947881,
+   "dist_m": {
+    "mangwon": 3574,
+    "gongdeok": 350
+   }
+  },
+  {
+   "id": "22ab71b9-3ba4-4988-a611-2f8689cf1cb6",
+   "name": "율뷰티앤힐링",
+   "category": "마사지·스파",
+   "purpose": "care",
+   "address": "서울특별시 마포구 마포대로 109",
+   "lat": 37.5450658,
+   "lon": 126.9508443,
+   "dist_m": {
+    "mangwon": 3735,
+    "gongdeok": 79
+   }
+  },
+  {
+   "id": "b13cbd42-08ab-4952-8dab-465bebb2630f",
+   "name": "리본필라테스 합정&교육협회",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 양화로 78-19",
+   "lat": 37.5511834,
+   "lon": 126.9179653,
+   "dist_m": {
+    "mangwon": 815,
+    "gongdeok": 3037
+   }
+  },
+  {
+   "id": "6599ddbf-0c4f-41f8-a716-308e2bfb4ef1",
+   "name": "러브필라테스 마포점",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 큰우물로 75",
+   "lat": 37.5412706,
+   "lon": 126.9463207,
+   "dist_m": {
+    "mangwon": 3529,
+    "gongdeok": 570
+   }
+  },
+  {
+   "id": "608f6bbc-30e8-4a63-9463-1cb010ad1d88",
+   "name": "메디앤컬필라테스 마포역점",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 토정로 298",
+   "lat": 37.54062,
+   "lon": 126.9421912,
+   "dist_m": {
+    "mangwon": 3246,
+    "gongdeok": 915
+   }
+  },
+  {
+   "id": "42f70d5a-5ff4-405f-a14a-ee8d702cce99",
+   "name": "바시 필라테스 공덕점",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 새창로 11",
+   "lat": 37.5424711,
+   "lon": 126.9513213,
+   "dist_m": {
+    "mangwon": 3875,
+    "gongdeok": 224
+   }
+  },
+  {
+   "id": "4ee85f81-e18e-4ad7-825b-39aa08fdc94a",
+   "name": "뉴얼라인 필라테스 마포점",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 토정로31길 55-10",
+   "lat": 37.5434679,
+   "lon": 126.9437392,
+   "dist_m": {
+    "mangwon": 3218,
+    "gongdeok": 681
+   }
+  },
+  {
+   "id": "9ba524be-d0e9-4470-b585-9c89aaec6712",
+   "name": "필라테스케밍 마포점",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 마포대로 68",
+   "lat": 37.5414611,
+   "lon": 126.9491607,
+   "dist_m": {
+    "mangwon": 3745,
+    "gongdeok": 388
+   }
+  },
+  {
+   "id": "1f3d62ce-2385-4e04-98c4-d32afd3f0560",
+   "name": "이움필라테스&플라잉요가 공덕",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 마포대로 115-12",
+   "lat": 37.5456876,
+   "lon": 126.9511494,
+   "dist_m": {
+    "mangwon": 3740,
+    "gongdeok": 135
+   }
+  },
+  {
+   "id": "86566809-6bcf-4983-816b-efbd6d78f96a",
+   "name": "리바레 필라테스 공덕점",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 만리재로 31",
+   "lat": 37.5448511,
+   "lon": 126.9547258,
+   "dist_m": {
+    "mangwon": 4069,
+    "gongdeok": 300
+   }
+  },
+  {
+   "id": "a1e5c12c-2dd8-4188-b12a-e0c021edf9d9",
+   "name": "포에이치필라테스",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 만리재옛길 37",
+   "lat": 37.5474015,
+   "lon": 126.9561161,
+   "dist_m": {
+    "mangwon": 4113,
+    "gongdeok": 530
+   }
+  },
+  {
+   "id": "a868e9dc-224e-4908-a193-32960b124f5a",
+   "name": "원더웰 필라테스 스튜디오 홍대점",
+   "category": "필라테스·요가",
+   "purpose": "care",
+   "address": "서울특별시 마포구 동교로27길 8",
+   "lat": 37.5587822,
+   "lon": 126.9230387,
+   "dist_m": {
+    "mangwon": 1148,
+    "gongdeok": 2960
+   }
+  }
+ ]
+}

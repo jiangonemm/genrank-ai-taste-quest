@@ -17,8 +17,9 @@ first course around an unfamiliar neighborhood.
   drawn; a station name in the shop name is a guess and is used only to fill
   a thinner pool. If fewer than 5 near shops exist for a purpose, the pool
   honestly expands to all of Mapo and the UI says so with counts, including
-  after a swap or redraw. 오늘 바로 draws prefer a tight cluster around kept
-  tickets, and the finished course is ordered nearest-neighbour from the
+  after a swap or redraw. When the near tickets run out, the page asks before
+  drawing from all of Mapo. 오늘 바로 draws a random hand whose shops
+  are at most 1200 m apart from each other and from kept tickets (straight-line), and the finished course is ordered nearest-neighbour from the
   station.
 - **Purposes:** 오늘 바로 (today: dining, cafes, florists → same-day course)
   and 나를 돌보기 (care: gyms, hair, spa, pilates/yoga → this-week list of 3).
@@ -47,9 +48,9 @@ first course around an unfamiliar neighborhood.
 (places-dining, places-cafes, services-events-florists,
 services-fitness-gyms, services-beauty-hair, services-beauty-spa,
 services-fitness-yoga). Per-entity `cells_4w` gives mentions per AI surface;
-`models_agreeing` = surfaces with mentions > 0. Coordinates come from Kakao
-Local when `KAKAO_REST_API_KEY` is set, else OpenStreetMap Nominatim
-(1 req/s, best effort). The browser never calls GenRank and never sees a key.
+`models_agreeing` = surfaces with mentions > 0. Coordinates come only from
+`data/verified-coords.json` (public data, address-checked), applied at the end of
+every refresh; shops not in the file have no location. The browser never calls GenRank and never sees a key.
 
 ## Key parameters
 
@@ -81,8 +82,8 @@ Local when `KAKAO_REST_API_KEY` is set, else OpenStreetMap Nominatim
   as an estimate (추정).
 - Region granularity is district (마포구), so some cards are farther than
   a walk when the near pool is thin; the UI discloses pool size and scope.
-- OSM shop coverage in Seoul is partial; Kakao Local would raise coordinate
-  coverage substantially once a key is provisioned.
+- 62 of 210 shops have a verified location. New shops from a refresh have none
+  until they are added to `data/verified-coords.json`.
 - Rarity reflects AI mentions, not quality, sales, or reviews.
 
 ## Test matrix

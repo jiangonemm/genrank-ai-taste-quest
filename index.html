@@ -225,7 +225,7 @@ h2:focus{outline:none}
   <footer>
     <p id="source">출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a></p>
     <p>GenRank는 매주 AI 6개(ChatGPT·Claude·Gemini·Google AI Overviews·Naver AI Briefing·Naver AI Tab)에 같은 질문을 하고, 답에 나온 가게를 기록해요. ‘AI 6개 중 2개’는 최근 4주 동안 2개가 이 가게를 언급했다는 뜻이에요.</p>
-    <p>거리는 좌표가 확인된 가게만 직선거리로 적었어요. 영업 여부는 확인하지 않았어요.</p>
+    <p>거리는 위치를 확인한 가게만 직선거리로 적었어요. 위치 출처: 소상공인시장진흥공단 상가(상권)정보(2026년 9월 30일). 영업 여부는 확인하지 않았어요.</p>
   </footer>
 </main>
 <dialog id="ask"><h2 id="askTitle"></h2><p id="askBody"></p><div id="askBtns"></div></dialog>
@@ -240,6 +240,7 @@ const ART={'places-dining':'dining','places-cafes':'cafe','services-events-flori
 
 /* ---------- drawing rules ---------- */
 const NEAR_M=1000; // straight-line metres from the station
+const TOGETHER_M=1200; // 오늘 바로: farthest two shops in one hand, straight-line
 function isConfirmedNear(s){ return !!(s.dist_m&&s.dist_m[station]<=NEAR_M); }
 function isNear(s){ return isConfirmedNear(s)||s.station_hint===station; }
 function pool(){
@@ -267,29 +268,22 @@ function haversineM(a,b){
 }
 function pick(items,n,preferNear,anchors=[]){
   if(n<=0) return [];
-  const shuffled=()=>[...items].sort(()=>Math.random()-0.5);
-  // 오늘 바로 is a same-day course, so prefer a tight cluster around the kept
-  // tickets instead of five shops scattered across the district. Unknown
-  // coordinates carry a penalty rather than pretending to be close.
-  if(purpose==='today'&&(n>1||anchors.length)){
-    let best=null,bestScore=Infinity;
-    for(let trial=0;trial<40;trial++){
-      const rest=shuffled(), out=[], usedCats=new Set(anchors.map(s=>s.cat));
-      while(out.length<n&&rest.length){
-        let bi=0,bs=Infinity;
-        rest.forEach((s,i)=>{
-          const near=[...anchors,...out].map(o=>haversineM(s,o)).filter(d=>d!=null);
-          const spread=near.length?Math.max(...near):(s.dist_m?s.dist_m[station]:1500);
-          const score=spread+(usedCats.has(s.cat)?300:0)+Math.random()*120;
-          if(score<bs){bs=score;bi=i;}
-        });
-        const [s]=rest.splice(bi,1); out.push(s); usedCats.add(s.cat);
+  const shuffled=()=>{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+  // 오늘 바로 is a same-day course, so the shops should be walkable together.
+  // Take the first random hand that is close enough, not the tightest one:
+  // always taking the tightest dealt the same five tickets every time.
+  if(purpose==='today'){
+    let best=[],bestScore=Infinity;
+    for(let trial=0;trial<120&&bestScore>0;trial++){
+      const out=shuffled().slice(0,n), pts=[...anchors,...out], perCat={};
+      let spread=0;
+      for(let i=0;i<pts.length;i++){
+        perCat[pts[i].cat]=(perCat[pts[i].cat]||0)+1;
+        for(let j=i+1;j<pts.length;j++) spread=Math.max(spread,haversineM(pts[i],pts[j])||0);
       }
-      const pts=[...anchors,...out], ds=[];
-      for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
-        const d=haversineM(pts[i],pts[j]); if(d!=null)ds.push(d);
-      }
-      const score=(ds.length?Math.max(...ds):1500)+out.filter(s=>s.lat==null).length*400;
+      // unknown locations count against a hand rather than pretending to be close
+      const score=(spread>TOGETHER_M?spread:0)+out.filter(s=>s.lat==null).length*400
+        +(Math.max(...Object.values(perCat))>3?5000:0);
       if(score<bestScore){bestScore=score;best=out;}
     }
     return best;
@@ -303,9 +297,9 @@ function pick(items,n,preferNear,anchors=[]){
   for(const s of sorted){ if(out.length>=n)break; if(!out.some(o=>o.id===s.id))out.push(s); }
   return out;
 }
-function candidates(){
+function candidates(wide){
   const {near,all,fallback}=pool();
-  return (fallback?all:near).filter(s=>!hand.some(h=>h.id===s.id));
+  return (fallback||wide?all:near).filter(s=>!hand.some(h=>h.id===s.id));
 }
 function draw(){
   const {near,all,fallback}=pool();
@@ -314,24 +308,34 @@ function draw(){
   $('#status').textContent=statusText();
   render();
 }
-function replace(old,reason){
+// Nothing left near the station: say so and let the user decide, instead of
+// a button that silently does nothing.
+function askWide(go){
+  ask(`${stationName()} 근처 표를 다 봤어요`,'마포 전체에서 뽑으면 역에서 멀 수 있어요.',[['마포 전체에서 뽑기',go,true]]);
+}
+const wideText=()=>`${stationName()} 근처 표를 다 봐서 마포 전체에서 뽑았어요.`;
+function replace(old,reason,wide){
   if(reason==='visited') excluded.add(old.id);
-  let cands=candidates();
+  let cands=candidates(wide);
+  if(!cands.length&&!wide) return askWide(()=>replace(old,reason,true));
   if(reason==='far') cands=cands.filter(s=>nearerThan(s,old));
   const anchors=hand.filter(h=>kept.has(h.id));
   const next=pick(cands,1,reason==='far',anchors)[0];
   if(next){hand[hand.indexOf(old)]=next; fresh=new Set([next.id]); active=next.id;}
-  $('#status').textContent=statusText(); // say so when the pool is all of Mapo
+  $('#status').textContent=wide?wideText():statusText(); // say so when the pool is all of Mapo
   render();
 }
-function redraw(){
-  if(!redrawsLeft)return; redrawsLeft--;
+function redraw(wide){
+  if(!redrawsLeft)return;
+  const need=hand.length-kept.size;
+  if(candidates().length<need&&!wide) return askWide(()=>redraw(true));
+  redrawsLeft--;
   const anchors=hand.filter(h=>kept.has(h.id));
-  const drawn=pick(candidates(),hand.length-kept.size,false,anchors);
+  const drawn=pick(candidates(wide),need,false,anchors);
   fresh=new Set(drawn.map(s=>s.id));
   hand=hand.map(h=>kept.has(h.id)?h:(drawn.shift()||h));
   active=(hand.find(s=>!kept.has(s.id))||hand[0]).id;
-  $('#status').textContent=statusText();
+  $('#status').textContent=wide?wideText():statusText();
   render();
 }
 // Order a finished course as a walk: nearest neighbour from the station.

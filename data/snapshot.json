@@ -45,11 +45,15 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5421195,
+     "lon": 126.9508123,
+     "address": "서울특별시 마포구 새창로 8-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3849,
+      "gongdeok": 267
+     }
     },
     {
      "id": "548e1e3a-8528-4283-b288-e64331467ce3",
@@ -63,11 +67,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5430019,
+     "lon": 126.949386,
+     "address": "서울특별시 마포구 독막로 331",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3695,
+      "gongdeok": 240
+     }
     },
     {
      "id": "68272272-365e-42e7-a62a-45d26cc53965",
@@ -81,11 +89,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5408935,
+     "lon": 126.9491498,
+     "address": "서울특별시 마포구 도화길 29",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3772,
+      "gongdeok": 444
+     }
     },
     {
      "id": "298da71b-667f-49f8-b671-22b173695648",
@@ -99,10 +111,10 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5605651,
-     "lon": 126.9043503,
-     "address": null,
-     "coord_source": "OpenStreetMap",
+     "lat": 37.5605705,
+     "lon": 126.9043507,
+     "address": "서울특별시 마포구 방울내로 82",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
       "mangwon": 778,
@@ -121,15 +133,11 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5386233,
-     "lon": 126.9450214,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 3575,
-      "gongdeok": 858
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "141215c6-e426-48a6-887b-9f121ae997b7",
@@ -159,11 +167,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5615087,
+     "lon": 126.9057756,
+     "address": "서울특별시 마포구 월드컵로30길 5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 779,
+      "gongdeok": 4442
+     }
     },
     {
      "id": "84764e1f-2c92-4a97-87ea-15d07e31533e",
@@ -176,11 +188,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5397362,
+     "lon": 126.9405965,
+     "address": "서울특별시 마포구 토정로32길 17",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3180,
+      "gongdeok": 1086
+     }
     },
     {
      "id": "00404b93-7da6-4511-a92f-477b264432b1",
@@ -193,15 +209,11 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5579309,
-     "lon": 126.9246846,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 1265,
-      "gongdeok": 2787
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
@@ -214,11 +226,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5474962,
+     "lon": 126.9456147,
+     "address": "서울특별시 마포구 숭문길 22-3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3215,
+      "gongdeok": 607
+     }
     },
     {
      "id": "6d30323a-70b3-4ca4-9dbe-f86977cdd3ff",
@@ -248,11 +264,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5447494,
+     "lon": 126.9482645,
+     "address": "서울특별시 마포구 백범로 152",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3532,
+      "gongdeok": 275
+     }
     },
     {
      "id": "8adcb355-03c2-486f-88aa-be68a578f2dd",
@@ -299,15 +319,11 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5503209,
-     "lon": 126.935286,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 2253,
-      "gongdeok": 1559
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "18dd6e1f-d88d-4f34-8332-f2ed21db8e8b",
@@ -337,15 +353,11 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5420365,
-     "lon": 126.9505092,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 3828,
-      "gongdeok": 282
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "2895b1d4-0d20-4365-a70f-1a94d682234d",
@@ -375,11 +387,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5486248,
+     "lon": 126.9183076,
+     "address": "서울특별시 마포구 양화로6길 73",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1034,
+      "gongdeok": 2950
+     }
     },
     {
      "id": "3e3d471f-70c4-426b-86bd-743c96146ef0",
@@ -392,15 +408,11 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5673948,
-     "lon": 126.9092881,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 1311,
-      "gongdeok": 4500
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "44709a64-e2a5-41db-93cf-1e86f3c82465",
@@ -413,15 +425,11 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5384151,
-     "lon": 126.9476261,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 3783,
-      "gongdeok": 751
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "48e45080-c102-4f78-a9cd-1746ced65b03",
@@ -434,11 +442,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5476913,
+     "lon": 126.9390964,
+     "address": "서울특별시 마포구 독막로31길 10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 2661,
+      "gongdeok": 1139
+     }
     },
     {
      "id": "4a486ef9-d93c-4cb7-b672-3dbeed779c90",
@@ -451,11 +463,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5534681,
+     "lon": 126.9126778,
+     "address": "서울특별시 마포구 동교로12길 21",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 302,
+      "gongdeok": 3554
+     }
     },
     {
      "id": "6601b78d-6924-4039-9783-4190371b09b6",
@@ -468,11 +484,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5396946,
+     "lon": 126.9478041,
+     "address": "서울특별시 마포구 삼개로 7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3727,
+      "gongdeok": 618
+     }
     },
     {
      "id": "706430bb-3f1f-4e6e-977c-56769e2df2f9",
@@ -536,11 +556,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5399452,
+     "lon": 126.9441492,
+     "address": "서울특별시 마포구 토정로 315",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3432,
+      "gongdeok": 812
+     }
     },
     {
      "id": "a41d0184-acf8-4b1d-9500-e391a8961bd5",
@@ -553,11 +577,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5392889,
+     "lon": 126.9472726,
+     "address": "서울특별시 마포구 삼개로 16",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3707,
+      "gongdeok": 681
+     }
     },
     {
      "id": "abceac66-81b8-490f-84b8-60fd7b1ed7bd",
@@ -570,11 +598,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5460192,
+     "lon": 126.9159454,
+     "address": "서울특별시 마포구 토정로3안길 33",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1169,
+      "gongdeok": 3127
+     }
     }
    ]
   },
@@ -657,15 +689,11 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5519389,
-     "lon": 126.9206924,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 978,
-      "gongdeok": 2828
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "27e29730-708a-45d4-8ece-88f83ff1d10e",
@@ -729,11 +757,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "mangwon"
+     "lat": 37.5556996,
+     "lon": 126.9087254,
+     "address": "서울특별시 마포구 월드컵로13길 22-3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 168,
+      "gongdeok": 3960
+     }
     },
     {
      "id": "9c614355-510f-4321-8eae-7e79ff5c6adb",
@@ -797,11 +829,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5387486,
+     "lon": 126.9480763,
+     "address": "서울특별시 마포구 삼개로3길 9",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3799,
+      "gongdeok": 700
+     }
     },
     {
      "id": "25cb242e-be33-432f-b738-1592497f183e",
@@ -848,11 +884,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5505874,
+     "lon": 126.9160874,
+     "address": "서울특별시 마포구 양화로 66",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 740,
+      "gongdeok": 3183
+     }
     },
     {
      "id": "50c525be-ecfa-419c-a918-f83214d75e70",
@@ -865,11 +905,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5519499,
+     "lon": 126.9067608,
+     "address": "서울특별시 마포구 포은로 49",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 534,
+      "gongdeok": 4019
+     }
     },
     {
      "id": "56b76dad-3399-4a56-9c0c-5972fd997269",
@@ -899,11 +943,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5384416,
+     "lon": 126.9465943,
+     "address": "서울특별시 마포구 마포대로4길 30",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3703,
+      "gongdeok": 792
+     }
     },
     {
      "id": "07d11f5c-885b-457b-b875-88db3a732d14",
@@ -1035,11 +1083,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5395421,
+     "lon": 126.9494901,
+     "address": "서울특별시 마포구 도화2길 27",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3866,
+      "gongdeok": 573
+     }
     },
     {
      "id": "4ae9331d-8afb-470c-bd4c-457b11f15b0a",
@@ -1103,11 +1155,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "mangwon"
+     "lat": 37.5542562,
+     "lon": 126.9064977,
+     "address": "서울특별시 마포구 월드컵로13길 55-26",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 396,
+      "gongdeok": 4102
+     }
     }
    ]
   },
@@ -1188,11 +1244,15 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5518424,
+     "lon": 126.9199337,
+     "address": "서울특별시 마포구 잔다리로 30-11",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 923,
+      "gongdeok": 2889
+     }
     },
     {
      "id": "58261b26-3b86-4d3f-8871-bc78d49e1220",
@@ -1277,11 +1337,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5561065,
+     "lon": 126.9234489,
+     "address": "서울특별시 마포구 양화로 156",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1131,
+      "gongdeok": 2779
+     }
     },
     {
      "id": "8493e9e5-57e0-4464-b3fe-457ffea18dd3",
@@ -1345,11 +1409,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5577497,
+     "lon": 126.9152532,
+     "address": "서울특별시 마포구 월드컵북로7길 52",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 470,
+      "gongdeok": 3508
+     }
     },
     {
      "id": "7d2a8c90-da68-4e2c-97f2-290764587407",
@@ -1448,15 +1516,11 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.559593,
-     "lon": 126.925953,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 1420,
-      "gongdeok": 2800
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "a5372e2b-5fa8-434e-89e9-e4ab0c476381",
@@ -1520,11 +1584,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5585785,
+     "lon": 126.9150712,
+     "address": "서울특별시 마포구 월드컵북로9길 41",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 509,
+      "gongdeok": 3562
+     }
     },
     {
      "id": "87d3831a-8513-4b5d-95e4-9e414e6fd5d9",
@@ -1554,11 +1622,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5422534,
+     "lon": 126.9478136,
+     "address": "서울특별시 마포구 마포대로 63-8",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3601,
+      "gongdeok": 399
+     }
     },
     {
      "id": "993287f3-14d8-46ad-85ab-66f42a88b6b3",
@@ -1711,11 +1783,15 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5613819,
+     "lon": 126.9049268,
+     "address": "서울특별시 마포구 월드컵로 155",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 812,
+      "gongdeok": 4504
+     }
     },
     {
      "id": "76f1260b-e316-4518-bee5-5501e847e270",
@@ -1749,11 +1825,15 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5415653,
+     "lon": 126.9407534,
+     "address": "서울특별시 마포구 토정로 282",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3083,
+      "gongdeok": 990
+     }
     },
     {
      "id": "f6493fd0-9cd3-4d85-8b50-8daf8d5d51df",
@@ -1806,11 +1886,15 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.54107,
+     "lon": 126.9412856,
+     "address": "서울특별시 마포구 토정로32길 4",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3152,
+      "gongdeok": 966
+     }
     },
     {
      "id": "c2c871ab-9e68-499b-8313-a3612192ec3d",
@@ -1824,11 +1908,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.538514,
+     "lon": 126.9472166,
+     "address": "서울특별시 마포구 삼개로 20",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3746,
+      "gongdeok": 757
+     }
     },
     {
      "id": "486d9e0d-263b-435e-a75a-415db83c9bce",
@@ -1858,15 +1946,11 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5558928,
-     "lon": 126.9402449,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 2611,
-      "gongdeok": 1603
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "78eb9e2c-125b-4f95-a87f-4b8237e56dfc",
@@ -1914,11 +1998,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5607145,
+     "lon": 126.9040788,
+     "address": "서울특별시 마포구 방울내로 79",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 807,
+      "gongdeok": 4542
+     }
     },
     {
      "id": "90b50bad-173e-46f5-aa24-6ecd08b52751",
@@ -1931,11 +2019,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "mangwon"
+     "lat": 37.5554215,
+     "lon": 126.9103554,
+     "address": "서울특별시 마포구 월드컵로 73",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 35,
+      "gongdeok": 3814
+     }
     },
     {
      "id": "f549a1aa-3f5e-4b81-a3a6-6ff0af7ec267",
@@ -1983,11 +2075,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5565394,
+     "lon": 126.9240596,
+     "address": "서울특별시 마포구 양화로 164",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1188,
+      "gongdeok": 2755
+     }
     },
     {
      "id": "0d3929e9-cf14-4c9e-8475-89431c82b747",
@@ -2051,11 +2147,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5538501,
+     "lon": 126.9055702,
+     "address": "서울특별시 마포구 포은로 75",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 489,
+      "gongdeok": 4169
+     }
     },
     {
      "id": "f88934f9-974e-4b8d-88b5-111c1e45ce81",
@@ -2136,11 +2236,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "mangwon"
+     "lat": 37.5556542,
+     "lon": 126.9082614,
+     "address": "서울특별시 마포구 월드컵로13길 34",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 209,
+      "gongdeok": 3997
+     }
     },
     {
      "id": "cb72cd62-1466-44c6-8ff0-f4c92e6e11dc",
@@ -2234,11 +2338,15 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5399736,
+     "lon": 126.9470911,
+     "address": "서울특별시 마포구 마포대로 44",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3657,
+      "gongdeok": 627
+     }
     },
     {
      "id": "1f649aee-a7c3-48bd-a9c0-267526a8be4b",
@@ -2252,15 +2360,11 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5508719,
-     "lon": 126.9196598,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 957,
-      "gongdeok": 2884
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "fd5bffbf-1abc-4872-9206-4e8515e7bbfe",
@@ -2330,14 +2434,14 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5450887,
-     "lon": 126.950795,
-     "address": null,
-     "coord_source": "OpenStreetMap",
+     "lat": 37.5450658,
+     "lon": 126.9508443,
+     "address": "서울특별시 마포구 마포대로 109",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
      "dist_m": {
-      "mangwon": 3731,
-      "gongdeok": 84
+      "mangwon": 3735,
+      "gongdeok": 79
      }
     },
     {
@@ -2369,11 +2473,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5497243,
+     "lon": 126.9187138,
+     "address": "서울특별시 마포구 어울마당로5길 36",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 971,
+      "gongdeok": 2937
+     }
     },
     {
      "id": "9af706c4-2db3-4257-ba8c-2c3220084bec",
@@ -2387,11 +2495,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5434899,
+     "lon": 126.9529048,
+     "address": "서울특별시 마포구 백범로 199",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3965,
+      "gongdeok": 175
+     }
     },
     {
      "id": "c1a3cae7-8a4a-4c53-a214-23a71ba684ba",
@@ -2473,15 +2585,11 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5646499,
-     "lon": 126.9217587,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": null,
-     "dist_m": {
-      "mangwon": 1401,
-      "gongdeok": 3441
-     }
+     "coord_source": null,
+     "station_hint": null
     },
     {
      "id": "eba0399a-5736-4cf8-8da7-58787017d5bb",
@@ -2495,11 +2603,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5452631,
+     "lon": 126.9487055,
+     "address": "서울특별시 마포구 백범로31길 7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3550,
+      "gongdeok": 250
+     }
     },
     {
      "id": "f861f419-2e17-4506-9f96-231e5d103e0d",
@@ -2513,11 +2625,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5503001,
+     "lon": 126.9175928,
+     "address": "서울특별시 마포구 독막로3길 45",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 855,
+      "gongdeok": 3046
+     }
     },
     {
      "id": "2486da90-c72c-456c-9e76-84aaa221349c",
@@ -2530,11 +2646,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5496318,
+     "lon": 126.9153303,
+     "address": "서울특별시 마포구 양화로6길 9-14",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 787,
+      "gongdeok": 3228
+     }
     },
     {
      "id": "5dc10a07-9107-46d6-98dd-82b7e2796c1f",
@@ -2547,11 +2667,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5502271,
+     "lon": 126.9162689,
+     "address": "서울특별시 마포구 양화로8길 13",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 781,
+      "gongdeok": 3159
+     }
     },
     {
      "id": "df095d04-930d-4032-a3d3-dca5c3ac3df4",
@@ -2581,11 +2705,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5415518,
+     "lon": 126.9504732,
+     "address": "서울특별시 마포구 도화길 42-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3847,
+      "gongdeok": 335
+     }
     },
     {
      "id": "2320f3ae-a098-4f2b-9343-052613994fc9",
@@ -2598,15 +2726,11 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5408735,
-     "lon": 126.9489531,
+     "lat": null,
+     "lon": null,
      "address": null,
-     "coord_source": "OpenStreetMap",
-     "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3757,
-      "gongdeok": 454
-     }
+     "coord_source": null,
+     "station_hint": "gongdeok"
     },
     {
      "id": "5f390f83-831b-45b6-af7e-3a69b9a2f5bc",
@@ -2619,11 +2743,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5502718,
+     "lon": 126.9466085,
+     "address": "서울특별시 마포구 숭문길 98",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3228,
+      "gongdeok": 768
+     }
     },
     {
      "id": "6e9967cb-eff2-440e-a7a4-598a5afc3b6c",
@@ -2653,11 +2781,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5497596,
+     "lon": 126.9177066,
+     "address": "서울특별시 마포구 독막로3길 28-17",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 904,
+      "gongdeok": 3024
+     }
     },
     {
      "id": "7a7ab17d-0c70-44a4-b040-da4cb4b375b1",
@@ -2804,11 +2936,15 @@
      "mentions_4w": 7,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.538514,
+     "lon": 126.9472166,
+     "address": "서울특별시 마포구 삼개로 20",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3746,
+      "gongdeok": 757
+     }
     },
     {
      "id": "ddf861a9-98f3-4bd5-a1e0-7e813a6cbd7e",
@@ -2859,11 +2995,15 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5539303,
+     "lon": 126.9476584,
+     "address": "서울특별시 마포구 대흥로24길 24",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3270,
+      "gongdeok": 1100
+     }
     },
     {
      "id": "3c462a72-573c-4006-bc78-9d6772b11307",
@@ -3039,11 +3179,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5488352,
+     "lon": 126.9593404,
+     "address": "서울특별시 마포구 만리재로 93",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 4360,
+      "gongdeok": 854
+     }
     },
     {
      "id": "791f1d4e-9dd6-45e1-9cc8-2b4ff3a64d25",
@@ -3074,11 +3218,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5429652,
+     "lon": 126.947881,
+     "address": "서울특별시 마포구 독막로 320",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3574,
+      "gongdeok": 350
+     }
     },
     {
      "id": "6af6b64e-07d4-4f0d-af4d-1427f7a18f4f",
@@ -3176,11 +3324,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5450658,
+     "lon": 126.9508443,
+     "address": "서울특별시 마포구 마포대로 109",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3735,
+      "gongdeok": 79
+     }
     },
     {
      "id": "5a097fdd-719e-40d6-b0bf-eeb411f94eca",
@@ -3310,11 +3462,15 @@
      "mentions_4w": 14,
      "in_latest_week": true,
      "rarity": "consensus",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5511834,
+     "lon": 126.9179653,
+     "address": "서울특별시 마포구 양화로 78-19",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 815,
+      "gongdeok": 3037
+     }
     },
     {
      "id": "56457dad-43c9-4eec-9c96-a217e7de9dc9",
@@ -3404,11 +3560,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5412706,
+     "lon": 126.9463207,
+     "address": "서울특별시 마포구 큰우물로 75",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3529,
+      "gongdeok": 570
+     }
     },
     {
      "id": "608f6bbc-30e8-4a63-9463-1cb010ad1d88",
@@ -3421,11 +3581,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.54062,
+     "lon": 126.9421912,
+     "address": "서울특별시 마포구 토정로 298",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3246,
+      "gongdeok": 915
+     }
     },
     {
      "id": "6c4d5590-94c2-40b3-b06c-ee665d8e0316",
@@ -3457,11 +3621,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5424711,
+     "lon": 126.9513213,
+     "address": "서울특별시 마포구 새창로 11",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3875,
+      "gongdeok": 224
+     }
     },
     {
      "id": "3bc3e716-3a0f-4b43-8707-ff835727c251",
@@ -3493,11 +3661,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5434679,
+     "lon": 126.9437392,
+     "address": "서울특별시 마포구 토정로31길 55-10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3218,
+      "gongdeok": 681
+     }
     },
     {
      "id": "9ba524be-d0e9-4470-b585-9c89aaec6712",
@@ -3511,11 +3683,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5414611,
+     "lon": 126.9491607,
+     "address": "서울특별시 마포구 마포대로 68",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3745,
+      "gongdeok": 388
+     }
     },
     {
      "id": "6009cad3-674c-462e-8610-add279f5fa2a",
@@ -3596,11 +3772,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5456876,
+     "lon": 126.9511494,
+     "address": "서울특별시 마포구 마포대로 115-12",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3740,
+      "gongdeok": 135
+     }
     },
     {
      "id": "24e5f46e-8a32-41c2-83d8-7a7a24ca1faa",
@@ -3698,11 +3878,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": "gongdeok"
+     "lat": 37.5448511,
+     "lon": 126.9547258,
+     "address": "서울특별시 마포구 만리재로 31",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 4069,
+      "gongdeok": 300
+     }
     },
     {
      "id": "87829c41-4d12-4971-a2a2-3f6f260b3551",
@@ -3732,11 +3916,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5474015,
+     "lon": 126.9561161,
+     "address": "서울특별시 마포구 만리재옛길 37",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 4113,
+      "gongdeok": 530
+     }
     },
     {
      "id": "a868e9dc-224e-4908-a193-32960b124f5a",
@@ -3749,11 +3937,15 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
-     "station_hint": null
+     "lat": 37.5587822,
+     "lon": 126.9230387,
+     "address": "서울특별시 마포구 동교로27길 8",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1148,
+      "gongdeok": 2960
+     }
     },
     {
      "id": "b35998af-d99b-4012-8241-c80f656cae8c",
