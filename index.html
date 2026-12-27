@@ -239,19 +239,64 @@ const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const ART={'places-dining':'dining','places-cafes':'cafe','services-events-florists':'flower','services-fitness-gyms':'gym','services-beauty-hair':'hair','services-beauty-spa':'spa','services-fitness-yoga':'yoga'};
 
 /* ---------- drawing rules ---------- */
-function isNear(s){ return (s.dist_m&&s.dist_m[station]<=800)||s.station_hint===station; }
+const NEAR_M=1000; // straight-line metres from the station
+function isConfirmedNear(s){ return !!(s.dist_m&&s.dist_m[station]<=NEAR_M); }
+function isNear(s){ return isConfirmedNear(s)||s.station_hint===station; }
 function pool(){
   let items=[];
   for(const c of DATA.categories.filter(c=>c.purpose===purpose))
     for(const s of c.shops) items.push({...s,cat:c.label,leaf:c.leaf,week:c.week_start});
   items=items.filter(s=>s.models_agreeing>0&&!excluded.has(s.id)); // 0 = no AI on record, so it cannot be called "mentioned"
-  const near=items.filter(isNear);
-  return {near, all:items};
+  const confirmed=items.filter(isConfirmedNear);
+  // With 5+ location-confirmed shops, draw only from those: a station name in
+  // the shop name is a guess, not a location. Below 5, name hints may fill in.
+  const near=confirmed.length>=5?confirmed:items.filter(isNear);
+  return {near, confirmed, all:items, fallback:near.length<5};
 }
-function pick(items,n,preferNear){
-  const sorted=[...items].sort((a,b)=>{
+function statusText(){
+  const {near,fallback}=pool();
+  return fallback
+    ? `${stationName()} 근처가 ${near.length}곳뿐이라 마포 전체에서 뽑고 있어요.`
+    : `${stationName()} 근처 ${near.length}곳 중에서 뽑고 있어요.`;
+}
+function haversineM(a,b){
+  if(!a||!b||a.lat==null||b.lat==null) return null;
+  const rad=x=>x*Math.PI/180, dLat=rad(b.lat-a.lat), dLon=rad(b.lon-a.lon);
+  const h=Math.sin(dLat/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(dLon/2)**2;
+  return 6371000*2*Math.asin(Math.sqrt(h));
+}
+function pick(items,n,preferNear,anchors=[]){
+  if(n<=0) return [];
+  const shuffled=()=>[...items].sort(()=>Math.random()-0.5);
+  // 오늘 바로 is a same-day course, so prefer a tight cluster around the kept
+  // tickets instead of five shops scattered across the district. Unknown
+  // coordinates carry a penalty rather than pretending to be close.
+  if(purpose==='today'&&(n>1||anchors.length)){
+    let best=null,bestScore=Infinity;
+    for(let trial=0;trial<40;trial++){
+      const rest=shuffled(), out=[], usedCats=new Set(anchors.map(s=>s.cat));
+      while(out.length<n&&rest.length){
+        let bi=0,bs=Infinity;
+        rest.forEach((s,i)=>{
+          const near=[...anchors,...out].map(o=>haversineM(s,o)).filter(d=>d!=null);
+          const spread=near.length?Math.max(...near):(s.dist_m?s.dist_m[station]:1500);
+          const score=spread+(usedCats.has(s.cat)?300:0)+Math.random()*120;
+          if(score<bs){bs=score;bi=i;}
+        });
+        const [s]=rest.splice(bi,1); out.push(s); usedCats.add(s.cat);
+      }
+      const pts=[...anchors,...out], ds=[];
+      for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+        const d=haversineM(pts[i],pts[j]); if(d!=null)ds.push(d);
+      }
+      const score=(ds.length?Math.max(...ds):1500)+out.filter(s=>s.lat==null).length*400;
+      if(score<bestScore){bestScore=score;best=out;}
+    }
+    return best;
+  }
+  const sorted=shuffled().sort((a,b)=>{
     if(preferNear){const da=a.dist_m?a.dist_m[station]:1e9,db=b.dist_m?b.dist_m[station]:1e9;if(da!==db)return da-db;}
-    return Math.random()-0.5;});
+    return 0;});
   const out=[],usedCats=new Set();
   for(const s of sorted){ if(out.length>=n)break; if(usedCats.has(s.cat)&&out.length<n-1)continue;
     if(out.some(o=>o.id===s.id))continue; out.push(s); usedCats.add(s.cat); }
@@ -259,33 +304,47 @@ function pick(items,n,preferNear){
   return out;
 }
 function candidates(){
-  const {near,all}=pool();
-  return (near.length>=5?near:all).filter(s=>!hand.some(h=>h.id===s.id));
+  const {near,all,fallback}=pool();
+  return (fallback?all:near).filter(s=>!hand.some(h=>h.id===s.id));
 }
 function draw(){
-  const {near,all}=pool();
-  hand=pick(near.length>=5?near:all,5,false); kept=new Set(); redrawsLeft=1; active=hand[0].id;
+  const {near,all,fallback}=pool();
+  hand=pick(fallback?all:near,5,false); kept=new Set(); redrawsLeft=1; active=hand[0].id;
   fresh=new Set(hand.map(s=>s.id));
-  $('#status').textContent=near.length>=5
-    ? `${stationName()} 근처 ${near.length}곳 중에서 5곳을 뽑았어요.`
-    : `${stationName()} 근처가 ${near.length}곳뿐이라 마포 전체에서 뽑았어요.`;
+  $('#status').textContent=statusText();
   render();
 }
 function replace(old,reason){
   if(reason==='visited') excluded.add(old.id);
   let cands=candidates();
   if(reason==='far') cands=cands.filter(s=>nearerThan(s,old));
-  const next=pick(cands,1,reason==='far')[0];
+  const anchors=hand.filter(h=>kept.has(h.id));
+  const next=pick(cands,1,reason==='far',anchors)[0];
   if(next){hand[hand.indexOf(old)]=next; fresh=new Set([next.id]); active=next.id;}
+  $('#status').textContent=statusText(); // say so when the pool is all of Mapo
   render();
 }
 function redraw(){
   if(!redrawsLeft)return; redrawsLeft--;
-  const drawn=pick(candidates(),hand.length-kept.size,false);
+  const anchors=hand.filter(h=>kept.has(h.id));
+  const drawn=pick(candidates(),hand.length-kept.size,false,anchors);
   fresh=new Set(drawn.map(s=>s.id));
   hand=hand.map(h=>kept.has(h.id)?h:(drawn.shift()||h));
   active=(hand.find(s=>!kept.has(s.id))||hand[0]).id;
+  $('#status').textContent=statusText();
   render();
+}
+// Order a finished course as a walk: nearest neighbour from the station.
+// Shops without coordinates keep their relative order at the end.
+function routeOrder(sel){
+  if(purpose!=='today') return sel;
+  const rest=[...sel], out=[]; let at=DATA.stations[station];
+  while(rest.length){
+    let bi=0,bd=Infinity;
+    rest.forEach((s,i)=>{const d=haversineM(at,s); const v=d==null?1e9+i:d; if(v<bd){bd=v;bi=i;}});
+    const [s]=rest.splice(bi,1); out.push(s); if(s.lat!=null)at=s;
+  }
+  return out;
 }
 function stationName(){ return DATA.stations[station].name; }
 function nearerThan(s,old){ return s.dist_m&&old.dist_m&&s.dist_m[station]<old.dist_m[station]; }
@@ -416,7 +475,7 @@ $('#pull').onclick=()=>show('pick');
 /* ---------- finished course ---------- */
 let copyValue='';
 function renderRoute(){
-  const sel=hand.filter(s=>kept.has(s.id));
+  const sel=routeOrder(hand.filter(s=>kept.has(s.id)));
   // name the station only if all three shops are near it; otherwise name the district
   const area=sel.every(isNear)?stationName():(REGION_LABEL[DATA.region]||'');
   const today=purpose==='today';

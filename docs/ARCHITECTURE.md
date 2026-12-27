@@ -12,10 +12,14 @@ first course around an unfamiliar neighborhood.
 - **Stations:** 망원역 (Mangwon) and 공덕역 (Gongdeok), both in 마포구
   (Mapo-gu), the GenRank region `seoul-mapo`. GenRank measures at district
   level, not station level, so station proximity is derived: a shop counts
-  as "near" when verified coordinates put it within 800 m straight-line of
-  the station, or its name carries the station/neighborhood. If fewer than
-  5 near shops exist for a purpose, the pool honestly expands to all of
-  Mapo and the UI says so with counts.
+  as "near" when verified coordinates put it within 1000 m straight-line of
+  the station. When 5 or more location-confirmed shops exist, only those are
+  drawn; a station name in the shop name is a guess and is used only to fill
+  a thinner pool. If fewer than 5 near shops exist for a purpose, the pool
+  honestly expands to all of Mapo and the UI says so with counts, including
+  after a swap or redraw. 오늘 바로 draws prefer a tight cluster around kept
+  tickets, and the finished course is ordered nearest-neighbour from the
+  station.
 - **Purposes:** 오늘 바로 (today: dining, cafes, florists → same-day course)
   and 나를 돌보기 (care: gyms, hair, spa, pilates/yoga → this-week list of 3).
 - **Draw:** 5 tickets, category-diversified. Keep up to 3 (kept tickets are never
@@ -53,7 +57,7 @@ Local when `KAKAO_REST_API_KEY` is set, else OpenStreetMap Nominatim
   Naver AI Briefing, Naver AI Tab), Korean index, weekly editions.
 - Snapshot keeps top 30 entities per leaf; full entity counts are recorded
   per category in the snapshot and shown in the UI pool message.
-- Near threshold: 800 m straight-line. Redraws: 1. Keep: 3 of 5.
+- Near threshold: 1000 m straight-line. Redraws: 1. Keep: 3 of 5.
 
 ## Security assumptions
 
