@@ -4,7 +4,7 @@
 
 A static web game for the GenRank.com Development Contest (deadline
 2027-01-11). It converts GenRank's weekly AI-mention measurements into a
-card game: draw 5 real shops near a Seoul station, keep 3, and walk a
+ticket game: draw 5 real shops near a Seoul station, keep 3, and walk a
 first course around an unfamiliar neighborhood.
 
 ## Mechanism
@@ -12,14 +12,19 @@ first course around an unfamiliar neighborhood.
 - **Stations:** 망원역 (Mangwon) and 공덕역 (Gongdeok), both in 마포구
   (Mapo-gu), the GenRank region `seoul-mapo`. GenRank measures at district
   level, not station level, so station proximity is derived: a shop counts
-  as "near" when verified coordinates put it within 800 m straight-line of
-  the station, or its name carries the station/neighborhood. If fewer than
-  5 near shops exist for a purpose, the pool honestly expands to all of
-  Mapo and the UI says so with counts.
+  as "near" when verified coordinates put it within 1000 m straight-line of
+  the station. When 5 or more location-confirmed shops exist, only those are
+  drawn; a station name in the shop name is a guess and is used only to fill
+  a thinner pool. If fewer than 5 near shops exist for a purpose, the pool
+  honestly expands to all of Mapo and the UI says so with counts, including
+  after a swap or redraw. 오늘 바로 draws prefer a tight cluster around kept
+  tickets, and the finished course is ordered nearest-neighbour from the
+  station.
 - **Purposes:** 오늘 바로 (today: dining, cafes, florists → same-day course)
   and 나를 돌보기 (care: gyms, hair, spa, pilates/yoga → this-week list of 3).
-- **Draw:** 5 cards, category-diversified. Keep up to 3, lock 1 (immune to
-  redraw), redraw unkept cards once. Rejecting with a reason replaces one
+- **Draw:** 5 tickets, category-diversified. Keep up to 3 (kept tickets are never
+  replaced by a redraw), redraw the others once. Shops with 0 AI surfaces on
+  record are not drawn. Rejecting with a reason replaces one
   card: "너무 멀어요" prefers a nearer shop when distances are known;
   "가봤어요" excludes the shop for the session; "오늘은 아니에요" swaps it.
 - **Rarity = AI disagreement** over the last 4 measured weeks:
@@ -52,14 +57,14 @@ Local when `KAKAO_REST_API_KEY` is set, else OpenStreetMap Nominatim
   Naver AI Briefing, Naver AI Tab), Korean index, weekly editions.
 - Snapshot keeps top 30 entities per leaf; full entity counts are recorded
   per category in the snapshot and shown in the UI pool message.
-- Near threshold: 800 m straight-line. Redraws: 1. Locks: 1. Keep: 3 of 5.
+- Near threshold: 1000 m straight-line. Redraws: 1. Keep: 3 of 5.
 
 ## Security assumptions
 
 - API key exists only in the operator's environment during fetch; it is not
   in the repo, the snapshot, or the browser.
 - Snapshot contains only public index data GenRank permits storing, with
-  source credit and measurement week on every card.
+  source credit and measurement week on every screen.
 - No user data is collected; session state (exclusions) is in-memory only.
 
 ## Known limitations
@@ -85,13 +90,13 @@ Local when `KAKAO_REST_API_KEY` is set, else OpenStreetMap Nominatim
 | Check | Method | Expected |
 |---|---|---|
 | Snapshot loads | local HTTP server + fetch | 200, JSON parses |
-| First screen playable | load page | 5 cards drawn without clicks |
-| Station/purpose switch | click chips | hand redraws, pool note updates |
-| Keep 3 → course | keep 3 cards | course panel + copy button |
-| Lock + redraw | lock 1, redraw | locked card survives, redraw count 0 |
+| First screen playable | load page | a real shop ticket hangs from the slot |
+| Station/purpose switch | click keys | hand redraws; asks first if tickets are kept |
+| Keep 3 → course | keep 3 tickets | course ticket + copy button |
+| Keep + redraw | keep 1, redraw | kept ticket survives, redraw is used up |
 | Reject reasons | 너무 멀어요/가봤어요 | nearer replacement / shop excluded |
 | No fabricated distance | inspect cards | distance only when coordinates exist |
-| Source credit | inspect cards/footer | 출처: GenRank.com + week on every card |
+| Source credit | inspect cards/footer | 출처: GenRank.com + week on every screen |
 | Secret hygiene | grep repo for key prefix | no matches |
 
 ## Verification evidence
@@ -104,10 +109,10 @@ Local when `KAKAO_REST_API_KEY` is set, else OpenStreetMap Nominatim
 
 ## Visual layer
 
-Presentation only; game logic and snapshot data are unchanged. Category themes
-are keyed by GenRank leaf (`THEME` map in `index.html`) driving CSS variables,
-texture gradients and an inline SVG motif per venue type. Rarity classes
-(`r-steady/consensus/contested/hidden`) escalate glow intensity; the hidden
-card uses a conic-gradient border animated via `@property --a`. Flip-in uses
-CSS 3D transforms with per-card stagger. No external assets, fonts or images,
-so first paint stays instant on mobile.
+The page has three phases (`data-phase` on `#app`): `slot` (machine), `pick`
+(five tickets) and `done` (course ticket). Phases are pushed to browser history,
+so the phone's back button steps back without losing picks. Ticket colors are the
+`.c-*` classes, keyed by GenRank leaf through the `ART` map. Ticket nodes are reused
+between renders so they can move instead of being redrawn. Paper and steel textures
+come from canvas at load; motion is off under `prefers-reduced-motion`.
+Fonts load from Google Fonts with system fallbacks.
