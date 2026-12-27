@@ -98,7 +98,7 @@ def main():
             blocks.append(f'<h3>{e(c["label"])}</h3>\n<ul>{items}</ul>\n'
                           f'<a href="{e(c["genrank_url"])}" target="_blank" rel="noopener">GenRank에서 ‘{e(c["question"])}’ 보기</a>')
         near = (f'<section class="near" id="near"><h2>{e(p["name"])} 근처, AI가 언급한 가게</h2>\n'
-                f'<p>역에서 직선 1km 안에 있는 {p["count"]}곳이에요. 가까운 순서이고 품질 순위가 아니에요. 측정 주 {p["weeks"]}</p>\n'
+                f'<p>역에서 직선 1km 안에 있는 {p["count"]}곳이에요. 가까운 순서이고 품질 순위가 아니에요. <span class="nb">측정 주 {p["weeks"]}</span></p>\n'
                 f'<details><summary>{p["count"]}곳 모두 보기</summary>\n' + "\n".join(blocks) + "\n</details>\n"
                 + links(root, p) + "\n</section>")
         doc = put(home, "page:head", head(p["title"], p["desc"], p["path"], p["path"].strip("/").replace("/", "-")))

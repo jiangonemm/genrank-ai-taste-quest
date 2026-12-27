@@ -118,6 +118,7 @@ h1{font-size:clamp(36px,11vw,44px);line-height:1.04}
 .knob{width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 38% 28%,#ff8a4e,#f0581a 46%,#d8450c);box-shadow:inset 0 2px 3px rgba(255,220,190,.85),inset 0 -5px 8px rgba(130,30,0,.45),0 0 0 2px #5e2a14,0 0 0 6px #d9dddf,0 0 0 7px #858d92,0 7px 10px 5px rgba(40,48,56,.38);transition:transform .1s;transform:scale(.88)}
 .pull:active .knob{transform:scale(.84);filter:brightness(.94)}
 .pull>span:last-child{display:flex;align-items:center;gap:5px;justify-self:end;white-space:nowrap;font-size:16px;font-weight:900;letter-spacing:-.04em;padding:8px 0 8px 10px;border-left:1.5px solid #7d858a}
+.pull.w>span:last-child{font-size:15px;gap:2px;padding-left:7px}
 .pull:disabled{cursor:default;opacity:.55}
 .slotnote{text-align:center;margin-top:14px}
 
@@ -142,7 +143,7 @@ h2:focus{outline:none}
 .count{flex:none;margin-top:12px;font-size:14px;font-weight:700;line-height:1;border-bottom:1.5px solid #7d858a;padding-bottom:6px}
 .count i{display:inline-block;width:12px;height:12px;border-radius:50%;margin:0 5px 9px 0;background:#adb3b7;box-shadow:inset 0 1px 2px rgba(40,48,56,.55),0 1px 0 #fff}
 .count i.on{background:var(--go);box-shadow:inset 0 1px 1px rgba(255,220,190,.7),0 1px 1px rgba(40,48,56,.4)}
-.count i:nth-child(5){margin-right:0}.count b{display:block;font-weight:700}
+.count i:last-child{margin-right:0}.count b{display:block;font-weight:700}
 .stack{list-style:none;padding:0;position:relative;margin:22px -2px 0}
 .stack .tk{position:absolute;left:0;right:0;top:0;height:90px;transform:translate(var(--x,0),var(--y,0)) rotate(var(--rot,0deg));transition:transform .28s cubic-bezier(.3,1.25,.5,1);filter:drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 3px 3px rgba(40,36,30,.3))}
 .stack .p{--n:#0000 97%,#000;-webkit-mask:radial-gradient(circle 3px at 0 50%,var(--n)) 0 0/100% 9px,radial-gradient(circle 9px at 100% 0,var(--n)),radial-gradient(circle 9px at 100% 100%,var(--n));-webkit-mask-composite:source-in;mask:radial-gradient(circle 3px at 0 50%,var(--n)) 0 0/100% 9px,radial-gradient(circle 9px at 100% 0,var(--n)),radial-gradient(circle 9px at 100% 100%,var(--n));mask-composite:intersect;transition:background-color .2s}
@@ -192,10 +193,12 @@ h2:focus{outline:none}
 .stops{list-style:none;padding:0 0 0 10px;border-left:1px solid #8c8475;display:grid;grid-template-rows:repeat(3,1fr)}
 .stops li{border-top:1px solid #8c8475;display:flex}
 .stops li:last-child{border-bottom:1px solid #8c8475}
-.stops a{flex:1;min-width:0;display:grid;grid-template-columns:20px minmax(0,1fr);gap:5px 6px;align-content:center;text-decoration:none;line-height:1.2}
+.stops a{flex:1;min-width:0;display:grid;grid-template-columns:20px minmax(0,1fr);gap:5px 6px;align-content:center;padding:4px 0;text-decoration:none;line-height:1.2}
 .stops b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;color:#fff;background:var(--go)}
 .stops strong{font-size:14px;font-weight:800;letter-spacing:-.06em;align-self:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.stops .s3 strong{font-size:12px}
+.stops .s3 strong{font-size:12px;-webkit-line-clamp:3}
+.stops .u{font-size:11px;line-height:1.15;letter-spacing:-.06em}
+@media(min-width:360px){.stops .u{white-space:nowrap}}
 .stops div{grid-column:1/-1;display:flex;align-items:center;gap:6px;padding-left:3px;font-size:12px}
 .stops .art{position:static;width:29px;height:26px}
 .course .cap{margin:7px 14px 12px;font-size:11.5px;color:#5a5346}
@@ -231,7 +234,8 @@ footer a{display:inline-block;padding:12px 2px}
 
 .app[data-phase=slot] .pick,.app[data-phase=slot] .done,.app[data-phase=pick] .done,.app[data-phase=done] .pick,
 .app:not([data-phase=slot]) .print,.app:not([data-phase=slot]) .near{display:none}
-body{overflow-x:clip}
+html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and the stamp's landing widened the page on phones */
+.nb{white-space:nowrap}
 @media(max-width:899px){.app:not([data-phase=slot]) .machine{display:none}}
 @media(min-width:900px){
  .app{padding-top:28px}
@@ -239,7 +243,7 @@ body{overflow-x:clip}
  .app footer{grid-column:1/-1}
  .bar{position:static;background:none}
 }
-@media(max-width:359px){.app{padding-left:18px;padding-right:18px}.bar{margin-left:-18px;margin-right:-18px;padding-left:16px;padding-right:16px}.stack .t{width:88px}.stack .m{left:164px}.stack .v:nth-of-type(4){left:154px!important}.stack .art{right:26px;width:52px;height:46px;top:16px}.btn.k{font-size:16px}.count i{width:9px;height:9px;margin-right:3px}.pull>span:last-child{font-size:14px}.course .en{display:none}.feed{zoom:.94}.led .now{padding-left:8px}}
+@media(max-width:359px){.app{padding-left:18px;padding-right:18px}.bar{margin-left:-18px;margin-right:-18px;padding-left:16px;padding-right:16px}.stack .t{width:88px}.stack .m{left:164px}.stack .v:nth-of-type(4){left:154px!important}.stack .art{right:26px;width:52px;height:46px;top:16px}.btn.k{font-size:16px}.count i{width:9px;height:9px;margin-right:3px}.pull>span:last-child{font-size:14px}.pull.w>span:last-child{font-size:13px;gap:0;padding-left:5px}.pull.w .ic{width:15px}.stub{padding-left:12px}.stub p{font-size:10.5px}.course .en{display:none}.feed{zoom:.94}.led .now{padding-left:8px}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -272,7 +276,7 @@ body{overflow-x:clip}
     </div>
     <div class="print">
       <button class="pull" id="pull" disabled><span class="knob" aria-hidden="true"></span><span><span id="pullText">표 5장 뽑기</span><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span></button>
-      <p class="slotnote fine">AI 6개가 언급한 기록이에요. 품질 순위가 아니에요.<br><span id="week"></span> · 출처: GenRank.com</p>
+      <p class="slotnote fine">AI 6개에게 물어본 기록이에요. <span class="nb">품질 순위가 아니에요.</span><br><span id="week"></span>출처: GenRank.com</p>
     </div>
   </section>
 
@@ -294,7 +298,7 @@ body{overflow-x:clip}
 
 <!-- page:near -->
 <section class="near" id="near"><h2>망원역 근처, AI가 언급한 가게</h2>
-<p>역에서 직선 1km 안에 있는 10곳이에요. 가까운 순서이고 품질 순위가 아니에요. 측정 주 2026-12-20</p>
+<p>역에서 직선 1km 안에 있는 10곳이에요. 가까운 순서이고 품질 순위가 아니에요. <span class="nb">측정 주 2026-12-20</span></p>
 <details><summary>10곳 모두 보기</summary>
 <h3>맛집</h3>
 <ul><li>목포식당 <span>302m · AI 6개 중 1개</span></li><li>일등식당 <span>778m · AI 6개 중 2개</span></li><li>명태공 성산본점 <span>779m · AI 6개 중 1개</span></li></ul>
@@ -322,7 +326,7 @@ body{overflow-x:clip}
 // Each station and purpose has its own page (scripts/build_pages.py); the page says which one it is.
 const PAGE=document.documentElement.dataset, ROOT=new URL(PAGE.root||'./',location.href).href;
 let DATA=null, station=PAGE.station||'mangwon', purpose=PAGE.purpose||'today', phase='slot', moved=false;
-let hand=[], kept=new Set(), redrawsLeft=1, excluded=new Set(), active=null;
+let hand=[], kept=new Set(), redrawsLeft=1, excluded=new Set(), passed=new Set(), active=null; // excluded: 가 봤어요, passed: swapped out this round
 let fresh=new Set(); // ids of tickets that just came out; only these play the drop-in
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -333,11 +337,11 @@ const NEAR_M=1000; // straight-line metres from the station
 const TOGETHER_M=1200; // 오늘 바로: farthest two shops in one hand, straight-line
 function isConfirmedNear(s){ return !!(s.dist_m&&s.dist_m[station]<=NEAR_M); }
 function isNear(s){ return isConfirmedNear(s)||s.station_hint===station; }
+function shops(){
+  return DATA.categories.filter(c=>c.purpose===purpose).flatMap(c=>c.shops.map(s=>({...s,cat:c.label,leaf:c.leaf,week:c.week_start})));
+}
 function pool(){
-  let items=[];
-  for(const c of DATA.categories.filter(c=>c.purpose===purpose))
-    for(const s of c.shops) items.push({...s,cat:c.label,leaf:c.leaf,week:c.week_start});
-  items=items.filter(s=>s.models_agreeing>0&&!excluded.has(s.id)); // 0 = no AI on record, so it cannot be called "mentioned"
+  const items=shops().filter(s=>s.models_agreeing>0&&!excluded.has(s.id)); // 0 = no AI on record, so it cannot be called "mentioned"
   const confirmed=items.filter(isConfirmedNear);
   // With 5+ location-confirmed shops, draw only from those: a station name in
   // the shop name is a guess, not a location. Below 5, name hints may fill in.
@@ -387,16 +391,20 @@ function pick(items,n,preferNear,anchors=[]){
   for(const s of sorted){ if(out.length>=n)break; if(!out.some(o=>o.id===s.id))out.push(s); }
   return out;
 }
-function candidates(wide){
+// Tickets swapped out this round come back only when the others run out, oldest first.
+function candidates(wide,need=1){
   const {near,all,fallback}=pool();
-  return (fallback||wide?all:near).filter(s=>!hand.some(h=>h.id===s.id));
+  const left=(fallback||wide?all:near).filter(s=>!hand.some(h=>h.id===s.id));
+  const unseen=left.filter(s=>!passed.has(s.id));
+  const back=[...passed].map(id=>left.find(s=>s.id===id)).filter(Boolean);
+  return unseen.concat(back.slice(0,Math.max(0,need-unseen.length)));
 }
 function draw(){
   const {near,all,fallback}=pool();
   hand=pick(fallback?all:near,5,false);
   const lead=hand.findIndex(s=>s.cat===DATA.categories.find(c=>c.purpose===purpose).label); // the main category hangs in the slot first
   if(lead>0) hand.unshift(hand.splice(lead,1)[0]);
-  kept=new Set(); redrawsLeft=1; active=hand[0].id;
+  kept=new Set(); passed=new Set(); redrawsLeft=1; active=hand[0].id;
   fresh=new Set(hand.map(s=>s.id));
   $('#status').textContent=statusText();
   render();
@@ -414,17 +422,17 @@ function replace(old,reason,wide){
   if(reason==='far') cands=cands.filter(s=>nearerThan(s,old));
   const anchors=hand.filter(h=>kept.has(h.id));
   const next=pick(cands,1,reason==='far',anchors)[0];
-  if(next){hand[hand.indexOf(old)]=next; fresh=new Set([next.id]); active=next.id;}
+  if(next){passed.delete(old.id); passed.add(old.id); hand[hand.indexOf(old)]=next; fresh=new Set([next.id]); active=next.id;}
   $('#status').textContent=wide?wideText():statusText(); // say so when the pool is all of Mapo
   render();
 }
 function redraw(wide){
   if(!redrawsLeft)return;
   const need=hand.length-kept.size;
-  if(candidates().length<need&&!wide) return askWide(()=>redraw(true));
+  if(candidates(false,need).length<need&&!wide) return askWide(()=>redraw(true));
   redrawsLeft--;
   const anchors=hand.filter(h=>kept.has(h.id));
-  const drawn=pick(candidates(wide),need,false,anchors);
+  const drawn=pick(candidates(wide,need),need,false,anchors);
   fresh=new Set(drawn.map(s=>s.id));
   hand=hand.map(h=>kept.has(h.id)?h:(drawn.shift()||h));
   active=(hand.find(s=>!kept.has(s.id))||hand[0]).id;
@@ -461,7 +469,7 @@ function renderFeed(){
   const s=hand[0];
   $('#feed').innerHTML=`<div class="tk c-${ART[s.leaf]}${s.name.length>9?' long':''}"><div class="p">${art(s)}<span class="no">01</span><span class="v"></span><span class="h"></span><span class="m">${km(s)}<small>AI ${s.models_agreeing}/6</small></span><span class="haz"></span><span class="t${s.name.length>6?' s2':''}"><span>${s.cat}</span><b>${esc(s.name)}</b></span></div></div>`;
   $('#feed').className='feed nudge'; $('#hint').hidden=true;
-  $('#pullText').textContent=kept.size?'이어서 고르기':'표 5장 뽑기';
+  $('#pullText').textContent=kept.size?'이어서 고르기':'표 5장 뽑기'; $('#pull').classList.toggle('w',!!kept.size);
   $('#pull').disabled=false;
 }
 const els=new Map(); // ticket nodes are reused, so opening and punching can move instead of blink
@@ -498,7 +506,7 @@ function renderBar(){
   $('#bar').innerHTML=full?`${k?out:''}<button class="btn k" data-act="done" data-k="b2">코스 만들기 ${arrow}</button>`
     :k?out
     :`<button class="btn" data-act="swap" data-k="b1" aria-label="${esc(s.name)} 대신 다른 표로">다른 표로</button><button class="btn k" data-act="keep" data-k="b2" aria-label="${esc(s.name)} 표 쓰기">이 표 쓰기 ${arrow}</button>`;
-  $('#count').innerHTML=`<span aria-hidden="true">${hand.map((h,i)=>`<i${i<kept.size?' class="on"':''}></i>`).join('')}</span><b aria-label="5장 중 ${kept.size}장 골랐어요">${kept.size} / 5</b>`;
+  $('#count').innerHTML=`<span aria-hidden="true">${[0,1,2].map(i=>`<i${i<kept.size?' class="on"':''}></i>`).join('')}</span><b aria-label="3장 중 ${kept.size}장 골랐어요">${kept.size} / 3</b>`;
   $('#pickTitle').innerHTML='마음에 드는<br>표 3장만 남겨요';
   $('#about').innerHTML=`<span class="who"><b>${esc(s.name)}</b><span>AI 6개 중 ${s.models_agreeing}개 언급</span></span><a href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${esc(s.name)} 카카오맵에서 보기">지도 보기</a>`;
   const a=$('#again');
@@ -509,18 +517,42 @@ function render(){
   const key=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.k:null;
   renderStack(); renderBar(); renderFeed();
   if(phase==='done'&&kept.size===3) renderRoute();
+  save();
   if(key){const el=document.querySelector(`[data-k="${key}"]`); if(el)el.focus({preventScroll:true});}
 }
 
+/* ---------- surviving a refresh ---------- */
+// Kept in this tab only (sessionStorage), one hand per station and purpose, ids only.
+// A new measurement week or a missing shop makes the saved hand invalid.
+const saveKey=()=>`first-course:${station}:${purpose}`;
+const weeksOf=()=>[...new Set(DATA.categories.map(c=>c.week_start))].join(', ');
+function save(){
+  try{ sessionStorage.setItem(saveKey(),JSON.stringify({week:weeksOf(),hand:hand.map(s=>s.id),kept:[...kept],passed:[...passed],excluded:[...excluded],redrawsLeft,active,status:$('#status').textContent})); }catch(e){} // storage can be blocked; the page still works
+}
+function restore(){
+  try{
+    const o=JSON.parse(sessionStorage.getItem(saveKey())); if(!o||o.week!==weeksOf()) return false;
+    const all=shops(), h=o.hand.map(id=>all.find(s=>s.id===id));
+    if(!h.length||h.some(s=>!s)||!o.hand.includes(o.active)||o.kept.length>3||o.kept.some(id=>!o.hand.includes(id))) return false;
+    const sets=[o.kept,o.passed,o.excluded].map(a=>new Set(a));
+    hand=h; [kept,passed,excluded]=sets; redrawsLeft=o.redrawsLeft?1:0; active=o.active; fresh=new Set();
+    $('#status').textContent=o.status; return true;
+  }catch(e){ return false; }
+}
+
 /* ---------- screens ---------- */
+let shownAt=0; // a double tap must not press whatever the next screen puts under the finger
+addEventListener('click',e=>{ if(Date.now()-shownAt<400&&e.isTrusted&&e.detail){ e.preventDefault(); e.stopPropagation(); } },true);
 function show(p,push=true){
   if(p==='done'&&kept.size<3) p='pick';
   const changed=p!==phase; phase=p; $('#app').dataset.phase=p;
+  if(changed) shownAt=Date.now();
   if(changed&&push) history.pushState({p},'');
   render();
   if(changed){ scrollTo(0,0); if(p==='pick') $('#pickTitle').focus({preventScroll:true}); }
 }
-addEventListener('popstate',e=>{ if(moved) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
+const LOADED=location.href; // after a refresh, older history entries can still carry another page's address
+addEventListener('popstate',e=>{ $('#ask').close(); if(moved||location.href!==LOADED) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
 function ask(title,body,btns){
   $('#askTitle').textContent=title; $('#askBody').textContent=body; $('#askBtns').innerHTML='';
   for(const [label,fn,main] of [...btns,['그대로 두기',()=>{}]]){
@@ -626,9 +658,9 @@ function renderRoute(){
   const {real,unit,svg}=courseMap(sel,today);
   const no=`${code}-${date.replace(/-/g,'')}-${hand.map((h,i)=>kept.has(h.id)?i+1:'').join('')}`; // station, measured week, chosen ticket numbers
   $('#route').innerHTML=`<div class="course${today?'':' week'}"><div class="p"><h2>${head.map(esc).join('<br>')}</h2><p class="en" aria-hidden="true">${en}<br>Neighborhood<br>First Course</p>
-    <div class="map">${svg}<ol class="stops">${sel.map((s,i)=>`<li class="c-${ART[s.leaf]}${s.name.length>9?' s3':''}"><a href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${i+1}번 ${esc(s.name)} 지도에서 보기"><b>${i+1}</b><strong>${esc(s.name)}</strong><div>${art(s)}<span>${km(s)}</span></div></a></li>`).join('')}</ol></div>
+    <div class="map">${svg}<ol class="stops">${sel.map((s,i)=>`<li class="c-${ART[s.leaf]}${s.name.length>9||s.name.split(' ').some(w=>w.length>5)?' s3':''}"><a href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${i+1}번 ${esc(s.name)} 지도에서 보기"><b>${i+1}</b><strong>${esc(s.name)}</strong><div>${art(s)}<span${s.dist_m?'':' class="u"'}>${km(s)}</span></div></a></li>`).join('')}</ol></div>
     <p class="cap">${real?`한 칸은 ${unit}m, 위치는 대략이에요. `:''}${today?'선은 순서만 보여 줘요. ':'하루에 다 갈 필요 없어요. '}영업 여부는 지도에서 확인해 주세요.</p>
-    <div class="stub"><strong>코스 패스</strong><p>NO. ${no}</p><p>측정 주 ${weeks}<br>출처: GenRank.com</p>
+    <div class="stub"><strong>코스 패스</strong><p><span class="nb">NO. ${no}</span></p><p>측정 주 ${weeks}<br>출처: GenRank.com</p>
       <svg class="stamp" viewBox="0 0 116 116" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="58" cy="58" r="54" stroke-width="2.600"/><circle cx="58" cy="58" r="49" stroke-width="1"/><path d="M12 44h92M12 74h92" stroke-width="1.500"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="58" y="33" font-size="12.500" font-weight="700">측정 주</text><text x="58" y="64.800" font-size="15.500" font-weight="800">${date.replace(/-/g,'.')}</text><text x="58" y="90" font-size="12.500" font-weight="700">첫 코스</text><text x="58" y="102" font-size="9" font-weight="800">///</text></g></svg></div></div></div>`;
   copyValue=`${title}\n${sel.map((s,i)=>`${i+1}. [${s.cat}] ${s.name} — AI 6개 중 ${s.models_agreeing}개 언급\n   지도: ${mapUrl(s)}`).join('\n')}\n\n영업 여부는 확인하지 않았어요. 가기 전에 지도에서 확인해 주세요.\n측정 주 ${weeks} · 출처: GenRank.com`;
 }
@@ -664,7 +696,7 @@ function renderControls(){
   document.querySelectorAll('#purposes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===purpose));
   document.querySelectorAll('.where').forEach(e=>e.textContent=`${stationName()} · ${purpose==='today'?'오늘 바로':'나를 돌보기'}`);
   const cats=DATA.categories.filter(c=>c.purpose===purpose);
-  $('#source').innerHTML=`출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · ${cats.map(c=>`<a href="https://www.genrank.com/ko-kr/q/${c.leaf}--${DATA.region}" target="_blank" rel="noopener">${c.label}</a>`).join(' · ')} · 측정 주 ${[...new Set(cats.map(c=>c.week_start))].join(', ')}`;
+  $('#source').innerHTML=`출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · ${cats.map(c=>`<a href="https://www.genrank.com/ko-kr/q/${c.leaf}--${DATA.region}" target="_blank" rel="noopener">${c.label}</a>`).join(' · ')} · <span class="nb">측정 주 ${[...new Set(cats.map(c=>c.week_start))].join(', ')}</span>`;
 }
 // After a change of station or purpose, take over that page's address, title and shop list.
 const pageUrl=()=>ROOT+station+'/'+(purpose==='care'?'care/':'');
@@ -690,12 +722,14 @@ $('#stations').onclick=e=>{const b=e.target.closest('[data-s]'); if(!b||b.datase
   losePicks(`${DATA.stations[b.dataset.s].name}으로 바꾸기`,()=>change(()=>{station=b.dataset.s;}));};
 $('#purposes').onclick=e=>{const b=e.target.closest('[data-p]'); if(!b||!DATA||b.dataset.p===purpose)return;
   losePicks(`‘${b.textContent}’로 바꾸기`,()=>change(()=>{purpose=b.dataset.p;}));};
-history.replaceState({p:'slot'},'');
+if(!(history.state&&history.state.p)) history.replaceState({p:'slot'},''); // a refresh keeps the screen it was on
 fetch(ROOT+'data/snapshot.json').then(r=>{if(!r.ok)throw new Error('snapshot '+r.status);return r.json();}).then(d=>{
   DATA=d;
-  const w='측정 주 '+[...new Set(d.categories.map(c=>c.week_start))].join(', ');
-  $('#week').textContent=w; document.querySelectorAll('.wk').forEach(e=>e.textContent=w);
-  renderControls(); draw();  // the first ticket is already hanging out of the slot
+  const w='측정 주 '+weeksOf();
+  $('#week').textContent=w+' · ';
+  renderControls();
+  if(restore()){ render(); show(history.state.p,false); }
+  else { history.replaceState({p:'slot'},''); draw(); } // the first ticket is already hanging out of the slot
 }).catch(e=>{
   console.error(e);
   $('#purposes').hidden=true; $('#stations').hidden=true;
