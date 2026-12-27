@@ -96,12 +96,14 @@ Source: GenRank.com
 
 ## Visual design
 
-A subway ticket machine. Brushed steel is the page, an orange enamel plate holds
-the title, and every shop is a paper ticket with fine security lines. Ticket color
-means category (one color per category, seven in total); black means "press this"
-or "chosen". Keeping a ticket punches a hole in it, and three kept tickets become
-one course ticket stamped with the measurement week. The route drawing shows order
-only, not real positions, because it is not drawn to scale.
+A pocket ticket machine. Brushed steel is the page, a dot-matrix sign shows the
+station, and a real shop ticket hangs out of the slot before the first press. Ticket
+color means category (one color per category, seven in total); orange means "press
+this", and a black check means "kept". Three kept tickets become one course ticket
+stamped with the measurement week. Its map places the shops by their real direction
+and rough distance from the station on a plain grid (the grid step is written under
+the map). It is not a street map, and the line shows order only; the button opens
+the walking route in KakaoMap.
 
 Illustrations are inline SVG; paper and steel textures are drawn once in the browser
-with canvas, so there are no image files. Fonts: Do Hyeon and Gothic A1 (Google Fonts).
+with canvas, so there are no image files. Fonts: Gothic A1 and Oswald (Google Fonts).
