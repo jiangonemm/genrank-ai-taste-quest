@@ -143,7 +143,7 @@ h2:focus{outline:none}
 .count{flex:none;margin-top:12px;font-size:14px;font-weight:700;line-height:1;border-bottom:1.5px solid #7d858a;padding-bottom:6px}
 .count i{display:inline-block;width:12px;height:12px;border-radius:50%;margin:0 5px 9px 0;background:#adb3b7;box-shadow:inset 0 1px 2px rgba(40,48,56,.55),0 1px 0 #fff}
 .count i.on{background:var(--go);box-shadow:inset 0 1px 1px rgba(255,220,190,.7),0 1px 1px rgba(40,48,56,.4)}
-.count i:nth-child(5){margin-right:0}.count b{display:block;font-weight:700}
+.count i:last-child{margin-right:0}.count b{display:block;font-weight:700}
 .stack{list-style:none;padding:0;position:relative;margin:22px -2px 0}
 .stack .tk{position:absolute;left:0;right:0;top:0;height:90px;transform:translate(var(--x,0),var(--y,0)) rotate(var(--rot,0deg));transition:transform .28s cubic-bezier(.3,1.25,.5,1);filter:drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 3px 3px rgba(40,36,30,.3))}
 .stack .p{--n:#0000 97%,#000;-webkit-mask:radial-gradient(circle 3px at 0 50%,var(--n)) 0 0/100% 9px,radial-gradient(circle 9px at 100% 0,var(--n)),radial-gradient(circle 9px at 100% 100%,var(--n));-webkit-mask-composite:source-in;mask:radial-gradient(circle 3px at 0 50%,var(--n)) 0 0/100% 9px,radial-gradient(circle 9px at 100% 0,var(--n)),radial-gradient(circle 9px at 100% 100%,var(--n));mask-composite:intersect;transition:background-color .2s}
@@ -304,7 +304,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
     </div>
     <div class="print">
       <button class="pull" id="pull" disabled><span class="knob" aria-hidden="true"></span><span><span id="pullText">표 5장 뽑기</span><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span></button>
-      <p class="slotnote fine">AI 6개가 언급한 기록이에요. 품질 순위가 아니에요.<br><span id="week"></span>출처: GenRank.com</p>
+      <p class="slotnote fine">AI 6개에게 물어본 기록이에요. <span class="nb">품질 순위가 아니에요.</span><br><span id="week"></span>출처: GenRank.com</p>
     </div>
   </section>
 
@@ -357,7 +357,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
 // Each station and purpose has its own page (scripts/build_pages.py); the page says which one it is.
 const PAGE=document.documentElement.dataset, ROOT=new URL(PAGE.root||'./',location.href).href;
 let DATA=null, station=PAGE.station||'mangwon', purpose=PAGE.purpose||'today', phase='slot', moved=false;
-let hand=[], kept=new Set(), redrawsLeft=1, excluded=new Set(), active=null;
+let hand=[], kept=new Set(), redrawsLeft=1, excluded=new Set(), passed=new Set(), active=null; // excluded: 가 봤어요, passed: swapped out this round
 let fresh=new Set(); // ids of tickets that just came out; only these play the drop-in
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -368,11 +368,11 @@ const NEAR_M=1000; // straight-line metres from the station
 const TOGETHER_M=1200; // 오늘 바로: farthest two shops in one hand, straight-line
 function isConfirmedNear(s){ return !!(s.dist_m&&s.dist_m[station]<=NEAR_M); }
 function isNear(s){ return isConfirmedNear(s)||s.station_hint===station; }
+function shops(){
+  return DATA.categories.filter(c=>c.purpose===purpose).flatMap(c=>c.shops.map(s=>({...s,cat:c.label,leaf:c.leaf,week:c.week_start})));
+}
 function pool(){
-  let items=[];
-  for(const c of DATA.categories.filter(c=>c.purpose===purpose))
-    for(const s of c.shops) items.push({...s,cat:c.label,leaf:c.leaf,week:c.week_start});
-  items=items.filter(s=>s.models_agreeing>0&&!excluded.has(s.id)); // 0 = no AI on record, so it cannot be called "mentioned"
+  const items=shops().filter(s=>s.models_agreeing>0&&!excluded.has(s.id)); // 0 = no AI on record, so it cannot be called "mentioned"
   const confirmed=items.filter(isConfirmedNear);
   // With 5+ location-confirmed shops, draw only from those: a station name in
   // the shop name is a guess, not a location. Below 5, name hints may fill in.
@@ -422,16 +422,20 @@ function pick(items,n,preferNear,anchors=[]){
   for(const s of sorted){ if(out.length>=n)break; if(!out.some(o=>o.id===s.id))out.push(s); }
   return out;
 }
-function candidates(wide){
+// Tickets swapped out this round come back only when the others run out, oldest first.
+function candidates(wide,need=1){
   const {near,all,fallback}=pool();
-  return (fallback||wide?all:near).filter(s=>!hand.some(h=>h.id===s.id));
+  const left=(fallback||wide?all:near).filter(s=>!hand.some(h=>h.id===s.id));
+  const unseen=left.filter(s=>!passed.has(s.id));
+  const back=[...passed].map(id=>left.find(s=>s.id===id)).filter(Boolean);
+  return unseen.concat(back.slice(0,Math.max(0,need-unseen.length)));
 }
 function draw(){
   const {near,all,fallback}=pool();
   hand=pick(fallback?all:near,5,false);
   const lead=hand.findIndex(s=>s.cat===DATA.categories.find(c=>c.purpose===purpose).label); // the main category hangs in the slot first
   if(lead>0) hand.unshift(hand.splice(lead,1)[0]);
-  kept=new Set(); redrawsLeft=1; active=hand[0].id;
+  kept=new Set(); passed=new Set(); redrawsLeft=1; active=hand[0].id;
   fresh=new Set(hand.map(s=>s.id));
   $('#status').textContent=statusText();
   render();
@@ -449,17 +453,17 @@ function replace(old,reason,wide){
   if(reason==='far') cands=cands.filter(s=>nearerThan(s,old));
   const anchors=hand.filter(h=>kept.has(h.id));
   const next=pick(cands,1,reason==='far',anchors)[0];
-  if(next){hand[hand.indexOf(old)]=next; fresh=new Set([next.id]); active=next.id;}
+  if(next){passed.delete(old.id); passed.add(old.id); hand[hand.indexOf(old)]=next; fresh=new Set([next.id]); active=next.id;}
   $('#status').textContent=wide?wideText():statusText(); // say so when the pool is all of Mapo
   render();
 }
 function redraw(wide){
   if(!redrawsLeft)return;
   const need=hand.length-kept.size;
-  if(candidates().length<need&&!wide) return askWide(()=>redraw(true));
+  if(candidates(false,need).length<need&&!wide) return askWide(()=>redraw(true));
   redrawsLeft--;
   const anchors=hand.filter(h=>kept.has(h.id));
-  const drawn=pick(candidates(wide),need,false,anchors);
+  const drawn=pick(candidates(wide,need),need,false,anchors);
   fresh=new Set(drawn.map(s=>s.id));
   hand=hand.map(h=>kept.has(h.id)?h:(drawn.shift()||h));
   active=(hand.find(s=>!kept.has(s.id))||hand[0]).id;
@@ -504,7 +508,6 @@ const AI_NAME=[[/GPT/i,'ChatGPT'],[/Claude/i,'Claude'],[/Gemini/i,'Gemini'],[/AI
 const aiName=n=>(AI_NAME.find(([re])=>re.test(n))||[0,n])[1];
 const TREND={new:'이번 주 새로 등장',up:'요즘 뜨는 중'};
 const weekText=w=>{const [,m,d]=w.split('-');return `${+m}월 ${+d}일 주`;};
-const weeksOf=s=>DATA.categories.find(c=>c.leaf===s.leaf).weeks||[];
 const dots=s=>`<span class="dots" role="img" aria-label="AI 6개 중 ${s.models_agreeing}개가 언급">${DATA.panel.map(n=>`<i${s.model_names.includes(n)?' class="on"':''}></i>`).join('')}</span>`;
 function moveText(s){ const [now,last]=s.place, d=last==null?0:last-now; return d>0?`↑${d}`:d<0?`↓${-d}`:''; }
 function evidence(s){
@@ -514,7 +517,7 @@ function evidence(s){
     <div class="acts"><button class="txt" data-act="talk" data-id="${s.id}" data-k="talk">${(s.quotes||[]).length?'AI 답변 원문':'언급한 AI 보기'}</button><a class="txt" href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${esc(s.name)} 카카오맵에서 보기">지도 보기</a></div></div>`;
 }
 function showTalk(s){
-  const by=new Map((s.quotes||[]).map(q=>[q.ai,q])), weeks=weeksOf(s), cat=DATA.categories.find(c=>c.leaf===s.leaf);
+  const by=new Map((s.quotes||[]).map(q=>[q.ai,q])), cat=DATA.categories.find(c=>c.leaf===s.leaf), weeks=cat.weeks||[];
   const rows=DATA.panel.map(n=>({n,on:s.model_names.includes(n),q:by.get(n)})).sort((a,b)=>(b.on-a.on)||(!!b.q-!!a.q));
   $('#talkTitle').textContent=s.name;
   $('#talkBody').innerHTML=`<p>${by.size?`‘${esc(cat.question)}’에 대한 답에서 이 가게 부분만 옮겼어요. AI가 쓴 말이라 틀릴 수 있어요. 가격과 영업시간은 확인하지 않았어요.`:`‘${esc(cat.question)}’에 이 가게를 언급한 AI예요.`}</p>
@@ -566,7 +569,7 @@ function renderBar(){
   $('#bar').innerHTML=full?`${k?out:''}<button class="btn k" data-act="done" data-k="b2">코스 만들기 ${arrow}</button>`
     :k?out
     :`<button class="btn" data-act="swap" data-k="b1" aria-label="${esc(s.name)} 대신 다른 표로">다른 표로</button><button class="btn k" data-act="keep" data-k="b2" aria-label="${esc(s.name)} 표 쓰기">이 표 쓰기 ${arrow}</button>`;
-  $('#count').innerHTML=`<span aria-hidden="true">${hand.map((h,i)=>`<i${i<kept.size?' class="on"':''}></i>`).join('')}</span><b aria-label="5장 중 ${kept.size}장 골랐어요">${kept.size} / 5</b>`;
+  $('#count').innerHTML=`<span aria-hidden="true">${[0,1,2].map(i=>`<i${i<kept.size?' class="on"':''}></i>`).join('')}</span><b aria-label="3장 중 ${kept.size}장 골랐어요">${kept.size} / 3</b>`;
   $('#pickTitle').innerHTML='마음에 드는<br>표 3장만 남겨요';
   const a=$('#again');
   a.dataset.act=redrawsLeft&&!full?'redraw':'restart';
@@ -576,7 +579,27 @@ function render(){
   const key=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.k:null;
   renderStack(); renderBar(); renderFeed();
   if(phase==='done'&&kept.size===3) renderRoute();
+  save();
   if(key){const el=document.querySelector(`[data-k="${key}"]`); if(el)el.focus({preventScroll:true});}
+}
+
+/* ---------- surviving a refresh ---------- */
+// Kept in this tab only (sessionStorage), one hand per station and purpose, ids only.
+// A new measurement week or a missing shop makes the saved hand invalid.
+const saveKey=()=>`first-course:${station}:${purpose}`;
+const weeksOf=()=>[...new Set(DATA.categories.map(c=>c.week_start))].join(', ');
+function save(){
+  try{ sessionStorage.setItem(saveKey(),JSON.stringify({week:weeksOf(),hand:hand.map(s=>s.id),kept:[...kept],passed:[...passed],excluded:[...excluded],redrawsLeft,active,status:$('#status').textContent})); }catch(e){} // storage can be blocked; the page still works
+}
+function restore(){
+  try{
+    const o=JSON.parse(sessionStorage.getItem(saveKey())); if(!o||o.week!==weeksOf()) return false;
+    const all=shops(), h=o.hand.map(id=>all.find(s=>s.id===id));
+    if(!h.length||h.some(s=>!s)||!o.hand.includes(o.active)||o.kept.length>3||o.kept.some(id=>!o.hand.includes(id))) return false;
+    const sets=[o.kept,o.passed,o.excluded].map(a=>new Set(a));
+    hand=h; [kept,passed,excluded]=sets; redrawsLeft=o.redrawsLeft?1:0; active=o.active; fresh=new Set();
+    $('#status').textContent=o.status; return true;
+  }catch(e){ return false; }
 }
 
 /* ---------- screens ---------- */
@@ -590,7 +613,8 @@ function show(p,push=true){
   render();
   if(changed){ scrollTo(0,0); if(p==='pick') $('#pickTitle').focus({preventScroll:true}); }
 }
-addEventListener('popstate',e=>{ $('#ask').close(); $('#talk').close(); if(moved) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
+const LOADED=location.href; // after a refresh, older history entries can still carry another page's address
+addEventListener('popstate',e=>{ $('#ask').close(); $('#talk').close(); if(moved||location.href!==LOADED) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
 function ask(title,body,btns){
   $('#askTitle').textContent=title; $('#askBody').textContent=body; $('#askBtns').innerHTML='';
   for(const [label,fn,main] of [...btns,['그대로 두기',()=>{}]]){
@@ -762,12 +786,14 @@ $('#stations').onclick=e=>{const b=e.target.closest('[data-s]'); if(!b||b.datase
   losePicks(`${DATA.stations[b.dataset.s].name}으로 바꾸기`,()=>change(()=>{station=b.dataset.s;}));};
 $('#purposes').onclick=e=>{const b=e.target.closest('[data-p]'); if(!b||!DATA||b.dataset.p===purpose)return;
   losePicks(`‘${b.textContent}’로 바꾸기`,()=>change(()=>{purpose=b.dataset.p;}));};
-history.replaceState({p:'slot'},'');
+if(!(history.state&&history.state.p)) history.replaceState({p:'slot'},''); // a refresh keeps the screen it was on
 fetch(ROOT+'data/snapshot.json').then(r=>{if(!r.ok)throw new Error('snapshot '+r.status);return r.json();}).then(d=>{
   DATA=d;
-  const w='측정 주 '+[...new Set(d.categories.map(c=>c.week_start))].join(', ');
+  const w='측정 주 '+weeksOf();
   $('#week').textContent=w+' · ';
-  renderControls(); draw();  // the first ticket is already hanging out of the slot
+  renderControls();
+  if(restore()){ render(); show(history.state.p,false); }
+  else { history.replaceState({p:'slot'},''); draw(); } // the first ticket is already hanging out of the slot
 }).catch(e=>{
   console.error(e);
   $('#purposes').hidden=true; $('#stations').hidden=true;
