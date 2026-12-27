@@ -4,11 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#e4e7e7">
+<!-- page:head -->
 <title>우리 동네 첫 코스 — 처음 온 역에서 시작하는 첫 코스</title>
-<meta name="description" content="처음 온 동네에서 뭘 해야 할지 모를 때. 6개 AI가 언급한 마포 가게를 승차권으로 뽑아 첫 코스를 만들어 보세요. 출처: GenRank.com">
-<meta property="og:title" content="우리 동네 첫 코스">
-<meta property="og:description" content="AI가 언급한 마포 가게로 만드는 동네 첫 코스. 출처: GenRank.com">
+<meta name="description" content="처음 온 동네에서 뭘 해야 할지 모를 때. AI가 언급한 마포 가게를 승차권으로 뽑아 첫 코스를 만들어 보세요. 출처: GenRank.com">
+<link rel="canonical" href="https://jiangonemm.github.io/genrank-ai-taste-quest/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="우리 동네 첫 코스">
+<meta property="og:url" content="https://jiangonemm.github.io/genrank-ai-taste-quest/">
+<meta property="og:title" content="우리 동네 첫 코스 — 처음 온 역에서 시작하는 첫 코스">
+<meta property="og:description" content="처음 온 동네에서 뭘 해야 할지 모를 때. AI가 언급한 마포 가게를 승차권으로 뽑아 첫 코스를 만들어 보세요. 출처: GenRank.com">
+<meta property="og:image" content="https://jiangonemm.github.io/genrank-ai-taste-quest/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="우리 동네 첫 코스 승차권">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /page:head -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='7' width='28' height='18' rx='2' fill='%23f79a1e'/%3E%3Crect x='2' y='21' width='28' height='4' fill='%23d63f22'/%3E%3Ccircle cx='24' cy='13' r='3' fill='%2317181a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -151,12 +162,22 @@ dialog h2{font-size:26px}
 dialog p{margin:4px 0 20px;color:var(--sub)}
 dialog .btn{width:100%;font-size:16px;min-height:50px}
 dialog .btn+.btn{margin-top:14px}
+.near{margin:36px 12px 0;font-size:14px;color:var(--sub)}
+.near h2{font-size:24px;color:var(--ink)}
+.near h3{font-size:15px;color:var(--ink);margin-top:14px}
+.near ul{list-style:none;padding:0}
+.near li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #b9c0c2;color:var(--ink)}
+.near li span{flex:none;color:var(--sub)}
+.near summary{min-height:44px;display:flex;align-items:center;color:var(--ink);font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.near a{display:inline-block;padding:12px 0}
+.near nav{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:4px}
+.near nav a{color:var(--ink);font-weight:800}
 footer{margin:32px 12px 0;padding-top:16px;border-top:1px solid #a9b0b3;box-shadow:inset 0 1px 0 #fff;font-size:13px;color:var(--sub);line-height:1.6}
 footer p+p{margin-top:6px}
 footer a{display:inline-block;padding:12px 2px}
 
 .app[data-phase=slot] .pick,.app[data-phase=slot] .done,.app[data-phase=pick] .done,.app[data-phase=done] .pick,
-.app:not([data-phase=slot]) .print{display:none}
+.app:not([data-phase=slot]) .print,.app:not([data-phase=slot]) .near{display:none}
 @media(max-width:899px){.app:not([data-phase=slot]) .machine{display:none}}
 @media(min-width:900px){
  .app{padding-top:32px}
@@ -222,6 +243,12 @@ h2:focus{outline:none}
     <div class="bar"><button class="btn" data-act="restart">새로 뽑기</button><button class="btn k" id="copyBtn">코스 복사하기</button></div>
   </section>
 
+<!-- page:near -->
+<section class="near" id="near"><h2>어느 역이 처음이세요?</h2>
+<nav aria-label="다른 코스"><a href="mangwon/">망원역 · 오늘 바로</a><a href="mangwon/care/">망원역 · 나를 돌보기</a><a href="gongdeok/">공덕역 · 오늘 바로</a><a href="gongdeok/care/">공덕역 · 나를 돌보기</a></nav>
+</section>
+<!-- /page:near -->
+
   <footer>
     <p id="source">출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a></p>
     <p>GenRank는 매주 AI 6개(ChatGPT·Claude·Gemini·Google AI Overviews·Naver AI Briefing·Naver AI Tab)에 같은 질문을 하고, 답에 나온 가게를 기록해요. ‘AI 6개 중 2개’는 최근 4주 동안 2개가 이 가게를 언급했다는 뜻이에요.</p>
@@ -231,7 +258,9 @@ h2:focus{outline:none}
 <dialog id="ask"><h2 id="askTitle"></h2><p id="askBody"></p><div id="askBtns"></div></dialog>
 
 <script>
-let DATA=null, station='mangwon', purpose='today', phase='slot';
+// Each station and purpose has its own page (scripts/build_pages.py); the page says which one it is.
+const PAGE=document.documentElement.dataset, ROOT=new URL(PAGE.root||'./',location.href).href;
+let DATA=null, station=PAGE.station||'mangwon', purpose=PAGE.purpose||'today', phase='slot', moved=false;
 let hand=[], kept=new Set(), redrawsLeft=1, excluded=new Set(), active=null;
 let fresh=new Set(); // ids of tickets that just came out; only these play the drop-in
 const $=s=>document.querySelector(s);
@@ -434,7 +463,7 @@ function show(p,push=true){
   render();
   if(changed){ scrollTo(0,0); if(p==='pick') $('#pickTitle').focus({preventScroll:true}); }
 }
-addEventListener('popstate',e=>{ if(DATA) show((e.state&&e.state.p)||'slot',false); });
+addEventListener('popstate',e=>{ if(moved) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
 function ask(title,body,btns){
   $('#askTitle').textContent=title; $('#askBody').textContent=body; $('#askBtns').innerHTML='';
   for(const [label,fn,main] of [...btns,['그대로 두기',()=>{}]]){
@@ -522,13 +551,23 @@ function renderControls(){
   const cats=DATA.categories.filter(c=>c.purpose===purpose);
   $('#source').innerHTML=`출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · ${cats.map(c=>`<a href="https://www.genrank.com/ko-kr/q/${c.leaf}--${DATA.region}" target="_blank" rel="noopener">${c.label}</a>`).join(' · ')} · 측정 주 ${[...new Set(cats.map(c=>c.week_start))].join(', ')}`;
 }
-function change(set){ const k=document.activeElement&&document.activeElement.dataset.k; set(); renderControls(); if(phase==='done') show('pick'); draw(); const el=k&&document.querySelector(`[data-k="${k}"]`); if(el)el.focus({preventScroll:true}); }
+// After a change of station or purpose, take over that page's address, title and shop list.
+const pageUrl=()=>ROOT+station+'/'+(purpose==='care'?'care/':'');
+function syncPage(){
+  const url=pageUrl(); moved=true; history.replaceState(history.state,'',url);
+  fetch(url).then(r=>{if(!r.ok)throw new Error('page '+r.status);return r.text();}).then(t=>{
+    if(url!==pageUrl())return;
+    const d=new DOMParser().parseFromString(t,'text/html');
+    document.title=d.title; $('#near').replaceWith(d.querySelector('#near'));
+  }).catch(()=>{ if(url===pageUrl()) $('#near').hidden=true; });
+}
+function change(set){ const k=document.activeElement&&document.activeElement.dataset.k; set(); renderControls(); syncPage(); if(phase==='done') show('pick'); draw(); const el=k&&document.querySelector(`[data-k="${k}"]`); if(el)el.focus({preventScroll:true}); }
 $('#stations').onclick=e=>{const b=e.target.closest('[data-s]'); if(!b||b.dataset.s===station)return;
   losePicks(`${DATA.stations[b.dataset.s].name}으로 바꾸기`,()=>change(()=>{station=b.dataset.s;}));};
 $('#purposes').onclick=e=>{const b=e.target.closest('[data-p]'); if(!b||!DATA||b.dataset.p===purpose)return;
   losePicks(`‘${b.textContent}’로 바꾸기`,()=>change(()=>{purpose=b.dataset.p;}));};
 history.replaceState({p:'slot'},'');
-fetch('data/snapshot.json').then(r=>{if(!r.ok)throw new Error('snapshot '+r.status);return r.json();}).then(d=>{
+fetch(ROOT+'data/snapshot.json').then(r=>{if(!r.ok)throw new Error('snapshot '+r.status);return r.json();}).then(d=>{
   DATA=d;
   const w='측정 주 '+[...new Set(d.categories.map(c=>c.week_start))].join(', ');
   $('#week').textContent=w; document.querySelectorAll('.wk').forEach(e=>e.textContent=w);

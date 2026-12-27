@@ -14,6 +14,8 @@ measurement week and source credit.
 """
 import json, math, os, sys, time, urllib.request
 
+import build_pages
+
 BASE = "https://www.genrank.com/api/v2"
 REGION = "seoul-mapo"
 STATIONS = {
@@ -80,6 +82,7 @@ def write_snapshot(snapshot):
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(snapshot, f, ensure_ascii=False, indent=1)
     print("wrote", OUT)
+    build_pages.main()  # the pages list shops from the snapshot
 
 
 def main():

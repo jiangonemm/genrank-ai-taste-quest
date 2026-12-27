@@ -39,6 +39,8 @@ first course around an unfamiliar neighborhood.
 - `data/snapshot.json` — pre-fetched GenRank snapshot (measurement week,
   source credit, per-shop AI-mention counts).
 - `scripts/fetch_data.py` — stdlib-only Python refresh script.
+- `scripts/build_pages.py` — writes the station pages and `sitemap.xml` from
+  `index.html`; run after editing `index.html`.
 - Hosting: GitHub Pages (static, free, public).
 
 ## Data flow

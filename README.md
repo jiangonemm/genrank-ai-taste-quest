@@ -65,6 +65,20 @@ and map links everywhere. Per TMAP terms, TMAP results are never stored in
 the weekly snapshot (no use beyond 24 hours); walking times will be
 computed live, and on TMAP failure only a labelled estimate is shown.
 
+## Pages
+
+Each station and purpose has its own address, title, description, preview image
+and shop list in the HTML: `/mangwon/`, `/mangwon/care/`, `/gongdeok/`,
+`/gongdeok/care/`. They are generated from `index.html`, so edit only that file
+and then run:
+
+```bash
+python3 scripts/build_pages.py
+```
+
+`fetch_data.py` runs it after every refresh. Preview images are in `og/`; they name
+no shops, so a data refresh does not make them out of date.
+
 ## Run locally
 
 ```bash
