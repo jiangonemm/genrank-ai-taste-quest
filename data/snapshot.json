@@ -30,7 +30,7 @@
    "question": "마포 맛집 추천해 줘",
    "week_start": "2026-12-20",
    "entities_total": 93,
-   "genrank_url": "https://www.genrank.com/data",
+   "genrank_url": "https://www.genrank.com/ko-kr/q/places-dining--seoul-mapo",
    "shops": [
     {
      "id": "0bb8e362-5d0f-4fd0-a368-5298a3d2a1df",
@@ -585,7 +585,7 @@
    "question": "마포 카페 추천해 줘",
    "week_start": "2026-12-20",
    "entities_total": 102,
-   "genrank_url": "https://www.genrank.com/data",
+   "genrank_url": "https://www.genrank.com/ko-kr/q/places-cafes--seoul-mapo",
    "shops": [
     {
      "id": "92c92e56-e86f-42a9-9783-d9554d84a5a2",
@@ -1118,7 +1118,7 @@
    "question": "마포 꽃집 추천해 줘",
    "week_start": "2026-12-20",
    "entities_total": 67,
-   "genrank_url": "https://www.genrank.com/data",
+   "genrank_url": "https://www.genrank.com/ko-kr/q/services-events-florists--seoul-mapo",
    "shops": [
     {
      "id": "95d1c3b5-854e-4370-a0da-47ea3de657fa",
@@ -1654,7 +1654,7 @@
    "question": "마포 헬스장 추천해 줘",
    "week_start": "2026-12-20",
    "entities_total": 58,
-   "genrank_url": "https://www.genrank.com/data",
+   "genrank_url": "https://www.genrank.com/ko-kr/q/services-fitness-gyms--seoul-mapo",
    "shops": [
     {
      "id": "8fc956a7-275a-4333-b7ce-62d8953f173a",
@@ -2200,7 +2200,7 @@
    "question": "마포 미용실 추천해 줘",
    "week_start": "2026-12-20",
    "entities_total": 69,
-   "genrank_url": "https://www.genrank.com/data",
+   "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--seoul-mapo",
    "shops": [
     {
      "id": "7801ae31-77eb-4cca-9db3-ca49b8b0e3b0",
@@ -2753,7 +2753,7 @@
    "question": "마포 마사지 잘하는 곳 추천해 줘",
    "week_start": "2026-12-20",
    "entities_total": 71,
-   "genrank_url": "https://www.genrank.com/data",
+   "genrank_url": "https://www.genrank.com/ko-kr/q/services-beauty-spa--seoul-mapo",
    "shops": [
     {
      "id": "19047204-d0bc-4f58-a7eb-b49e1940a147",
@@ -3293,7 +3293,7 @@
    "question": "마포 필라테스 추천해 줘",
    "week_start": "2026-12-20",
    "entities_total": 65,
-   "genrank_url": "https://www.genrank.com/data",
+   "genrank_url": "https://www.genrank.com/ko-kr/q/services-fitness-yoga--seoul-mapo",
    "shops": [
     {
      "id": "b13cbd42-08ab-4952-8dab-465bebb2630f",
