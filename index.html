@@ -167,10 +167,23 @@ h2:focus{outline:none}
 .tk.new{animation:drop .42s calc(var(--i,0)*70ms) cubic-bezier(.2,1.1,.4,1) both}
 @keyframes drop{from{transform:translate(var(--x,0),calc(var(--y,0px) - 130px)) rotate(-4deg);opacity:0}30%{opacity:1}}
 .p:focus-visible{outline-offset:-5px}
+/* 펼친 표: AI가 한 말, 말한 AI, 4주 흐름 */
+.ev{position:absolute;left:18px;right:16px;top:76px;border-top:1.2px dashed var(--in);padding-top:9px;color:var(--in)}
+.tk:not(.on) .ev{visibility:hidden}
+.ev q,.say q{quotes:"“" "”"}
+.ev q{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;font-weight:700;line-height:20px}
+.ev .by{display:block;font-size:12px;line-height:17px;margin:2px 0 8px}
+.facts{min-height:20px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;font-size:12px;font-weight:700;line-height:20px;white-space:nowrap}
+.dots{display:inline-flex;gap:4px}
+.dots i,.say h3 i{width:11px;height:11px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--in)}
+.dots i.on,.say h3 i.on{background:var(--in)}
+.bars4{display:inline-flex;align-items:flex-end;gap:2px;height:16px}
+.bars4 i{width:6px;background:var(--in);opacity:.5}.bars4 i:last-child{opacity:1}.bars4 i.x{height:2px;background:none;border-bottom:2px dotted var(--in)}
+.hot{padding:0 7px;border-radius:4px;color:var(--pa);background:var(--in);font-weight:800}
+.acts{display:flex;justify-content:space-between;gap:16px}
+.acts .txt{min-width:44px}
 .about{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;margin:8px 2px 0;font-size:13px;font-weight:700}
 .about a,.txt{flex:none;min-height:44px;display:inline-flex;align-items:center;font-size:13px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
-.who{display:flex;gap:8px;min-width:0;white-space:nowrap}.who b{overflow:hidden;text-overflow:ellipsis;font-weight:800}.who span{flex:none;color:var(--sub)}
-.about+.about{margin-top:-8px}
 .about .fine{font-weight:600}
 
 .bar{position:sticky;bottom:0;z-index:20;margin:8px -24px 0;padding:12px 22px calc(14px + env(safe-area-inset-bottom));display:flex;gap:14px;background:linear-gradient(#d9dce000,#d9dce0 14px)}
@@ -217,6 +230,21 @@ dialog p{margin:6px 0 20px;color:var(--sub)}
 dialog .btn{width:100%;font-size:16px;min-height:50px}
 dialog .btn.k{font-size:16px}
 dialog .btn+.btn{margin-top:12px}
+#talk{--in:var(--ink);padding:0;max-height:min(640px,calc(100dvh - 32px));overflow:auto;overscroll-behavior:contain}
+#talk .top{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 8px 8px 20px;background:#eceef0}
+#talk .x{flex:none;width:44px;height:44px;display:grid;place-items:center}
+#talk .in{padding:0 20px 20px}
+#talk .in>p{margin:0 0 4px;font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 8px;text-align:center;font-size:12px;line-height:1.4}
+.flow div{display:flex;flex-direction:column;justify-content:flex-end;height:78px}
+.flow i{display:block;margin:2px auto;width:28px;background:#8d9498}.flow div:last-child i{background:var(--ink)}
+.say{border-top:1px solid #a4abb0;padding:12px 0}
+.say h3{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;line-height:20px}
+.say h3 span{margin-left:auto;font-size:12px;font-weight:600;color:var(--sub)}
+.say q{display:block;margin-top:6px;font-size:14px;font-weight:500;white-space:pre-line}
+.say summary{min-height:44px;display:flex;align-items:center;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.say li{list-style:none}.say ul{padding:0}
+.say li a{display:block;padding:10px 0;font-size:13px;font-weight:600;line-height:1.4}.say li small{display:block;color:var(--sub)}
 .near{margin:32px 2px 0;font-size:14px;color:var(--sub)}
 .near h2{font-size:20px;color:var(--ink)}
 .near h3{font-size:15px;color:var(--ink);margin-top:14px}
@@ -283,7 +311,6 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
     <div class="head"><button class="back" data-act="home" aria-label="처음 화면으로"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4 6 10l6 6"/></svg><span class="where"></span></button><span class="step" data-n="02" aria-hidden="true"><i></i></span></div>
     <div class="title"><h2 id="pickTitle" tabindex="-1"></h2><span class="count" id="count" role="status"></span></div>
     <ol class="stack" id="stack"></ol>
-    <div class="about" id="about"></div>
     <div class="about"><span class="fine" id="status"></span><button class="txt" id="again" data-act="redraw"></button></div>
     <div class="bar" id="bar"></div>
   </section>
@@ -308,6 +335,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
   </footer>
 </main>
 <dialog id="ask"><h2 id="askTitle"></h2><p id="askBody"></p><div id="askBtns"></div></dialog>
+<dialog id="talk" aria-labelledby="talkTitle"><div class="top"><h2 id="talkTitle"></h2><button class="x" data-act="shut" aria-label="닫기"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div><div class="in" id="talkBody"></div></dialog>
 
 <script>
 // Each station and purpose has its own page (scripts/build_pages.py); the page says which one it is.
@@ -455,6 +483,32 @@ function renderFeed(){
   $('#pullText').textContent=kept.size?'이어서 고르기':'표 5장 뽑기'; $('#pull').classList.toggle('w',!!kept.size);
   $('#pull').disabled=false;
 }
+/* What the AIs said. Everything here comes from the snapshot; a missing field shows nothing. */
+const AI_NAME=[[/GPT/i,'ChatGPT'],[/Claude/i,'Claude'],[/Gemini/i,'Gemini'],[/AI Overviews/i,'구글 AI 개요'],[/Naver AI Briefing/i,'네이버 AI 브리핑'],[/Naver AI Tab/i,'네이버 AI탭']];
+const aiName=n=>(AI_NAME.find(([re])=>re.test(n))||[0,n])[1];
+const TREND={new:'이번 주 새로 등장',up:'요즘 뜨는 중'};
+const weekText=w=>{const [,m,d]=w.split('-');return `${+m}월 ${+d}일 주`;};
+const weeksOf=s=>DATA.categories.find(c=>c.leaf===s.leaf).weeks||[];
+const dots=s=>`<span class="dots" role="img" aria-label="AI 6개 중 ${s.models_agreeing}개가 언급">${DATA.panel.map(n=>`<i${s.model_names.includes(n)?' class="on"':''}></i>`).join('')}</span>`;
+function moveText(s){ const [now,last]=s.place, d=last==null?0:last-now; return d>0?`↑${d}`:d<0?`↓${-d}`:''; }
+function evidence(s){
+  const q=(s.quotes||[]).find(q=>q.line), flow=s.weekly&&s.weekly.some(Boolean);
+  return `<div class="ev">${q?`<q>${esc(q.line)}</q><span class="by">${aiName(q.ai)}의 답변${q.week===s.week?'':` · ${weekText(q.week)}`} · 확인하지 않은 내용</span>`:''}
+    <div class="facts">${dots(s)}${flow?`<span class="bars4" role="img" aria-label="최근 4주 언급한 AI 수: ${s.weekly.map(w=>w?w[0]:'측정 없음').join(', ')}">${s.weekly.map(w=>w?`<i style="height:${2+w[0]/6*14}px"></i>`:'<i class="x"></i>').join('')}</span>`:''}${s.place?`<span>언급 ${s.place[0]}위 ${moveText(s)}</span>`:''}${TREND[s.trend]?`<span class="hot">${TREND[s.trend]}</span>`:''}</div>
+    <div class="acts"><button class="txt" data-act="talk" data-id="${s.id}" data-k="talk">${(s.quotes||[]).length?'AI 답변 원문':'언급한 AI 보기'}</button><a class="txt" href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${esc(s.name)} 카카오맵에서 보기">지도 보기</a></div></div>`;
+}
+function showTalk(s){
+  const by=new Map((s.quotes||[]).map(q=>[q.ai,q])), weeks=weeksOf(s), cat=DATA.categories.find(c=>c.leaf===s.leaf);
+  const rows=DATA.panel.map(n=>({n,on:s.model_names.includes(n),q:by.get(n)})).sort((a,b)=>(b.on-a.on)||(!!b.q-!!a.q));
+  $('#talkTitle').textContent=s.name;
+  $('#talkBody').innerHTML=`<p>${by.size?`‘${esc(cat.question)}’에 대한 답에서 이 가게 부분만 옮겼어요. AI가 쓴 말이라 틀릴 수 있어요. 가격과 영업시간은 확인하지 않았어요.`:`‘${esc(cat.question)}’에 이 가게를 언급한 AI예요.`}</p>
+    ${s.weekly&&s.weekly.some(Boolean)?`<div class="flow">${s.weekly.map((w,i)=>`<div>${w?`<b>${w[0]}개</b><i style="height:${2+w[0]/6*30}px"></i>`:'<span>측정 없음</span>'}<span>${weekText(weeks[i])}</span></div>`).join('')}</div><p>주마다 이 가게를 언급한 AI 수예요.${s.place?` 최근 4주 언급 횟수로 마포 ${esc(s.cat)} 중 ${s.place[0]}위${s.place[1]==null?'':`(지난주 ${s.place[1]}위)`}이고, 횟수가 같으면 순위도 같아요. 품질 순위가 아니에요.`:''}</p>`:''}
+    ${rows.map(({n,on,q})=>`<section class="say"><h3><i${on?' class="on"':''}></i>${aiName(n)}<span>${q?weekText(q.week):on?'언급했어요':'최근 4주 언급 없음'}</span></h3>${q?`<q>${esc(q.full)}</q>${q.sources.length?`<details><summary>이 답변이 인용한 페이지 ${q.sources_total}개</summary><ul>${q.sources.map(c=>`<li><a href="${esc(c.url)}" target="_blank" rel="noopener nofollow">${esc(c.title)}<small>${esc(c.domain)}</small></a></li>`).join('')}</ul>${q.sources_total>q.sources.length?`<p class="fine">앞의 ${q.sources.length}개만 보여 줘요.</p>`:''}</details>`:''}`:''}</section>`).join('')}
+    <a class="txt" href="${esc(cat.genrank_url)}" target="_blank" rel="noopener">GenRank.com에서 전체 답변 보기</a><p class="fine">측정 주 ${cat.week_start} · 출처: GenRank.com</p>`;
+  $('#talk').showModal(); $('#talk').scrollTop=0;
+}
+$('#talk').addEventListener('click',e=>{ if(e.target===e.currentTarget) e.currentTarget.close(); });
+addEventListener('resize',()=>{ if(DATA&&phase==='pick') renderStack(); }); // the quote may wrap differently
 const els=new Map(); // ticket nodes are reused, so opening and punching can move instead of blink
 function renderStack(){
   const box=$('#stack'), ids=new Set(hand.map(s=>s.id));
@@ -465,7 +519,7 @@ function renderStack(){
     if(!el){
       el=document.createElement('li'); el.className=`tk c-${ART[s.leaf]}`;
       const n=s.name.length;
-      el.innerHTML=`<button class="p" data-act="open" data-id="${s.id}"><span class="no">${two(i+1)}</span><span class="v" style="left:58px"></span><span class="t${n>10?' s3':n>6?' s2':''}"><span>${s.cat}</span><b>${esc(s.name)}</b></span><span class="v" style="left:182px"></span><span class="m">${s.dist_m?km(s):'위치<br>확인 전'}<small>AI ${s.models_agreeing}/6</small></span><span class="hatch"></span>${art(s)}</button><span class="mark">${CHECK}</span>`;
+      el.innerHTML=`<button class="p" data-act="open" data-id="${s.id}"><span class="no">${two(i+1)}</span><span class="v" style="left:58px"></span><span class="t${n>10?' s3':n>6?' s2':''}"><span>${s.cat}</span><b>${esc(s.name)}</b></span><span class="v" style="left:182px"></span><span class="m">${s.dist_m?km(s):'위치<br>확인 전'}<small>AI ${s.models_agreeing}/6</small></span><span class="hatch"></span>${art(s)}</button><span class="mark">${CHECK}</span>${evidence(s)}`;
       els.set(s.id,el);
     }
     if(box.children[i]!==el) box.insertBefore(el,box.children[i]||null);
@@ -477,10 +531,17 @@ function renderStack(){
     const b=el.firstChild; b.setAttribute('aria-expanded',on);
     b.setAttribute('aria-label',`${s.name}, ${s.cat}, ${distText(s)}, AI 6개 중 ${s.models_agreeing}개가 언급${k?', 고른 표':''}`);
     if(fresh.has(s.id)&&phase==='pick'){ el.classList.remove('new'); void el.offsetWidth; el.classList.add('new'); setTimeout(()=>el.classList.remove('new'),900); }
-    y+=74;
+    const h=on?80+el.querySelector('.ev').offsetHeight:0;
+    el.style.height=h?h+'px':''; y+=on?Math.max(74,h-10):74;
   });
   box.style.height=y+18+'px';
   if(phase==='pick') fresh=new Set();
+}
+// An opened ticket near the bottom would sit under the buttons: bring all of it into view.
+function reveal(){
+  const el=$('.tk.on'), bottom=$('#stack').getBoundingClientRect().top+parseFloat(el.style.getPropertyValue('--y'))+el.offsetHeight;
+  const hidden=bottom-(innerHeight-(getComputedStyle($('#bar')).position==='sticky'?$('#bar').offsetHeight:0));
+  if(hidden>0) scrollBy({top:hidden,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
 function renderBar(){
   const full=kept.size===3, s=hand.find(h=>h.id===active), k=kept.has(active);
@@ -491,7 +552,6 @@ function renderBar(){
     :`<button class="btn" data-act="swap" data-k="b1" aria-label="${esc(s.name)} 대신 다른 표로">다른 표로</button><button class="btn k" data-act="keep" data-k="b2" aria-label="${esc(s.name)} 표 쓰기">이 표 쓰기 ${arrow}</button>`;
   $('#count').innerHTML=`<span aria-hidden="true">${hand.map((h,i)=>`<i${i<kept.size?' class="on"':''}></i>`).join('')}</span><b aria-label="5장 중 ${kept.size}장 골랐어요">${kept.size} / 5</b>`;
   $('#pickTitle').innerHTML='마음에 드는<br>표 3장만 남겨요';
-  $('#about').innerHTML=`<span class="who"><b>${esc(s.name)}</b><span>AI 6개 중 ${s.models_agreeing}개 언급</span></span><a href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${esc(s.name)} 카카오맵에서 보기">지도 보기</a>`;
   const a=$('#again');
   a.dataset.act=redrawsLeft&&!full?'redraw':'restart';
   a.textContent=redrawsLeft&&!full?`${kept.size?`안 고른 ${5-kept.size}장`:'5장 모두'} 다시 뽑기 (1번)`:'처음부터 새로 뽑기';
@@ -514,7 +574,7 @@ function show(p,push=true){
   render();
   if(changed){ scrollTo(0,0); if(p==='pick') $('#pickTitle').focus({preventScroll:true}); }
 }
-addEventListener('popstate',e=>{ $('#ask').close(); if(moved) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
+addEventListener('popstate',e=>{ $('#ask').close(); $('#talk').close(); if(moved) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
 function ask(title,body,btns){
   $('#askTitle').textContent=title; $('#askBody').textContent=body; $('#askBtns').innerHTML='';
   for(const [label,fn,main] of [...btns,['그대로 두기',()=>{}]]){
@@ -532,7 +592,9 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('[data-act]'); if(!b||!DATA)return;
   const s=hand.find(h=>h.id===active);
   switch(b.dataset.act){
-    case 'open': active=b.dataset.id; render(); break;
+    case 'talk': showTalk(hand.find(h=>h.id===b.dataset.id)); break;
+    case 'shut': $('#talk').close(); break;
+    case 'open': active=b.dataset.id; render(); reveal(); break;
     case 'keep': kept.add(active);
       if(kept.size<3){const i=hand.indexOf(s); active=[...hand.slice(i+1),...hand.slice(0,i)].find(h=>!kept.has(h.id)).id;}
       render(); break;

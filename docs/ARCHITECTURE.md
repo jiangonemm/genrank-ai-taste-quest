@@ -39,6 +39,7 @@ first course around an unfamiliar neighborhood.
 - `data/snapshot.json` — pre-fetched GenRank snapshot (measurement week,
   source credit, per-shop AI-mention counts).
 - `scripts/fetch_data.py` — stdlib-only Python refresh script.
+- `scripts/evidence.py` — quotes, weekly counts and positions; `test_evidence.py` tests it.
 - `scripts/build_pages.py` — writes the station pages and `sitemap.xml` from
   `index.html`; run after editing `index.html`.
 - Hosting: GitHub Pages (static, free, public).
@@ -53,6 +54,22 @@ services-fitness-yoga). Per-entity `cells_4w` gives mentions per AI surface;
 `models_agreeing` = surfaces with mentions > 0. Coordinates come only from
 `data/verified-coords.json` (public data, address-checked), applied at the end of
 every refresh; shops not in the file have no location. The browser never calls GenRank and never sees a key.
+
+`evidence.py` then reads the same questions with `week=` for the four weeks up to the
+snapshot's week and adds, per shop: `weekly` ([AIs that named it, AIs that answered];
+null = not measured, never zero), `trend`, `place` and `quotes`.
+
+- `new` (이번 주 새로 등장): named this week and in no earlier measured week of the four;
+  needs at least two earlier measured weeks, and an AI that also answered in two of them.
+- `up` (요즘 뜨는 중): at least 2 AIs this week, more than in every earlier week, and not
+  only because more AIs answered.
+- `place`: 1 + the number of shops in the category with more mentions in four weeks,
+  this week and last week. It is our count of GenRank's mention data, not a GenRank rank,
+  and the page says it is not a quality rank.
+- A quote is dropped rather than guessed: a shop name must stand as its own word, a bare
+  chain name never matches another branch, and sentences naming another shop stay off the ticket.
+- Citations belong to a whole answer, so the page calls them pages the answer cited, not
+  sources about the shop.
 
 ## Key parameters
 

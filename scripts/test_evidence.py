@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""Checks for evidence.py. All shops and answers here are made up."""
+import unittest
+import evidence as ev
+
+P = {"m1": "AI-1", "m2": "AI-2", "m3": "AI-3"}
+W = ["2026-11-29", "2026-12-06", "2026-12-13", "2026-12-20"]
+
+
+def resp(model, text, ents, status="ok", cites=()):
+    return {"model_id": model, "response_text": text, "status": status, "citations": list(cites),
+            "entities": [{"id": i, "name": n} for i, n in ents]}
+
+
+def result(week, responses, mentions=None):
+    return {"week_start": week, "responses": responses, "cells_4w": {"to_week": week, "cells": [
+        {"model_id": "m1", "entity_id": e, "mentions": n} for e, n in (mentions or {}).items()]}}
+
+
+def run(results, shops=(("a", "가나식당"),)):
+    cat = {"week_start": W[-1], "leaf": "x", "shops": [{"id": i, "name": n} for i, n in shops]}
+    ev.add_to_category(cat, results, P)
+    return cat["shops"]
+
+
+class Passage(unittest.TestCase):
+    def test_list_item_with_notes(self):
+        t = "추천이에요.\n\n1. **가나 식당** - 국물이 진한 곳이에요.\n   - 분위기: 조용해요.\n2. **다라면옥** - 냉면집이에요.\n\n방문 전 확인하세요."
+        self.assertEqual(ev.passage(t, "가나식당", ["다라면옥"]), ["가나 식당 - 국물이 진한 곳이에요.", "분위기: 조용해요."])
+
+    def test_heading_with_text(self):
+        t = "### 1. 가나식당\n\n국물이 진한 곳이에요.\n\n### 2. 다라면옥\n냉면집이에요."
+        self.assertEqual(ev.passage(t, "가나식당", ["다라면옥"]), ["가나식당", "국물이 진한 곳이에요."])
+
+    def test_closing_text_not_included(self):
+        t = "- 가나식당: 국물이 진해요.\n\n방문 전 확인하세요."
+        self.assertEqual(ev.passage(t, "가나식당", []), ["가나식당: 국물이 진해요."])
+
+    def test_single_line_beats_shared_line(self):
+        t = "가나식당, 다라면옥이 유명해요.\n가나식당은 국물이 진해요."
+        self.assertEqual(ev.passage(t, "가나식당", ["다라면옥"]), ["가나식당은 국물이 진해요."])
+
+    def test_branch_name_only_when_unambiguous(self):
+        t = "- 가나식당: 국물이 진해요."
+        self.assertTrue(ev.passage(t, "가나식당 마포점", []))
+        self.assertIsNone(ev.passage(t, "가나식당 마포점", ["가나식당 공덕점"]))
+
+    def test_absent(self):
+        self.assertIsNone(ev.passage("다라면옥만 있어요.", "가나식당", []))
+
+    def test_table(self):
+        self.assertEqual(ev.passage("| 가게 | 특징 |\n|---|---|\n| 가나식당 | 진한 국물 |\n| 다라면옥 | 냉면 |", "가나식당", ["다라면옥"]), ["가나식당 · 진한 국물"])
+
+
+    def quote(self, t, name, others=()):
+        lines = ev.passage(t, name, list(others))
+        return lines and ev.best_line(lines, name, others)
+
+    def test_text_after_last_heading_is_not_the_shops(self):
+        for end in ("데이트라면 분위기 좋은 와인바도 추천해요.", "이 외에도 라마집은 냉면이 시원하기로 유명해요.", "**라마집**\n냉면이 시원하기로 유명한 집이에요."):
+            self.assertIsNone(self.quote("### 2. 가나식당\n- 영업시간: 11:00~21:00\n\n" + end, "가나식당"))
+
+    def test_other_branch_never_quoted(self):
+        t = "- **바사헤어 청담점** - 연예인이 많이 찾는 미용실이에요."
+        self.assertIsNone(self.quote(t, "바사헤어 홍대1호점"))
+        self.assertEqual(self.quote(t + "\n- **바사헤어 홍대1호점** - 염색을 잘하는 미용실이에요.", "바사헤어 홍대1호점"), "바사헤어 홍대1호점 - 염색을 잘하는 미용실이에요.")
+
+    def test_short_name_is_not_a_word(self):
+        t = "잘하는 곳을 하나씩 소개해 드릴게요. 하나 더 있어요.\n\n1. **행복관** - 넓고 편한 곳이에요.\n2. **하나** - 조용하고 압이 센 편이에요."
+        self.assertEqual(self.quote(t, "하나", ["행복관"]), "하나 - 조용하고 압이 센 편이에요.")
+        self.assertIsNone(self.quote("운동을 다짐했다면 가까운 곳부터 가 보세요.", "다짐"))
+
+    def test_sentence_about_other_shop(self):
+        self.assertIsNone(self.quote("추천: 가나식당, 다라면옥. 다라면옥은 냉면이 시원한 집이에요.", "가나식당", ["다라면옥"]))
+
+    def test_description_kept_in_flat_layouts(self):
+        for head in ("1. **가나식당**\n- ", "**1. 가나식당**\n- ", "**가나식당**\n\n", "### 가나식당\n\n"):
+            self.assertEqual(self.quote("가나식당이 가장 유명해요.\n\n" + head + "국물이 진하고 조용한 곳이에요.\n\n2. **다라면옥**\n- 냉면이 시원해요.", "가나식당"), "국물이 진하고 조용한 곳이에요.", head)
+
+    def test_next_bullet_is_next_shop(self):
+        self.assertIsNone(self.quote("- **가나식당**\n- **라마집** - 냉면이 시원한 집이에요.", "가나식당"))
+
+
+class Line(unittest.TestCase):
+    def test_marks_removed_words_kept(self):
+        self.assertEqual(ev.clean("* **가나식당**은 [진한 국물](https://a.b/c_(d))이 좋아요[1][2]"), "가나식당은 진한 국물이 좋아요")
+
+    def test_skips_price_and_hours(self):
+        self.assertEqual(ev.best_line(["가나식당: 국밥 9,000원이에요. 국물이 진해서 해장에 좋아요."], "가나식당"), "국물이 진해서 해장에 좋아요.")
+        self.assertIsNone(ev.best_line(["가나식당: 11:00~21:00 영업해요."], "가나식당"))
+
+    def test_name_alone_is_not_a_quote(self):
+        self.assertIsNone(ev.best_line(["가나식당"], "가나식당"))
+
+    def test_korean_hours_and_prices(self):
+        for s in ("매일 11시부터 밤 10시까지 이용할 수 있어요.", "점심 세트가 1만5천원이라 부담이 없어요.", "월요일에는 문을 닫아요 참고하세요."):
+            self.assertIsNone(ev.best_line([s], "가나식당"), s)
+
+    def test_double_bracket_footnote(self):
+        self.assertEqual(ev.clean("국물이 좋아요 [[1]](https://x.y)"), "국물이 좋아요")
+
+
+class Numbers(unittest.TestCase):
+    A = (("a", "가나식당"),)
+    def week(self, w, naming, n=3, **k):
+        return result(w, [resp(m, "가나식당은 국물이 진한 곳이에요.", self.A if i < naming else ()) for i, m in enumerate(list(P)[:n])], **k)
+
+    def test_new_and_up(self):
+        r = {w: self.week(w, 0) for w in W[:3]}; r[W[3]] = self.week(W[3], 1)
+        s, = run(r); self.assertEqual((s["trend"], s["weekly"][-1]), ("new", [1, 3]))
+        r = {w: self.week(w, 1) for w in W[:3]}; r[W[3]] = self.week(W[3], 2)
+        self.assertEqual(run(r)[0]["trend"], "up")
+
+    def test_unmeasured_is_not_zero(self):
+        s, = run({W[0]: None, W[1]: None, W[2]: self.week(W[1], 1), W[3]: self.week(W[3], 1)})
+        self.assertEqual(s["weekly"][:3], [None] * 3); self.assertIsNone(s["trend"])
+
+    def test_one_earlier_week_is_not_enough_for_new(self):
+        self.assertIsNone(run({W[2]: self.week(W[2], 0), W[3]: self.week(W[3], 1)})[0]["trend"])
+
+    def test_more_answers_is_not_a_rise(self):
+        self.assertIsNone(run({W[2]: self.week(W[2], 1, n=1), W[3]: self.week(W[3], 2)})[0]["trend"])
+
+    def test_new_ai_is_not_a_new_shop(self):
+        before = {w: result(w, [resp("m1", "다른 가게만 소개해요.", ())]) for w in W[:3]}
+        now = result(W[3], [resp("m1", "다른 가게만 소개해요.", ()), resp("m2", "가나식당은 국물이 진한 곳이에요.", self.A)])
+        self.assertIsNone(run({**before, W[3]: now})[0]["trend"])
+        old = {w: result(w, [resp("retired", "가나식당은 국물이 진한 곳이에요.", self.A)]) for w in W[:3]}
+        s, = run({**old, W[3]: now}); self.assertEqual((s["trend"], s["weekly"][0]), (None, [1, 1]))
+
+    def test_place(self):
+        r = {W[2]: self.week(W[2], 1, mentions={"a": 1, "b": 3, "c": 2}), W[3]: self.week(W[3], 1, mentions={"a": 3, "b": 3, "c": 2})}
+        self.assertEqual(run(r)[0]["place"], [1, 3])
+
+    def test_latest_quote_and_safe_sources(self):
+        r = {w: result(w, [resp("m1", f"가나식당은 {w[5:7]}월에 좋은 곳이에요.", self.A, cites=[
+            {"url": "javascript:x", "title": "bad"}, {"url": "https://a.b", "title": "글", "domain": "a.b"}])]) for w in W[2:]}
+        q, = run(r)[0]["quotes"]
+        self.assertEqual((q["week"], q["ai"], [x["url"] for x in q["sources"]]), (W[3], "AI-1", ["https://a.b"]))
+
+    def test_failed_answer_ignored(self):
+        r = {W[3]: result(W[3], [resp("m1", "", self.A, status="failed"), resp("m2", "가나식당은 좋은 동네 밥집이에요.", self.A)])}
+        self.assertEqual(run(r)[0]["weekly"][-1], [1, 1])
+
+
+if __name__ == "__main__":
+    unittest.main()
