@@ -143,7 +143,7 @@ h2:focus{outline:none}
 .count{flex:none;margin-top:12px;font-size:14px;font-weight:700;line-height:1;border-bottom:1.5px solid #7d858a;padding-bottom:6px}
 .count i{display:inline-block;width:12px;height:12px;border-radius:50%;margin:0 5px 9px 0;background:#adb3b7;box-shadow:inset 0 1px 2px rgba(40,48,56,.55),0 1px 0 #fff}
 .count i.on{background:var(--go);box-shadow:inset 0 1px 1px rgba(255,220,190,.7),0 1px 1px rgba(40,48,56,.4)}
-.count i:nth-child(5){margin-right:0}.count b{display:block;font-weight:700}
+.count i:last-child{margin-right:0}.count b{display:block;font-weight:700}
 .stack{list-style:none;padding:0;position:relative;margin:22px -2px 0}
 .stack .tk{position:absolute;left:0;right:0;top:0;height:90px;transform:translate(var(--x,0),var(--y,0)) rotate(var(--rot,0deg));transition:transform .28s cubic-bezier(.3,1.25,.5,1);filter:drop-shadow(0 1px 0 var(--edge)) drop-shadow(0 3px 3px rgba(40,36,30,.3))}
 .stack .p{--n:#0000 97%,#000;-webkit-mask:radial-gradient(circle 3px at 0 50%,var(--n)) 0 0/100% 9px,radial-gradient(circle 9px at 100% 0,var(--n)),radial-gradient(circle 9px at 100% 100%,var(--n));-webkit-mask-composite:source-in;mask:radial-gradient(circle 3px at 0 50%,var(--n)) 0 0/100% 9px,radial-gradient(circle 9px at 100% 0,var(--n)),radial-gradient(circle 9px at 100% 100%,var(--n));mask-composite:intersect;transition:background-color .2s}
@@ -276,7 +276,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
     </div>
     <div class="print">
       <button class="pull" id="pull" disabled><span class="knob" aria-hidden="true"></span><span><span id="pullText">표 5장 뽑기</span><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span></button>
-      <p class="slotnote fine">AI 6개가 언급한 기록이에요. 품질 순위가 아니에요.<br><span id="week"></span>출처: GenRank.com</p>
+      <p class="slotnote fine">AI 6개에게 물어본 기록이에요. <span class="nb">품질 순위가 아니에요.</span><br><span id="week"></span>출처: GenRank.com</p>
     </div>
   </section>
 
@@ -502,7 +502,7 @@ function renderBar(){
   $('#bar').innerHTML=full?`${k?out:''}<button class="btn k" data-act="done" data-k="b2">코스 만들기 ${arrow}</button>`
     :k?out
     :`<button class="btn" data-act="swap" data-k="b1" aria-label="${esc(s.name)} 대신 다른 표로">다른 표로</button><button class="btn k" data-act="keep" data-k="b2" aria-label="${esc(s.name)} 표 쓰기">이 표 쓰기 ${arrow}</button>`;
-  $('#count').innerHTML=`<span aria-hidden="true">${hand.map((h,i)=>`<i${i<kept.size?' class="on"':''}></i>`).join('')}</span><b aria-label="5장 중 ${kept.size}장 골랐어요">${kept.size} / 5</b>`;
+  $('#count').innerHTML=`<span aria-hidden="true">${[0,1,2].map(i=>`<i${i<kept.size?' class="on"':''}></i>`).join('')}</span><b aria-label="3장 중 ${kept.size}장 골랐어요">${kept.size} / 3</b>`;
   $('#pickTitle').innerHTML='마음에 드는<br>표 3장만 남겨요';
   $('#about').innerHTML=`<span class="who"><b>${esc(s.name)}</b><span>AI 6개 중 ${s.models_agreeing}개 언급</span></span><a href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${esc(s.name)} 카카오맵에서 보기">지도 보기</a>`;
   const a=$('#again');
