@@ -12,9 +12,8 @@ def resp(model, text, ents, status="ok", cites=()):
             "entities": [{"id": i, "name": n} for i, n in ents]}
 
 
-def result(week, responses, mentions=None):
-    return {"week_start": week, "responses": responses, "cells_4w": {"to_week": week, "cells": [
-        {"model_id": "m1", "entity_id": e, "mentions": n} for e, n in (mentions or {}).items()]}}
+def result(week, responses):
+    return {"week_start": week, "responses": responses}
 
 
 def run(results, shops=(("a", "가나식당"),)):
@@ -130,9 +129,27 @@ class Numbers(unittest.TestCase):
         old = {w: result(w, [resp("retired", "가나식당은 국물이 진한 곳이에요.", self.A)]) for w in W[:3]}
         s, = run({**old, W[3]: now}); self.assertEqual((s["trend"], s["weekly"][0]), (None, [1, 1]))
 
-    def test_place(self):
-        r = {W[2]: self.week(W[2], 1, mentions={"a": 1, "b": 3, "c": 2}), W[3]: self.week(W[3], 1, mentions={"a": 3, "b": 3, "c": 2})}
-        self.assertEqual(run(r)[0]["place"], [1, 3])
+    def places(self, counts):
+        """counts: {week: {shop: how many AIs named it}}; shop "a" is the one checked."""
+        r = {}
+        for w, c in counts.items():
+            r[w] = result(w, [resp(m, "본문", [(e, e) for e, n in c.items() if i < n]) for i, m in enumerate(P)])
+        return run(r)[0]["place"]
+
+    def test_place_moves_up(self):
+        W0 = ev.weeks_before(W[-1], 5)[0]
+        c = {w: {"b": 2, "c": 1} for w in (W0, *W[:3])}
+        self.assertEqual(self.places({**c, W[2]: {"a": 1, "b": 2, "c": 1}, W[3]: {"a": 3, "c": 1}}), [2, 3])
+
+    def test_place_ties_share(self):
+        self.assertEqual(self.places({W[3]: {"a": 2, "b": 2, "c": 3}})[0], 2)
+
+    def test_no_last_place_when_windows_differ(self):
+        # the fifth week back was not measured: four measured weeks against three
+        self.assertEqual(self.places({w: {"a": 1, "b": 2} for w in W}), [2, None])
+
+    def test_not_named_has_no_place(self):
+        self.assertIsNone(self.places({W[3]: {"b": 1}}))
 
     def test_latest_quote_and_safe_sources(self):
         r = {w: result(w, [resp("m1", f"가나식당은 {w[5:7]}월에 좋은 곳이에요.", self.A, cites=[
@@ -143,6 +160,14 @@ class Numbers(unittest.TestCase):
     def test_failed_answer_ignored(self):
         r = {W[3]: result(W[3], [resp("m1", "", self.A, status="failed"), resp("m2", "가나식당은 좋은 동네 밥집이에요.", self.A)])}
         self.assertEqual(run(r)[0]["weekly"][-1], [1, 1])
+
+
+class Keep(unittest.TestCase):
+    def test_most_mentioned_and_located(self):
+        import fetch_data
+        shops = [{"id": str(i), "name": str(i), "mentions_4w": i, "models_agreeing": 1} for i in range(40)]
+        ids = [s["id"] for s in fetch_data.keep(shops, {"0", "3"})]
+        self.assertEqual(ids, [str(i) for i in range(39, 9, -1)] + ["3"])  # "0" was not mentioned at all
 
 
 class TicketLine(unittest.TestCase):

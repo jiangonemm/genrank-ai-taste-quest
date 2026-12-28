@@ -10,7 +10,7 @@ hand), so a refresh does not lose them. To apply that file again without
 calling GenRank (no key needed):
   python3 scripts/fetch_data.py --coords-only
 To refresh only the quotes, weekly counts and positions of the shops already in
-the snapshot (same shops, same week; needs a key, 29 requests, about 4 minutes):
+the snapshot (same shops, same week; needs a key, 36 requests, about 5 minutes):
   GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
 GenRank data may be stored per its API rules; the snapshot keeps the
 measurement week and source credit.
@@ -36,15 +36,20 @@ LEAVES = {  # leaf key -> (label, purpose)
     "services-beauty-spa": ("마사지·스파", "care"),
     "services-fitness-yoga": ("필라테스·요가", "care"),
 }
-TOP_N = 30          # entities kept per leaf
+TOP_N = 30          # most-mentioned shops kept per leaf, besides those with a checked location
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OUT = os.path.join(DATA_DIR, "snapshot.json")
 COORDS = os.path.join(DATA_DIR, "verified-coords.json")
 
 
+per_minute = 10     # requests a minute a site-issued key allows; the answers say what this key allows
+
+
 def get(path, key):
+    global per_minute
     req = urllib.request.Request(BASE + path, headers={"Authorization": "Bearer " + key})
     with urllib.request.urlopen(req, timeout=90) as r:
+        per_minute = int(r.headers.get("X-RateLimit-Limit") or per_minute)
         return json.loads(r.read())
 
 
@@ -53,7 +58,7 @@ def add_evidence(snapshot, key, panel):
     def fetch(leaf, week):
         path = f"/questions/{leaf}--{REGION}/results?language=ko&week={week}"
         for attempt in range(3):
-            time.sleep(6.5)  # a site-issued key allows 10 requests a minute
+            time.sleep(65 / per_minute)
             try:
                 return get(path, key)
             except urllib.error.HTTPError as e:
@@ -105,6 +110,17 @@ def apply_verified_coords(snapshot):
     print("locations applied:", len(used), "| in file but not in snapshot:", len(by_id) - len(used))
 
 
+def keep(shops, located):
+    """The TOP_N most-mentioned shops, plus every mentioned shop whose location was checked.
+
+    GenRank does not list shops by mentions, so taking its first 30 would swap half of
+    them every week and lose shops that can be drawn.
+    """
+    shops = sorted((s for s in shops if s["mentions_4w"]),
+                   key=lambda s: (-s["mentions_4w"], -s["models_agreeing"], s["name"]))
+    return [s for i, s in enumerate(shops) if i < TOP_N or s["id"] in located]
+
+
 def write_snapshot(snapshot):
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(snapshot, f, ensure_ascii=False, indent=1)
@@ -139,6 +155,8 @@ def main():
                      for k, v in STATIONS.items()},
         "categories": [],
     }
+    with open(COORDS, encoding="utf-8") as f:
+        located = {s["id"] for s in json.load(f)["shops"]}
     for leaf, (label, purpose) in LEAVES.items():
         d = get(f"/questions/{leaf}--{REGION}/results?language=ko", key)
         cells = d.get("cells_4w", {}).get("cells", [])
@@ -152,7 +170,7 @@ def main():
             for ent in resp.get("entities", []):
                 latest.setdefault(ent["id"], set()).add(resp["model_id"])
         shops = []
-        for ent in d.get("entities", [])[:TOP_N]:
+        for ent in d.get("entities", []):
             stats = per_entity.get(ent["id"], {"models": set(), "mentions": 0})
             n_models = len([m for m in stats["models"] if m in model_names])
             if n_models >= 5: rarity = "consensus"
@@ -170,7 +188,7 @@ def main():
                 "station_hint": next((s for s, v in STATIONS.items()
                                       if any(h in ent["name"] for h in v["hints"])), None),
             })
-        shops.sort(key=lambda s: (-s['mentions_4w'], -s['models_agreeing']))
+        shops = keep(shops, located)
         snapshot["categories"].append({
             "leaf": leaf, "label": label, "purpose": purpose,
             "question": d["question"]["text"], "week_start": d.get("week_start"),
@@ -180,7 +198,7 @@ def main():
         })
         print(leaf, "week", d.get("week_start"), "entities", len(d.get("entities", [])),
               "kept", len(shops))
-        time.sleep(2)
+        time.sleep(65 / per_minute)
     apply_verified_coords(snapshot)
     write_snapshot(snapshot)  # kept even if the longer step below fails; then run --evidence-only
     add_evidence(snapshot, key, model_names)

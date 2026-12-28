@@ -55,7 +55,7 @@ services-fitness-yoga). Per-entity `cells_4w` gives mentions per AI surface;
 `data/verified-coords.json` (public data, address-checked), applied at the end of
 every refresh; shops not in the file have no location. The browser never calls GenRank and never sees a key.
 
-`evidence.py` then reads the same questions with `week=` for the four weeks up to the
+`evidence.py` then reads the same questions with `week=` for the five weeks up to the
 snapshot's week and adds, per shop: `weekly` ([AIs that named it, AIs that answered];
 null = not measured, never zero), `trend`, `place` and `quotes`.
 
@@ -65,8 +65,10 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
 - `up` (요즘 뜨는 중): at least 2 AIs this week, more than in every earlier week, and not
   only because more AIs answered.
 - `place`: 1 + the number of shops in the category with more mentions in four weeks,
-  this week and last week (last week is null when the answer carries another window, as in
-  the week of 2026-12-20, so no arrow is shown). It is our count of GenRank's mention data, not a GenRank rank,
+  for the window ending this week and the one ending last week, which is why a fifth week is
+  fetched. Both are counted from the answers, because GenRank's own four-week totals cover
+  only its latest window. Last week is null, and no arrow is shown, when the two windows do
+  not have the same number of measured weeks. It is our count of GenRank's mention data, not a GenRank rank,
   and the page says it is not a quality rank.
 - A quote is dropped rather than guessed: a shop name must stand as its own word, a bare
   chain name never matches another branch, and sentences naming another shop stay off the ticket.
@@ -77,7 +79,8 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
 
 - Panel: 6 AI surfaces (ChatGPT, Claude, Gemini, Google AI Overviews,
   Naver AI Briefing, Naver AI Tab), Korean index, weekly editions.
-- Snapshot keeps top 30 entities per leaf; full entity counts are recorded
+- Snapshot keeps the 30 most-mentioned shops per leaf and every mentioned shop with a
+  checked location; full entity counts are recorded
   per category in the snapshot and shown in the UI pool message.
 - Near threshold: 1000 m straight-line. Redraws: 1. Keep: 3 of 5.
 
@@ -87,7 +90,8 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
   in the repo, the snapshot, or the browser.
 - Snapshot contains only public index data GenRank permits storing, with
   source credit and measurement week on every screen.
-- No user data is collected; session state (exclusions) is in-memory only.
+- No user data is collected; the current hand is kept only in that browser tab
+  (`sessionStorage`) so a refresh does not lose it.
 
 ## Known limitations
 

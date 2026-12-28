@@ -59,7 +59,9 @@ GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py
 The key is read only from the environment and never written to disk or
 committed. Shop locations come from `data/verified-coords.json`: 62 shops
 within 1.2 km of the two stations, taken from the public dataset
-소상공인시장진흥공단 상가(상권)정보 (2026-09-30) and checked by address. The
+소상공인시장진흥공단 상가(상권)정보 (2026-09-30). Each road-name address was compared
+with the one Kakao Map shows for the same shop name, and only matches were kept; the
+coordinates themselves are from the public dataset. The
 script applies the file on every refresh; `--coords-only` applies it without a
 GenRank key. Shops without verified coordinates show no distance — distances are never
 invented. Walking time (TMAP) is planned; until a TMAP key is provisioned,
@@ -75,7 +77,7 @@ computed live, and on TMAP failure only a labelled estimate is shown.
 links are dropped. The ticket shows one sentence and prefers one without prices or hours,
 because nobody checked those. Fields missing from the snapshot are simply not shown.
 To add or refresh this for the shops already in the snapshot (same shops, same week,
-29 requests, about 4 minutes):
+36 requests, about 5 minutes):
 
 ```bash
 GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
@@ -105,9 +107,16 @@ python3 -m http.server 8000
 
 ## AI tools disclosure
 
-Built with AI coding assistance (Muse) for the fetch script, game logic,
-and UI, per contest rules. Game design and data choices were reviewed by
-the entrant and collaborators.
+Per contest rules:
+
+- **Muse**: first version of the fetch script, game logic and UI.
+- **Claude Code**: the current ticket-machine UI, the quotes, weekly counts and positions
+  (`scripts/evidence.py`), matching shop locations, changes to the draw rules, bug fixes,
+  tests, and drafts of the text on the pages.
+- **GPT**: discussion of the idea.
+
+The team chose the theme, the draw-5-keep-3 rule and the visual direction, and reviewed
+the data choices.
 
 Source: GenRank.com
 
