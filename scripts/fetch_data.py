@@ -10,7 +10,7 @@ hand), so a refresh does not lose them. To apply that file again without
 calling GenRank (no key needed):
   python3 scripts/fetch_data.py --coords-only
 To refresh only the quotes, weekly counts and positions of the shops already in
-the snapshot (same shops, same week; needs a key, 29 requests, about 4 minutes):
+the snapshot (same shops, same week; needs a key, 36 requests, about 5 minutes):
   GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
 GenRank data may be stored per its API rules; the snapshot keeps the
 measurement week and source credit.

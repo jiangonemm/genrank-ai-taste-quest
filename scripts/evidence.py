@@ -6,7 +6,8 @@ add_evidence() fills these fields for the shops already in a snapshot:
   shop.weekly          one entry per week: [AIs that named it, AIs that answered], or null = not measured
   shop.trend           "new" | "up" | null
   shop.place           [this week, last week]: position by 4-week mention count in this
-                       category; ties share a position; last week may be null
+                       category; ties share a position; last week is null when the
+                       two four-week windows cannot be compared
   shop.quotes          the latest passage per AI: {ai, week, line, full, sources}
                        line = one sentence for the ticket (exact words of the answer)
 
@@ -30,9 +31,9 @@ UNCHECKED = re.compile(r"[\d만천백]\s*원(?!\w*조)|₩|\d{1,2}\s*:\s*\d{2}|\
 EMPTY = re.compile(r"^(?:다만|단,|방문\s?전|위치\s*:|주소\s*:)|마포구\s+\S+[동로길]\s*\d|\d+층\s*(?:\d+호)?$|\w\.(?:com|kr|net)\b|(?:확인해|문의해|비교해)\s|하나만\s?고르|한\s?글에서는|홍보성", re.I)
 
 
-def weeks_before(week_start):
+def weeks_before(week_start, n=WEEKS):
     d = datetime.date.fromisoformat(week_start)
-    return [(d - datetime.timedelta(days=7 * i)).isoformat() for i in range(WEEKS - 1, -1, -1)]
+    return [(d - datetime.timedelta(days=7 * i)).isoformat() for i in range(n - 1, -1, -1)]
 
 
 # ---------- text ----------
@@ -193,15 +194,19 @@ def answered(resp):
     return resp.get("status", "ok") == "ok" and bool(resp.get("response_text"))
 
 
-def positions(result, week):
-    """entity id -> 1 + number of shops with more mentions in the 4 weeks up to `week`."""
-    cells = (result or {}).get("cells_4w") or {}
-    if not cells or cells.get("to_week") != week:
-        return {}
+def positions(usable, weeks):
+    """entity id -> 1 + number of shops with more mentions in these four weeks.
+
+    Counted from the answers: the four-week totals GenRank returns always cover its own
+    latest window, so they cannot give last week's position. One AI naming a shop in one
+    week is one mention, which adds up to the same totals.
+    """
     total = {}
-    for c in cells.get("cells", []):
-        if (c.get("mentions") or 0) > 0:
-            total[c["entity_id"]] = total.get(c["entity_id"], 0) + c["mentions"]
+    for w in weeks:
+        named = {(x["model_id"], e["id"]) for x in (usable.get(w) or {}).get("responses", [])
+                 if answered(x) for e in x.get("entities", [])}
+        for _, e in named:
+            total[e] = total.get(e, 0) + 1
     return {e: 1 + sum(v > n for v in total.values()) for e, n in total.items()}
 
 
@@ -221,12 +226,15 @@ def trend(weekly, known):
 
 def add_to_category(cat, results, panel):
     """results: {week: response of /questions/{slug}/results or None}; panel: {model_id: name}"""
-    weeks = weeks_before(cat["week_start"])
+    weeks, before = weeks_before(cat["week_start"]), weeks_before(cat["week_start"], WEEKS + 1)[:-1]
     # a different week than asked for, or no answers at all, is "not measured", never zero
     usable = {w: r for w, r in results.items()
               if r and r.get("week_start") == w and any(answered(x) for x in r.get("responses", []))}
     cat["weeks"] = weeks
-    now, last = positions(usable.get(weeks[-1]), weeks[-1]), positions(usable.get(weeks[-2]), weeks[-2])
+    now = positions(usable, weeks)
+    # three measured weeks against four would move shops for no reason, so then no change is shown
+    same = weeks[-2] in usable and sum(w in usable for w in weeks) == sum(w in usable for w in before)
+    last = positions(usable, before) if same else {}
     for shop in cat["shops"]:
         sid, weekly, quotes, spoke, namers = shop["id"], [], {}, {}, set()
         for w in weeks:
@@ -258,18 +266,16 @@ def add_to_category(cat, results, panel):
                     "full": cut("\n".join(lines), FULL_MAX),
                     "sources": sources[:SOURCES_MAX], "sources_total": len(sources)}
         shop["weekly"], shop["trend"] = weekly, trend(weekly, any(spoke.get(m, 0) >= 2 for m in namers))
-        # the answer's own window can be a different week; this week's position then comes from mentions_4w
-        n = shop.get("mentions_4w") or 0
-        mine = now.get(sid) or (1 + sum((x.get("mentions_4w") or 0) > n for x in cat["shops"]) if n else None)
-        shop["place"] = [mine, last.get(sid) if sid in now else None] if mine else None
+        shop["place"] = [now[sid], last.get(sid)] if sid in now else None
         shop["quotes"] = sorted(quotes.values(), key=lambda q: (q["week"], bool(q["line"]), bool(q["sources"])), reverse=True)
 
 
 def add_evidence(snapshot, fetch, panel):
     """fetch(leaf, week) returns the response, or None when that week was not measured."""
     for cat in snapshot["categories"]:
-        add_to_category(cat, {w: fetch(cat["leaf"], w) for w in weeks_before(cat["week_start"])}, panel)
+        add_to_category(cat, {w: fetch(cat["leaf"], w) for w in weeks_before(cat["week_start"], WEEKS + 1)}, panel)
         s = cat["shops"]
         print(cat["leaf"], "| measured weeks", sum(any(x["weekly"][i] for x in s) for i in range(WEEKS)),
               "| with a quote", sum(bool(x["quotes"]) for x in s), "| with a ticket line", sum(any(q["line"] for q in x["quotes"]) for x in s),
-              "| new", sum(x["trend"] == "new" for x in s), "| up", sum(x["trend"] == "up" for x in s), "of", len(s))
+              "| new", sum(x["trend"] == "new" for x in s), "| up", sum(x["trend"] == "up" for x in s),
+              "| with last week's position", sum(bool(x["place"] and x["place"][1]) for x in s), "of", len(s))
