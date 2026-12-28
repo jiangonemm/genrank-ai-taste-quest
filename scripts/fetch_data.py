@@ -9,12 +9,15 @@ Shop locations come from data/verified-coords.json (public data, checked by
 hand), so a refresh does not lose them. To apply that file again without
 calling GenRank (no key needed):
   python3 scripts/fetch_data.py --coords-only
+To refresh only the quotes, weekly counts and positions of the shops already in
+the snapshot (same shops, same week; needs a key, 29 requests, about 4 minutes):
+  GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
 GenRank data may be stored per its API rules; the snapshot keeps the
 measurement week and source credit.
 """
-import json, math, os, sys, time, urllib.request
+import json, math, os, sys, time, urllib.error, urllib.request
 
-import build_pages
+import build_pages, evidence
 
 BASE = "https://www.genrank.com/api/v2"
 REGION = "seoul-mapo"
@@ -43,6 +46,30 @@ def get(path, key):
     req = urllib.request.Request(BASE + path, headers={"Authorization": "Bearer " + key})
     with urllib.request.urlopen(req, timeout=90) as r:
         return json.loads(r.read())
+
+
+def add_evidence(snapshot, key, panel):
+    current = {c["week_start"] for c in snapshot["categories"]}  # these exist: a 404 here is an error
+    def fetch(leaf, week):
+        path = f"/questions/{leaf}--{REGION}/results?language=ko&week={week}"
+        for attempt in range(3):
+            time.sleep(6.5)  # a site-issued key allows 10 requests a minute
+            try:
+                return get(path, key)
+            except urllib.error.HTTPError as e:
+                if e.code == 404 and week not in current:
+                    return None  # this earlier week was not measured
+                if e.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                    raise
+                wait = int(e.headers.get("Retry-After") or 30)
+                if wait > 120:
+                    raise  # the day's or month's quota is used up
+                time.sleep(wait)
+            except (urllib.error.URLError, TimeoutError, ConnectionError):
+                if attempt == 2:
+                    raise
+                time.sleep(20)
+    evidence.add_evidence(snapshot, fetch, panel)
 
 
 def haversine_m(a_lat, a_lon, b_lat, b_lon):
@@ -97,6 +124,12 @@ def main():
         sys.exit("Set GENRANK_API_KEY in the environment first.")
     models = get("/models?language=ko", key)["models"]
     model_names = {m["model_id"]: m["name"] for m in models}
+    if "--evidence-only" in sys.argv[1:]:
+        with open(OUT, encoding="utf-8") as f:
+            snapshot = json.load(f)
+        add_evidence(snapshot, key, model_names)
+        write_snapshot(snapshot)
+        return
     snapshot = {
         "source": "GenRank.com",
         "region": REGION,
@@ -149,6 +182,8 @@ def main():
               "kept", len(shops))
         time.sleep(2)
     apply_verified_coords(snapshot)
+    write_snapshot(snapshot)  # kept even if the longer step below fails; then run --evidence-only
+    add_evidence(snapshot, key, model_names)
     write_snapshot(snapshot)
 
 

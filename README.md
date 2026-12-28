@@ -20,6 +20,9 @@ you a course you can actually walk:
 3. Keep 3 and redraw the rest once. Swap a ticket with a reason —
    "too far" redraws something nearer (when coordinates are known),
    "been there" excludes the shop.
+   Open a ticket to see one sentence an AI wrote about the shop, which of the 6 AIs
+   named it, the last four weeks and its position by mention count; "AI 답변 원문"
+   shows each AI's passage and the pages that answer cited.
 4. Get your course with Kakao Map search links and a copyable summary.
 
 ### Rarity is AI disagreement, not quality
@@ -64,6 +67,20 @@ the site shows straight-line distance (직선거리) where coordinates exist
 and map links everywhere. Per TMAP terms, TMAP results are never stored in
 the weekly snapshot (no use beyond 24 hours); walking times will be
 computed live, and on TMAP failure only a labelled estimate is shown.
+
+### What the AIs said
+
+`scripts/evidence.py` cuts each shop's passage out of the AI answers GenRank stores
+(`response_text`). Words are never rewritten; only Markdown marks, footnote numbers and
+links are dropped. The ticket shows one sentence and prefers one without prices or hours,
+because nobody checked those. Fields missing from the snapshot are simply not shown.
+To add or refresh this for the shops already in the snapshot (same shops, same week,
+29 requests, about 4 minutes):
+
+```bash
+GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
+python3 scripts/test_evidence.py   # tests, no key needed
+```
 
 ## Pages
 
