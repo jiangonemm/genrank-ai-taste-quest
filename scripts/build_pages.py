@@ -12,6 +12,8 @@ import html, json, os, re
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SITE = "https://jiangonemm.github.io/genrank-ai-taste-quest/"
 NEAR_M = 1000  # keep equal to NEAR_M in index.html
+# One data file per GenRank district, in the order the stations are listed
+FILES = ["snapshot.json", "seongdong.json", "seodaemun.json", "gangnam.json"]
 ALT = "우리 동네 첫 코스 승차권"
 
 
@@ -19,10 +21,13 @@ def path_of(station, purpose):
     return f"{station}/" + ("care/" if purpose == "care" else "")
 
 
-def near_shops(cat, station):
-    """Shops the page can draw: checked location within NEAR_M, mentioned by an AI."""
-    shops = [s for s in cat["shops"]
-             if s["models_agreeing"] > 0 and s.get("dist_m") and s["dist_m"][station] <= NEAR_M]
+def near_shops(cat, station, cats):
+    """Shops the page can draw: checked location within NEAR_M, mentioned by an AI.
+    A shop named under two questions counts once, as in shops() in index.html."""
+    def home(shop):
+        both = [(c, s["mentions_4w"]) for c in cats for s in c["shops"] if s["id"] == shop["id"]]
+        return max(both, key=lambda x: x[1])[0]  # the first one wins a tie
+    shops = [s for s in cat["shops"] if home(s) is cat and s["models_agreeing"] > 0 and s.get("dist_m") and s["dist_m"][station] <= NEAR_M]
     return sorted(shops, key=lambda s: s["dist_m"][station])
 
 
@@ -54,20 +59,25 @@ def put(doc, name, content):
 
 
 def main():
-    with open(os.path.join(ROOT, "data", "snapshot.json"), encoding="utf-8") as f:
-        data = json.load(f)
+    districts = []
+    for name in FILES:
+        path = os.path.join(ROOT, "data", name)
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                districts.append((name, json.load(f)))
     with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as f:
         source = f.read()
     e = html.escape
     pages = []
-    for key, st in data["stations"].items():
+    for data, key, st in [(d, k, st) for _, d in districts for k, st in d["stations"].items()]:
         for purpose in ("today", "care"):
-            groups = [(c, near_shops(c, key)) for c in data["categories"] if c["purpose"] == purpose]
+            cats = [c for c in data["categories"] if c["purpose"] == purpose]
+            groups = [(c, near_shops(c, key, cats)) for c in cats]
             groups = [(c, shops) for c, shops in groups if shops]
             labels = "·".join(c["label"].split("·")[0] for c, _ in groups)
             today = purpose == "today"
             pages.append({
-                "station": key, "purpose": purpose, "path": path_of(key, purpose), "groups": groups,
+                "station": key, "purpose": purpose, "path": path_of(key, purpose), "date": data["fetched_at"][:10], "groups": groups,
                 "name": st["name"], "count": sum(len(s) for _, s in groups),
                 "weeks": ", ".join(sorted({c["week_start"] for c, _ in groups})),
                 "link": f"{st['name']} · " + ("오늘 바로" if today else "나를 돌보기"),
@@ -83,9 +93,13 @@ def main():
 
     home = put(source, "page:head", head(
         "우리 동네 첫 코스 — 처음 온 역에서 시작하는 첫 코스",
-        "처음 온 동네에서 뭘 해야 할지 모를 때. AI가 언급한 마포 가게를 승차권으로 뽑아 첫 코스를 만들어 보세요. 출처: GenRank.com",
+        "처음 온 동네에서 뭘 해야 할지 모를 때. AI가 언급한 동네 가게를 승차권으로 뽑아 첫 코스를 만들어 보세요. 출처: GenRank.com",
         "", "home"))
     home = put(home, "page:near", '<section class="near" id="near"><h2>어느 역이 처음이세요?</h2>\n' + links("") + "\n</section>")
+    places = {k: {"name": st["name"], "code": st["code"], "en": st["en"], "file": name}
+              for name, d in districts for k, st in d["stations"].items()}
+    home = put(home, "page:stations", '<script type="application/json" id="places">'
+               + json.dumps(places, ensure_ascii=False) + "</script>")
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(home)
 
@@ -112,8 +126,8 @@ def main():
         with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
             f.write(doc)
 
-    urls = "".join(f"  <url><loc>{SITE}{path}</loc><lastmod>{data['fetched_at'][:10]}</lastmod></url>\n"
-                   for path in [""] + [p["path"] for p in pages])
+    urls = "".join(f"  <url><loc>{SITE}{path}</loc><lastmod>{date}</lastmod></url>\n"
+                   for path, date in [("", max(p["date"] for p in pages))] + [(p["path"], p["date"]) for p in pages])
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
     print("built", ", ".join(p["path"] for p in pages), "and sitemap.xml")
