@@ -63,11 +63,11 @@ class Passage(unittest.TestCase):
     def test_other_branch_never_quoted(self):
         t = "- **바사헤어 청담점** - 연예인이 많이 찾는 미용실이에요."
         self.assertIsNone(self.quote(t, "바사헤어 홍대1호점"))
-        self.assertEqual(self.quote(t + "\n- **바사헤어 홍대1호점** - 염색을 잘하는 미용실이에요.", "바사헤어 홍대1호점"), "바사헤어 홍대1호점 - 염색을 잘하는 미용실이에요.")
+        self.assertEqual(self.quote(t + "\n- **바사헤어 홍대1호점** - 염색을 잘하는 미용실이에요.", "바사헤어 홍대1호점"), "염색을 잘하는 미용실이에요.")
 
     def test_short_name_is_not_a_word(self):
         t = "잘하는 곳을 하나씩 소개해 드릴게요. 하나 더 있어요.\n\n1. **행복관** - 넓고 편한 곳이에요.\n2. **하나** - 조용하고 압이 센 편이에요."
-        self.assertEqual(self.quote(t, "하나", ["행복관"]), "하나 - 조용하고 압이 센 편이에요.")
+        self.assertEqual(self.quote(t, "하나", ["행복관"]), "조용하고 압이 센 편이에요.")
         self.assertIsNone(self.quote("운동을 다짐했다면 가까운 곳부터 가 보세요.", "다짐"))
 
     def test_sentence_about_other_shop(self):
@@ -141,6 +141,27 @@ class Numbers(unittest.TestCase):
     def test_failed_answer_ignored(self):
         r = {W[3]: result(W[3], [resp("m1", "", self.A, status="failed"), resp("m2", "가나식당은 좋은 동네 밥집이에요.", self.A)])}
         self.assertEqual(run(r)[0]["weekly"][-1], [1, 1])
+
+
+class TicketLine(unittest.TestCase):
+    """Shapes met in the first real run, with made-up shops."""
+    def line(self, *lines, name="가나식당 마포점"):
+        return ev.best_line(list(lines), name, ["다라분식"])
+
+    def test_label_and_name_are_left_off(self):
+        self.assertEqual(self.line("특징: 오래된 골목의 국수 전문점입니다."), "오래된 골목의 국수 전문점입니다.")
+        self.assertEqual(self.line("가나식당 마포점 (도화동): 오래된 골목의 국수 전문점입니다."), "오래된 골목의 국수 전문점입니다.")
+
+    def test_nothing_said(self):
+        for s in ("가나식당 마포점 (마포역 근처, 도화동 상가)", "가나식당 도화점", "가나식당 마포점: 서울특별시 마포구 가나로 12 1층", "(example.com)",
+                  "다만 후기 한 건이라 참고만 하세요.", "방문 전에 예약 가능 여부를 확인해 보세요.", "예약 플랫폼 평점은 4.5점으로 확인됩니다.",
+                  "연중무휴라 새벽에도 방문할 수 있다고 합니다."):
+            self.assertIsNone(self.line(s), s)
+
+    def test_shared_with_another_shop(self):
+        for s in ("가나식당 마포점, 마바갈비도 회식 장소로 자주 거론됩니다.", "마바갈비 / 가나식당 마포점 모두 회식하기 좋은 곳입니다.",
+                  "가나식당 마포점·마바꽃게 — 해산물을 원할 때 후보로 볼 수 있어요.", "다라분식처럼 떡볶이를 전문으로 하는 곳도 있습니다."):
+            self.assertIsNone(self.line(s), s)
 
 
 if __name__ == "__main__":

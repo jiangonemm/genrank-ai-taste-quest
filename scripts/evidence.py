@@ -22,7 +22,11 @@ LINE_MAX = 90
 SOURCES_MAX = 6
 # Prices, hours and phone numbers go stale and nobody checked them, so the
 # ticket prefers a sentence without them. The detail view keeps the full words.
-UNCHECKED = re.compile(r"[\d만천백]\s*원(?!\w*조)|₩|\d{1,2}\s*:\s*\d{2}|\d{1,2}\s*시|영업|휴무|휴일|쉬는|쉬어|쉽니다|문을\s*(?:열|닫)|오픈|마감|브레이크|라스트\s*오더|전화|\d{2,4}-\d{3,4}|가격|할인|무료")
+UNCHECKED = re.compile(r"[\d만천백]\s*원(?!\w*조)|₩|\d{1,2}\s*:\s*\d{2}|\d{1,2}\s*시|영업|휴무|연중|24시간|평점|별점|리뷰|휴일|쉬는|쉬어|쉽니다|문을\s*(?:열|닫)|오픈|마감|브레이크|라스트\s*오더|전화|\d{2,4}-\d{3,4}|가격|할인|무료")
+
+# True but useless on a ticket: addresses, bare links, asides about the source, and
+# sentences that weigh several shops against each other.
+EMPTY = re.compile(r"^(?:다만|단,|방문\s?전|위치\s*:|주소\s*:)|마포구\s+\S+[동로길]\s*\d|\d+층\s*(?:\d+호)?$|\w\.(?:com|kr|net)\b|(?:확인해|문의해|비교해)\s|하나만\s?고르|한\s?글에서는|홍보성", re.I)
 
 
 def weeks_before(week_start):
@@ -53,7 +57,7 @@ def squash(text):
 
 
 # A name must stand as a word: "하나씩" is not the shop 하나.
-PARTICLE = r"(?:은|는|이|가|을|를|의|에|에서|에는|도|와|과|로|으로|만|이나|나|랑|이랑|이에요|예요|입니다)?"
+PARTICLE = r"(?:은|는|이|가|을|를|의|에|에서|에는|도|와|과|로|으로|만|이나|나|랑|이랑|이에요|예요|입니다|처럼|보다|부터|까지)?"
 
 
 def name_re(name):
@@ -158,12 +162,26 @@ def cut(text, n):
     return (head.rsplit(" ", 1)[0] if " " in head[n // 2:] else head).rstrip(" ,·") + "…"
 
 
+def lead_off(sentence, name):
+    """Without a leading "특징:" or the shop's own name, which the ticket already shows."""
+    s = re.sub(r"^특징\s*:\s*", "", sentence)
+    m = re.match(name_re(name).pattern + r"(?:\s*\([^)]*\))?\s*[:—–·|-]\s*", s, re.I)
+    return s[m.end():] if m else s
+
+
 def best_line(lines, name, others=()):
-    """One sentence for the ticket: says something beyond the name, names no other
-    shop, holds no unchecked facts. A short one that fits the ticket goes first."""
-    bare, theirs = squash(name), [name_re(o) for o in others]
-    good = [s for l in lines for s in sentences(l)
-            if len(squash(s).replace(bare, "")) >= 8 and not UNCHECKED.search(s) and not any(f.search(s) for f in theirs)]
+    """One sentence for the ticket: says something beyond the name and the area, names
+    no other shop, holds no unchecked facts. A short one that fits the ticket goes first."""
+    bare, theirs = squash(name), [f for o in others for f in finders(o, [name])]
+    listed = re.compile(r"[,/、·&]\s*(?:%s)|(?:%s)\s*[,/、&]|(?:%s)\s*·\s*\S+(?:\s\S+)?\s*[—–:-]" % ((name_re(name).pattern,) * 3), re.I)
+    good = [lead_off(s, name) for l in lines for s in sentences(l)
+            if not listed.search(s) and not UNCHECKED.search(s) and not EMPTY.search(s) and not any(f.search(s) for f in theirs)]
+    def beyond(s):  # what is left without the name, also when the AI wrote it a little differently
+        s = squash(re.sub(r"\([^)]*\)", "", s)).replace(bare, "")
+        for w in name.split():
+            s = s.replace(squash(w), "") if len(squash(w)) > 1 else s
+        return len(s)
+    good = [s for s in good if beyond(s) >= 8]
     good.sort(key=lambda s: len(s) > 46)
     return cut(good[0], LINE_MAX) if good else None
 
@@ -239,7 +257,10 @@ def add_to_category(cat, results, panel):
                     "full": cut("\n".join(lines), FULL_MAX),
                     "sources": sources[:SOURCES_MAX], "sources_total": len(sources)}
         shop["weekly"], shop["trend"] = weekly, trend(weekly, any(spoke.get(m, 0) >= 2 for m in namers))
-        shop["place"] = [now[sid], last.get(sid)] if sid in now else None
+        # the answer's own window can be a different week; this week's position then comes from mentions_4w
+        n = shop.get("mentions_4w") or 0
+        mine = now.get(sid) or (1 + sum((x.get("mentions_4w") or 0) > n for x in cat["shops"]) if n else None)
+        shop["place"] = [mine, last.get(sid) if sid in now else None] if mine else None
         shop["quotes"] = sorted(quotes.values(), key=lambda q: (q["week"], bool(q["line"]), bool(q["sources"])), reverse=True)
 
 
