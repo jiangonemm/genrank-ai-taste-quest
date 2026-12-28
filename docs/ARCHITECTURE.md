@@ -9,16 +9,18 @@ first course around an unfamiliar neighborhood.
 
 ## Mechanism
 
-- **Stations:** 망원역 (Mangwon) and 공덕역 (Gongdeok), both in 마포구
-  (Mapo-gu), the GenRank region `seoul-mapo`. GenRank measures at district
+- **Stations:** 망원역 and 공덕역 (GenRank district `seoul-mapo`), 성수역
+  (`seoul-seongdong`), 신촌역 (`seoul-seodaemun`) and 강남역 (`seoul-gangnam`), listed in
+  `REGIONS` in `scripts/fetch_data.py`. GenRank asks about 마포, 성수, 신촌 and 강남, and
+  the page uses those names for the district. GenRank measures at district
   level, not station level, so station proximity is derived: a shop counts
   as "near" when verified coordinates put it within 1000 m straight-line of
   the station. When 5 or more location-confirmed shops exist, only those are
   drawn; a station name in the shop name is a guess and is used only to fill
   a thinner pool. If fewer than 5 near shops exist for a purpose, the pool
-  honestly expands to all of Mapo and the UI says so with counts, including
+  honestly expands to the whole district and the UI says so with counts, including
   after a swap or redraw. When the near tickets run out, the page asks before
-  drawing from all of Mapo. 오늘 바로 draws a random hand whose shops
+  drawing from the whole district. 오늘 바로 draws a random hand whose shops
   are at most 1200 m apart from each other and from kept tickets (straight-line), and the finished course is ordered nearest-neighbour from the
   station.
 - **Purposes:** 오늘 바로 (today: dining, cafes, florists → same-day course)
@@ -36,7 +38,8 @@ first course around an unfamiliar neighborhood.
 ## Stack
 
 - `index.html` — single-file vanilla HTML/CSS/JS, Korean UI, SEO/OG meta.
-- `data/snapshot.json` — pre-fetched GenRank snapshot (measurement week,
+- `data/snapshot.json` (마포), `seongdong.json`, `seodaemun.json`, `gangnam.json` —
+  one pre-fetched GenRank snapshot per district, loaded when its station is chosen (measurement week,
   source credit, per-shop AI-mention counts).
 - `scripts/fetch_data.py` — stdlib-only Python refresh script.
 - `scripts/evidence.py` — quotes, weekly counts and positions; `test_evidence.py` tests it.
@@ -47,7 +50,7 @@ first course around an unfamiliar neighborhood.
 ## Data flow
 
 `fetch_data.py` (key from environment only) calls:
-`GET /models`, and `GET /questions/{leaf}--seoul-mapo/results` for 7 leaves
+`GET /models`, and `GET /questions/{leaf}--{district}/results` for 7 leaves
 (places-dining, places-cafes, services-events-florists,
 services-fitness-gyms, services-beauty-hair, services-beauty-spa,
 services-fitness-yoga). Per-entity `cells_4w` gives mentions per AI surface;
@@ -105,9 +108,10 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
   the weekly static snapshot; they must be computed live per session. If a
   TMAP call fails, the UI may show only a walking-time estimate, labelled
   as an estimate (추정).
-- Region granularity is district (마포구), so some cards are farther than
+- Region granularity is district (for example 마포구), so some cards are farther than
   a walk when the near pool is thin; the UI discloses pool size and scope.
-- 62 of 210 shops have a verified location. New shops from a refresh have none
+- 197 shops have a verified location: 62 near 망원역 and 공덕역, 46 near 성수역, 48 near
+  신촌역, 41 near 강남역. Many more shops are named by the AIs than were checked. New shops from a refresh have none
   until they are added to `data/verified-coords.json`.
 - Rarity reflects AI mentions, not quality, sales, or reviews.
 

@@ -60,7 +60,7 @@ h1,h2{font-weight:900;letter-spacing:-.045em}
 .led{display:flex;align-items:stretch;height:62px;padding:0 4px;border-radius:14px;background:repeating-radial-gradient(circle at 1.2px 1.2px,#26221e 0 .6px,#0000 .7px) 0 0/2.4px 2.4px,linear-gradient(#0d0c0c,#1d1b1a);
  box-shadow:inset 0 2px 7px #000,0 0 0 1px #6e767b,0 0 0 5px #d5d9dc,0 0 0 6px #979fa4,0 3px 0 6px #fff,0 6px 10px 4px rgba(40,48,56,.28)}
 .led button{min-height:44px}
-.led .now{flex:1.7;display:flex;align-items:center;padding-left:14px;cursor:default}
+.led .now{flex:1.7;display:flex;align-items:center;padding-left:14px}
 .led canvas{height:39px;width:auto;filter:drop-shadow(0 0 3px rgba(255,140,40,.55))}
 .led .now::after{content:"";width:9px;height:9px;margin-left:auto;margin-right:16px;background:#ff6a2a;box-shadow:0 0 7px #ff6a2a}
 .led .to{flex:1;margin:12px 0;border-left:1px solid #77716a;color:#d8d4cd;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;min-height:0}
@@ -231,6 +231,15 @@ dialog p{margin:6px 0 20px;color:var(--sub)}
 dialog .btn{width:100%;font-size:16px;min-height:50px}
 dialog .btn.k{font-size:16px}
 dialog .btn+.btn{margin-top:12px}
+/* 역 고르기: 노선도 */
+#where h2{margin-bottom:12px}
+#where button.st{position:relative;display:flex;align-items:center;width:100%;min-height:52px;padding-left:40px;font-size:18px;font-weight:800;letter-spacing:-.03em;text-align:left}
+#where .st::before{content:"";position:absolute;left:13px;top:0;bottom:0;width:6px;background:var(--go)}
+#where .st:first-child::before{top:50%}#where .st:last-child::before{bottom:50%}
+#where .st::after{content:"";position:absolute;left:7px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:#fff;border:4px solid var(--ink);box-sizing:border-box}
+#where .st[aria-current]::after{background:var(--go)}
+#where .st small{margin-left:auto;font-size:13px;font-weight:600;letter-spacing:0;color:var(--sub)}
+#where .btn{margin-top:16px}
 #talk{--in:var(--ink);padding:0;max-height:min(640px,calc(100dvh - 32px));overflow:auto;overscroll-behavior:contain}
 #talk .top{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 8px 8px 20px;background:#eceef0}
 #talk .x{flex:none;width:44px;height:44px;display:grid;place-items:center}
@@ -337,7 +346,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
 <ul><li>리본필라테스 합정&amp;교육협회 <span>815m · AI 6개 중 5개</span></li></ul>
 <a href="https://www.genrank.com/ko-kr/q/services-fitness-yoga--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 필라테스 추천해 줘’ 보기</a>
 </details>
-<nav aria-label="다른 코스"><a href="../../mangwon/">망원역 · 오늘 바로</a><a href="../../gongdeok/">공덕역 · 오늘 바로</a><a href="../../gongdeok/care/">공덕역 · 나를 돌보기</a></nav>
+<nav aria-label="다른 코스"><a href="../../mangwon/">망원역 · 오늘 바로</a><a href="../../gongdeok/">공덕역 · 오늘 바로</a><a href="../../gongdeok/care/">공덕역 · 나를 돌보기</a><a href="../../seongsu/">성수역 · 오늘 바로</a><a href="../../seongsu/care/">성수역 · 나를 돌보기</a><a href="../../sinchon/">신촌역 · 오늘 바로</a><a href="../../sinchon/care/">신촌역 · 나를 돌보기</a><a href="../../gangnam/">강남역 · 오늘 바로</a><a href="../../gangnam/care/">강남역 · 나를 돌보기</a></nav>
 </section>
 <!-- /page:near -->
 
@@ -348,15 +357,20 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
   </footer>
 </main>
 <dialog id="ask"><h2 id="askTitle"></h2><p id="askBody"></p><div id="askBtns"></div></dialog>
+<dialog id="where" aria-labelledby="whereTitle"><h2 id="whereTitle">어느 역이 처음이세요?</h2><div id="whereList"></div><button class="btn" data-act="stay">그대로 두기</button></dialog>
 <dialog id="talk" aria-labelledby="talkTitle"><div class="top"><h2 id="talkTitle"></h2><button class="x" data-act="shut" aria-label="닫기"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div><div class="in" id="talkBody"></div></dialog>
 
+<!-- page:stations -->
+<script type="application/json" id="places">{"mangwon": {"name": "망원역", "code": "MWN", "en": "Mangwon", "file": "snapshot.json"}, "gongdeok": {"name": "공덕역", "code": "GDK", "en": "Gongdeok", "file": "snapshot.json"}, "seongsu": {"name": "성수역", "code": "SSU", "en": "Seongsu", "file": "seongdong.json"}, "sinchon": {"name": "신촌역", "code": "SCN", "en": "Sinchon", "file": "seodaemun.json"}, "gangnam": {"name": "강남역", "code": "GNM", "en": "Gangnam", "file": "gangnam.json"}}</script>
+<!-- /page:stations -->
 <script>
 // Each station and purpose has its own page (scripts/build_pages.py); the page says which one it is.
+const $=s=>document.querySelector(s);
 const PAGE=document.documentElement.dataset, ROOT=new URL(PAGE.root||'./',location.href).href;
+const PLACES=JSON.parse($('#places').textContent); // every station: name, sign letters, and the data file of its district
 let DATA=null, station=PAGE.station||'mangwon', purpose=PAGE.purpose||'today', phase='slot', moved=false;
 let hand=[], kept=new Set(), redrawsLeft=1, excluded=new Set(), passed=new Set(), active=null; // excluded: 가 봤어요, passed: swapped out this round
 let fresh=new Set(); // ids of tickets that just came out; only these play the drop-in
-const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ART={'places-dining':'dining','places-cafes':'cafe','services-events-florists':'flower','services-fitness-gyms':'gym','services-beauty-hair':'hair','services-beauty-spa':'spa','services-fitness-yoga':'yoga'};
 
@@ -366,7 +380,11 @@ const TOGETHER_M=1200; // 오늘 바로: farthest two shops in one hand, straigh
 function isConfirmedNear(s){ return !!(s.dist_m&&s.dist_m[station]<=NEAR_M); }
 function isNear(s){ return isConfirmedNear(s)||s.station_hint===station; }
 function shops(){
-  return DATA.categories.filter(c=>c.purpose===purpose).flatMap(c=>c.shops.map(s=>({...s,cat:c.label,leaf:c.leaf,week:c.week_start})));
+  // A shop named under two questions (맛집 and 카페) is one ticket, under the one that named it more.
+  const one=new Map();
+  for(const c of DATA.categories) if(c.purpose===purpose) for(const s of c.shops)
+    if(!one.has(s.id)||one.get(s.id).mentions_4w<s.mentions_4w) one.set(s.id,{...s,cat:c.label,leaf:c.leaf,week:c.week_start});
+  return [...one.values()];
 }
 function pool(){
   const items=shops().filter(s=>s.models_agreeing>0&&!excluded.has(s.id)); // 0 = no AI on record, so it cannot be called "mentioned"
@@ -379,7 +397,7 @@ function pool(){
 function statusText(){
   const {near,fallback}=pool();
   return fallback
-    ? `${stationName()} 근처가 ${near.length}곳뿐이라 마포 전체에서 뽑았어요.`
+    ? `${stationName()} 근처가 ${near.length}곳뿐이라 ${DATA.region_label} 전체에서 뽑았어요.`
     : `${stationName()} 근처 ${near.length}곳에서 뽑았어요.`;
 }
 function haversineM(a,b){
@@ -440,9 +458,9 @@ function draw(){
 // Nothing left near the station: say so and let the user decide, instead of
 // a button that silently does nothing.
 function askWide(go){
-  ask(`${stationName()} 근처 표를 다 봤어요`,'마포 전체에서 뽑으면 역에서 멀 수 있어요.',[['마포 전체에서 뽑기',go,true]]);
+  ask(`${stationName()} 근처 표를 다 봤어요`,`${DATA.region_label} 전체에서 뽑으면 역에서 멀 수 있어요.`,[[`${DATA.region_label} 전체에서 뽑기`,go,true]]);
 }
-const wideText=()=>`${stationName()} 근처 표를 다 봐서 마포 전체에서 뽑았어요.`;
+const wideText=()=>`${stationName()} 근처 표를 다 봐서 ${DATA.region_label} 전체에서 뽑았어요.`;
 function replace(old,reason,wide){
   if(reason==='visited') excluded.add(old.id);
   let cands=candidates(wide);
@@ -451,7 +469,7 @@ function replace(old,reason,wide){
   const anchors=hand.filter(h=>kept.has(h.id));
   const next=pick(cands,1,reason==='far',anchors)[0];
   if(next){passed.delete(old.id); passed.add(old.id); hand[hand.indexOf(old)]=next; fresh=new Set([next.id]); active=next.id;}
-  $('#status').textContent=wide?wideText():statusText(); // say so when the pool is all of Mapo
+  $('#status').textContent=wide?wideText():statusText(); // say so when the pool is the whole district
   render();
 }
 function redraw(wide){
@@ -479,12 +497,11 @@ function routeOrder(sel){
   }
   return out;
 }
-function stationName(){ return DATA.stations[station].name; }
+function stationName(){ return PLACES[station].name; }
 function nearerThan(s,old){ return s.dist_m&&old.dist_m&&s.dist_m[station]<old.dist_m[station]; }
 // Map search text: shop name + district. Adding the station name made Kakao Map
 // return nothing for shops that are not next to that station (e.g. "을밀대 망원역").
-const REGION_LABEL={'seoul-mapo':'마포'};
-function mapQuery(s){ return (s.name+' '+(REGION_LABEL[DATA.region]||'')).trim(); }
+function mapQuery(s){ return s.name.includes(DATA.region_label)?s.name:s.name+' '+DATA.region_label; }
 function mapUrl(s){ return 'https://map.kakao.com/link/search/'+encodeURIComponent(mapQuery(s)); }
 function distText(s){ return s.dist_m?`역에서 직선 ${s.dist_m[station].toLocaleString()}m`:'위치 확인 전'; }
 
@@ -518,7 +535,7 @@ function showTalk(s){
   const rows=DATA.panel.map(n=>({n,on:s.model_names.includes(n),q:by.get(n)})).sort((a,b)=>(b.on-a.on)||(!!b.q-!!a.q));
   $('#talkTitle').textContent=s.name;
   $('#talkBody').innerHTML=`<p>${by.size?`‘${esc(cat.question)}’에 대한 답에서 이 가게 부분만 옮겼어요. AI가 쓴 말이라 틀릴 수 있어요. 가격과 영업시간은 확인하지 않았어요.`:`‘${esc(cat.question)}’에 이 가게를 언급한 AI예요.`}</p>
-    ${s.weekly&&s.weekly.some(Boolean)?`<div class="flow">${s.weekly.map((w,i)=>`<div>${w?`<b>${w[0]}개</b><i style="height:${2+w[0]/6*30}px"></i>`:'<span>측정 없음</span>'}<span>${weekText(weeks[i])}</span></div>`).join('')}</div><p>주마다 이 가게를 언급한 AI 수예요.${s.place?` 최근 4주 언급 횟수로 마포 ${esc(s.cat)} 중 ${s.place[0]}위${s.place[1]==null?'':`(지난주 ${s.place[1]}위)`}이고, 횟수가 같으면 순위도 같아요. 품질 순위가 아니에요.`:''}</p>`:''}
+    ${s.weekly&&s.weekly.some(Boolean)?`<div class="flow">${s.weekly.map((w,i)=>`<div>${w?`<b>${w[0]}개</b><i style="height:${2+w[0]/6*30}px"></i>`:'<span>측정 없음</span>'}<span>${weekText(weeks[i])}</span></div>`).join('')}</div><p>주마다 이 가게를 언급한 AI 수예요.${s.place?` 최근 4주 언급 횟수로 ${DATA.region_label} ${esc(s.cat)} 중 ${s.place[0]}위${s.place[1]==null?'':`(지난주 ${s.place[1]}위)`}이고, 횟수가 같으면 순위도 같아요. 품질 순위가 아니에요.`:''}</p>`:''}
     ${rows.map(({n,on,q})=>`<section class="say"><h3><i${on?' class="on"':''}></i>${aiName(n)}<span>${q?weekText(q.week):on?'언급했어요':'최근 4주 언급 없음'}</span></h3>${q?`<q>${esc(q.full)}</q>${q.sources.length?`<details><summary>이 답변이 인용한 페이지 ${q.sources_total}개</summary><ul>${q.sources.map(c=>`<li><a href="${esc(c.url)}" target="_blank" rel="noopener nofollow">${esc(c.title)}<small>${esc(c.domain)}</small></a></li>`).join('')}</ul>${q.sources_total>q.sources.length?`<p class="fine">앞의 ${q.sources.length}개만 보여 줘요.</p>`:''}</details>`:''}`:''}</section>`).join('')}
     <a class="txt" href="${esc(cat.genrank_url)}" target="_blank" rel="noopener">GenRank.com에서 전체 답변 보기</a><p class="fine">측정 주 ${cat.week_start} · 출처: GenRank.com</p>`;
   $('#talk').showModal(); $('#talk').scrollTop=0;
@@ -611,7 +628,7 @@ function show(p,push=true){
   if(changed){ scrollTo(0,0); if(p==='pick') $('#pickTitle').focus({preventScroll:true}); }
 }
 const LOADED=location.href; // after a refresh, older history entries can still carry another page's address
-addEventListener('popstate',e=>{ $('#ask').close(); $('#talk').close(); if(moved||location.href!==LOADED) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
+addEventListener('popstate',e=>{ $('#ask').close(); $('#talk').close(); $('#where').close(); if(moved||location.href!==LOADED) history.replaceState(e.state,'',pageUrl()); if(DATA) show((e.state&&e.state.p)||'slot',false); });
 function ask(title,body,btns){
   $('#askTitle').textContent=title; $('#askBody').textContent=body; $('#askBtns').innerHTML='';
   for(const [label,fn,main] of [...btns,['그대로 두기',()=>{}]]){
@@ -707,15 +724,14 @@ function courseMap(sel,today){
     <circle cx="${P[0][0]}" cy="${P[0][1]}" r="7.500" fill="#fff" stroke="#17181a" stroke-width="4"/>
     ${sel.map((s,i)=>`<circle cx="${P[i+1][0]}" cy="${P[i+1][1]}" r="12" fill="#ea5414" stroke="#fffaf0" stroke-width="2"/><text x="${P[i+1][0]}" y="${P[i+1][1]+5}" text-anchor="middle" font-size="14" font-weight="900" fill="#fff">${i+1}</text>`).join('')}</svg>`};
 }
-const CODE={mangwon:['MWN','Mangwon'],gongdeok:['GDK','Gongdeok']};
 let courseSel=[];
 function renderRoute(){
   const sel=courseSel=routeOrder(hand.filter(s=>kept.has(s.id)));
   // name the station only if all three shops are near it; otherwise name the district
-  const area=sel.every(isNear)?stationName():(REGION_LABEL[DATA.region]||'');
+  const area=sel.every(isNear)?stationName():DATA.region_label;
   const today=purpose==='today';
   const head=today?[area,'오늘의 첫 코스']:['이번 주','나를 돌보는 3곳'], title=head.join(' ').trim();
-  const weeks=[...new Set(sel.map(s=>s.week))].join(', '), date=weeks.split(', ')[0], [code,en]=CODE[station]||['MAP','Mapo'];
+  const weeks=[...new Set(sel.map(s=>s.week))].join(', '), date=weeks.split(', ')[0], {code,en}=PLACES[station];
   const {real,unit,svg}=courseMap(sel,today);
   const no=`${code}-${date.replace(/-/g,'')}-${hand.map((h,i)=>kept.has(h.id)?i+1:'').join('')}`; // station, measured week, chosen ticket numbers
   $('#route').innerHTML=`<div class="course${today?'':' week'}"><div class="p"><h2>${head.map(esc).join('<br>')}</h2><p class="en" aria-hidden="true">${en}<br>Neighborhood<br>First Course</p>
@@ -752,10 +768,11 @@ function legacyCopy(text){
 
 /* ---------- controls and data ---------- */
 function renderControls(){
-  $('#stations').innerHTML=`<button class="now" data-s="${station}" aria-pressed="true" aria-label="${stationName()}"><canvas></canvas></button>`+Object.entries(DATA.stations).filter(([k])=>k!==station).map(([k,s])=>`<button class="to" data-s="${k}" data-k="s-to" aria-pressed="false" aria-label="${s.name}으로 바꾸기">${s.name}<svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14M13 3l4 4M17 13H3M7 17l-4-4"/></svg></button>`).join('');
-  led($('#stations canvas'),stationName()); $('#unit').textContent=(CODE[station]||['MAP'])[0]+'-01';
+  $('#stations').innerHTML=`<button class="now" data-s="${station}" aria-pressed="true" aria-label="${stationName()}, 역 바꾸기" aria-haspopup="dialog"><canvas></canvas></button><button class="to" data-k="s-to" aria-hidden="true" tabindex="-1">역 바꾸기</button>`;
+  led($('#stations canvas'),stationName()); $('#unit').textContent=PLACES[station].code+'-01';
   document.querySelectorAll('#purposes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===purpose));
   document.querySelectorAll('.where').forEach(e=>e.textContent=`${stationName()} · ${purpose==='today'?'오늘 바로':'나를 돌보기'}`);
+  $('#week').textContent='측정 주 '+weeksOf()+' · ';
   const cats=DATA.categories.filter(c=>c.purpose===purpose);
   $('#source').innerHTML=`출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · ${cats.map(c=>`<a href="https://www.genrank.com/ko-kr/q/${c.leaf}--${DATA.region}" target="_blank" rel="noopener">${c.label}</a>`).join(' · ')} · <span class="nb">측정 주 ${[...new Set(cats.map(c=>c.week_start))].join(', ')}</span>`;
 }
@@ -779,15 +796,23 @@ function led(cv,text){
   paint(); if(document.fonts&&document.fonts.load) document.fonts.load('500 18px "Gothic A1"',text).then(paint,()=>{});
 }
 function change(set){ const k=document.activeElement&&document.activeElement.dataset.k; set(); renderControls(); syncPage(); if(phase==='done') show('pick'); draw(); const el=k&&document.querySelector(`[data-k="${k}"]`); if(el)el.focus({preventScroll:true}); }
-$('#stations').onclick=e=>{const b=e.target.closest('[data-s]'); if(!b||b.dataset.s===station)return;
-  losePicks(`${DATA.stations[b.dataset.s].name}으로 바꾸기`,()=>change(()=>{station=b.dataset.s;}));};
+$('#stations').onclick=()=>{ if(!DATA)return;
+  $('#whereList').innerHTML=Object.entries(PLACES).map(([k,s])=>`<button class="st" data-s="${k}"${k===station?' aria-current="true"':''}>${s.name}${k===station?'<small>고른 역</small>':''}</button>`).join('');
+  $('#where').showModal(); $('#where [aria-current]').focus(); };
+$('#where').onclick=e=>{const b=e.target.closest('[data-s],[data-act=stay]'); if(!b)return;
+  $('#where').close(); const k=b.dataset.s; if(k&&k!==station) losePicks(`${PLACES[k].name}으로 바꾸기`,()=>goTo(k)); };
+// Districts have their own data file; it is fetched the first time one of its stations is chosen.
+const files={};
+const load=k=>{ const f=PLACES[k].file; return files[f]||(files[f]=fetch(ROOT+'data/'+f).then(r=>{if(!r.ok)throw new Error(f+' '+r.status);return r.json();}).catch(e=>{delete files[f];throw e;})); };
+let going=null; // the station asked for last wins if two are loading
+function goTo(k){ going=k;
+  load(k).then(d=>{ if(going===k) change(()=>{DATA=d;station=k;}); },
+    e=>{ console.error(e); if(going===k) ask('가게 정보를 불러오지 못했어요','인터넷 연결을 확인하고 다시 눌러 주세요.',[['다시 불러오기',()=>goTo(k),true]]); }); }
 $('#purposes').onclick=e=>{const b=e.target.closest('[data-p]'); if(!b||!DATA||b.dataset.p===purpose)return;
   losePicks(`‘${b.textContent}’로 바꾸기`,()=>change(()=>{purpose=b.dataset.p;}));};
 if(!(history.state&&history.state.p)) history.replaceState({p:'slot'},''); // a refresh keeps the screen it was on
-fetch(ROOT+'data/snapshot.json').then(r=>{if(!r.ok)throw new Error('snapshot '+r.status);return r.json();}).then(d=>{
+load(station).then(d=>{
   DATA=d;
-  const w='측정 주 '+weeksOf();
-  $('#week').textContent=w+' · ';
   renderControls();
   if(restore()){ render(); show(history.state.p,false); }
   else { history.replaceState({p:'slot'},''); draw(); } // the first ticket is already hanging out of the slot

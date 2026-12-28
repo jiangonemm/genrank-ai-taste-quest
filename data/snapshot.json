@@ -1,6 +1,7 @@
 {
  "source": "GenRank.com",
  "region": "seoul-mapo",
+ "region_label": "마포",
  "fetched_at": "2026-12-28T12:42:41Z",
  "panel": [
   "GPT-6 Luna",
@@ -13,11 +14,15 @@
  "stations": {
   "mangwon": {
    "name": "망원역",
+   "code": "MWN",
+   "en": "Mangwon",
    "lat": 37.5556488,
    "lon": 126.9106293
   },
   "gongdeok": {
    "name": "공덕역",
+   "code": "GDK",
+   "en": "Gongdeok",
    "lat": 37.5444815,
    "lon": 126.9513602
   }

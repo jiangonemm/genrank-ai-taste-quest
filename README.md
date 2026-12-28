@@ -11,7 +11,8 @@ You just moved, or you got off at a station you have never visited. Search
 engines give you ten places scattered across five stations. This game gives
 you a course you can actually walk:
 
-1. Pick a station (망원역 Mangwon or 공덕역 Gongdeok) and a purpose:
+1. Pick a station (망원역 Mangwon, 공덕역 Gongdeok, 성수역 Seongsu, 신촌역 Sinchon or
+   강남역 Gangnam) and a purpose:
    - **오늘 바로 (Today)** — restaurants, cafes, florists: a course for today.
    - **나를 돌보기 (Take care of me)** — gyms, hair salons, massage/spa,
      pilates/yoga: a list of 3 places for this week, not a same-day route.
@@ -49,16 +50,17 @@ and describes the product.
 
 All shop data comes from the GenRank.com API (source credit: GenRank.com,
 shown on every screen with the measurement week). The site is static and
-serves a snapshot in `data/snapshot.json`, which GenRank's API rules allow
-storing. Refresh it with:
+serves one snapshot per GenRank district, which GenRank's API rules allow storing:
+`data/snapshot.json` (마포), `seongdong.json` (성수), `seodaemun.json` (신촌) and
+`gangnam.json` (강남). Refresh all four, or name one such as `seoul-seongdong`:
 
 ```bash
 GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py
 ```
 
 The key is read only from the environment and never written to disk or
-committed. Shop locations come from `data/verified-coords.json`: 62 shops
-within 1.2 km of the two stations, taken from the public dataset
+committed. Shop locations come from `data/verified-coords.json`: 197 shops
+within 1.2 km of the five stations, taken from the public dataset
 소상공인시장진흥공단 상가(상권)정보 (2026-09-30). Each road-name address was compared
 with the one Kakao Map shows for the same shop name, and only matches were kept; the
 coordinates themselves are from the public dataset. The
@@ -77,18 +79,19 @@ computed live, and on TMAP failure only a labelled estimate is shown.
 links are dropped. The ticket shows one sentence and prefers one without prices or hours,
 because nobody checked those. Fields missing from the snapshot are simply not shown.
 To add or refresh this for the shops already in the snapshot (same shops, same week,
-36 requests, about 5 minutes):
+36 requests per district):
 
 ```bash
 GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
 python3 scripts/test_evidence.py   # tests, no key needed
+python3 scripts/test_stations.py   # every station has 5+ checked shops per purpose
 ```
 
 ## Pages
 
 Each station and purpose has its own address, title, description, preview image
-and shop list in the HTML: `/mangwon/`, `/mangwon/care/`, `/gongdeok/`,
-`/gongdeok/care/`. They are generated from `index.html`, so edit only that file
+and shop list in the HTML: `/mangwon/`, `/gongdeok/`, `/seongsu/`,
+`/sinchon/`, `/gangnam/`, each with `care/` for the second purpose. They are generated from `index.html`, so edit only that file
 and then run:
 
 ```bash

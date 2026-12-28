@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Fetch a GenRank snapshot for 우리 동네 첫 코스 and write data/snapshot.json.
+"""Fetch a GenRank snapshot for 우리 동네 첫 코스 and write one data file per district.
 
-Usage:
+Usage (all four districts; add names such as seoul-seongdong to refresh only those):
   GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py
 
 The key is read only from the environment and never written to disk.
@@ -10,7 +10,7 @@ hand), so a refresh does not lose them. To apply that file again without
 calling GenRank (no key needed):
   python3 scripts/fetch_data.py --coords-only
 To refresh only the quotes, weekly counts and positions of the shops already in
-the snapshot (same shops, same week; needs a key, 36 requests, about 5 minutes):
+the snapshot (same shops, same week; needs a key, 36 requests per district):
   GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
 GenRank data may be stored per its API rules; the snapshot keeps the
 measurement week and source credit.
@@ -20,12 +20,23 @@ import json, math, os, sys, time, urllib.error, urllib.request
 import build_pages, evidence
 
 BASE = "https://www.genrank.com/api/v2"
-REGION = "seoul-mapo"
-STATIONS = {
-    "mangwon": {"name": "망원역", "lat": 37.5556488, "lon": 126.9106293,
-                "hints": ["망원", "월드컵시장", "망리단길"]},
-    "gongdeok": {"name": "공덕역", "lat": 37.5444815, "lon": 126.9513602,
-                 "hints": ["공덕", "마포역", "아현"]},
+# GenRank district -> the name it uses in its questions, the data file, and its stations.
+# The points of 성수역, 신촌역 and 강남역 (Line 2) are from the Seoul real-time city data API.
+REGIONS = {
+    "seoul-mapo": {"label": "마포", "file": "snapshot.json", "stations": {
+        "mangwon": {"name": "망원역", "code": "MWN", "en": "Mangwon", "lat": 37.5556488, "lon": 126.9106293,
+                    "hints": ["망원", "월드컵시장", "망리단길"]},
+        "gongdeok": {"name": "공덕역", "code": "GDK", "en": "Gongdeok", "lat": 37.5444815, "lon": 126.9513602,
+                     "hints": ["공덕", "마포역", "아현"]}}},
+    "seoul-seongdong": {"label": "성수", "file": "seongdong.json", "stations": {
+        "seongsu": {"name": "성수역", "code": "SSU", "en": "Seongsu", "lat": 37.544581, "lon": 127.055961,
+                    "hints": ["성수역", "연무장"]}}},
+    "seoul-seodaemun": {"label": "신촌", "file": "seodaemun.json", "stations": {
+        "sinchon": {"name": "신촌역", "code": "SCN", "en": "Sinchon", "lat": 37.555131, "lon": 126.936926,
+                    "hints": ["신촌"]}}},
+    "seoul-gangnam": {"label": "강남", "file": "gangnam.json", "stations": {
+        "gangnam": {"name": "강남역", "code": "GNM", "en": "Gangnam", "lat": 37.49799, "lon": 127.027912,
+                    "hints": ["강남역"]}}},
 }
 LEAVES = {  # leaf key -> (label, purpose)
     "places-dining": ("맛집", "today"),
@@ -38,7 +49,6 @@ LEAVES = {  # leaf key -> (label, purpose)
 }
 TOP_N = 30          # most-mentioned shops kept per leaf, besides those with a checked location
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
-OUT = os.path.join(DATA_DIR, "snapshot.json")
 COORDS = os.path.join(DATA_DIR, "verified-coords.json")
 
 
@@ -56,7 +66,7 @@ def get(path, key):
 def add_evidence(snapshot, key, panel):
     current = {c["week_start"] for c in snapshot["categories"]}  # these exist: a 404 here is an error
     def fetch(leaf, week):
-        path = f"/questions/{leaf}--{REGION}/results?language=ko&week={week}"
+        path = f"/questions/{leaf}--{snapshot['region']}/results?language=ko&week={week}"
         for attempt in range(3):
             time.sleep(65 / per_minute)
             try:
@@ -93,7 +103,7 @@ def apply_verified_coords(snapshot):
     """
     with open(COORDS, encoding="utf-8") as f:
         verified = json.load(f)
-    by_id = {s["id"]: s for s in verified["shops"]}
+    by_id = {s["id"]: s for s in verified["shops"] if s.get("region", "seoul-mapo") == snapshot["region"]}
     used = set()
     for cat in snapshot["categories"]:
         for shop in cat["shops"]:
@@ -122,18 +132,28 @@ def keep(shops, located):
 
 
 def write_snapshot(snapshot):
-    with open(OUT, "w", encoding="utf-8") as f:
+    out = os.path.join(DATA_DIR, REGIONS[snapshot["region"]]["file"])
+    with open(out, "w", encoding="utf-8") as f:
         json.dump(snapshot, f, ensure_ascii=False, indent=1)
-    print("wrote", OUT)
+    print("wrote", out)
     build_pages.main()  # the pages list shops from the snapshot
 
 
+def read_snapshot(region):
+    with open(os.path.join(DATA_DIR, REGIONS[region]["file"]), encoding="utf-8") as f:
+        return json.load(f)
+
+
 def main():
+    chosen = [a for a in sys.argv[1:] if not a.startswith("--")] or list(REGIONS)
+    for r in chosen:
+        if r not in REGIONS:
+            sys.exit(f"Unknown district {r}. Known: {', '.join(REGIONS)}")
     if "--coords-only" in sys.argv[1:]:
-        with open(OUT, encoding="utf-8") as f:
-            snapshot = json.load(f)
-        apply_verified_coords(snapshot)
-        write_snapshot(snapshot)
+        for region in chosen:
+            snapshot = read_snapshot(region)
+            apply_verified_coords(snapshot)
+            write_snapshot(snapshot)
         return
     key = os.environ.get("GENRANK_API_KEY") or os.environ.get("GEN_RANK")
     if not key:
@@ -141,24 +161,31 @@ def main():
     models = get("/models?language=ko", key)["models"]
     model_names = {m["model_id"]: m["name"] for m in models}
     if "--evidence-only" in sys.argv[1:]:
-        with open(OUT, encoding="utf-8") as f:
-            snapshot = json.load(f)
-        add_evidence(snapshot, key, model_names)
-        write_snapshot(snapshot)
+        for region in chosen:
+            snapshot = read_snapshot(region)
+            add_evidence(snapshot, key, model_names)
+            write_snapshot(snapshot)
         return
+    for region in chosen:
+        refresh(region, key, models, model_names)
+
+
+def refresh(region, key, models, model_names):
+    stations = REGIONS[region]["stations"]
     snapshot = {
         "source": "GenRank.com",
-        "region": REGION,
+        "region": region,
+        "region_label": REGIONS[region]["label"],
         "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "panel": [m["name"] for m in models],
-        "stations": {k: {"name": v["name"], "lat": v["lat"], "lon": v["lon"]}
-                     for k, v in STATIONS.items()},
+        "stations": {k: {f: v[f] for f in ("name", "code", "en", "lat", "lon")}
+                     for k, v in stations.items()},
         "categories": [],
     }
     with open(COORDS, encoding="utf-8") as f:
         located = {s["id"] for s in json.load(f)["shops"]}
     for leaf, (label, purpose) in LEAVES.items():
-        d = get(f"/questions/{leaf}--{REGION}/results?language=ko", key)
+        d = get(f"/questions/{leaf}--{region}/results?language=ko", key)
         cells = d.get("cells_4w", {}).get("cells", [])
         per_entity = {}
         for c in cells:
@@ -185,7 +212,7 @@ def main():
                 "in_latest_week": ent["id"] in latest,
                 "rarity": rarity,
                 "lat": None, "lon": None, "address": None, "coord_source": None,
-                "station_hint": next((s for s, v in STATIONS.items()
+                "station_hint": next((s for s, v in stations.items()
                                       if any(h in ent["name"] for h in v["hints"])), None),
             })
         shops = keep(shops, located)
@@ -193,7 +220,7 @@ def main():
             "leaf": leaf, "label": label, "purpose": purpose,
             "question": d["question"]["text"], "week_start": d.get("week_start"),
             "entities_total": len(d.get("entities", [])),
-            "genrank_url": f"https://www.genrank.com/ko-kr/q/{leaf}--{REGION}",
+            "genrank_url": f"https://www.genrank.com/ko-kr/q/{leaf}--{region}",
             "shops": shops,
         })
         print(leaf, "week", d.get("week_start"), "entities", len(d.get("entities", [])),
