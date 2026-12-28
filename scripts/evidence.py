@@ -17,6 +17,7 @@ Tests: python3 scripts/test_evidence.py
 import datetime, re
 
 WEEKS = 4
+NEW_MIN = 2         # AIs naming a shop for the first time before it is called new; one alone is often just a varied answer
 FULL_MAX = 420     # characters kept of one AI's passage about one shop
 LINE_MAX = 90
 SOURCES_MAX = 6
@@ -210,7 +211,7 @@ def trend(weekly, known):
     now, before = weekly[-1], [w for w in weekly[:-1] if w]
     if not now or not now[0] or not before:
         return None
-    if known and len(before) >= 2 and not any(w[0] for w in before):
+    if known and now[0] >= NEW_MIN and len(before) >= 2 and not any(w[0] for w in before):
         return "new"
     # up: more AIs than in any earlier week, and not only because more of them answered
     if now[0] >= 2 and all(now[0] > w[0] and now[0] * w[1] > w[0] * now[1] for w in before) and any(w[0] for w in before):

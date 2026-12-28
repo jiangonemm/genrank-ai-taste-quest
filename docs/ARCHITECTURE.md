@@ -59,12 +59,14 @@ every refresh; shops not in the file have no location. The browser never calls G
 snapshot's week and adds, per shop: `weekly` ([AIs that named it, AIs that answered];
 null = not measured, never zero), `trend`, `place` and `quotes`.
 
-- `new` (이번 주 새로 등장): named this week and in no earlier measured week of the four;
+- `new` (이번 주 새로 등장): named this week by at least 2 AIs and in no earlier measured week
+  of the four (one AI alone is often just a varied answer: 74 of 76 in the first real run);
   needs at least two earlier measured weeks, and an AI that also answered in two of them.
 - `up` (요즘 뜨는 중): at least 2 AIs this week, more than in every earlier week, and not
   only because more AIs answered.
 - `place`: 1 + the number of shops in the category with more mentions in four weeks,
-  this week and last week. It is our count of GenRank's mention data, not a GenRank rank,
+  this week and last week (last week is null when the answer carries another window, as in
+  the week of 2026-12-20, so no arrow is shown). It is our count of GenRank's mention data, not a GenRank rank,
   and the page says it is not a quality rank.
 - A quote is dropped rather than guessed: a shop name must stand as its own word, a bare
   chain name never matches another branch, and sentences naming another shop stay off the ticket.

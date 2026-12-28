@@ -106,8 +106,10 @@ class Numbers(unittest.TestCase):
         return result(w, [resp(m, "가나식당은 국물이 진한 곳이에요.", self.A if i < naming else ()) for i, m in enumerate(list(P)[:n])], **k)
 
     def test_new_and_up(self):
-        r = {w: self.week(w, 0) for w in W[:3]}; r[W[3]] = self.week(W[3], 1)
-        s, = run(r); self.assertEqual((s["trend"], s["weekly"][-1]), ("new", [1, 3]))
+        r = {w: self.week(w, 0) for w in W[:3]}; r[W[3]] = self.week(W[3], 2)
+        s, = run(r); self.assertEqual((s["trend"], s["weekly"][-1]), ("new", [2, 3]))
+        r[W[3]] = self.week(W[3], 1)  # one AI alone is not "new"
+        s, = run(r); self.assertEqual((s["trend"], s["weekly"][-1]), (None, [1, 3]))
         r = {w: self.week(w, 1) for w in W[:3]}; r[W[3]] = self.week(W[3], 2)
         self.assertEqual(run(r)[0]["trend"], "up")
 
@@ -116,14 +118,14 @@ class Numbers(unittest.TestCase):
         self.assertEqual(s["weekly"][:3], [None] * 3); self.assertIsNone(s["trend"])
 
     def test_one_earlier_week_is_not_enough_for_new(self):
-        self.assertIsNone(run({W[2]: self.week(W[2], 0), W[3]: self.week(W[3], 1)})[0]["trend"])
+        self.assertIsNone(run({W[2]: self.week(W[2], 0), W[3]: self.week(W[3], 2)})[0]["trend"])
 
     def test_more_answers_is_not_a_rise(self):
         self.assertIsNone(run({W[2]: self.week(W[2], 1, n=1), W[3]: self.week(W[3], 2)})[0]["trend"])
 
     def test_new_ai_is_not_a_new_shop(self):
         before = {w: result(w, [resp("m1", "다른 가게만 소개해요.", ())]) for w in W[:3]}
-        now = result(W[3], [resp("m1", "다른 가게만 소개해요.", ()), resp("m2", "가나식당은 국물이 진한 곳이에요.", self.A)])
+        now = result(W[3], [resp("m1", "다른 가게만 소개해요.", ()), resp("m2", "가나식당은 국물이 진한 곳이에요.", self.A), resp("m3", "가나식당은 국물이 진한 곳이에요.", self.A)])
         self.assertIsNone(run({**before, W[3]: now})[0]["trend"])
         old = {w: result(w, [resp("retired", "가나식당은 국물이 진한 곳이에요.", self.A)]) for w in W[:3]}
         s, = run({**old, W[3]: now}); self.assertEqual((s["trend"], s["weekly"][0]), (None, [1, 1]))
