@@ -79,7 +79,8 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
 
 - Panel: 6 AI surfaces (ChatGPT, Claude, Gemini, Google AI Overviews,
   Naver AI Briefing, Naver AI Tab), Korean index, weekly editions.
-- Snapshot keeps top 30 entities per leaf; full entity counts are recorded
+- Snapshot keeps the 30 most-mentioned shops per leaf and every mentioned shop with a
+  checked location; full entity counts are recorded
   per category in the snapshot and shown in the UI pool message.
 - Near threshold: 1000 m straight-line. Redraws: 1. Keep: 3 of 5.
 

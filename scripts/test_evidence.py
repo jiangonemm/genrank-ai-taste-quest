@@ -162,6 +162,14 @@ class Numbers(unittest.TestCase):
         self.assertEqual(run(r)[0]["weekly"][-1], [1, 1])
 
 
+class Keep(unittest.TestCase):
+    def test_most_mentioned_and_located(self):
+        import fetch_data
+        shops = [{"id": str(i), "name": str(i), "mentions_4w": i, "models_agreeing": 1} for i in range(40)]
+        ids = [s["id"] for s in fetch_data.keep(shops, {"0", "3"})]
+        self.assertEqual(ids, [str(i) for i in range(39, 9, -1)] + ["3"])  # "0" was not mentioned at all
+
+
 class TicketLine(unittest.TestCase):
     """Shapes met in the first real run, with made-up shops."""
     def line(self, *lines, name="가나식당 마포점"):
