@@ -4,8 +4,8 @@
 
 A static web game for the GenRank.com Development Contest (deadline
 2027-01-11). It converts GenRank's weekly AI-mention measurements into a
-ticket game: draw 5 real shops near a Seoul station, keep 3, and walk a
-first course around an unfamiliar neighborhood.
+ticket game: draw real shops near a Seoul station one at a time, keep the ones
+you like, and walk a first course around an unfamiliar neighborhood.
 
 ## Mechanism
 
@@ -15,21 +15,22 @@ first course around an unfamiliar neighborhood.
   the page uses those names for the district. GenRank measures at district
   level, not station level, so station proximity is derived: a shop counts
   as "near" when its location in the public shop file is within 1000 m straight-line of
-  the station. When 5 or more located near shops exist, only those are
-  drawn; a station name in the shop name is a guess and is used only to fill
-  a thinner pool. If fewer than 5 near shops exist for a purpose, the pool
-  honestly expands to the whole district and the UI says so with counts, including
-  after a swap or redraw. When the near tickets run out, the page asks before
-  drawing from the whole district. 오늘 바로 draws a random hand whose shops
-  are at most 1200 m apart from each other and from kept tickets (straight-line), and the finished course is ordered nearest-neighbour from the
-  station.
-- **Purposes:** 오늘 바로 (today: dining, cafes, florists → same-day course)
-  and 나를 돌보기 (care: gyms, hair, spa, pilates/yoga → this-week list of 3).
-- **Draw:** 5 tickets, category-diversified. Keep up to 3 (kept tickets are never
-  replaced by a redraw), redraw the others once. Shops with 0 AI surfaces on
-  record are not drawn. Rejecting with a reason replaces one
-  card: "너무 멀어요" prefers a nearer shop when distances are known;
-  "가봤어요" excludes the shop for the session; "오늘은 아니에요" swaps it.
+  the station. Only shops with a location are drawn.
+- **Draw:** one ticket at a time, in the order eat → cafe → somewhere to go (florist, gym,
+  hair, spa, pilates/yoga). The visitor keeps it or draws again; a shop that went by
+  stays out until the visitor asks to shuffle it back in. Eating or the cafe can be
+  skipped. So can the place to go, and the visitor can stop after any kept ticket. A
+  course has 1 to 4 places. Shops with 0 AI surfaces on record are not drawn,
+  and a shop listed under two spellings is one ticket.
+- **Close together:** each draw is random among the shops that add the least walking to the
+  course. For somewhere to go, the kind is chosen first and every kind within reach has the
+  same chance. Shops with an AI sentence come before those that were only named. An optional extra stop never adds more than 700 m. If one leg would still take
+  over 30 minutes, the ticket says so and suggests drawing again.
+- **Time (optional):** 3 hours or half a day (5 hours). Only shops that keep the course inside
+  the time come out. Minutes per place are our own rough estimates (`MIN` in `index.html`);
+  walking is 1.3 × the straight line at 67 m a minute.
+- **Running out:** when a kind has no nearby shop left, the page asks: shuffle the passed ones
+  back in, or draw from the whole district.
 - **Rarity = AI disagreement** over the last 4 measured weeks:
   5–6 of 6 AI surfaces = consensus, 4 = steady, 2–3 = contested,
   1 = hidden. This is a game mechanic, not a comparison table or ranking
@@ -43,7 +44,7 @@ first course around an unfamiliar neighborhood.
   source credit, per-shop AI-mention counts).
 - `scripts/fetch_data.py` — stdlib-only Python refresh script.
 - `scripts/locate.py` — finds shop locations in the public shop file; `test_locate.py` tests it.
-- `scripts/evidence.py` — quotes, weekly counts and positions; `test_evidence.py` tests it.
+- `scripts/evidence.py` — quotes, weekly counts, positions and closing-day notes; `test_evidence.py` tests it.
 - `scripts/build_pages.py` — writes the station pages and `sitemap.xml` from
   `index.html`; run after editing `index.html`.
 - Hosting: GitHub Pages (static, free, public).
@@ -62,7 +63,8 @@ name, single address and fitting trade (`fetch_data.py --places=서울.csv`). No
 
 `evidence.py` then reads the same questions with `week=` for the five weeks up to the
 snapshot's week and adds, per shop: `weekly` ([AIs that named it, AIs that answered];
-null = not measured, never zero), `trend`, `place` and `quotes`.
+null = not measured, never zero), `trend`, `place`, `quotes` and `note` (closed days or
+booking as an AI answer states them).
 
 - `new` (이번 주 새로 등장): named this week by at least 2 AIs and in no earlier measured week
   of the four (one AI alone is often just a varied answer: 74 of 76 in the first real run);
@@ -87,7 +89,8 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
 - Snapshot keeps the 30 most-mentioned shops per leaf and every mentioned shop with a
   location; full entity counts are recorded
   per category in the snapshot and shown in the UI pool message.
-- Near threshold: 1000 m straight-line. Redraws: 1. Keep: 3 of 5.
+- Near threshold: 1000 m straight-line. Redraws: no limit; a passed shop does not
+  come back. Keep: 1 to 4 places.
 
 ## Security assumptions
 
@@ -102,8 +105,8 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
 
 - GenRank has no coordinates, addresses, opening hours, or prices. Opening
   status is never promised; map links let users verify. Distances appear
-  only for shops with a location and are straight-line, labelled
-  직선거리 (straight-line distance) on screen. Walking time via TMAP is
+  only for shops with a location. Each is from the stop before it, estimated from the
+  straight line (× 1.3) and marked 약 (about) on screen. Walking time via TMAP is
   planned but needs a provisioned TMAP app key; the fallback shipped first.
   TMAP terms constraint: TMAP results must not be stored, and stored results
   may not be used beyond 24 hours — walking times must never be cached into
@@ -124,11 +127,13 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
 | Check | Method | Expected |
 |---|---|---|
 | Snapshot loads | local HTTP server + fetch | 200, JSON parses |
-| First screen playable | load page | a real shop ticket hangs from the slot |
-| Station/purpose switch | click keys | hand redraws; asks first if tickets are kept |
-| Keep 3 → course | keep 3 tickets | course ticket + copy button |
-| Keep + redraw | keep 1, redraw | kept ticket survives, redraw is used up |
-| Reject reasons | 너무 멀어요/가봤어요 | nearer replacement / shop excluded |
+| First screen playable | load page | empty slot, red button enabled |
+| Station change | station sign | asks first if tickets are kept; a slow load can be cancelled |
+| Time change | time keys | tickets stay if they fit, otherwise it asks |
+| One ticket at a time | red button | one shop; a double tap draws one |
+| Course | keep eat, cafe, go | course ticket + copy button |
+| Change one place | 한 곳만 바꾸기 | only that place changes |
+| Refresh / back | on every screen | same tickets, same screen |
 | No fabricated distance | inspect cards | distance only when coordinates exist |
 | Source credit | inspect cards/footer | 출처: GenRank.com + week on every screen |
 | Secret hygiene | grep repo for key prefix | no matches |

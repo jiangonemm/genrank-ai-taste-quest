@@ -396,7 +396,7 @@
       {
        "ai": "Google AI Overviews",
        "week": "2026-12-27",
-       "line": "고삼이 신촌점: 오징어볶음과 고등어구이 등 밥도둑 메뉴로 자주 언급되는 로컬 식당이에요.",
+       "line": null,
        "full": "고삼이 신촌점: 오징어볶음과 고등어구이 등 밥도둑 메뉴로 자주 언급되는 로컬 식당이에요.",
        "sources": [
         {
@@ -480,9 +480,6 @@
      "address": "서울특별시 서대문구 연세로7안길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 389
-     },
      "weekly": [
       [
        2,
@@ -575,7 +572,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 389
+     },
+     "food": "오코노미야키"
     },
     {
      "id": "10903d0a-7a8d-4948-abed-633d71daa4b5",
@@ -595,9 +596,6 @@
      "address": "서울특별시 서대문구 연세로5다길 5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 206
-     },
      "weekly": [
       [
        2,
@@ -625,7 +623,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "매콤한 한식: 담산 신촌본점 — 등갈비찜에 곤드레밥 조합.",
+       "line": "등갈비찜에 곤드레밥 조합.",
        "full": "매콤한 한식: 담산 신촌본점 — 등갈비찜에 곤드레밥 조합.",
        "sources": [
         {
@@ -699,7 +697,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 206
+     },
+     "food": "등갈비찜"
     },
     {
      "id": "da2b9e3f-0ce0-4c21-848a-f1d733803d9f",
@@ -880,9 +882,6 @@
      "address": "서울특별시 서대문구 연세로4길 12",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 224
-     },
      "weekly": [
       [
        1,
@@ -1024,7 +1023,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 224
+     },
+     "food": "순댓국"
     },
     {
      "id": "61da6a29-25dc-4091-9017-0d2a046439e3",
@@ -1110,7 +1113,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "중식: 복성각 — 소갈비짬뽕이나 탕수육 생각날 때 추천.",
+       "line": "소갈비짬뽕이나 탕수육 생각날 때 추천.",
        "full": "중식: 복성각 — 소갈비짬뽕이나 탕수육 생각날 때 추천.",
        "sources": [
         {
@@ -1295,9 +1298,6 @@
      "address": "서울특별시 서대문구 연세로5가길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 260
-     },
      "weekly": [
       [
        0,
@@ -1390,7 +1390,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 260
+     },
+     "food": "소갈비찜"
     },
     {
      "id": "1a359453-f4c3-4148-b838-310dcc1a50e8",
@@ -1409,9 +1413,6 @@
      "address": "서울특별시 서대문구 연세로7안길 34-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 391
-     },
      "weekly": [
       [
        2,
@@ -1509,7 +1510,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 391
+     },
+     "food": "라멘"
     },
     {
      "id": "766da9c4-b502-47c7-8a4a-4b10f0bb907f",
@@ -1649,9 +1654,6 @@
      "address": "서울특별시 서대문구 연세로5나길 30-16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 320
-     },
      "weekly": [
       [
        1,
@@ -1723,7 +1725,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 320
+     },
+     "food": "곱창"
     },
     {
      "id": "afb7419e-3cfd-4fb9-88e3-ef59b953130f",
@@ -1928,9 +1934,6 @@
      "address": "서울특별시 서대문구 신촌로 109",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 110
-     },
      "weekly": [
       [
        1,
@@ -1994,7 +1997,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 110
+     },
+     "food": "샤브샤브"
     },
     {
      "id": "f6dd79b6-ac60-4da1-8ec8-4c96feef1349",
@@ -2093,9 +2100,6 @@
      "address": "서울특별시 서대문구 연세로5다길 22-8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 279
-     },
      "weekly": [
       [
        1,
@@ -2149,7 +2153,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 279
+     },
+     "food": "탄탄면"
     },
     {
      "id": "a64b93a6-1605-4550-a77d-86035d25faf0",
@@ -2167,9 +2175,6 @@
      "address": "서울특별시 서대문구 연세로5길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 209
-     },
      "weekly": [
       [
        1,
@@ -2233,7 +2238,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 209
+     },
+     "food": "대게"
     },
     {
      "id": "80347bd6-d8d8-4db4-8e4b-36dda2a32bd6",
@@ -2480,7 +2489,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "면 요리: 정육면체 신촌점 — 우육면이나 탄탄멘 생각날 때 좋아요.",
+       "line": "우육면이나 탄탄멘 생각날 때 좋아요.",
        "full": "면 요리: 정육면체 신촌점 — 우육면이나 탄탄멘 생각날 때 좋아요.",
        "sources": [
         {
@@ -2525,9 +2534,6 @@
      "address": "서울특별시 서대문구 신촌로 87-8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 98
-     },
      "weekly": [
       [
        0,
@@ -2630,7 +2636,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 98
+     },
+     "food": "수제비"
     },
     {
      "id": "87c091bc-3947-4a6b-824d-ec41f594fecd",
@@ -2981,9 +2991,6 @@
      "address": "서울특별시 서대문구 연세로11길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 439
-     },
      "weekly": [
       [
        1,
@@ -3047,7 +3054,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 439
+     },
+     "food": "막걸리"
     },
     {
      "id": "f507a152-0bd7-4071-a4a4-eacca9c8a489",
@@ -3065,9 +3076,6 @@
      "address": "서울특별시 서대문구 명물길 33",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 382
-     },
      "weekly": [
       [
        1,
@@ -3131,7 +3139,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 382
+     },
+     "food": "스테이크덮밥"
     },
     {
      "id": "47ffaedd-fec9-4ed0-b087-a9bea62ba1f8",
@@ -3311,9 +3323,6 @@
      "address": "서울특별시 서대문구 명물길 33",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 382
-     },
      "weekly": [
       [
        1,
@@ -3377,7 +3386,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 382
+     },
+     "food": "카레"
     },
     {
      "id": "6a97231d-b708-4f24-af83-46c4541a6d86",
@@ -3396,9 +3409,6 @@
      "address": "서울특별시 서대문구 연세로5가길 16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 270
-     },
      "weekly": [
       [
        1,
@@ -3501,7 +3511,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 270
+     },
+     "food": "마라탕"
     },
     {
      "id": "f77dc04b-3da1-470c-a35a-e60e88bb51e7",
@@ -3520,9 +3534,6 @@
      "address": "서울특별시 서대문구 연세로7길 17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 290
-     },
      "weekly": [
       [
        0,
@@ -3625,7 +3636,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 290
+     },
+     "food": "곱창전골"
     },
     {
      "id": "9ee4f984-e00b-4ef3-a11c-05d32fb12b46",
@@ -3644,9 +3659,6 @@
      "address": "서울특별시 마포구 백범로 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 194
-     },
      "weekly": [
       [
        2,
@@ -3739,7 +3751,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 194
+     },
+     "food": "샤브샤브"
     },
     {
      "id": "5435faa7-611a-4905-8396-f5c255b9e566",
@@ -3758,9 +3774,6 @@
      "address": "서울특별시 서대문구 연세로5나길 30-6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 298
-     },
      "weekly": [
       [
        0,
@@ -3788,7 +3801,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "우동: 우동가조쿠 신촌점 — 매일 면을 뽑는 사누키 우동집.",
+       "line": "매일 면을 뽑는 사누키 우동집.",
        "full": "우동: 우동가조쿠 신촌점 — 매일 면을 뽑는 사누키 우동집.",
        "sources": [
         {
@@ -3858,7 +3871,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 298
+     },
+     "food": "우동"
     },
     {
      "id": "614ea9be-2d7f-4f87-a093-661d6d7e24cd",
@@ -3877,9 +3894,6 @@
      "address": "서울특별시 서대문구 명물길 41",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 419
-     },
      "weekly": [
       [
        1,
@@ -3982,7 +3996,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 419
+     },
+     "food": "돈가스"
     },
     {
      "id": "77f0b5aa-25c8-465b-860e-a60d428d90ad",
@@ -4000,9 +4018,6 @@
      "address": "서울특별시 서대문구 연세로5길 26-17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 266
-     },
      "weekly": [
       [
        1,
@@ -4066,7 +4081,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 266
+     },
+     "food": "초밥"
     },
     {
      "id": "7808c8f1-341b-48bb-a0d0-e6fd82d205b9",
@@ -4084,9 +4103,6 @@
      "address": "서울특별시 서대문구 이화여대8길 2",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 887
-     },
      "weekly": [
       [
        0,
@@ -4150,7 +4166,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 887
+     },
+     "food": "분식"
     },
     {
      "id": "0b8d22f9-bff8-41bb-9878-ea258672e1d5",
@@ -4168,9 +4188,6 @@
      "address": "서울특별시 마포구 신촌로 124",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 231
-     },
      "weekly": [
       [
        1,
@@ -4224,7 +4241,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 231
+     },
+     "food": "칼국수"
     },
     {
      "id": "86bd1b67-4754-4adf-918c-c203f30b7f27",
@@ -4242,9 +4263,6 @@
      "address": "서울특별시 마포구 백범로 18",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 214
-     },
      "weekly": [
       [
        0,
@@ -4308,7 +4326,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 214
+     },
+     "food": "한식"
     },
     {
      "id": "1ae00218-0715-42bd-a8f3-d5101250f20e",
@@ -4326,9 +4348,6 @@
      "address": "서울특별시 서대문구 연세로5가길 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 298
-     },
      "weekly": [
       [
        1,
@@ -4367,7 +4386,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 298
+     },
+     "food": "곱창"
     },
     {
      "id": "5be24ce5-0cce-48cc-a97c-5ae56f48da5b",
@@ -4385,9 +4408,6 @@
      "address": "서울특별시 서대문구 연세로11길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 459
-     },
      "weekly": [
       [
        1,
@@ -4426,7 +4446,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 459
+     },
+     "food": "감자탕"
     },
     {
      "id": "334453f0-8464-4507-a503-07c38aeef39c",
@@ -4444,9 +4468,6 @@
      "address": "서울특별시 서대문구 신촌역로 43",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 536
-     },
      "weekly": [
       [
        0,
@@ -4510,7 +4531,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 536
+     },
+     "food": "샤브샤브"
     },
     {
      "id": "38bdc0b4-4e65-454a-a319-87a9eabc2302",
@@ -4528,9 +4553,6 @@
      "address": "서울특별시 서대문구 연세로 42-24",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 476
-     },
      "weekly": [
       [
        1,
@@ -4558,7 +4580,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "파스타·데이트: 라구식당 — 라구파스타와 라자냐가 유명한 골목 식당이에요.",
+       "line": "라구파스타와 라자냐가 유명한 골목 식당이에요.",
        "full": "파스타·데이트: 라구식당 — 라구파스타와 라자냐가 유명한 골목 식당이에요.",
        "sources": [
         {
@@ -4584,7 +4606,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 476
+     },
+     "food": "파스타"
     },
     {
      "id": "2304dc55-2036-4308-91c5-303e6bd4424a",
@@ -4602,9 +4628,6 @@
      "address": "서울특별시 서대문구 이화여대5길 5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 824
-     },
      "weekly": [
       [
        0,
@@ -4658,7 +4681,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 824
+     },
+     "food": "베이글"
     },
     {
      "id": "3949b566-021f-425c-8d0f-6fa870df0b33",
@@ -4676,9 +4703,6 @@
      "address": "서울특별시 서대문구 명물길 27-18",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 403
-     },
      "weekly": [
       [
        0,
@@ -4711,7 +4735,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 403
+     },
+     "food": "타코"
     },
     {
      "id": "ba9f1c54-a9e4-4aa6-bb9d-a9aa0188ec71",
@@ -4729,9 +4757,6 @@
      "address": "서울특별시 서대문구 이화여대길 77-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 766
-     },
      "weekly": [
       [
        0,
@@ -4764,7 +4789,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 766
+     },
+     "food": "화덕피자"
     },
     {
      "id": "dd9f9462-30a1-43c7-b2bf-293484fd8641",
@@ -4782,9 +4811,6 @@
      "address": "서울특별시 마포구 양화로19길 2",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 1124
-     },
      "weekly": [
       [
        0,
@@ -4848,7 +4874,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 1124
+     },
+     "food": "물갈비"
     },
     {
      "id": "d3d52d9b-d2ea-42d3-9c3e-1339e3e96175",
@@ -4866,9 +4896,6 @@
      "address": "서울특별시 서대문구 명물길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 398
-     },
      "weekly": [
       [
        1,
@@ -4932,7 +4959,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 398
+     },
+     "food": "초밥"
     },
     {
      "id": "fdcae581-9fae-4da9-b8a0-2cbda6212ade",
@@ -4950,9 +4981,6 @@
      "address": "서울특별시 서대문구 연세로7안길 34-4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 386
-     },
      "weekly": [
       [
        0,
@@ -4985,7 +5013,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 386
+     },
+     "food": "국밥"
     },
     {
      "id": "65bec0c0-76f3-4f1c-8b85-cc7d96c57ca4",
@@ -5003,9 +5035,6 @@
      "address": "서울특별시 서대문구 연세로11길 27",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 440
-     },
      "weekly": [
       [
        0,
@@ -5069,7 +5098,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 440
+     },
+     "food": "돈가스"
     },
     {
      "id": "1442b872-66c1-4999-9250-cb9a4afac47e",
@@ -5087,9 +5120,6 @@
      "address": "서울특별시 서대문구 연세로5나길 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 231
-     },
      "weekly": [
       [
        0,
@@ -5153,7 +5183,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 231
+     },
+     "food": "샤브샤브"
     },
     {
      "id": "98129644-bb43-41ed-b049-164d3326f7ba",
@@ -5171,9 +5205,6 @@
      "address": "서울특별시 서대문구 명물길 50-7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 453
-     },
      "weekly": [
       [
        0,
@@ -5237,7 +5268,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 453
+     },
+     "food": "중식"
     },
     {
      "id": "2308a4f1-b81a-4f6f-a37f-5df4a7bd881f",
@@ -5255,9 +5290,6 @@
      "address": "서울특별시 서대문구 신촌로 61-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 362
-     },
      "weekly": [
       [
        0,
@@ -5321,7 +5353,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 362
+     },
+     "food": "돈가스"
     },
     {
      "id": "523f22de-96ef-4fda-a071-2e5f5bb7e377",
@@ -5339,9 +5375,6 @@
      "address": "서울특별시 서대문구 연세로4길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 220
-     },
      "weekly": [
       [
        0,
@@ -5405,7 +5438,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 220
+     },
+     "food": "닭한마리"
     },
     {
      "id": "9a4b58c2-8fbe-418f-a588-16f9fe1a88c8",
@@ -5423,9 +5460,6 @@
      "address": "서울특별시 서대문구 신촌로 149",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 527
-     },
      "weekly": [
       [
        0,
@@ -5458,7 +5492,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 527
+     },
+     "food": "덮밥"
     },
     {
      "id": "767fc332-f603-4820-a391-953181ae02e3",
@@ -5476,9 +5514,6 @@
      "address": "서울특별시 서대문구 명물길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 260
-     },
      "weekly": [
       [
        0,
@@ -5506,7 +5541,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "중식·딤섬: 청화원 — 우육도삭면, 딤섬, 크림새우 등을 먹을 수 있어요.",
+       "line": "우육도삭면, 딤섬, 크림새우 등을 먹을 수 있어요.",
        "full": "중식·딤섬: 청화원 — 우육도삭면, 딤섬, 크림새우 등을 먹을 수 있어요.",
        "sources": [
         {
@@ -5537,7 +5572,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 260
+     },
+     "food": "중식"
     },
     {
      "id": "92404f49-7268-4a8e-8f3d-42cfe42ebaf2",
@@ -5555,9 +5594,6 @@
      "address": "서울특별시 서대문구 연세로7안길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 389
-     },
      "weekly": [
       [
        0,
@@ -5590,7 +5626,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 389
+     },
+     "food": "타코"
     },
     {
      "id": "6c10d441-2e55-4c20-9515-02f824d4d4dc",
@@ -5608,9 +5648,6 @@
      "address": "서울특별시 서대문구 연세로7안길 34-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 398
-     },
      "weekly": [
       [
        1,
@@ -5649,7 +5686,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 398
+     },
+     "food": "곱창"
     },
     {
      "id": "8482ea1b-8e9b-465c-8e56-a850df76b8f4",
@@ -5667,9 +5708,6 @@
      "address": "서울특별시 서대문구 연세로7안길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 363
-     },
      "weekly": [
       [
        0,
@@ -5733,7 +5771,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 363
+     },
+     "food": "케밥"
     },
     {
      "id": "4c711df1-c37e-41ed-a2b5-359b4a7b2780",
@@ -5751,9 +5793,6 @@
      "address": "서울특별시 서대문구 연세로5다길 28-4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 307
-     },
      "weekly": [
       [
        1,
@@ -5812,7 +5851,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 307
+     },
+     "food": "회"
     },
     {
      "id": "1d50dbb8-73ce-4a40-b683-c731cff7c148",
@@ -5830,9 +5873,6 @@
      "address": "서울특별시 서대문구 연세로7안길 14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 345
-     },
      "weekly": [
       [
        0,
@@ -5896,7 +5936,11 @@
        ],
        "sources_total": 9
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 345
+     },
+     "food": "마라탕"
     }
    ],
    "weeks": [
@@ -5963,7 +6007,7 @@
       {
        "ai": "Gemini 3.5 Flash-Lite",
        "week": "2026-12-20",
-       "line": "맛있는 타르트와 아기자기한 감성: 파이홀 (Piehole)",
+       "line": "맛있는 타르트와 아기자기한 감성",
        "full": "맛있는 타르트와 아기자기한 감성: 파이홀 (Piehole)",
        "sources": [
         {
@@ -6461,7 +6505,7 @@
       {
        "ai": "Gemini 3.5 Flash-Lite",
        "week": "2026-12-20",
-       "line": "아늑하고 따뜻한 산장 감성: 댓커피 로스터스",
+       "line": "아늑하고 따뜻한 산장 감성",
        "full": "아늑하고 따뜻한 산장 감성: 댓커피 로스터스",
        "sources": [
         {
@@ -6605,9 +6649,6 @@
      "address": "서울특별시 마포구 신촌로12가길 18",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 305
-     },
      "weekly": [
       [
        2,
@@ -6635,7 +6676,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "아늑한 분위기와 디저트 — 콜린스커피",
+       "line": "아늑한 분위기와 디저트",
        "full": "아늑한 분위기와 디저트 — 콜린스커피",
        "sources": [
         {
@@ -6768,7 +6809,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 305
+     }
     },
     {
      "id": "79aa44b8-c020-482d-b2f4-a8c13ebfdb79",
@@ -6787,9 +6831,6 @@
      "address": "서울특별시 서대문구 명물길 36-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 386
-     },
      "weekly": [
       [
        1,
@@ -6887,7 +6928,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 386
+     }
     },
     {
      "id": "f0ebf753-d987-4ea4-98d9-08a0beb2dcab",
@@ -6908,9 +6952,6 @@
      "address": "서울특별시 서대문구 연세로 36",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 407
-     },
      "weekly": [
       [
        2,
@@ -7051,7 +7092,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 407
+     }
     },
     {
      "id": "48669044-27bb-4827-a6ca-cd2278ad5e63",
@@ -7216,9 +7260,6 @@
      "address": "서울특별시 마포구 서강로 138",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 137
-     },
      "weekly": [
       [
        0,
@@ -7321,7 +7362,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 137
+     }
     },
     {
      "id": "58f58613-f2bd-4971-a841-74b6067ff939",
@@ -7579,9 +7623,6 @@
      "address": "서울특별시 서대문구 연세로 3-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 89
-     },
      "weekly": [
       [
        2,
@@ -7605,7 +7646,10 @@
       10,
       5
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "sinchon": 89
+     }
     },
     {
      "id": "da9a2806-7f24-4be1-b5d1-a3e8a7b661ac",
@@ -8120,9 +8164,6 @@
      "address": "서울특별시 마포구 고산길 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 194
-     },
      "weekly": [
       [
        1,
@@ -8225,7 +8266,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 194
+     },
+     "note": "화요일 휴무"
     },
     {
      "id": "66808d1b-5bef-4dce-b215-2de9818650a9",
@@ -8552,9 +8597,6 @@
      "address": "서울특별시 서대문구 연세로12길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 449
-     },
      "weekly": [
       [
        0,
@@ -8582,7 +8624,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "넓은 자리에서 공부·작업 — 프롬하츠커피 신촌점",
+       "line": "넓은 자리에서 공부·작업",
        "full": "넓은 자리에서 공부·작업 — 프롬하츠커피 신촌점",
        "sources": [
         {
@@ -8603,7 +8645,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 449
+     }
     },
     {
      "id": "d9ebf967-ce0b-4ca9-a130-5bd6cc4e882b",
@@ -8743,9 +8788,6 @@
      "address": "서울특별시 서대문구 명물길 18",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 296
-     },
      "weekly": [
       [
        1,
@@ -8833,7 +8875,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 296
+     }
     },
     {
      "id": "9e4808fa-2b56-4624-a257-475b6cf80a1b",
@@ -8852,9 +8897,6 @@
      "address": "서울특별시 서대문구 연세로7안길 42",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 415
-     },
      "weekly": [
       [
        2,
@@ -8932,7 +8974,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 415
+     }
     },
     {
      "id": "dcf32692-07bd-425f-a78a-3fc22f450338",
@@ -8951,9 +8996,6 @@
      "address": "서울특별시 서대문구 이화여대3길 42-19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 663
-     },
      "weekly": [
       [
        1,
@@ -9026,7 +9068,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 663
+     }
     },
     {
      "id": "03063fdf-c217-421a-9e53-40f63dd5756a",
@@ -9206,9 +9251,6 @@
      "address": "서울특별시 서대문구 명물길 36-6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 362
-     },
      "weekly": [
       [
        0,
@@ -9272,7 +9314,10 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 362
+     }
     },
     {
      "id": "2785d88f-5971-450c-af8d-e675a9c015bd",
@@ -9290,9 +9335,6 @@
      "address": "서울특별시 서대문구 연세로12길 37-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 491
-     },
      "weekly": [
       [
        0,
@@ -9356,7 +9398,10 @@
        ],
        "sources_total": 12
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 491
+     }
     },
     {
      "id": "3fda4725-d54b-41b7-b7f7-6f3464f584cb",
@@ -9374,9 +9419,6 @@
      "address": "서울특별시 마포구 서강로 121",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 292
-     },
      "weekly": [
       [
        0,
@@ -9440,7 +9482,10 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 292
+     }
     },
     {
      "id": "4cf8dcd9-1427-46bb-b995-bdec7e311e0f",
@@ -9458,9 +9503,6 @@
      "address": "서울특별시 서대문구 연세로 8-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 138
-     },
      "weekly": [
       [
        0,
@@ -9519,7 +9561,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 138
+     }
     },
     {
      "id": "ed3e1e4c-993c-48dd-a1e4-6462c6d76c4f",
@@ -9537,9 +9582,6 @@
      "address": "서울특별시 서대문구 이화여대길 45",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 870
-     },
      "weekly": [
       [
        1,
@@ -9578,7 +9620,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 870
+     }
     },
     {
      "id": "47c0011f-2d4b-4fa1-92fc-d553c44a834c",
@@ -9596,9 +9641,6 @@
      "address": "서울특별시 서대문구 연세로 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 329
-     },
      "weekly": [
       [
        0,
@@ -9657,7 +9699,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 329
+     }
     },
     {
      "id": "12372e25-1cd6-44dd-b2ed-7b611cd2c1ed",
@@ -9675,9 +9720,6 @@
      "address": "서울특별시 서대문구 명물길 36-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 386
-     },
      "weekly": [
       [
        0,
@@ -9736,7 +9778,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 386
+     }
     },
     {
      "id": "f17a76b1-65d5-497a-a859-f97d38857a3f",
@@ -9754,9 +9799,6 @@
      "address": "서울특별시 서대문구 신촌역로 43",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 536
-     },
      "weekly": [
       [
        0,
@@ -9820,7 +9862,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 536
+     }
     }
    ],
    "weeks": [
@@ -10019,9 +10064,6 @@
      "address": "서울특별시 서대문구 연세로 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 252
-     },
      "weekly": [
       [
        3,
@@ -10162,7 +10204,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 252
+     }
     },
     {
      "id": "df2e14bd-17db-4c20-81e7-50f6cbd0056b",
@@ -10182,9 +10227,6 @@
      "address": "서울특별시 서대문구 연세로9길 10-7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 421
-     },
      "weekly": [
       [
        3,
@@ -10301,7 +10343,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 421
+     }
     },
     {
      "id": "b19a2f2d-22cd-4072-9f7a-aa21ad985b9a",
@@ -10321,9 +10366,6 @@
      "address": "서울특별시 서대문구 연세로12길 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 447
-     },
      "weekly": [
       [
        2,
@@ -10445,7 +10487,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 447
+     }
     },
     {
      "id": "7a6d0a60-f67d-4c46-be40-47501ba1e032",
@@ -10465,9 +10510,6 @@
      "address": "서울특별시 마포구 신촌로20길 34",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 198
-     },
      "weekly": [
       [
        3,
@@ -10594,7 +10636,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 198
+     }
     },
     {
      "id": "6af86c2e-8377-4e9e-b036-03a86c446593",
@@ -10709,9 +10754,6 @@
      "address": "서울특별시 서대문구 이화여대7길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 727
-     },
      "weekly": [
       [
        1,
@@ -10809,7 +10851,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 727
+     }
     },
     {
      "id": "409a2396-e8ad-4702-b178-4883b69e81d4",
@@ -11161,9 +11206,6 @@
      "address": "서울특별시 서대문구 명물길 41",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 419
-     },
      "weekly": [
       [
        1,
@@ -11227,7 +11269,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 419
+     }
     },
     {
      "id": "d8760209-0dce-4b29-b848-4730361ad59c",
@@ -11515,7 +11560,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "신촌로12가길 34.",
+       "line": null,
        "full": "꽃비가내려온숲길 — 신촌로12가길 34. 예약제로 운영하는 편이고, 꽃다발은 2만 5천 원부터 안내돼 있어요. 예산을 정해 주문하고 싶다면 문의해 보세요. 휴무일이 안내돼 있으니 방문 전 확인을 추천해요. (daangn.com)",
        "sources": [
         {
@@ -11536,7 +11581,8 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "note": "예약 필수"
     },
     {
      "id": "eb51f84f-425c-4e42-9216-02b2f64aad0b",
@@ -11635,9 +11681,6 @@
      "address": "서울특별시 서대문구 신촌로 149",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 527
-     },
      "weekly": [
       [
        1,
@@ -11701,7 +11744,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 527
+     }
     },
     {
      "id": "b4b58407-0129-4e90-8227-ac9ab30d1752",
@@ -11881,9 +11927,6 @@
      "address": "서울특별시 서대문구 연세로2다길 100",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 597
-     },
      "weekly": [
       [
        0,
@@ -11947,7 +11990,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 597
+     }
     },
     {
      "id": "3c6e46cb-b124-4e6b-8581-80ec6ccab4a7",
@@ -12041,9 +12087,6 @@
      "address": "서울특별시 마포구 서강로11길 22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 417
-     },
      "weekly": [
       [
        1,
@@ -12107,7 +12150,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 417
+     }
     },
     {
      "id": "d3c48337-d9b6-4f39-8b94-33683fa97c9f",
@@ -12337,9 +12383,6 @@
      "address": "서울특별시 서대문구 이화여대7길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 741
-     },
      "weekly": [
       [
        0,
@@ -12403,7 +12446,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 741
+     }
     },
     {
      "id": "b57a43b6-f56c-4c19-b07a-32b1abc51092",
@@ -12509,7 +12555,7 @@
       {
        "ai": "Gemini 3.5 Flash-Lite",
        "week": "2026-12-06",
-       "line": "가성비 좋은 꽃다발을 찾는다면: 데이지꽃",
+       "line": null,
        "full": "가성비 좋은 꽃다발을 찾는다면: 데이지꽃",
        "sources": [
         {
@@ -12603,9 +12649,6 @@
      "address": "서울특별시 서대문구 연세로9길 3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 364
-     },
      "weekly": [
       [
        0,
@@ -12633,7 +12676,7 @@
       {
        "ai": "Google AI Overviews",
        "week": "2026-12-13",
-       "line": "전통 화원 스타일 및 화환: 연세꽃화원.",
+       "line": "전통 화원 스타일 및 화환",
        "full": "전통 화원 스타일 및 화환: 연세꽃화원.",
        "sources": [
         {
@@ -12669,7 +12712,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 364
+     }
     }
    ],
    "weeks": [
@@ -12709,9 +12755,6 @@
      "address": "서울특별시 마포구 신촌로 134",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 324
-     },
      "weekly": [
       [
        6,
@@ -12945,7 +12988,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 324
+     }
     },
     {
      "id": "2cef8017-2f47-45ce-99ff-c36d15970836",
@@ -13250,7 +13296,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "늦은 밤이나 새벽에도 운동하고 싶다면 — 피아트짐 신촌점",
+       "line": null,
        "full": "늦은 밤이나 새벽에도 운동하고 싶다면 — 피아트짐 신촌점",
        "sources": [
         {
@@ -14386,9 +14432,6 @@
      "address": "서울특별시 서대문구 연세로9길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 431
-     },
      "weekly": [
       [
        1,
@@ -14452,7 +14495,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 431
+     }
     },
     {
      "id": "2db99a88-2402-4b75-8726-64d540f1f654",
@@ -14729,9 +14775,6 @@
      "address": "서울특별시 서대문구 신촌로 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 824
-     },
      "weekly": [
       [
        0,
@@ -14785,7 +14828,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 824
+     }
     },
     {
      "id": "44802f04-dd3e-44c2-ad41-e35b16ba7be3",
@@ -15052,9 +15098,6 @@
      "address": "서울특별시 서대문구 이화여대2길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 875
-     },
      "weekly": [
       [
        0,
@@ -15078,7 +15121,10 @@
       20,
       18
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "sinchon": 875
+     }
     },
     {
      "id": "540832af-07a2-44a0-9ba4-0c3b8f195e61",
@@ -15512,9 +15558,6 @@
      "address": "서울특별시 서대문구 신촌로 99",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 66
-     },
      "weekly": [
       [
        5,
@@ -15684,7 +15727,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 66
+     }
     },
     {
      "id": "44089e66-c6ba-4d66-b37d-80558a87afed",
@@ -15870,9 +15916,6 @@
      "address": "서울특별시 서대문구 연세로 26-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 318
-     },
      "weekly": [
       [
        1,
@@ -15979,7 +16022,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 318
+     }
     },
     {
      "id": "86462e4f-7768-4a06-9a97-6add7a5f182f",
@@ -16000,9 +16046,6 @@
      "address": "서울특별시 서대문구 연세로 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 417
-     },
      "weekly": [
       [
        3,
@@ -16138,7 +16181,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 417
+     }
     },
     {
      "id": "49e3b948-35e0-43ba-bb33-543536b7cc50",
@@ -16284,9 +16330,6 @@
      "address": "서울특별시 서대문구 연세로5가길 1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 226
-     },
      "weekly": [
       [
        2,
@@ -16403,7 +16446,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 226
+     }
     },
     {
      "id": "3cdcf906-ecce-4d04-b5ec-884dceaa3ef5",
@@ -16539,7 +16585,8 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "note": "예약 필수"
     },
     {
      "id": "06581a6a-f6db-46ab-bac6-305bdc61c0b2",
@@ -16664,9 +16711,6 @@
      "address": "서울특별시 서대문구 신촌로 77",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 193
-     },
      "weekly": [
       [
        1,
@@ -16744,7 +16788,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 193
+     }
     },
     {
      "id": "efb722ba-abb4-4f91-9394-a78f6c5ccb7f",
@@ -17020,9 +17067,6 @@
      "address": "서울특별시 서대문구 명물길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 328
-     },
      "weekly": [
       [
        2,
@@ -17086,7 +17130,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 328
+     }
     },
     {
      "id": "37094a5d-24f7-4f86-8a1b-4e9b23cb707f",
@@ -17299,9 +17346,6 @@
      "address": "서울특별시 서대문구 연세로 21",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 273
-     },
      "weekly": [
       [
        0,
@@ -17389,7 +17433,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 273
+     }
     },
     {
      "id": "d45ae440-59a7-498b-a8df-7f17afb4b425",
@@ -17473,9 +17520,6 @@
      "address": "서울특별시 서대문구 연세로 8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 119
-     },
      "weekly": [
       [
        1,
@@ -17499,7 +17543,10 @@
       16,
       11
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "sinchon": 119
+     }
     },
     {
      "id": "a6f34f4d-cf3f-42d2-a24e-82d0dff31e93",
@@ -17872,9 +17919,6 @@
      "address": "서울특별시 서대문구 이화여대7길 46",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 676
-     },
      "weekly": [
       [
        0,
@@ -17937,7 +17981,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 676
+     },
+     "note": "예약 필수"
     },
     {
      "id": "549b96b5-856a-4912-ba5b-7063cb091fd2",
@@ -17955,9 +18003,6 @@
      "address": "서울특별시 서대문구 명물길 72",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 510
-     },
      "weekly": [
       [
        1,
@@ -18006,7 +18051,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 510
+     },
+     "note": "월요일 휴무"
     },
     {
      "id": "05144078-e21d-4a56-96ae-cc868891c6bd",
@@ -18136,9 +18185,6 @@
      "address": "서울특별시 마포구 광성로 17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 549
-     },
      "weekly": [
       [
        1,
@@ -18187,7 +18233,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 549
+     },
+     "note": "월요일 휴무"
     },
     {
      "id": "563fe1ab-7ca8-44b2-8ca8-e2a38b4c9502",
@@ -18286,9 +18336,6 @@
      "address": "서울특별시 서대문구 신촌로 73",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 250
-     },
      "weekly": [
       [
        1,
@@ -18347,7 +18394,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 250
+     }
     },
     {
      "id": "93e7ec75-cc93-4525-96ca-8733eb75a885",
@@ -18446,9 +18496,6 @@
      "address": "서울특별시 서대문구 연세로 32",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 368
-     },
      "weekly": [
       [
        0,
@@ -18487,7 +18534,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 368
+     }
     },
     {
      "id": "fbd379d2-3383-47b3-9e8e-887e3062f103",
@@ -18505,9 +18555,6 @@
      "address": "서울특별시 서대문구 이화여대길 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 834
-     },
      "weekly": [
       [
        0,
@@ -18546,7 +18593,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 834
+     }
     },
     {
      "id": "4db3cb47-5ab2-4264-9fcf-1d9793d0161b",
@@ -18564,9 +18614,6 @@
      "address": "서울특별시 마포구 신촌로 118-2",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 183
-     },
      "weekly": [
       [
        0,
@@ -18615,7 +18662,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 183
+     }
     },
     {
      "id": "b60d2009-fef3-414d-b46d-0c946c020b24",
@@ -18633,9 +18683,6 @@
      "address": "서울특별시 서대문구 신촌로 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 824
-     },
      "weekly": [
       [
        0,
@@ -18684,7 +18731,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 824
+     }
     }
    ],
    "weeks": [
@@ -18820,9 +18870,6 @@
      "address": "서울특별시 마포구 서강로 135",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 149
-     },
      "weekly": [
       [
        3,
@@ -18944,7 +18991,11 @@
        ],
        "sources_total": 14
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 149
+     },
+     "note": "예약 권장"
     },
     {
      "id": "a269e551-b3c1-4b28-87cc-1a910553b45b",
@@ -19082,9 +19133,6 @@
      "address": "서울특별시 서대문구 신촌역로 4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 588
-     },
      "weekly": [
       [
        3,
@@ -19157,7 +19205,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 588
+     }
     },
     {
      "id": "045c49cf-f9da-44e5-a0dd-6b95161f6b5a",
@@ -19521,7 +19572,8 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "note": "수요일 휴무 · 예약 필수"
     },
     {
      "id": "fb02a145-f897-4491-8fc5-24b3773b9515",
@@ -20187,9 +20239,6 @@
      "address": "서울특별시 마포구 대흥로24길 24",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 955
-     },
      "weekly": [
       [
        0,
@@ -20253,7 +20302,10 @@
        ],
        "sources_total": 14
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 955
+     }
     },
     {
      "id": "84201980-8ec0-4a74-a398-f73296e8bcc8",
@@ -20464,9 +20516,6 @@
      "address": "서울특별시 서대문구 연세로5길 38",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 185
-     },
      "weekly": [
       [
        1,
@@ -20530,7 +20579,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 185
+     }
     },
     {
      "id": "d3b09cca-49a5-484e-8333-f44cbed9ccd3",
@@ -21448,7 +21500,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "처음 시작하거나 그룹 수업을 원하면 — 뉴바디필라테스 신촌점",
+       "line": null,
        "full": "처음 시작하거나 그룹 수업을 원하면 — 뉴바디필라테스 신촌점",
        "sources": [
         {
@@ -21998,9 +22050,6 @@
      "address": "서울특별시 서대문구 연세로5길 26",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 208
-     },
      "weekly": [
       [
        2,
@@ -22088,7 +22137,10 @@
        ],
        "sources_total": 18
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 208
+     }
     },
     {
      "id": "14110f29-bfa0-4616-985b-60c96a7f97a5",
@@ -22311,9 +22363,6 @@
      "address": "서울특별시 서대문구 이화여대5길 35",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 689
-     },
      "weekly": [
       [
        0,
@@ -22377,7 +22426,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 689
+     }
     },
     {
      "id": "1a7d02b8-34d3-4b9a-9000-c2682e0dd466",
@@ -22395,9 +22447,6 @@
      "address": "서울특별시 마포구 신촌로 160",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 586
-     },
      "weekly": [
       [
        0,
@@ -22461,7 +22510,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 586
+     }
     },
     {
      "id": "9245a58e-bc32-480d-92a1-bd1a7031397a",
@@ -22651,9 +22703,6 @@
      "address": "서울특별시 마포구 광성로 41",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 584
-     },
      "weekly": [
       [
        1,
@@ -22717,7 +22766,10 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 584
+     }
     },
     {
      "id": "f1a1a2e2-9d7f-4f21-bcaa-ad2d5e7a9e78",
@@ -23420,9 +23472,6 @@
      "address": "서울특별시 서대문구 이화여대길 79",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 760
-     },
      "weekly": [
       [
        0,
@@ -23486,7 +23535,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 760
+     }
     },
     {
      "id": "e5b3ca6b-5462-45fd-ab2a-afb9f2f9330f",
@@ -23754,7 +23806,7 @@
       {
        "ai": "Claude Haiku 5.5",
        "week": "2026-12-06",
-       "line": "1:1부터 그룹까지 선택하고 싶다면: 비브필라테스",
+       "line": null,
        "full": "1:1부터 그룹까지 선택하고 싶다면: 비브필라테스",
        "sources": [
         {
@@ -23808,9 +23860,6 @@
      "address": "서울특별시 마포구 백범로 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
-     "dist_m": {
-      "sinchon": 194
-     },
      "weekly": [
       [
        0,
@@ -23874,7 +23923,10 @@
        ],
        "sources_total": 18
       }
-     ]
+     ],
+     "dist_m": {
+      "sinchon": 194
+     }
     }
    ],
    "weeks": [

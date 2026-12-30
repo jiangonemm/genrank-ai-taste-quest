@@ -47,9 +47,6 @@
      "address": "서울특별시 강남구 강남대로96길 22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 231
-     },
      "weekly": [
       [
        1,
@@ -113,7 +110,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 231
+     },
+     "food": "파스타"
     },
     {
      "id": "0ff5e5ff-8384-47fa-8042-4935aa41c702",
@@ -159,7 +160,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "특별한 날 — 밍글스: 청담동의 모던 한식 다이닝.",
+       "line": "청담동의 모던 한식 다이닝.",
        "full": "특별한 날 — 밍글스: 청담동의 모던 한식 다이닝.",
        "sources": [
         {
@@ -794,9 +795,6 @@
      "address": "서울특별시 강남구 테헤란로1길 20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 186
-     },
      "weekly": [
       [
        1,
@@ -850,7 +848,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 186
+     },
+     "food": "한우"
     },
     {
      "id": "0f939b77-cae2-4b6e-81e3-57cd7ba33b68",
@@ -868,9 +870,6 @@
      "address": "서울특별시 강남구 봉은사로1길 27",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 999
-     },
      "weekly": [
       [
        1,
@@ -934,7 +933,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 999
+     },
+     "food": "곱창"
     },
     {
      "id": "5fc12176-ba79-439b-bb47-8c593b7c779d",
@@ -1101,7 +1104,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "혼밥·가벼운 한 끼 — 1992 덮밥&짜글이 강남본점: 덮밥이나 짜글이 메뉴가 있어 혼자 먹기 편해요.",
+       "line": "덮밥이나 짜글이 메뉴가 있어 혼자 먹기 편해요.",
        "full": "혼밥·가벼운 한 끼 — 1992 덮밥&짜글이 강남본점: 덮밥이나 짜글이 메뉴가 있어 혼자 먹기 편해요.",
        "sources": [
         {
@@ -1141,9 +1144,6 @@
      "address": "서울특별시 강남구 테헤란로5길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 205
-     },
      "weekly": [
       [
        1,
@@ -1241,7 +1241,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 205
+     },
+     "food": "해장국"
     },
     {
      "id": "df82d9a1-aa60-46ac-a863-4b35e213869f",
@@ -1260,9 +1264,6 @@
      "address": "서울특별시 강남구 강남대로102길 15",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 476
-     },
      "weekly": [
       [
        0,
@@ -1334,7 +1335,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 476
+     },
+     "food": "퓨전 한식"
     },
     {
      "id": "3846f5c3-2c79-48d7-9b0a-31919433346c",
@@ -1585,9 +1590,6 @@
      "address": "서울특별시 강남구 역삼로3길 20-4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 466
-     },
      "weekly": [
       [
        1,
@@ -1651,7 +1653,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 466
+     },
+     "food": "순대·국밥"
     },
     {
      "id": "b4dd58bd-c138-4fd3-aaa8-fbfcfea41b89",
@@ -1750,9 +1756,6 @@
      "address": "서울특별시 강남구 강남대로100길 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 432
-     },
      "weekly": [
       [
        1,
@@ -1785,7 +1788,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 432
+     },
+     "food": "삼겹살"
     },
     {
      "id": "e80f66c9-f130-4854-949e-a71df78c8853",
@@ -1884,9 +1891,6 @@
      "address": "서울특별시 서초구 사평대로 365",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 826
-     },
      "weekly": [
       [
        1,
@@ -1950,7 +1954,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 826
+     },
+     "food": "김치찌개"
     },
     {
      "id": "af449df8-7068-4341-b7cc-4ddbfbf92cfb",
@@ -1968,9 +1976,6 @@
      "address": "서울특별시 강남구 도곡로 112",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1023
-     },
      "weekly": [
       [
        0,
@@ -2024,7 +2029,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1023
+     },
+     "food": "막국수"
     },
     {
      "id": "c4d690f8-b6f4-43bb-a4d6-96408c118718",
@@ -2166,7 +2175,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "데이트·퓨전 한식 — 모아 강남: 전복버섯버터솥밥, 곤드레크림수제비처럼 익숙한 한식 재료를 색다르게 즐기기 좋아요.",
+       "line": "전복버섯버터솥밥, 곤드레크림수제비처럼 익숙한 한식 재료를 색다르게 즐기기 좋아요.",
        "full": "데이트·퓨전 한식 — 모아 강남: 전복버섯버터솥밥, 곤드레크림수제비처럼 익숙한 한식 재료를 색다르게 즐기기 좋아요.",
        "sources": [
         {
@@ -2441,9 +2450,6 @@
      "address": "서울특별시 강남구 강남대로 338",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 560
-     },
      "weekly": [
       [
        1,
@@ -2546,7 +2552,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 560
+     },
+     "food": "양식"
     },
     {
      "id": "2ac777d2-6f48-454d-a3c1-5a92dd5a04eb",
@@ -2660,9 +2670,6 @@
      "address": "서울특별시 강남구 역삼로1길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 436
-     },
      "weekly": [
       [
        0,
@@ -2726,7 +2733,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 436
+     },
+     "food": "갈비탕"
     },
     {
      "id": "393e1100-3e82-4a11-ae0a-0b05df14fe6d",
@@ -2744,9 +2755,6 @@
      "address": "서울특별시 강남구 강남대로102길 23",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 518
-     },
      "weekly": [
       [
        0,
@@ -2779,7 +2787,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 518
+     },
+     "food": "쌈밥"
     },
     {
      "id": "5aef9feb-9a2e-4118-8abe-81fd3eeac56f",
@@ -2797,9 +2809,6 @@
      "address": "서울특별시 강남구 강남대로 358",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 366
-     },
      "weekly": [
       [
        0,
@@ -2863,7 +2872,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 366
+     },
+     "food": "돈가스"
     },
     {
      "id": "89383382-63ae-4f79-9ab5-d4db2efc56e9",
@@ -2881,9 +2894,6 @@
      "address": "서울특별시 강남구 강남대로106길 9",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 576
-     },
      "weekly": [
       [
        1,
@@ -2922,7 +2932,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 576
+     },
+     "food": "고기구이"
     },
     {
      "id": "f6b2e595-b3fa-4f37-9021-418b90d158ac",
@@ -2940,9 +2954,6 @@
      "address": "서울특별시 강남구 강남대로84길 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 287
-     },
      "weekly": [
       [
        1,
@@ -2966,7 +2977,11 @@
       25,
       null
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "gangnam": 287
+     },
+     "food": "한식"
     },
     {
      "id": "8de56df9-0cc2-45c1-a9e0-4a4cf5ece2be",
@@ -2984,9 +2999,6 @@
      "address": "서울특별시 강남구 테헤란로25길 15-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 752
-     },
      "weekly": [
       [
        0,
@@ -3025,7 +3037,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 752
+     },
+     "food": "갈비국밥"
     },
     {
      "id": "b64f0073-6958-4d82-a33f-948e6dbfaec0",
@@ -3043,9 +3059,6 @@
      "address": "서울특별시 강남구 논현로79길 62",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 567
-     },
      "weekly": [
       [
        0,
@@ -3073,7 +3086,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "해산물·룸 식사 — 고래불: 동해안 해산물과 점심 돌솥밥 메뉴가 있고, 전 좌석이 룸이라 모임이나 조용한 식사에 잘 맞아요.",
+       "line": "동해안 해산물과 점심 돌솥밥 메뉴가 있고, 전 좌석이 룸이라 모임이나 조용한 식사에 잘 맞아요.",
        "full": "해산물·룸 식사 — 고래불: 동해안 해산물과 점심 돌솥밥 메뉴가 있고, 전 좌석이 룸이라 모임이나 조용한 식사에 잘 맞아요.",
        "sources": [
         {
@@ -3094,7 +3107,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 567
+     },
+     "food": "해산물"
     },
     {
      "id": "9a58254d-c8a2-45b7-85ae-96d192fa0d68",
@@ -3112,9 +3129,6 @@
      "address": "서울특별시 강남구 강남대로96길 12",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 194
-     },
      "weekly": [
       [
        0,
@@ -3173,7 +3187,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 194
+     },
+     "food": "닭갈비"
     },
     {
      "id": "07eff7d8-624d-4c75-bf00-c9d19a52741e",
@@ -3191,9 +3209,6 @@
      "address": "서울특별시 강남구 강남대로98길 27",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 349
-     },
      "weekly": [
       [
        0,
@@ -3217,7 +3232,11 @@
       47,
       null
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "gangnam": 349
+     },
+     "food": "피자"
     },
     {
      "id": "013c881e-4dbf-4371-8b64-ce950e45d346",
@@ -3235,9 +3254,6 @@
      "address": "서울특별시 강남구 테헤란로1길 28-9",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 280
-     },
      "weekly": [
       [
        0,
@@ -3296,7 +3312,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 280
+     },
+     "food": "닭볶음탕"
     },
     {
      "id": "126b3010-f83d-4905-9a74-713fb6a87011",
@@ -3314,9 +3334,6 @@
      "address": "서울특별시 강남구 역삼로 216",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1154
-     },
      "weekly": [
       [
        0,
@@ -3355,7 +3372,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1154
+     },
+     "food": "국수"
     },
     {
      "id": "d72517a0-9a74-4b27-a2be-13cc06b5c584",
@@ -3373,9 +3394,6 @@
      "address": "서울특별시 강남구 테헤란로 129",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 448
-     },
      "weekly": [
       [
        0,
@@ -3408,7 +3426,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 448
+     },
+     "food": "파스타"
     },
     {
      "id": "855bb9ea-0021-43e6-a3fb-0e540b659deb",
@@ -3426,9 +3448,6 @@
      "address": "서울특별시 강남구 테헤란로6길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 252
-     },
      "weekly": [
       [
        1,
@@ -3492,7 +3511,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 252
+     },
+     "food": "한식"
     },
     {
      "id": "8eb6f525-40ec-449d-99c1-1a05d0cdf94c",
@@ -3510,9 +3533,6 @@
      "address": "서울특별시 강남구 테헤란로1길 28-5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 271
-     },
      "weekly": [
       [
        0,
@@ -3576,7 +3596,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 271
+     },
+     "food": "훠궈"
     },
     {
      "id": "5646374a-06d4-4bd4-969b-aabf70b4eb93",
@@ -3594,9 +3618,6 @@
      "address": "서울특별시 강남구 강남대로102길 16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 462
-     },
      "weekly": [
       [
        1,
@@ -3660,7 +3681,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 462
+     },
+     "food": "양식"
     },
     {
      "id": "30b149ae-bef0-430a-8e13-2ab035a13a22",
@@ -3678,9 +3703,6 @@
      "address": "서울특별시 서초구 사평대로55길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1000
-     },
      "weekly": [
       [
        0,
@@ -3719,7 +3741,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1000
+     },
+     "food": "이탈리안"
     },
     {
      "id": "570869d4-8482-4cfb-8228-268696fb4ebd",
@@ -3737,9 +3763,6 @@
      "address": "서울특별시 강남구 테헤란로4길 15",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 217
-     },
      "weekly": [
       [
        0,
@@ -3803,7 +3826,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 217
+     },
+     "food": "족발"
     },
     {
      "id": "b5c6a781-0449-409f-9c8c-226ba867eb0f",
@@ -3821,9 +3848,6 @@
      "address": "서울특별시 강남구 학동로2길 56",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1170
-     },
      "weekly": [
       [
        1,
@@ -3862,7 +3886,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1170
+     },
+     "food": "해산물"
     },
     {
      "id": "2859668e-32b3-4cda-aa3f-41fafff48faf",
@@ -3880,9 +3908,6 @@
      "address": "서울특별시 강남구 테헤란로27길 29",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1009
-     },
      "weekly": [
       [
        0,
@@ -3921,7 +3946,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1009
+     },
+     "food": "칼국수"
     },
     {
      "id": "44d732c0-3b7b-4e99-a07c-ea3c488422c5",
@@ -3939,9 +3968,6 @@
      "address": "서울특별시 서초구 서초대로78길 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 303
-     },
      "weekly": [
       [
        0,
@@ -4000,7 +4026,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 303
+     },
+     "food": "카이센동"
     },
     {
      "id": "ae7fc954-5569-4c00-8828-63d6709e8c78",
@@ -4018,9 +4048,6 @@
      "address": "서울특별시 서초구 서초대로74길 23",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 273
-     },
      "weekly": [
       [
        0,
@@ -4053,7 +4080,12 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 273
+     },
+     "food": "카이센동",
+     "note": "주말 휴무"
     },
     {
      "id": "7304d3d6-4106-42ac-a7f6-5922803ffaf5",
@@ -4071,9 +4103,6 @@
      "address": "서울특별시 강남구 강남대로94길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 137
-     },
      "weekly": [
       [
        0,
@@ -4137,7 +4166,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 137
+     },
+     "food": "우대갈비"
     },
     {
      "id": "31fd4516-c9a1-4e05-9f00-dc503b9fb522",
@@ -4155,9 +4188,6 @@
      "address": "서울특별시 강남구 강남대로110길 19-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 673
-     },
      "weekly": [
       [
        1,
@@ -4201,7 +4231,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 673
+     },
+     "food": "돈가스"
     },
     {
      "id": "57fae576-f9c3-4b68-96e4-35edde1725da",
@@ -4219,9 +4253,6 @@
      "address": "서울특별시 서초구 서초대로74길 29",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 341
-     },
      "weekly": [
       [
        0,
@@ -4280,7 +4311,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 341
+     },
+     "food": "막국수"
     },
     {
      "id": "ec0a2c2f-fd18-48fc-90db-62d14d519e0e",
@@ -4298,9 +4333,6 @@
      "address": "서울특별시 강남구 강남대로120길 12",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1050
-     },
      "weekly": [
       [
        0,
@@ -4364,7 +4396,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1050
+     },
+     "food": "포차"
     },
     {
      "id": "4c1c69c7-c2bd-4f8e-831b-7cabb86f5280",
@@ -4382,9 +4418,6 @@
      "address": "서울특별시 강남구 테헤란로 152",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 791
-     },
      "weekly": [
       [
        0,
@@ -4448,7 +4481,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 791
+     },
+     "food": "일식"
     }
    ],
    "weeks": [
@@ -4488,9 +4525,6 @@
      "address": "서울특별시 강남구 테헤란로4길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 331
-     },
      "weekly": [
       [
        3,
@@ -4734,7 +4768,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 331
+     }
     },
     {
      "id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
@@ -4945,9 +4982,6 @@
      "address": "서울특별시 강남구 강남대로102길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 539
-     },
      "weekly": [
       [
        2,
@@ -5097,7 +5131,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 539
+     }
     },
     {
      "id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
@@ -5118,9 +5155,6 @@
      "address": "서울특별시 강남구 봉은사로6길 39",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 522
-     },
      "weekly": [
       [
        3,
@@ -5270,7 +5304,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 522
+     }
     },
     {
      "id": "64d35328-3350-4020-8f90-8e02c67de96d",
@@ -5290,9 +5327,6 @@
      "address": "서울특별시 강남구 강남대로102길 21",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 505
-     },
      "weekly": [
       [
        2,
@@ -5434,7 +5468,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 505
+     }
     },
     {
      "id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
@@ -5455,9 +5492,6 @@
      "address": "서울특별시 강남구 강남대로102길 34",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 563
-     },
      "weekly": [
       [
        1,
@@ -5628,7 +5662,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 563
+     }
     },
     {
      "id": "40cddba0-f09c-48f2-aa00-c866b14fb1ff",
@@ -6702,9 +6739,6 @@
      "address": "서울특별시 강남구 강남대로 358",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 366
-     },
      "weekly": [
       [
        2,
@@ -6802,7 +6836,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 366
+     }
     },
     {
      "id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
@@ -7266,9 +7303,6 @@
      "address": "서울특별시 강남구 봉은사로4길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 547
-     },
      "weekly": [
       [
        1,
@@ -7332,7 +7366,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 547
+     }
     },
     {
      "id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
@@ -7497,9 +7534,6 @@
      "address": "서울특별시 강남구 봉은사로4길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 500
-     },
      "weekly": [
       [
        0,
@@ -7563,7 +7597,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 500
+     }
     },
     {
      "id": "6688a497-984d-4018-b3f8-3003bf9bee19",
@@ -7581,9 +7618,6 @@
      "address": "서울특별시 강남구 강남대로94길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 137
-     },
      "weekly": [
       [
        1,
@@ -7642,7 +7676,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 137
+     }
     }
    ],
    "weeks": [
@@ -7680,9 +7717,6 @@
      "address": "서울특별시 강남구 테헤란로 101",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 76
-     },
      "weekly": [
       [
        2,
@@ -7828,7 +7862,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 76
+     }
     },
     {
      "id": "725df9a2-cb36-4a89-8f44-148e3a231afc",
@@ -7979,9 +8016,6 @@
      "address": "서울특별시 강남구 강남대로 340",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 535
-     },
      "weekly": [
       [
        2,
@@ -8077,7 +8111,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 535
+     }
     },
     {
      "id": "967408ed-a15a-4193-a8f8-f6157b5a7dbb",
@@ -8339,7 +8376,8 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "note": "일요일 휴무"
     },
     {
      "id": "7895baa1-ad31-4a59-8685-7765ce160c09",
@@ -9035,9 +9073,6 @@
      "address": "서울특별시 강남구 논현로79길 62",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 567
-     },
      "weekly": [
       [
        1,
@@ -9140,7 +9175,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 567
+     }
     },
     {
      "id": "69a552d0-790e-418d-8470-1072fa891f21",
@@ -9360,9 +9398,6 @@
      "address": "서울특별시 강남구 강남대로114길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 930
-     },
      "weekly": [
       [
        1,
@@ -9421,7 +9456,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 930
+     }
     },
     {
      "id": "745d3f8f-f2b1-4ed3-a587-a88bf50e1d4c",
@@ -9467,7 +9505,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "압구정·도산공원 쪽에서 분위기 있게: CHEZSUA 쉐수아 — 도산대로35길에 있는 플라워숍으로, 예약·배달도 안내돼 있어요.",
+       "line": "도산대로35길에 있는 플라워숍으로, 예약·배달도 안내돼 있어요.",
        "full": "압구정·도산공원 쪽에서 분위기 있게: CHEZSUA 쉐수아 — 도산대로35길에 있는 플라워숍으로, 예약·배달도 안내돼 있어요.",
        "sources": [
         {
@@ -10215,9 +10253,6 @@
      "address": "서울특별시 강남구 봉은사로 123",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 840
-     },
      "weekly": [
       [
        1,
@@ -10250,7 +10285,10 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 840
+     }
     },
     {
      "id": "aa8d34fe-52f3-4760-9be2-c20ed3846aa1",
@@ -10496,9 +10534,6 @@
      "address": "서울특별시 강남구 테헤란로19길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 635
-     },
      "weekly": [
       [
        0,
@@ -10562,7 +10597,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 635
+     }
     },
     {
      "id": "270484a2-8d73-42e9-a330-2a4bef968754",
@@ -10580,9 +10618,6 @@
      "address": "서울특별시 강남구 논현로95길 29-13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 651
-     },
      "weekly": [
       [
        0,
@@ -10646,7 +10681,10 @@
        ],
        "sources_total": 10
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 651
+     }
     },
     {
      "id": "de31cfb4-682b-48bb-b113-4bd9fed530ba",
@@ -10664,9 +10702,6 @@
      "address": "서울특별시 서초구 사평대로55길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 860
-     },
      "weekly": [
       [
        1,
@@ -10730,7 +10765,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 860
+     }
     },
     {
      "id": "238fe973-0140-41c4-ae87-7acf943b2d54",
@@ -10748,9 +10786,6 @@
      "address": "서울특별시 강남구 테헤란로 101",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 76
-     },
      "weekly": [
       [
        0,
@@ -10809,7 +10844,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 76
+     }
     }
    ],
    "weeks": [
@@ -10874,7 +10912,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "넓은 공간·부대시설을 중시하면 — 헬스보이짐 강남역점",
+       "line": null,
        "full": "넓은 공간·부대시설을 중시하면 — 헬스보이짐 강남역점",
        "sources": [
         {
@@ -11088,7 +11126,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "강남역에서 가깝고 늦게까지 운동: 스포애니 강남역1호점 — 강남역 4번 출구에서 도보 1분.",
+       "line": "강남역 4번 출구에서 도보 1분.",
        "full": "강남역에서 가깝고 늦게까지 운동: 스포애니 강남역1호점 — 강남역 4번 출구에서 도보 1분.",
        "sources": [
         {
@@ -11201,9 +11239,6 @@
      "address": "서울특별시 강남구 논현로 406",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1018
-     },
      "weekly": [
       [
        1,
@@ -11231,7 +11266,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "시간 제약 없이 운동하고 싶으면 — 애니타임피트니스 역삼점",
+       "line": null,
        "full": "시간 제약 없이 운동하고 싶으면 — 애니타임피트니스 역삼점",
        "sources": [
         {
@@ -11276,7 +11311,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1018
+     }
     },
     {
      "id": "3bf1232a-6372-4287-8fc2-096bb9826d8c",
@@ -11510,9 +11548,6 @@
      "address": "서울특별시 강남구 강남대로 382",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 122
-     },
      "weekly": [
       [
        3,
@@ -11629,7 +11664,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 122
+     }
     },
     {
      "id": "23265de2-c17f-488a-9b3a-ec854db85c31",
@@ -11649,9 +11687,6 @@
      "address": "서울특별시 강남구 도곡로3길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 840
-     },
      "weekly": [
       [
        2,
@@ -11763,7 +11798,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 840
+     }
     },
     {
      "id": "35b4be34-b0dc-4d17-bddf-0cad488ecd72",
@@ -12157,9 +12195,6 @@
      "address": "서울특별시 서초구 강남대로 327",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 678
-     },
      "weekly": [
       [
        1,
@@ -12223,7 +12258,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 678
+     }
     },
     {
      "id": "c68cdd5a-b9b3-40a9-aee3-2df65d5c2a50",
@@ -12521,9 +12559,6 @@
      "address": "서울특별시 강남구 역삼로8길 15",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 776
-     },
      "weekly": [
       [
        1,
@@ -12580,7 +12615,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "기구 다양성·쾌적함 우선: 저스트짐 — 강남역 4번 출구에서 도보 약 11분.",
+       "line": "강남역 4번 출구에서 도보 약 11분.",
        "full": "기구 다양성·쾌적함 우선: 저스트짐 — 강남역 4번 출구에서 도보 약 11분.",
        "sources": [
         {
@@ -12601,7 +12636,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 776
+     }
     },
     {
      "id": "4a0f8eed-4bd1-4467-b032-d56d5ef5498e",
@@ -12730,9 +12768,6 @@
      "address": "서울특별시 강남구 논현로 513",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 857
-     },
      "weekly": [
       [
        0,
@@ -12786,7 +12821,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 857
+     }
     },
     {
      "id": "441177f3-33dc-44fb-874c-e2c5014cdc67",
@@ -13552,9 +13590,6 @@
      "address": "서울특별시 강남구 테헤란로 152",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 791
-     },
      "weekly": [
       [
        0,
@@ -13618,7 +13653,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 791
+     }
     }
    ],
    "weeks": [
@@ -14008,7 +14046,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "청담 쪽에서 커트·펌: 비오른헤어 청담점 — 강남구청역에서 도보 약 3분.",
+       "line": "강남구청역에서 도보 약 3분.",
        "full": "청담 쪽에서 커트·펌: 비오른헤어 청담점 — 강남구청역에서 도보 약 3분.",
        "sources": [
         {
@@ -14169,9 +14207,6 @@
      "address": "서울특별시 강남구 강남대로 376",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 176
-     },
      "weekly": [
       [
        2,
@@ -14296,7 +14331,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 176
+     },
+     "note": "예약 권장"
     },
     {
      "id": "1f94d8cd-e868-4fc3-a11d-d45947c7eff2",
@@ -14316,9 +14355,6 @@
      "address": "서울특별시 강남구 테헤란로6길 47",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 438
-     },
      "weekly": [
       [
        1,
@@ -14440,7 +14476,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 438
+     }
     },
     {
      "id": "d4e03b68-7cfc-49de-ba2b-5a8e8cb1481e",
@@ -14487,7 +14526,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "청담에서 두피 케어까지: 라리엔 강남점 — 강남역 12번 출구 근처이며, 아베다 컨셉 살롱으로 두피·헤드스파를 함께 찾는 분에게 잘 맞아요.",
+       "line": "강남역 12번 출구 근처이며, 아베다 컨셉 살롱으로 두피·헤드스파를 함께 찾는 분에게 잘 맞아요.",
        "full": "청담에서 두피 케어까지: 라리엔 강남점 — 강남역 12번 출구 근처이며, 아베다 컨셉 살롱으로 두피·헤드스파를 함께 찾는 분에게 잘 맞아요.",
        "sources": [
         {
@@ -14946,7 +14985,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "강남역 가까운 곳: 준오헤어 강남역 2호점 — 강남역 10번 출구에서 도보 약 3분이고, 여러 디자이너의 스타일을 보고 고르기 편해요.",
+       "line": "강남역 10번 출구에서 도보 약 3분이고, 여러 디자이너의 스타일을 보고 고르기 편해요.",
        "full": "강남역 가까운 곳: 준오헤어 강남역 2호점 — 강남역 10번 출구에서 도보 약 3분이고, 여러 디자이너의 스타일을 보고 고르기 편해요.",
        "sources": [
         {
@@ -15263,9 +15302,6 @@
      "address": "서울특별시 강남구 테헤란로 105",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 90
-     },
      "weekly": [
       [
        1,
@@ -15358,7 +15394,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 90
+     }
     },
     {
      "id": "b4297c11-64bf-4ac7-8d23-7108c56d2dd5",
@@ -15404,7 +15443,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "강남역 가까운 무난한 선택: 준오헤어 강남역화이트점 — 강남역 9·10번 출구에서 도보 1분, 매일 운영한다고 안내합니다.",
+       "line": "강남역 9·10번 출구에서 도보 1분, 매일 운영한다고 안내합니다.",
        "full": "강남역 가까운 무난한 선택: 준오헤어 강남역화이트점 — 강남역 9·10번 출구에서 도보 1분, 매일 운영한다고 안내합니다.",
        "sources": [
         {
@@ -15462,9 +15501,6 @@
      "address": "서울특별시 강남구 테헤란로1길 28-8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 256
-     },
      "weekly": [
       [
        1,
@@ -15497,7 +15533,10 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 256
+     }
     },
     {
      "id": "7ffd3ef7-3060-4688-b65d-19525301ec4c",
@@ -15657,9 +15696,6 @@
      "address": "서울특별시 강남구 강남대로 340",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 535
-     },
      "weekly": [
       [
        0,
@@ -15708,7 +15744,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 535
+     }
     },
     {
      "id": "7f44bc51-5796-48ec-8d21-8bbd24d30636",
@@ -15797,9 +15836,6 @@
      "address": "서울특별시 서초구 서초대로74길 45",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 481
-     },
      "weekly": [
       [
        0,
@@ -15827,7 +15863,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "강남역에서 펌·레이어드컷: 에이치브라운헤어 강남역점 — 레이어드컷과 빌드펌·물결펌 같은 스타일을 주로 내세우고, 디자이너별 예약도 가능해요.",
+       "line": "레이어드컷과 빌드펌·물결펌 같은 스타일을 주로 내세우고, 디자이너별 예약도 가능해요.",
        "full": "강남역에서 펌·레이어드컷: 에이치브라운헤어 강남역점 — 레이어드컷과 빌드펌·물결펌 같은 스타일을 주로 내세우고, 디자이너별 예약도 가능해요.",
        "sources": [
         {
@@ -15848,7 +15884,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 481
+     }
     },
     {
      "id": "7c247713-835d-41cc-82ca-e77f7c3e2492",
@@ -16210,9 +16249,6 @@
      "address": "서울특별시 강남구 강남대로102길 22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 490
-     },
      "weekly": [
       [
        0,
@@ -16266,7 +16302,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 490
+     }
     },
     {
      "id": "cb52d48b-5ffc-4021-b849-4ddc634b9454",
@@ -16284,9 +16323,6 @@
      "address": "서울특별시 강남구 강남대로110길 14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 660
-     },
      "weekly": [
       [
        0,
@@ -16335,7 +16371,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 660
+     }
     },
     {
      "id": "f73a445d-b8f5-4283-880b-00964f63873d",
@@ -16353,9 +16392,6 @@
      "address": "서울특별시 강남구 강남대로98길 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 327
-     },
      "weekly": [
       [
        0,
@@ -16414,7 +16450,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 327
+     }
     },
     {
      "id": "de0de09e-3cc5-445c-8357-5a63ff22459b",
@@ -16432,9 +16471,6 @@
      "address": "서울특별시 서초구 강남대로 337",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 561
-     },
      "weekly": [
       [
        0,
@@ -16493,7 +16529,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 561
+     }
     },
     {
      "id": "1b1da199-5fb6-4ab3-a043-732045fb87ed",
@@ -16511,9 +16550,6 @@
      "address": "서울특별시 서초구 강남대로 463",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 679
-     },
      "weekly": [
       [
        0,
@@ -16577,7 +16613,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 679
+     }
     },
     {
      "id": "8ac0496a-e8b7-4ccc-84ff-3c6d87914b28",
@@ -16595,9 +16634,6 @@
      "address": "서울특별시 강남구 테헤란로4길 40",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
-     "dist_m": {
-      "gangnam": 333
-     },
      "weekly": [
       [
        0,
@@ -16646,7 +16682,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 333
+     }
     }
    ],
    "weeks": [
@@ -17375,7 +17414,8 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "note": "예약 필수"
     },
     {
      "id": "48259f82-2c1f-40fe-9bc0-8946b5dc08de",
@@ -17460,7 +17500,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "조용한 스파 분위기와 아로마 관리를 원한다면 — 에스클래스스파 강남본점",
+       "line": null,
        "full": "조용한 스파 분위기와 아로마 관리를 원한다면 — 에스클래스스파 강남본점",
        "sources": [
         {
@@ -19170,9 +19210,6 @@
      "address": "서울특별시 서초구 사임당로 158",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 686
-     },
      "weekly": [
       [
        0,
@@ -19216,7 +19253,10 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 686
+     }
     }
    ],
    "weeks": [
@@ -19254,9 +19294,6 @@
      "address": "서울특별시 서초구 강남대로51길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 756
-     },
      "weekly": [
       [
        2,
@@ -19417,7 +19454,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 756
+     }
     },
     {
      "id": "fd5b073b-d4e6-478f-9dd3-577b1fc16c2e",
@@ -19437,9 +19477,6 @@
      "address": "서울특별시 강남구 도곡로 120",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1035
-     },
      "weekly": [
       [
        3,
@@ -19532,7 +19569,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1035
+     }
     },
     {
      "id": "0205ff78-8351-47be-917d-b826df9ff55e",
@@ -19829,9 +19869,6 @@
      "address": "서울특별시 강남구 테헤란로8길 22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 331
-     },
      "weekly": [
       [
        0,
@@ -19859,7 +19896,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "강남역 — 플랭크 필라테스: 강남역 효성해링턴타워에 있어 접근성이 좋아요.",
+       "line": "강남역 효성해링턴타워에 있어 접근성이 좋아요.",
        "full": "강남역 — 플랭크 필라테스: 강남역 효성해링턴타워에 있어 접근성이 좋아요.",
        "sources": [
         {
@@ -19924,7 +19961,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 331
+     }
     },
     {
      "id": "c8df3cf2-2649-4775-b1c4-263e690ea1a1",
@@ -20009,7 +20049,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "강남역·선릉역 / 체형교정·재활 중심: 브릿필라테스 — 1:1, 2:1, 소규모 3:1 수업을 운영하고 두 지점이 있어 출퇴근 동선에 맞춰 고르기 좋아 보여요.",
+       "line": "1:1, 2:1, 소규모 3:1 수업을 운영하고 두 지점이 있어 출퇴근 동선에 맞춰 고르기 좋아 보여요.",
        "full": "강남역·선릉역 / 체형교정·재활 중심: 브릿필라테스 — 1:1, 2:1, 소규모 3:1 수업을 운영하고 두 지점이 있어 출퇴근 동선에 맞춰 고르기 좋아 보여요.",
        "sources": [
         {
@@ -20460,9 +20500,6 @@
      "address": "서울특별시 서초구 사임당로 178",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 660
-     },
      "weekly": [
       [
        0,
@@ -20555,7 +20592,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 660
+     }
     },
     {
      "id": "e3dfeb21-a978-49f1-802e-49a3ac9358c7",
@@ -21259,7 +21299,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "청담역 / 개인레슨과 그룹수업을 함께 비교: 마이필라테스 청담 — 1:1 레슨과 그룹 클래스를 모두 안내하고, 코어얼라인 수업도 운영해요.",
+       "line": "1:1 레슨과 그룹 클래스를 모두 안내하고, 코어얼라인 수업도 운영해요.",
        "full": "청담역 / 개인레슨과 그룹수업을 함께 비교: 마이필라테스 청담 — 1:1 레슨과 그룹 클래스를 모두 안내하고, 코어얼라인 수업도 운영해요.",
        "sources": [
         {
@@ -21825,9 +21865,6 @@
      "address": "서울특별시 서초구 강남대로51길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 756
-     },
      "weekly": [
       [
        0,
@@ -21876,7 +21913,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 756
+     }
     },
     {
      "id": "2a81ffe8-a02d-4d20-8f1e-46d0b08b6505",
@@ -21975,9 +22015,6 @@
      "address": "서울특별시 서초구 사임당로 175",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 561
-     },
      "weekly": [
       [
        1,
@@ -22026,7 +22063,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 561
+     }
     },
     {
      "id": "0fe57eed-df59-446e-98fc-265c5c837d4d",
@@ -22044,9 +22084,6 @@
      "address": "서울특별시 서초구 강남대로55길 9-11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 323
-     },
      "weekly": [
       [
        0,
@@ -22105,7 +22142,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 323
+     }
     },
     {
      "id": "158a653d-ac85-4c5b-94bb-afddcec312d1",
@@ -22123,9 +22163,6 @@
      "address": "서울특별시 강남구 테헤란로33길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1111
-     },
      "weekly": [
       [
        1,
@@ -22189,7 +22226,10 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1111
+     }
     },
     {
      "id": "7c89fb63-438f-4706-8061-354a11bd4a18",
@@ -22207,9 +22247,6 @@
      "address": "서울특별시 강남구 도곡로25길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 1179
-     },
      "weekly": [
       [
        1,
@@ -22263,7 +22300,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 1179
+     }
     },
     {
      "id": "11987496-2ed5-49ba-9236-5a99b161f7b6",
@@ -22281,9 +22321,6 @@
      "address": "서울특별시 강남구 강남대로116길 34",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 973
-     },
      "weekly": [
       [
        1,
@@ -22347,7 +22384,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 973
+     }
     },
     {
      "id": "9d1156a3-8baf-4df6-8f52-4bb436c69f74",
@@ -22365,9 +22405,6 @@
      "address": "서울특별시 서초구 사임당로 143",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 723
-     },
      "weekly": [
       [
        0,
@@ -22431,7 +22468,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 723
+     }
     },
     {
      "id": "d4949fcd-a074-4239-887a-7faf8724b102",
@@ -22449,9 +22489,6 @@
      "address": "서울특별시 강남구 논현로85길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 762
-     },
      "weekly": [
       [
        0,
@@ -22500,7 +22537,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 762
+     }
     },
     {
      "id": "05f7bd3a-3e56-4845-b9ae-db1c3305d5ed",
@@ -22518,9 +22558,6 @@
      "address": "서울특별시 강남구 강남대로94길 86",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "gangnam": 625
-     },
      "weekly": [
       [
        0,
@@ -22548,7 +22585,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "역삼역 — 캐나다필라테스: 6:1 그룹 수업과 개인 레슨을 운영해요.",
+       "line": "6:1 그룹 수업과 개인 레슨을 운영해요.",
        "full": "역삼역 — 캐나다필라테스: 6:1 그룹 수업과 개인 레슨을 운영해요.",
        "sources": [
         {
@@ -22574,7 +22611,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "gangnam": 625
+     }
     }
    ],
    "weeks": [

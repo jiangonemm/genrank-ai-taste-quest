@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Write one page per station and purpose, plus sitemap.xml.
+"""Write one page per station, plus sitemap.xml.
 
 index.html is the source. Each page is a copy of it with its own title,
 description, preview image and list of nearby shops in the HTML, so search
 engines and link previews see real content without running JavaScript.
+The old {station}/care/ addresses only forward to the station page.
 Run after editing index.html (fetch_data.py runs it after every refresh):
   python3 scripts/build_pages.py
 """
@@ -14,11 +15,7 @@ SITE = "https://jiangonemm.github.io/genrank-ai-taste-quest/"
 NEAR_M = 1000  # keep equal to NEAR_M in index.html
 # One data file per GenRank district, in the order the stations are listed
 FILES = ["snapshot.json", "seongdong.json", "seodaemun.json", "gangnam.json"]
-ALT = "우리 동네 첫 코스 승차권"
-
-
-def path_of(station, purpose):
-    return f"{station}/" + ("care/" if purpose == "care" else "")
+ALT = "우리 동네 첫 코스 티켓"
 
 
 def near_shops(cat, station, cats):
@@ -58,6 +55,24 @@ def put(doc, name, content):
     return doc
 
 
+def finding(districts):
+    """The line on the first screen: how many places to eat all the AIs agree on.
+
+    Snapshots keep only the most-mentioned shops, so check that none left out could count:
+    a shop every AI named has at least as many mentions as there are AIs."""
+    n = total = 0
+    for d in districts:
+        cat = next(c for c in d["categories"] if c["leaf"] == "places-dining")
+        ais, by = len(d["panel"]), sorted((s["mentions_4w"] for s in cat["shops"]), reverse=True)
+        assert cat["entities_total"] <= len(by) or by[29] < ais, "a shop left out could be named by every AI"
+        n += sum(s["models_agreeing"] == ais for s in cat["shops"])
+        total += cat["entities_total"]
+    said = ("AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요." if not n else f"AI 6개가 다 같이 꼽은 맛집은 {n}곳뿐이에요.")
+    where = "·".join(d["region_label"] for d in districts)
+    return (f'<p class="slotnote fine"><b>{said} <i class="nb">그럼, 뽑아.</i></b>'
+            f'최근 4주 {where} 맛집 {total // 10 * 10}여 곳 기준<br><span class="nb">품질 순위는 아니에요.</span> 출처: GenRank.com</p>')
+
+
 def main():
     districts = []
     for name in FILES:
@@ -70,22 +85,18 @@ def main():
     e = html.escape
     pages = []
     for data, key, st in [(d, k, st) for _, d in districts for k, st in d["stations"].items()]:
-        for purpose in ("today", "care"):
-            cats = [c for c in data["categories"] if c["purpose"] == purpose]
-            groups = [(c, near_shops(c, key, cats)) for c in cats]
-            groups = [(c, shops) for c, shops in groups if shops]
-            labels = "·".join(c["label"].split("·")[0] for c, _ in groups)
-            today = purpose == "today"
-            pages.append({
-                "station": key, "purpose": purpose, "path": path_of(key, purpose), "date": data["fetched_at"][:10], "groups": groups,
-                "name": st["name"], "count": sum(len(s) for _, s in groups),
-                "weeks": ", ".join(sorted({c["week_start"] for c, _ in groups})),
-                "link": f"{st['name']} · " + ("오늘 바로" if today else "나를 돌보기"),
-                "title": f"{st['name']} " + (f"오늘의 첫 코스 — {labels}" if today else f"나를 돌보는 3곳 — {labels}"),
-                "desc": (f"{st['name']}이 처음이라면. AI가 언급한 역 근처 {labels} 중에서 표를 뽑아 "
-                         + ("오늘 걸어 볼 첫 코스를 만들어 보세요." if today else "이번 주에 갈 3곳을 골라 보세요.")
-                         + " 출처: GenRank.com"),
-            })
+        cats = data["categories"]
+        groups = [(c, near_shops(c, key, cats)) for c in cats]
+        groups = [(c, shops) for c, shops in groups if shops]
+        labels = "·".join(c["label"].split("·")[0] for c, _ in groups)
+        pages.append({
+            "station": key, "path": f"{key}/", "date": data["fetched_at"][:10], "groups": groups,
+            "name": st["name"], "count": sum(len(s) for _, s in groups),
+            "weeks": ", ".join(sorted({c["week_start"] for c, _ in groups})),
+            "link": st["name"],
+            "title": f"{st['name']} 오늘의 첫 코스 — 맛집·카페·갈 곳",
+            "desc": f"{st['name']}이 처음인데 시간이 빈다면. AI가 언급한 역 근처 {labels} 중에서 티켓을 뽑아 3시간이나 반나절 코스를 만들어 보세요. 출처: GenRank.com",
+        })
 
     def links(root, current=None):
         return ('<nav aria-label="다른 코스">' + "".join(
@@ -93,9 +104,10 @@ def main():
 
     home = put(source, "page:head", head(
         "우리 동네 첫 코스 — 처음 온 역에서 시작하는 첫 코스",
-        "처음 온 동네에서 뭘 해야 할지 모를 때. AI가 언급한 동네 가게를 승차권으로 뽑아 첫 코스를 만들어 보세요. 출처: GenRank.com",
+        "처음 온 동네에서 뭘 해야 할지 모를 때. AI가 언급한 동네 가게를 티켓으로 뽑아 첫 코스를 만들어 보세요. 출처: GenRank.com",
         "", "home"))
     home = put(home, "page:near", '<section class="near" id="near"><h2>어느 역이 처음이세요?</h2>\n' + links("") + "\n</section>")
+    home = put(home, "page:fact", finding([d for _, d in districts]))
     places = {k: {"name": st["name"], "code": st["code"], "en": st["en"], "file": name}
               for name, d in districts for k, st in d["stations"].items()}
     home = put(home, "page:stations", '<script type="application/json" id="places">'
@@ -109,10 +121,12 @@ def main():
         for c, shops in p["groups"]:
             items = "".join(f"<li>{e(s['name'])} <span>{s['dist_m'][p['station']]:,}m · AI 6개 중 {s['models_agreeing']}개</span></li>"
                             for s in shops)
-            blocks.append(f'<h3>{e(c["label"])}</h3>\n<ul>{items}</ul>\n'
+            lost = sorted((s for s in c["shops"] if not s["lat"] and s["mentions_4w"] > 2), key=lambda s: -s["mentions_4w"])[:3]
+            lost = f'<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: {e(", ".join(s["name"] for s in lost))}</p>\n' if lost else ""
+            blocks.append(f'<h3>{e(c["label"])}</h3>\n<ul>{items}</ul>\n' + lost +
                           f'<a href="{e(c["genrank_url"])}" target="_blank" rel="noopener">GenRank에서 ‘{e(c["question"])}’ 보기</a>')
         near = (f'<section class="near" id="near"><h2>{e(p["name"])} 근처, AI가 언급한 가게</h2>\n'
-                f'<p>역에서 직선 1km 안에 있는 {p["count"]}곳이에요. 가까운 순서이고 품질 순위가 아니에요. <span class="nb">측정 주 {p["weeks"]}</span></p>\n'
+                f'<p>역에서 직선 1km 안에 있고 위치를 확인한 가게예요. <span class="nb">측정 주 {p["weeks"]}</span></p>\n'
                 f'<details><summary>{p["count"]}곳 모두 보기</summary>\n' + "\n".join(blocks) + "\n</details>\n"
                 + links(root, p) + "\n</section>")
         doc = put(home, "page:head", head(p["title"], p["desc"], p["path"], p["path"].strip("/").replace("/", "-")))
@@ -120,11 +134,18 @@ def main():
         tag = '<html lang="ko">'
         assert doc.count(tag) == 1
         doc = doc.replace(tag, f'<!-- Generated from index.html by scripts/build_pages.py. Do not edit. -->\n'
-                               f'<html lang="ko" data-root="{root}" data-station="{p["station"]}" data-purpose="{p["purpose"]}">')
+                               f'<html lang="ko" data-root="{root}" data-station="{p["station"]}">')
         out = os.path.join(ROOT, *p["path"].strip("/").split("/"))
         os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
             f.write(doc)
+        # Links to the old second course of this station keep working.
+        os.makedirs(os.path.join(out, "care"), exist_ok=True)
+        with open(os.path.join(out, "care", "index.html"), "w", encoding="utf-8") as f:
+            f.write(f'<!-- Generated by scripts/build_pages.py. Do not edit. -->\n<!DOCTYPE html>\n<html lang="ko">\n<head>\n<meta charset="utf-8">\n'
+                    f'<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta http-equiv="refresh" content="0; url=../">\n'
+                    + head(p["title"], p["desc"], p["path"], p["station"])
+                    + f'\n</head>\n<body><p><a href="../">{e(p["name"])} 오늘의 첫 코스 보기</a></p></body>\n</html>\n')
 
     urls = "".join(f"  <url><loc>{SITE}{path}</loc><lastmod>{date}</lastmod></url>\n"
                    for path, date in [("", max(p["date"] for p in pages))] + [(p["path"], p["date"]) for p in pages])

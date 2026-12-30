@@ -12,19 +12,20 @@ engines give you ten places scattered across five stations. This game gives
 you a course you can actually walk:
 
 1. Pick a station (망원역 Mangwon, 공덕역 Gongdeok, 성수역 Seongsu, 신촌역 Sinchon or
-   강남역 Gangnam) and a purpose:
-   - **오늘 바로 (Today)** — restaurants, cafes, florists: a course for today.
-   - **나를 돌보기 (Take care of me)** — gyms, hair salons, massage/spa,
-     pilates/yoga: a list of 3 places for this week, not a same-day route.
-2. Pull 5 tickets of real shops out of the machine. Each ticket shows how many of the 6 AI surfaces
-   GenRank measures mentioned the shop in the last 4 weeks.
-3. Keep 3 and redraw the rest once. Swap a ticket with a reason —
-   "too far" redraws something nearer (when coordinates are known),
-   "been there" excludes the shop.
-   Open a ticket to see one sentence an AI wrote about the shop, which of the 6 AIs
-   named it, the last four weeks and its position by mention count; "AI 답변 원문"
-   shows each AI's passage and the pages that answer cited.
-4. Get your course with Kakao Map search links and a copyable summary.
+   강남역 Gangnam). If you like, say how long you have: 3 hours or half a day.
+2. Press the red button. One ticket comes out at a time: a place to eat, then a cafe,
+   then somewhere to go (florist, gym, hair salon, massage/spa or pilates/yoga).
+   A place to eat says what it serves (족발, 돈가스, 라멘), read from the AI answers, the
+   shop's name or the public shop file (`data/food-types.json`).
+   Each ticket shows how many of the 6 AI surfaces GenRank measures mentioned the shop
+   in the last 4 weeks, one sentence an AI wrote about it and how often it was
+   mentioned. If an answer says the shop closes on a day or needs booking, the ticket says
+   so (AI 답변 기준). "AI 답변 원문" shows each AI's passage and the pages that answer cited.
+3. Keep it, or draw again. A shop that went by does not come back. Any step can be
+   skipped, and you can stop after any ticket. Shops an AI gave a reason for come out before those only named. With a time set, only shops that still fit it come out, and the page asks
+   whether you want one more when time is left.
+4. Get a course of 1 to 4 places on one ticket, with a rough total time, Kakao Map
+   walking directions and a copyable summary with a link back. Any one place can be changed later.
 
 ### Rarity is AI disagreement, not quality
 
@@ -83,8 +84,8 @@ GenRank key. To match all shops again, download the file from
 [data.go.kr](https://www.data.go.kr/data/15083033/fileData.do) and add
 `--places=서울.csv`. Shops without a location show no distance — distances are never
 invented. Walking time (TMAP) is planned; until a TMAP key is provisioned,
-the site shows straight-line distance (직선거리) where coordinates exist
-and map links everywhere. Per TMAP terms, TMAP results are never stored in
+the site shows a rough distance and walking time for each leg, always from the stop
+before it (straight line × 1.3, 67 m a minute, marked 약), and map links everywhere. Per TMAP terms, TMAP results are never stored in
 the weekly snapshot (no use beyond 24 hours); walking times will be
 computed live, and on TMAP failure only a labelled estimate is shown.
 
@@ -100,15 +101,16 @@ To add or refresh this for the shops already in the snapshot (same shops, same w
 ```bash
 GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
 python3 scripts/test_evidence.py   # tests, no key needed
-python3 scripts/test_stations.py   # every station has 5+ located shops per purpose
+python3 scripts/test_stations.py   # every station has enough located shops of each kind
 python3 scripts/test_locate.py     # the location matching rules
 ```
 
 ## Pages
 
-Each station and purpose has its own address, title, description, preview image
+Each station has its own address, title, description, preview image
 and shop list in the HTML: `/mangwon/`, `/gongdeok/`, `/seongsu/`,
-`/sinchon/`, `/gangnam/`, each with `care/` for the second purpose. They are generated from `index.html`, so edit only that file
+`/sinchon/`, `/gangnam/`. The older `care/` addresses forward to the station page.
+All of them are generated from `index.html`, so edit only that file
 and then run:
 
 ```bash
@@ -130,12 +132,12 @@ python3 -m http.server 8000
 Per contest rules:
 
 - **Muse**: first version of the fetch script, game logic and UI.
-- **Claude Code**: the current ticket-machine UI, the quotes, weekly counts and positions
+- **Claude Code**: the current ticket-machine UI, the quotes, weekly counts and closing-day notes
   (`scripts/evidence.py`), matching shop locations, changes to the draw rules, bug fixes,
   tests, and drafts of the text on the pages.
 - **GPT**: discussion of the idea.
 
-The team chose the theme, the draw-5-keep-3 rule and the visual direction, and reviewed
+The team chose the theme, the draw rules and the visual direction, and reviewed
 the data choices.
 
 Source: GenRank.com
@@ -143,13 +145,12 @@ Source: GenRank.com
 ## Visual design
 
 A pocket ticket machine. Brushed steel is the page, a dot-matrix sign shows the
-station, and a real shop ticket hangs out of the slot before the first press. Ticket
+station, and tickets slide out of the slot one at a time. Ticket
 color means category (one color per category, seven in total); orange means "press
-this", and a black check means "kept". Three kept tickets become one course ticket
-stamped with the measurement week. Its map places the shops by their real direction
-and rough distance from the station on a plain grid (the grid step is written under
-the map). It is not a street map, and the line shows order only; the button opens
-the walking route in KakaoMap.
+this", and a black check means "kept". The kept tickets become one course ticket
+stamped with the measurement week. Its map is a sketch (약도), not to scale: the stops keep
+their rough direction from each other, and each stretch says how far it is from the stop
+before. The button opens the walking route in KakaoMap.
 
 Illustrations are inline SVG; paper and steel textures are drawn once in the browser
 with canvas, so there are no image files. Fonts: Gothic A1 and Oswald (Google Fonts).

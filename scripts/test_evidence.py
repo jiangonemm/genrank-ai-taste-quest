@@ -191,5 +191,31 @@ class TicketLine(unittest.TestCase):
             self.assertIsNone(self.line(s), s)
 
 
+class Polish(unittest.TestCase):
+    def shop(self, line, full):
+        s = {"name": "가나식당 마포점", "quotes": [{"line": line, "full": full}]}
+        ev.polish(s)
+        return s
+
+    def test_sentence_without_leftovers(self):
+        for line, want in (("매콤한 한식: 가나식당 마포점 — 등갈비찜에 곤드레밥 조합.", "등갈비찜에 곤드레밥 조합."),
+                           ("넓은 공간, 친절한 응대 · -", "넓은 공간, 친절한 응대"),
+                           ("사운드 카페 &amp; 바예요.", "사운드 카페 & 바예요."),
+                           ("넓은 자리에서 공부·작업 — 가나식당 마포점", "넓은 자리에서 공부·작업"),
+                           ("월드컵로11길 67.", None), ("혼자 먹고 싶으면 — 가나식당 마포점", None)):
+            s = self.shop(line, line)
+            self.assertEqual(s["quotes"][0]["line"], want)
+            ev.polish(s)  # again: nothing more changes
+            self.assertEqual(s["quotes"][0]["line"], want)
+
+    def test_notice(self):
+        for full, want in (("가나식당 마포점: 매주 월요일 정기휴무이며", "월요일 휴무"), ("(매주 화요일 휴무, 주차 가능)", "화요일 휴무"),
+                           ("평일만 운영해 주말 방문은 불가합니다.", "주말 휴무"), ("100% 예약제로 운영됩니다.", "예약 필수"),
+                           ("월요일에 쉽니다. 예약을 권장합니다.", "월요일 휴무 · 예약 권장"),
+                           ("월요일 휴무 여부 방문 전 확인 권장", None), ("예약제 게장 정식", None),
+                           ("대형 바구니는 예약 주문을 권장합니다.", None), ("네이버 예약을 통한 할인", None)):
+            self.assertEqual(self.shop(None, full).get("note"), want, full)
+
+
 if __name__ == "__main__":
     unittest.main()

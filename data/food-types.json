@@ -1,0 +1,1104 @@
+{
+ "note": "What each 맛집 serves, shown on its ticket. Read from GenRank's AI answers (ai), the shop's own name (name) or, when neither says, the trade in the public shop file (public). `why` is the word it rests on. A shop that is not here shows 맛집.",
+ "shops": [
+  {
+   "id": "0bb8e362-5d0f-4fd0-a368-5298a3d2a1df",
+   "name": "굴다리식당",
+   "type": "김치찌개",
+   "from": "ai",
+   "why": "김치찌개"
+  },
+  {
+   "id": "aee80b5f-d4c3-462a-8f27-d96c44330a6e",
+   "name": "모연 마포본점",
+   "type": "한우",
+   "from": "ai",
+   "why": "한우"
+  },
+  {
+   "id": "548e1e3a-8528-4283-b288-e64331467ce3",
+   "name": "두껍삼 마포직영점",
+   "type": "돼지고기구이",
+   "from": "public",
+   "why": "돼지고기 구이/찜"
+  },
+  {
+   "id": "e03a4d69-9663-4cfe-83cd-714419dd4d08",
+   "name": "우월소곱창 마포직영점",
+   "type": "곱창",
+   "from": "name",
+   "why": "곱창"
+  },
+  {
+   "id": "298da71b-667f-49f8-b671-22b173695648",
+   "name": "일등식당",
+   "type": "뼈해장국",
+   "from": "ai",
+   "why": "뼈해장국"
+  },
+  {
+   "id": "faf243bf-5cc9-4817-a72a-682b2256a78a",
+   "name": "진대감 마포점",
+   "type": "차돌삼합",
+   "from": "ai",
+   "why": "차돌삼합"
+  },
+  {
+   "id": "84764e1f-2c92-4a97-87ea-15d07e31533e",
+   "name": "구자춘참치",
+   "type": "참치",
+   "from": "name",
+   "why": "참치"
+  },
+  {
+   "id": "c765c933-c847-4baa-86f4-292fede1fee2",
+   "name": "양심장어 마포점",
+   "type": "장어",
+   "from": "name",
+   "why": "장어"
+  },
+  {
+   "id": "e4670c54-392d-45dd-a5c8-fc7bc42e35b9",
+   "name": "오목집 마포점",
+   "type": "족발·보쌈",
+   "from": "public",
+   "why": "족발/보쌈"
+  },
+  {
+   "id": "dcf21c1d-5885-4627-952c-4f5a51954b14",
+   "name": "옥동식",
+   "type": "돼지국밥",
+   "from": "ai",
+   "why": "돼지국밥"
+  },
+  {
+   "id": "7bc985ba-e28b-448c-ab25-79c2cf8d5dd5",
+   "name": "월화식당",
+   "type": "삼겹살",
+   "from": "ai",
+   "why": "삼겹살"
+  },
+  {
+   "id": "6d30323a-70b3-4ca4-9dbe-f86977cdd3ff",
+   "name": "제주은희네해장국",
+   "type": "해장국",
+   "from": "name",
+   "why": "해장국"
+  },
+  {
+   "id": "1f9a1236-860a-4334-946f-f8207277de0f",
+   "name": "마포갈매기 본점",
+   "type": "갈매기살",
+   "from": "ai",
+   "why": "갈매기살"
+  },
+  {
+   "id": "61461728-f43f-48ea-9d1d-78ae652d277c",
+   "name": "을밀대 (마포본점)",
+   "type": "평양냉면",
+   "from": "ai",
+   "why": "평양냉면"
+  },
+  {
+   "id": "845fc06c-000e-47b8-b1c4-caa35e6ef3fa",
+   "name": "고기꾼김춘배 공덕직영점",
+   "type": "돼지고기구이",
+   "from": "public",
+   "why": "돼지고기 구이/찜"
+  },
+  {
+   "id": "7525a969-3a89-4a58-b032-f6ea4653c4c1",
+   "name": "비보피자 공덕점",
+   "type": "피자",
+   "from": "name",
+   "why": "피자"
+  },
+  {
+   "id": "4e9b7a28-dd6f-4870-bfb2-d54becce9dd0",
+   "name": "우이락 망원본점",
+   "type": "고추튀김",
+   "from": "ai",
+   "why": "고추튀김"
+  },
+  {
+   "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
+   "name": "을밀대",
+   "type": "평양냉면",
+   "from": "ai",
+   "why": "평양냉면"
+  },
+  {
+   "id": "d2015203-e81d-411a-9258-4a403ac4d52d",
+   "name": "청기와타운 마포점",
+   "type": "갈비",
+   "from": "ai",
+   "why": "갈비"
+  },
+  {
+   "id": "70505729-b2d3-4ecf-95cd-7db0491846c9",
+   "name": "고반식당블랙 마포본점",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "5cd2cac0-fd04-4a29-829d-db336f61b829",
+   "name": "궁전갈비",
+   "type": "돼지갈비",
+   "from": "ai",
+   "why": "돼지갈비"
+  },
+  {
+   "id": "978932b4-cf8e-424e-9fc4-543e7f4e70f0",
+   "name": "김막회",
+   "type": "막회",
+   "from": "name",
+   "why": "막회"
+  },
+  {
+   "id": "6601b78d-6924-4039-9783-4190371b09b6",
+   "name": "김태완 스시 마포 본점",
+   "type": "초밥",
+   "from": "ai",
+   "why": "초밥"
+  },
+  {
+   "id": "4f77224c-75ce-4bc7-b955-cfbb4cc61049",
+   "name": "대패상회",
+   "type": "돼지고기구이",
+   "from": "public",
+   "why": "돼지고기 구이/찜"
+  },
+  {
+   "id": "c9b60db7-aaea-4c36-8edd-9dc25984415a",
+   "name": "더센다이",
+   "type": "사시미",
+   "from": "ai",
+   "why": "사시미"
+  },
+  {
+   "id": "b2cf1d12-0395-41fd-bdd4-005b6b3d684a",
+   "name": "도깨비집 홍대",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "ff03dc0b-148f-4138-8964-e69852831511",
+   "name": "리파인 망원",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "ffe9fc88-f6fe-4478-a956-871eef292464",
+   "name": "마포1946 마포직영점",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "4e6a6b41-9a4b-4551-a0a1-0346ec8e54d3",
+   "name": "마포원조떡볶이",
+   "type": "떡볶이",
+   "from": "name",
+   "why": "떡볶이"
+  },
+  {
+   "id": "958edfb5-5eab-4444-82bf-3faec453f987",
+   "name": "마포유가궁중족발",
+   "type": "족발",
+   "from": "name",
+   "why": "족발"
+  },
+  {
+   "id": "4a486ef9-d93c-4cb7-b672-3dbeed779c90",
+   "name": "목포식당",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "ac0cb0eb-5b0e-44d3-a7f7-1919b5f4c83e",
+   "name": "산고을",
+   "type": "한식",
+   "from": "ai",
+   "why": "한식"
+  },
+  {
+   "id": "be6a69d0-0662-41c1-b1b7-dc4f6e05050e",
+   "name": "서산꽃게",
+   "type": "꽃게",
+   "from": "name",
+   "why": "꽃게"
+  },
+  {
+   "id": "f05c5afb-c534-4012-b6b8-15ba877b781c",
+   "name": "오르노 마포본점",
+   "type": "화덕피자",
+   "from": "ai",
+   "why": "화덕피자"
+  },
+  {
+   "id": "f89b24e6-109a-4750-8581-10a9ccdbbc7e",
+   "name": "장수갈매기",
+   "type": "갈매기살",
+   "from": "ai",
+   "why": "갈매기살"
+  },
+  {
+   "id": "8f012387-2c69-45a8-9424-27d7585c36a4",
+   "name": "중화복춘 골드",
+   "type": "중식",
+   "from": "public",
+   "why": "중국집"
+  },
+  {
+   "id": "4de5cf6f-eb41-4e63-b327-5b320a9fa12f",
+   "name": "청와옥 합정역직영점",
+   "type": "순댓국",
+   "from": "ai",
+   "why": "순댓국"
+  },
+  {
+   "id": "40761724-749f-4d01-b1e7-849ba8095748",
+   "name": "콘피 합정점",
+   "type": "카페",
+   "from": "public",
+   "why": "카페"
+  },
+  {
+   "id": "c8ae8462-5ec4-4ccf-9a8e-4388483abe29",
+   "name": "핏제리아오 합정역점",
+   "type": "화덕피자",
+   "from": "ai",
+   "why": "화덕피자"
+  },
+  {
+   "id": "20d5ac5b-d984-45c4-b3c4-adbed1c2c2fd",
+   "name": "합정옥",
+   "type": "곰탕",
+   "from": "ai",
+   "why": "곰탕"
+  },
+  {
+   "id": "9383f1d5-151c-40a8-881a-a76ba2a1ca01",
+   "name": "호계 합정본점",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "8753f467-47cc-4fcd-8d5a-32b64f088a40",
+   "name": "홍대화덕피자",
+   "type": "화덕피자",
+   "from": "name",
+   "why": "화덕피자"
+  },
+  {
+   "id": "e150e5ed-3ee7-4ae1-ac33-40f7053e1354",
+   "name": "황금콩밭",
+   "type": "두부요리",
+   "from": "ai",
+   "why": "두부"
+  },
+  {
+   "id": "727eb0f8-aa7e-4f32-b33b-799fe4666fac",
+   "name": "황제정육식당 망원점",
+   "type": "고기구이",
+   "from": "ai",
+   "why": "고기"
+  },
+  {
+   "id": "e4b5aff7-89ad-4f78-979b-1aaeb16e3d76",
+   "name": "소문난성수감자탕",
+   "type": "감자탕",
+   "from": "name",
+   "why": "감자탕"
+  },
+  {
+   "id": "8e09f5b2-9082-4a3e-a653-6ad21f6a073c",
+   "name": "성수다락",
+   "type": "오므라이스",
+   "from": "ai",
+   "why": "오므라이스"
+  },
+  {
+   "id": "93441837-d480-47de-baf2-6204af37d567",
+   "name": "달맞이광장바베큐 성수점",
+   "type": "닭바비큐",
+   "from": "ai",
+   "why": "닭바베큐"
+  },
+  {
+   "id": "6067e077-e36d-408c-a89c-a6c50caf8690",
+   "name": "오르노 성수점",
+   "type": "파스타",
+   "from": "ai",
+   "why": "파스타"
+  },
+  {
+   "id": "ff274908-4dd2-4695-80c7-7a9751934f66",
+   "name": "오마카세 오사이초밥 성수점",
+   "type": "초밥",
+   "from": "name",
+   "why": "초밥"
+  },
+  {
+   "id": "ed08e11a-3d5d-484f-b9ec-9144af665c28",
+   "name": "고우성수",
+   "type": "솥밥",
+   "from": "ai",
+   "why": "솥밥"
+  },
+  {
+   "id": "99b8c40f-5314-4049-9121-c7698334e64d",
+   "name": "다로베",
+   "type": "화덕피자",
+   "from": "ai",
+   "why": "화덕피자"
+  },
+  {
+   "id": "2a24225d-6c95-4c4d-9792-12e1a34101c9",
+   "name": "뼈탄집 성수역점",
+   "type": "삼겹살",
+   "from": "ai",
+   "why": "삼겹살"
+  },
+  {
+   "id": "322bddf2-e0d5-4163-af74-2fd992c40bcf",
+   "name": "세디치",
+   "type": "파스타",
+   "from": "ai",
+   "why": "파스타"
+  },
+  {
+   "id": "4d42ce42-7813-4479-92b2-de7ab59ddc46",
+   "name": "기러기둥지 성수",
+   "type": "술집",
+   "from": "public",
+   "why": "요리 주점"
+  },
+  {
+   "id": "1901a0c0-dfb0-47b9-b73d-5221b7f94b89",
+   "name": "소인수서울",
+   "type": "곱창",
+   "from": "ai",
+   "why": "곱창"
+  },
+  {
+   "id": "24c7d0ad-e30a-481c-b265-de7f6bd95883",
+   "name": "실비옥",
+   "type": "갈비탕",
+   "from": "ai",
+   "why": "갈비탕"
+  },
+  {
+   "id": "2c7b6a8f-f533-4373-aab8-692f711065d4",
+   "name": "코노미스시 성수",
+   "type": "회전초밥",
+   "from": "ai",
+   "why": "회전초밥"
+  },
+  {
+   "id": "a84a7955-0221-4d11-9d0e-a7840ec0d082",
+   "name": "고로고로 성수",
+   "type": "일식",
+   "from": "public",
+   "why": "일식 회/초밥"
+  },
+  {
+   "id": "b274f590-edd6-4d7e-a096-bb583fe28f81",
+   "name": "고집132 성수본점",
+   "type": "삼겹살",
+   "from": "ai",
+   "why": "삼겹"
+  },
+  {
+   "id": "e4272262-a7ef-4b18-a2bf-52c384add2b7",
+   "name": "그리노",
+   "type": "뇨끼",
+   "from": "ai",
+   "why": "뇨끼"
+  },
+  {
+   "id": "514851c7-b06e-4a03-bf09-e7c13c0ba0d7",
+   "name": "남영동양문",
+   "type": "소갈비",
+   "from": "ai",
+   "why": "소갈비"
+  },
+  {
+   "id": "4d68b691-f114-465a-ac7c-1ad15d394976",
+   "name": "대낚식당",
+   "type": "대창덮밥",
+   "from": "ai",
+   "why": "대창덮밥"
+  },
+  {
+   "id": "27f34f25-bc8e-428b-bdd5-73852943dd9a",
+   "name": "대성갈비",
+   "type": "돼지갈비",
+   "from": "ai",
+   "why": "돼지갈비"
+  },
+  {
+   "id": "22f2f683-dd15-4ffb-8597-f12befd2f8c9",
+   "name": "더타코부스 성수점",
+   "type": "타코",
+   "from": "name",
+   "why": "타코"
+  },
+  {
+   "id": "2fca823b-47d8-4dab-929a-a31f2b9b5c7b",
+   "name": "돈벼락맛집",
+   "type": "삼겹살",
+   "from": "ai",
+   "why": "삼겹살"
+  },
+  {
+   "id": "c256f861-869b-4a45-b99a-0b70cf47ab45",
+   "name": "따우전드 성수점",
+   "type": "파이",
+   "from": "ai",
+   "why": "파이"
+  },
+  {
+   "id": "6f9a5cf3-3b3a-4203-a9c7-219cf4adba84",
+   "name": "버티샌드위치하우스",
+   "type": "샌드위치",
+   "from": "name",
+   "why": "샌드위치"
+  },
+  {
+   "id": "28998d61-6cc0-4b31-9166-4fe6efb44af3",
+   "name": "성수장",
+   "type": "중식",
+   "from": "ai",
+   "why": "중식"
+  },
+  {
+   "id": "44c875b7-94ec-452f-99f8-b084a46fa18e",
+   "name": "스시도쿠 더성수",
+   "type": "초밥",
+   "from": "ai",
+   "why": "초밥"
+  },
+  {
+   "id": "1f9710ab-d5c4-4707-8d20-091485fff062",
+   "name": "심퍼티쿠시 성수점",
+   "type": "이탈리안",
+   "from": "ai",
+   "why": "이탈리안"
+  },
+  {
+   "id": "c70b14d7-56ac-484c-aa12-1d5d600edc2a",
+   "name": "오근내7닭갈비",
+   "type": "닭갈비",
+   "from": "name",
+   "why": "닭갈비"
+  },
+  {
+   "id": "56eb2161-50bf-49d2-bb13-a93d5e5fb6ac",
+   "name": "오밀 성수",
+   "type": "양식",
+   "from": "public",
+   "why": "경양식"
+  },
+  {
+   "id": "81b0e514-e4c6-4031-89fc-915a1f45a7a6",
+   "name": "정선부뚜막",
+   "type": "한식",
+   "from": "ai",
+   "why": "한식"
+  },
+  {
+   "id": "f86e078d-47a5-45bc-9bc3-7aedc8e4e574",
+   "name": "킷포우",
+   "type": "초밥·사시미",
+   "from": "ai",
+   "why": "사시미"
+  },
+  {
+   "id": "a22af4b3-37a4-4005-9abd-15e4c48cb809",
+   "name": "페레힐",
+   "type": "양식",
+   "from": "public",
+   "why": "경양식"
+  },
+  {
+   "id": "827db4f1-c68e-447b-8809-44e3cbbd7c89",
+   "name": "핫쵸 성수점",
+   "type": "오코노미야키",
+   "from": "ai",
+   "why": "오코노미야끼"
+  },
+  {
+   "id": "28214009-ee82-41c6-9ba5-3af2e6484020",
+   "name": "행복한식당",
+   "type": "삼겹살",
+   "from": "ai",
+   "why": "삼겹살"
+  },
+  {
+   "id": "abd7e0a9-791b-4b2e-8385-44a887918ced",
+   "name": "야바이",
+   "type": "오코노미야키",
+   "from": "ai",
+   "why": "오코노미야키"
+  },
+  {
+   "id": "10903d0a-7a8d-4948-abed-633d71daa4b5",
+   "name": "담산 신촌본점",
+   "type": "등갈비찜",
+   "from": "ai",
+   "why": "등갈비찜"
+  },
+  {
+   "id": "963ce16b-ab7f-43e3-a931-f2a631920aed",
+   "name": "평안도식당 신촌점",
+   "type": "순댓국",
+   "from": "ai",
+   "why": "순댓국"
+  },
+  {
+   "id": "1439b380-abaa-4663-9f0e-f95c15cde58d",
+   "name": "소신이쏘",
+   "type": "소갈비찜",
+   "from": "ai",
+   "why": "소갈비찜"
+  },
+  {
+   "id": "1a359453-f4c3-4148-b838-310dcc1a50e8",
+   "name": "카라멘야",
+   "type": "라멘",
+   "from": "name",
+   "why": "라멘"
+  },
+  {
+   "id": "1ac2755f-d3bb-462c-9d34-a860f481b99c",
+   "name": "신촌부추곱창 신촌본점",
+   "type": "곱창",
+   "from": "name",
+   "why": "곱창"
+  },
+  {
+   "id": "783d3694-0491-4af5-a76c-233c24cbc652",
+   "name": "샤브보트R 신촌점",
+   "type": "샤브샤브",
+   "from": "name",
+   "why": "샤브"
+  },
+  {
+   "id": "ad392244-4ecc-4355-a6f6-82a6736c916a",
+   "name": "정육면체",
+   "type": "탄탄면",
+   "from": "ai",
+   "why": "탄탄면"
+  },
+  {
+   "id": "a64b93a6-1605-4550-a77d-86035d25faf0",
+   "name": "죽해수산",
+   "type": "대게",
+   "from": "ai",
+   "why": "대게"
+  },
+  {
+   "id": "f2be9814-b5c3-440b-80de-5236ab4f0490",
+   "name": "신촌수제비",
+   "type": "수제비",
+   "from": "name",
+   "why": "수제비"
+  },
+  {
+   "id": "7f776bff-0e55-4f30-a5fb-60c864a7bf05",
+   "name": "막걸리싸롱",
+   "type": "막걸리",
+   "from": "name",
+   "why": "막걸리"
+  },
+  {
+   "id": "f507a152-0bd7-4071-a4a4-eacca9c8a489",
+   "name": "미도인 신촌",
+   "type": "스테이크덮밥",
+   "from": "ai",
+   "why": "스테이크 덮밥"
+  },
+  {
+   "id": "aa65034b-0527-48d4-af5d-8aec9b8041d4",
+   "name": "왕건카레 신촌본점",
+   "type": "카레",
+   "from": "name",
+   "why": "카레"
+  },
+  {
+   "id": "6a97231d-b708-4f24-af83-46c4541a6d86",
+   "name": "마라여우 신촌본점",
+   "type": "마라탕",
+   "from": "public",
+   "why": "마라탕/훠궈"
+  },
+  {
+   "id": "f77dc04b-3da1-470c-a35a-e60e88bb51e7",
+   "name": "부엉이산장 신촌점",
+   "type": "곱창전골",
+   "from": "ai",
+   "why": "곱창 조합의 얼큰한 전골"
+  },
+  {
+   "id": "9ee4f984-e00b-4ef3-a11c-05d32fb12b46",
+   "name": "오늘의샤브 신촌점",
+   "type": "샤브샤브",
+   "from": "ai",
+   "why": "샤브샤브"
+  },
+  {
+   "id": "5435faa7-611a-4905-8396-f5c255b9e566",
+   "name": "우동가조쿠 신촌점",
+   "type": "우동",
+   "from": "name",
+   "why": "우동"
+  },
+  {
+   "id": "614ea9be-2d7f-4f87-a093-661d6d7e24cd",
+   "name": "호코 신촌점",
+   "type": "돈가스",
+   "from": "ai",
+   "why": "카츠"
+  },
+  {
+   "id": "77f0b5aa-25c8-465b-860e-a60d428d90ad",
+   "name": "기꾸스시",
+   "type": "초밥",
+   "from": "name",
+   "why": "스시"
+  },
+  {
+   "id": "7808c8f1-341b-48bb-a0d0-e6fd82d205b9",
+   "name": "가미분식",
+   "type": "분식",
+   "from": "name",
+   "why": "분식"
+  },
+  {
+   "id": "0b8d22f9-bff8-41bb-9878-ea258672e1d5",
+   "name": "김광석신촌칼국수",
+   "type": "칼국수",
+   "from": "name",
+   "why": "칼국수"
+  },
+  {
+   "id": "86bd1b67-4754-4adf-918c-c203f30b7f27",
+   "name": "남도가는길 김형순",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "1ae00218-0715-42bd-a8f3-d5101250f20e",
+   "name": "대파곱창",
+   "type": "곱창",
+   "from": "name",
+   "why": "곱창"
+  },
+  {
+   "id": "5be24ce5-0cce-48cc-a97c-5ae56f48da5b",
+   "name": "돈뼈공방",
+   "type": "감자탕",
+   "from": "ai",
+   "why": "감자탕"
+  },
+  {
+   "id": "334453f0-8464-4507-a503-07c38aeef39c",
+   "name": "등촌샤브칼국수 신촌점",
+   "type": "샤브샤브",
+   "from": "name",
+   "why": "샤브"
+  },
+  {
+   "id": "38bdc0b4-4e65-454a-a319-87a9eabc2302",
+   "name": "라구식당",
+   "type": "파스타",
+   "from": "ai",
+   "why": "파스타"
+  },
+  {
+   "id": "2304dc55-2036-4308-91c5-303e6bd4424a",
+   "name": "마더린러 베이글",
+   "type": "베이글",
+   "from": "name",
+   "why": "베이글"
+  },
+  {
+   "id": "3949b566-021f-425c-8d0f-6fa870df0b33",
+   "name": "비아 메렝게",
+   "type": "타코",
+   "from": "ai",
+   "why": "타코"
+  },
+  {
+   "id": "ba9f1c54-a9e4-4aa6-bb9d-a9aa0188ec71",
+   "name": "비아37",
+   "type": "화덕피자",
+   "from": "ai",
+   "why": "화덕피자"
+  },
+  {
+   "id": "dd9f9462-30a1-43c7-b2bf-293484fd8641",
+   "name": "산장물갈비",
+   "type": "물갈비",
+   "from": "name",
+   "why": "물갈비"
+  },
+  {
+   "id": "d3d52d9b-d2ea-42d3-9c3e-1339e3e96175",
+   "name": "상무초밥 신촌점",
+   "type": "초밥",
+   "from": "name",
+   "why": "초밥"
+  },
+  {
+   "id": "fdcae581-9fae-4da9-b8a0-2cbda6212ade",
+   "name": "송준옥",
+   "type": "국밥",
+   "from": "ai",
+   "why": "국밥"
+  },
+  {
+   "id": "65bec0c0-76f3-4f1c-8b85-cc7d96c57ca4",
+   "name": "아소비바",
+   "type": "돈가스",
+   "from": "ai",
+   "why": "돈까스"
+  },
+  {
+   "id": "1442b872-66c1-4999-9250-cb9a4afac47e",
+   "name": "온방샤브칼국수",
+   "type": "샤브샤브",
+   "from": "name",
+   "why": "샤브"
+  },
+  {
+   "id": "98129644-bb43-41ed-b049-164d3326f7ba",
+   "name": "완차이",
+   "type": "중식",
+   "from": "ai",
+   "why": "중식"
+  },
+  {
+   "id": "2308a4f1-b81a-4f6f-a37f-5df4a7bd881f",
+   "name": "월계수식당 신촌홍대점",
+   "type": "돈가스",
+   "from": "ai",
+   "why": "돈까스"
+  },
+  {
+   "id": "523f22de-96ef-4fda-a071-2e5f5bb7e377",
+   "name": "유닭스토리",
+   "type": "닭한마리",
+   "from": "ai",
+   "why": "닭한마리"
+  },
+  {
+   "id": "9a4b58c2-8fbe-418f-a588-16f9fe1a88c8",
+   "name": "진돈부리",
+   "type": "덮밥",
+   "from": "ai",
+   "why": "덮밥"
+  },
+  {
+   "id": "767fc332-f603-4820-a391-953181ae02e3",
+   "name": "청화원",
+   "type": "중식",
+   "from": "ai",
+   "why": "중식"
+  },
+  {
+   "id": "92404f49-7268-4a8e-8f3d-42cfe42ebaf2",
+   "name": "타코로코",
+   "type": "타코",
+   "from": "name",
+   "why": "타코"
+  },
+  {
+   "id": "6c10d441-2e55-4c20-9515-02f824d4d4dc",
+   "name": "태양곱창 신촌점",
+   "type": "곱창",
+   "from": "name",
+   "why": "곱창"
+  },
+  {
+   "id": "8482ea1b-8e9b-465c-8e56-a850df76b8f4",
+   "name": "파샤케밥",
+   "type": "케밥",
+   "from": "name",
+   "why": "케밥"
+  },
+  {
+   "id": "4c711df1-c37e-41ed-a2b5-359b4a7b2780",
+   "name": "해누리",
+   "type": "회",
+   "from": "ai",
+   "why": "대방어"
+  },
+  {
+   "id": "1d50dbb8-73ce-4a40-b683-c731cff7c148",
+   "name": "호탕마라탕",
+   "type": "마라탕",
+   "from": "name",
+   "why": "마라탕"
+  },
+  {
+   "id": "1bfe6649-31c0-4aed-bc7c-105517000d30",
+   "name": "을지다락 강남",
+   "type": "파스타",
+   "from": "ai",
+   "why": "파스타"
+  },
+  {
+   "id": "ce8dd178-eeb1-4e38-a68c-8251de99ae8e",
+   "name": "일편등심",
+   "type": "한우",
+   "from": "ai",
+   "why": "한우"
+  },
+  {
+   "id": "0f939b77-cae2-4b6e-81e3-57cd7ba33b68",
+   "name": "태양곱창 신논현점",
+   "type": "곱창",
+   "from": "name",
+   "why": "곱창"
+  },
+  {
+   "id": "5ab0e52d-5f3b-4450-abfd-880172f0132e",
+   "name": "강남진해장",
+   "type": "해장국",
+   "from": "ai",
+   "why": "해장국"
+  },
+  {
+   "id": "df82d9a1-aa60-46ac-a863-4b35e213869f",
+   "name": "정희 강남역점",
+   "type": "퓨전 한식",
+   "from": "ai",
+   "why": "퓨전 한식"
+  },
+  {
+   "id": "2919c550-4d96-425e-b056-99a3621bbd30",
+   "name": "농민백암순대 (강남역)",
+   "type": "순대·국밥",
+   "from": "ai",
+   "why": "국밥"
+  },
+  {
+   "id": "ab40f515-fe11-46a6-b390-92688764c8a5",
+   "name": "다몽집",
+   "type": "삼겹살",
+   "from": "ai",
+   "why": "삼겹살"
+  },
+  {
+   "id": "85b3c9e6-6753-4e6e-901b-c4e5400fe7e4",
+   "name": "반포김치찌개",
+   "type": "김치찌개",
+   "from": "name",
+   "why": "김치찌개"
+  },
+  {
+   "id": "af449df8-7068-4341-b7cc-4ddbfbf92cfb",
+   "name": "뱅뱅막국수",
+   "type": "막국수",
+   "from": "name",
+   "why": "막국수"
+  },
+  {
+   "id": "a3111428-6f0a-4643-877d-baadd889e28f",
+   "name": "알렉스루카",
+   "type": "양식",
+   "from": "public",
+   "why": "경양식"
+  },
+  {
+   "id": "7f4ff955-3b53-4b40-a55f-24d45804236c",
+   "name": "나주본가왕갈비탕 강남본점",
+   "type": "갈비탕",
+   "from": "name",
+   "why": "갈비탕"
+  },
+  {
+   "id": "393e1100-3e82-4a11-ae0a-0b05df14fe6d",
+   "name": "무월식탁 강남점",
+   "type": "쌈밥",
+   "from": "ai",
+   "why": "쌈밥"
+  },
+  {
+   "id": "5aef9feb-9a2e-4118-8abe-81fd3eeac56f",
+   "name": "오제제 강남점",
+   "type": "돈가스",
+   "from": "ai",
+   "why": "돈카츠"
+  },
+  {
+   "id": "89383382-63ae-4f79-9ab5-d4db2efc56e9",
+   "name": "육미안 강남점",
+   "type": "고기구이",
+   "from": "ai",
+   "why": "고기를 구워"
+  },
+  {
+   "id": "f6b2e595-b3fa-4f37-9021-418b90d158ac",
+   "name": "진남관",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "8de56df9-0cc2-45c1-a9e0-4a4cf5ece2be",
+   "name": "경상도 갈비국밥 본점",
+   "type": "갈비국밥",
+   "from": "name",
+   "why": "갈비국밥"
+  },
+  {
+   "id": "b64f0073-6958-4d82-a33f-948e6dbfaec0",
+   "name": "고래불",
+   "type": "해산물",
+   "from": "ai",
+   "why": "해산물"
+  },
+  {
+   "id": "9a58254d-c8a2-45b7-85ae-96d192fa0d68",
+   "name": "고수닭갈비",
+   "type": "닭갈비",
+   "from": "name",
+   "why": "닭갈비"
+  },
+  {
+   "id": "07eff7d8-624d-4c75-bf00-c9d19a52741e",
+   "name": "도치피자 강남",
+   "type": "피자",
+   "from": "name",
+   "why": "피자"
+  },
+  {
+   "id": "013c881e-4dbf-4371-8b64-ce950e45d346",
+   "name": "떡도리탕",
+   "type": "닭볶음탕",
+   "from": "ai",
+   "why": "닭도리탕"
+  },
+  {
+   "id": "126b3010-f83d-4905-9a74-713fb6a87011",
+   "name": "류창희국수 역삼본점",
+   "type": "국수",
+   "from": "name",
+   "why": "국수"
+  },
+  {
+   "id": "d72517a0-9a74-4b27-a2be-13cc06b5c584",
+   "name": "마노디셰프 강남점",
+   "type": "파스타",
+   "from": "ai",
+   "why": "파스타"
+  },
+  {
+   "id": "855bb9ea-0021-43e6-a3fb-0e540b659deb",
+   "name": "목포명가 강남역점",
+   "type": "한식",
+   "from": "public",
+   "why": "백반/한정식"
+  },
+  {
+   "id": "8eb6f525-40ec-449d-99c1-1a05d0cdf94c",
+   "name": "무한미니훠궈 (강남역)",
+   "type": "훠궈",
+   "from": "name",
+   "why": "훠궈"
+  },
+  {
+   "id": "5646374a-06d4-4bd4-969b-aabf70b4eb93",
+   "name": "미도인 강남",
+   "type": "양식",
+   "from": "public",
+   "why": "경양식"
+  },
+  {
+   "id": "30b149ae-bef0-430a-8e13-2ab035a13a22",
+   "name": "바리에가타 신논현점",
+   "type": "이탈리안",
+   "from": "ai",
+   "why": "이탈리안"
+  },
+  {
+   "id": "570869d4-8482-4cfb-8228-268696fb4ebd",
+   "name": "뽕족 강남역본점",
+   "type": "족발",
+   "from": "ai",
+   "why": "족발"
+  },
+  {
+   "id": "b5c6a781-0449-409f-9c8c-226ba867eb0f",
+   "name": "산호초 논현점",
+   "type": "해산물",
+   "from": "ai",
+   "why": "해산물"
+  },
+  {
+   "id": "2859668e-32b3-4cda-aa3f-41fafff48faf",
+   "name": "선덕칼국수",
+   "type": "칼국수",
+   "from": "name",
+   "why": "칼국수"
+  },
+  {
+   "id": "44d732c0-3b7b-4e99-a07c-ea3c488422c5",
+   "name": "우니도 강남점",
+   "type": "카이센동",
+   "from": "ai",
+   "why": "카이센동"
+  },
+  {
+   "id": "ae7fc954-5569-4c00-8828-63d6709e8c78",
+   "name": "일품 강남점",
+   "type": "카이센동",
+   "from": "ai",
+   "why": "카이센동"
+  },
+  {
+   "id": "7304d3d6-4106-42ac-a7f6-5922803ffaf5",
+   "name": "전설의 우대갈비 강남",
+   "type": "우대갈비",
+   "from": "name",
+   "why": "우대갈비"
+  },
+  {
+   "id": "31fd4516-c9a1-4e05-9f00-dc503b9fb522",
+   "name": "정돈 강남점",
+   "type": "돈가스",
+   "from": "ai",
+   "why": "돈카츠"
+  },
+  {
+   "id": "57fae576-f9c3-4b68-96e4-35edde1725da",
+   "name": "청류벽",
+   "type": "막국수",
+   "from": "ai",
+   "why": "막국수"
+  },
+  {
+   "id": "ec0a2c2f-fd18-48fc-90db-62d14d519e0e",
+   "name": "한사발포차 논현점",
+   "type": "포차",
+   "from": "name",
+   "why": "포차"
+  },
+  {
+   "id": "4c1c69c7-c2bd-4f8e-831b-7cabb86f5280",
+   "name": "후라토식당 GFC역삼직영점",
+   "type": "일식",
+   "from": "public",
+   "why": "일식 카레/돈가스/덮밥"
+  }
+ ]
+}

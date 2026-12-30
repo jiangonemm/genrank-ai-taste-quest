@@ -53,6 +53,7 @@ LEAVES = {  # leaf key -> (label, purpose)
 TOP_N = 30          # most-mentioned shops kept per leaf, besides those with a location
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 COORDS = os.path.join(DATA_DIR, "verified-coords.json")
+FOOD = os.path.join(DATA_DIR, "food-types.json")
 
 
 per_minute = 10     # requests a minute a site-issued key allows; the answers say what this key allows
@@ -147,7 +148,26 @@ def save_locations(region, found):
     print(region, "locations matched:", len(found))
 
 
+def apply_food_types(snapshot):
+    """Put what each 맛집 serves on it, from data/food-types.json, and name the ones to add there."""
+    with open(FOOD, encoding="utf-8") as f:
+        types = {s["id"]: s["type"] for s in json.load(f)["shops"]}
+    for cat in snapshot["categories"]:
+        for shop in cat["shops"]:
+            shop.pop("food", None)
+            if cat["leaf"] != "places-dining":
+                continue
+            if shop["id"] in types:
+                shop["food"] = types[shop["id"]]
+            elif shop["lat"] and shop["models_agreeing"]:
+                print("no food type yet, the ticket says 맛집:", shop["name"], shop["id"])
+
+
 def write_snapshot(snapshot):
+    apply_food_types(snapshot)
+    for cat in snapshot["categories"]:
+        for shop in cat["shops"]:
+            evidence.polish(shop)
     out = os.path.join(DATA_DIR, REGIONS[snapshot["region"]]["file"])
     with open(out, "w", encoding="utf-8") as f:
         json.dump(snapshot, f, ensure_ascii=False, indent=1)
