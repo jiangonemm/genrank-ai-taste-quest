@@ -50,9 +50,6 @@
      "address": "서울특별시 성동구 연무장길 45",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 237
-     },
      "weekly": [
       [
        3,
@@ -216,7 +213,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "든든한 한식 — 소문난성수감자탕: 뼈해장국이나 감자탕 생각날 때.",
+       "line": "뼈해장국이나 감자탕 생각날 때.",
        "full": "든든한 한식 — 소문난성수감자탕: 뼈해장국이나 감자탕 생각날 때.",
        "sources": [
         {
@@ -242,7 +239,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 237
+     },
+     "food": "감자탕"
     },
     {
      "id": "294e4f23-3a02-4100-bb96-5e958ae4d9ec",
@@ -488,9 +489,6 @@
      "address": "서울특별시 성동구 뚝섬로9길 20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 518
-     },
      "weekly": [
       [
        2,
@@ -518,7 +516,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "가볍고 색다른 한 끼: 성수다락 — 오므라이스 같은 메뉴가 먹고 싶을 때 후보로 두기 좋아요.",
+       "line": "오므라이스 같은 메뉴가 먹고 싶을 때 후보로 두기 좋아요.",
        "full": "가볍고 색다른 한 끼: 성수다락 — 오므라이스 같은 메뉴가 먹고 싶을 때 후보로 두기 좋아요.",
        "sources": [
         {
@@ -656,7 +654,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 518
+     },
+     "food": "오므라이스"
     },
     {
      "id": "faa2c60c-a840-412f-9bb9-9a91af58bb40",
@@ -816,7 +818,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "라멘·혼밥 — 멘츠루 성수점: 쇼유라멘이나 모츠라멘 먹고 싶을 때 좋아요.",
+       "line": "쇼유라멘이나 모츠라멘 먹고 싶을 때 좋아요.",
        "full": "라멘·혼밥 — 멘츠루 성수점: 쇼유라멘이나 모츠라멘 먹고 싶을 때 좋아요.",
        "sources": [
         {
@@ -1040,7 +1042,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "색다른 양식 — 이태리국시 성수: 한국식 재료를 활용한 파스타가 궁금할 때 후보예요.",
+       "line": "한국식 재료를 활용한 파스타가 궁금할 때 후보예요.",
        "full": "색다른 양식 — 이태리국시 성수: 한국식 재료를 활용한 파스타가 궁금할 때 후보예요.",
        "sources": [
         {
@@ -1127,7 +1129,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "고기 먹고 싶은 날: 꿉당 성수점 — 숯불 돼지고기, 특히 목살과 쌀밥 조합으로 많이 찾는 곳이에요.",
+       "line": "숯불 돼지고기, 특히 목살과 쌀밥 조합으로 많이 찾는 곳이에요.",
        "full": "고기 먹고 싶은 날: 꿉당 성수점 — 숯불 돼지고기, 특히 목살과 쌀밥 조합으로 많이 찾는 곳이에요.",
        "sources": [
         {
@@ -1592,9 +1594,6 @@
      "address": "서울특별시 성동구 아차산로 82",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 246
-     },
      "weekly": [
       [
        1,
@@ -1658,7 +1657,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 246
+     },
+     "food": "닭바비큐"
     },
     {
      "id": "b394a654-1e8c-4722-8264-37ff036bd233",
@@ -1757,9 +1760,6 @@
      "address": "서울특별시 성동구 뚝섬로17가길 49",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 493
-     },
      "weekly": [
       [
        1,
@@ -1823,7 +1823,11 @@
        ],
        "sources_total": 10
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 493
+     },
+     "food": "파스타"
     },
     {
      "id": "ff274908-4dd2-4695-80c7-7a9751934f66",
@@ -1841,9 +1845,6 @@
      "address": "서울특별시 성동구 연무장3길 9-14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 389
-     },
      "weekly": [
       [
        1,
@@ -1902,7 +1903,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 389
+     },
+     "food": "초밥"
     },
     {
      "id": "bc04b09f-156f-4e1e-bab0-3001696acf4a",
@@ -2073,9 +2078,6 @@
      "address": "서울특별시 성동구 연무장길 9-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 467
-     },
      "weekly": [
       [
        0,
@@ -2142,7 +2144,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "깔끔한 한 끼 — 고우성수: 솥밥 전문점.",
+       "line": null,
        "full": "깔끔한 한 끼 — 고우성수: 솥밥 전문점.",
        "sources": [
         {
@@ -2168,7 +2170,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 467
+     },
+     "food": "솥밥"
     },
     {
      "id": "4ed01a79-c475-4c4c-a868-3b373f2d5635",
@@ -2441,7 +2447,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "족발 — 성수족발: 메뉴가 족발에 집중된 오래된 집이에요.",
+       "line": "메뉴가 족발에 집중된 오래된 집이에요.",
        "full": "족발 — 성수족발: 메뉴가 족발에 집중된 오래된 집이에요.",
        "sources": [
         {
@@ -2752,9 +2758,6 @@
      "address": "서울특별시 성동구 왕십리로11길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1191
-     },
      "weekly": [
       [
        0,
@@ -2832,7 +2835,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1191
+     },
+     "food": "화덕피자"
     },
     {
      "id": "c2528520-dde2-4b76-a258-0a1ef5a9d403",
@@ -2912,7 +2919,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "해산물 덮밥 — 미쁘동 서울숲점: 여러 해산물이 올라가는 미쁘동이나 연어소바가 궁금할 때 추천해요.",
+       "line": "여러 해산물이 올라가는 미쁘동이나 연어소바가 궁금할 때 추천해요.",
        "full": "해산물 덮밥 — 미쁘동 서울숲점: 여러 해산물이 올라가는 미쁘동이나 연어소바가 궁금할 때 추천해요.",
        "sources": [
         {
@@ -2957,9 +2964,6 @@
      "address": "서울특별시 성동구 아차산로13길 2",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "seongsu",
-     "dist_m": {
-      "seongsu": 435
-     },
      "weekly": [
       [
        2,
@@ -3027,7 +3031,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 435
+     },
+     "food": "삼겹살"
     },
     {
      "id": "ace47de2-fd47-4581-bbec-b374c5fc1207",
@@ -3097,9 +3105,6 @@
      "address": "서울특별시 성동구 성수이로22길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 477
-     },
      "weekly": [
       [
        1,
@@ -3197,7 +3202,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 477
+     },
+     "food": "파스타"
     },
     {
      "id": "e5073e34-7bda-4929-839f-ddf668f653c8",
@@ -3447,9 +3456,6 @@
      "address": "서울특별시 성동구 연무장길 38",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 291
-     },
      "weekly": [
       [
        0,
@@ -3513,7 +3519,11 @@
        ],
        "sources_total": 16
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 291
+     },
+     "food": "술집"
     },
     {
      "id": "1901a0c0-dfb0-47b9-b73d-5221b7f94b89",
@@ -3531,9 +3541,6 @@
      "address": "서울특별시 성동구 왕십리로 136",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1154
-     },
      "weekly": [
       [
        1,
@@ -3592,7 +3599,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1154
+     },
+     "food": "곱창"
     },
     {
      "id": "24c7d0ad-e30a-481c-b265-de7f6bd95883",
@@ -3610,9 +3621,6 @@
      "address": "서울특별시 성동구 아차산로 126",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 220
-     },
      "weekly": [
       [
        1,
@@ -3676,7 +3684,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 220
+     },
+     "food": "갈비탕"
     },
     {
      "id": "2c7b6a8f-f533-4373-aab8-692f711065d4",
@@ -3694,9 +3706,6 @@
      "address": "서울특별시 성동구 뚝섬로13길 36",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 412
-     },
      "weekly": [
       [
        1,
@@ -3755,7 +3764,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 412
+     },
+     "food": "회전초밥"
     },
     {
      "id": "a84a7955-0221-4d11-9d0e-a7840ec0d082",
@@ -3773,9 +3786,6 @@
      "address": "서울특별시 성동구 아차산로13길 16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 476
-     },
      "weekly": [
       [
        0,
@@ -3839,7 +3849,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 476
+     },
+     "food": "일식"
     },
     {
      "id": "b274f590-edd6-4d7e-a096-bb583fe28f81",
@@ -3857,9 +3871,6 @@
      "address": "서울특별시 성동구 왕십리로8길 5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 966
-     },
      "weekly": [
       [
        0,
@@ -3892,7 +3903,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 966
+     },
+     "food": "삼겹살"
     },
     {
      "id": "e4272262-a7ef-4b18-a2bf-52c384add2b7",
@@ -3910,9 +3925,6 @@
      "address": "서울특별시 성동구 성수이로 147",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 413
-     },
      "weekly": [
       [
        0,
@@ -3976,7 +3988,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 413
+     },
+     "food": "뇨끼"
     },
     {
      "id": "514851c7-b06e-4a03-bf09-e7c13c0ba0d7",
@@ -3994,9 +4010,6 @@
      "address": "서울특별시 성동구 성수이로 51",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 484
-     },
      "weekly": [
       [
        0,
@@ -4050,7 +4063,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 484
+     },
+     "food": "소갈비"
     },
     {
      "id": "4d68b691-f114-465a-ac7c-1ad15d394976",
@@ -4068,9 +4085,6 @@
      "address": "서울특별시 성동구 성수이로7가길 15",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 343
-     },
      "weekly": [
       [
        0,
@@ -4124,7 +4138,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 343
+     },
+     "food": "대창덮밥"
     },
     {
      "id": "27f34f25-bc8e-428b-bdd5-73852943dd9a",
@@ -4142,9 +4160,6 @@
      "address": "서울특별시 성동구 상원1길 26",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 685
-     },
      "weekly": [
       [
        1,
@@ -4172,7 +4187,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "고기 먹고 싶을 때: 대성갈비 — 성수의 오래된 돼지갈비집으로 알려져 있어요.",
+       "line": "성수의 오래된 돼지갈비집으로 알려져 있어요.",
        "full": "고기 먹고 싶을 때: 대성갈비 — 성수의 오래된 돼지갈비집으로 알려져 있어요.",
        "sources": [
         {
@@ -4198,7 +4213,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 685
+     },
+     "food": "돼지갈비"
     },
     {
      "id": "22f2f683-dd15-4ffb-8597-f12befd2f8c9",
@@ -4216,9 +4235,6 @@
      "address": "서울특별시 성동구 연무장7가길 5-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 177
-     },
      "weekly": [
       [
        0,
@@ -4277,7 +4293,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 177
+     },
+     "food": "타코"
     },
     {
      "id": "2fca823b-47d8-4dab-929a-a31f2b9b5c7b",
@@ -4295,9 +4315,6 @@
      "address": "서울특별시 성동구 상원길 24",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 632
-     },
      "weekly": [
       [
        0,
@@ -4361,7 +4378,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 632
+     },
+     "food": "삼겹살"
     },
     {
      "id": "c256f861-869b-4a45-b99a-0b70cf47ab45",
@@ -4379,9 +4400,6 @@
      "address": "서울특별시 성동구 연무장1길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 498
-     },
      "weekly": [
       [
        1,
@@ -4445,7 +4463,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 498
+     },
+     "food": "파이"
     },
     {
      "id": "6f9a5cf3-3b3a-4203-a9c7-219cf4adba84",
@@ -4463,9 +4485,6 @@
      "address": "서울특별시 성동구 뚝섬로17길 31-22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 566
-     },
      "weekly": [
       [
        0,
@@ -4529,7 +4548,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 566
+     },
+     "food": "샌드위치"
     },
     {
      "id": "28998d61-6cc0-4b31-9166-4fe6efb44af3",
@@ -4547,9 +4570,6 @@
      "address": "서울특별시 성동구 아차산로11길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 299
-     },
      "weekly": [
       [
        0,
@@ -4613,7 +4633,11 @@
        ],
        "sources_total": 9
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 299
+     },
+     "food": "중식"
     },
     {
      "id": "44c875b7-94ec-452f-99f8-b084a46fa18e",
@@ -4631,9 +4655,6 @@
      "address": "서울특별시 성동구 서울숲6길 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1189
-     },
      "weekly": [
       [
        0,
@@ -4697,7 +4718,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1189
+     },
+     "food": "초밥"
     },
     {
      "id": "1f9710ab-d5c4-4707-8d20-091485fff062",
@@ -4715,9 +4740,6 @@
      "address": "서울특별시 성동구 아차산로 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1017
-     },
      "weekly": [
       [
        0,
@@ -4750,7 +4772,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1017
+     },
+     "food": "이탈리안"
     },
     {
      "id": "c70b14d7-56ac-484c-aa12-1d5d600edc2a",
@@ -4768,9 +4794,6 @@
      "address": "서울특별시 성동구 아차산로17길 48",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 897
-     },
      "weekly": [
       [
        0,
@@ -4834,7 +4857,11 @@
        ],
        "sources_total": 10
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 897
+     },
+     "food": "닭갈비"
     },
     {
      "id": "56eb2161-50bf-49d2-bb13-a93d5e5fb6ac",
@@ -4852,9 +4879,6 @@
      "address": "서울특별시 성동구 아차산로5길 37-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 486
-     },
      "weekly": [
       [
        0,
@@ -4918,7 +4942,11 @@
        ],
        "sources_total": 10
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 486
+     },
+     "food": "양식"
     },
     {
      "id": "81b0e514-e4c6-4031-89fc-915a1f45a7a6",
@@ -4936,9 +4964,6 @@
      "address": "서울특별시 성동구 서울숲6길 14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1186
-     },
      "weekly": [
       [
        0,
@@ -4997,7 +5022,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1186
+     },
+     "food": "한식"
     },
     {
      "id": "f86e078d-47a5-45bc-9bc3-7aedc8e4e574",
@@ -5015,9 +5044,6 @@
      "address": "서울특별시 성동구 성수일로12길 26",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 414
-     },
      "weekly": [
       [
        0,
@@ -5081,7 +5107,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 414
+     },
+     "food": "초밥·사시미"
     },
     {
      "id": "a22af4b3-37a4-4005-9abd-15e4c48cb809",
@@ -5099,9 +5129,6 @@
      "address": "서울특별시 성동구 연무장길 37-22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 226
-     },
      "weekly": [
       [
        0,
@@ -5125,7 +5152,11 @@
       50,
       null
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "seongsu": 226
+     },
+     "food": "양식"
     },
     {
      "id": "827db4f1-c68e-447b-8809-44e3cbbd7c89",
@@ -5143,9 +5174,6 @@
      "address": "서울특별시 성동구 왕십리로5길 9-20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1072
-     },
      "weekly": [
       [
        0,
@@ -5204,7 +5232,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1072
+     },
+     "food": "오코노미야키"
     },
     {
      "id": "28214009-ee82-41c6-9ba5-3af2e6484020",
@@ -5222,9 +5254,6 @@
      "address": "서울특별시 성동구 아차산로9길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 360
-     },
      "weekly": [
       [
        0,
@@ -5288,7 +5317,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 360
+     },
+     "food": "삼겹살"
     }
    ],
    "weeks": [
@@ -5397,7 +5430,7 @@
       {
        "ai": "Claude Haiku 5.5",
        "week": "2026-12-27",
-       "line": "카페 어니언 성수: 공장을 리모델링한 베이커리 카페로, 인더스트리얼 스타일의 인테리어와 수제 빵이 인기이며, 아침 식사로 제격이라는 평가가 많습니다.",
+       "line": "공장을 리모델링한 베이커리 카페로, 인더스트리얼 스타일의 인테리어와 수제 빵이 인기이며, 아침 식사로 제격이라는 평가가 많습니다.",
        "full": "카페 어니언 성수: 공장을 리모델링한 베이커리 카페로, 인더스트리얼 스타일의 인테리어와 수제 빵이 인기이며, 아침 식사로 제격이라는 평가가 많습니다.",
        "sources": [
         {
@@ -5431,7 +5464,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "성수다운 분위기·빵: 어니언 성수 — 옛 공장 건물의 흔적을 살린 공간이 매력적이고 빵 종류도 다양해요.",
+       "line": "옛 공장 건물의 흔적을 살린 공간이 매력적이고 빵 종류도 다양해요.",
        "full": "성수다운 분위기·빵: 어니언 성수 — 옛 공장 건물의 흔적을 살린 공간이 매력적이고 빵 종류도 다양해요.",
        "sources": [
         {
@@ -5741,7 +5774,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "커피 맛 우선: 로우키 — 스페셜티 커피를 제대로 마시고 싶을 때 추천해요.",
+       "line": "스페셜티 커피를 제대로 마시고 싶을 때 추천해요.",
        "full": "커피 맛 우선: 로우키 — 스페셜티 커피를 제대로 마시고 싶을 때 추천해요.",
        "sources": [
         {
@@ -6088,9 +6121,6 @@
      "address": "서울특별시 성동구 연무장1길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 498
-     },
      "weekly": [
       [
        1,
@@ -6193,7 +6223,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 498
+     }
     },
     {
      "id": "993bc6af-83f3-4dcc-af0d-ffa13ea3d2f4",
@@ -6434,9 +6467,6 @@
      "address": "서울특별시 성동구 왕십리로 66-33",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 938
-     },
      "weekly": [
       [
        1,
@@ -6534,7 +6564,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 938
+     }
     },
     {
      "id": "a11fc46f-b841-4873-b5e4-7ece3bd8c304",
@@ -6744,9 +6777,6 @@
      "address": "서울특별시 성동구 성수일로10길 33",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 281
-     },
      "weekly": [
       [
        0,
@@ -6810,7 +6840,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 281
+     }
     },
     {
      "id": "fa40329b-d3c7-4af5-ad8c-0ee70b04697e",
@@ -7071,9 +7104,6 @@
      "address": "서울특별시 성동구 왕십리로14길 23",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 962
-     },
      "weekly": [
       [
        1,
@@ -7137,7 +7167,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 962
+     }
     },
     {
      "id": "7d555fbc-2523-42e7-a161-718942b17a41",
@@ -7597,7 +7630,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "차분하게 차 마시고 싶으면 — 맥파이앤타이거 성수 티룸: 커피 대신 차나 티 칵테일이 당길 때 좋아요.",
+       "line": "커피 대신 차나 티 칵테일이 당길 때 좋아요.",
        "full": "차분하게 차 마시고 싶으면 — 맥파이앤타이거 성수 티룸: 커피 대신 차나 티 칵테일이 당길 때 좋아요.",
        "sources": [
         {
@@ -7684,9 +7717,6 @@
      "address": "서울특별시 성동구 연무장5가길 22-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 163
-     },
      "weekly": [
       [
        1,
@@ -7779,7 +7809,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 163
+     }
     },
     {
      "id": "7ca5edec-8f3a-4eca-a05b-fb8bf8b02ec3",
@@ -7919,9 +7952,6 @@
      "address": "서울특별시 성동구 성수일로4길 35-11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 363
-     },
      "weekly": [
       [
        0,
@@ -7985,7 +8015,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 363
+     }
     },
     {
      "id": "c8f3ab59-8136-45bf-8eb9-c378ecfb3148",
@@ -8241,9 +8274,6 @@
      "address": "서울특별시 성동구 뚝섬로7길 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 642
-     },
      "weekly": [
       [
        0,
@@ -8271,7 +8301,7 @@
       {
        "ai": "Naver AI Briefing",
        "week": "2026-12-27",
-       "line": "감도 높은 음악과 고양이(푸딩이)가 있는 사운드 카페 &amp; 바 · 음악 감상, 조용한 분위기 선호자",
+       "line": "감도 높은 음악과 고양이(푸딩이)가 있는 사운드 카페 & 바 · 음악 감상, 조용한 분위기 선호자",
        "full": "사운드프로바이더 · 감도 높은 음악과 고양이(푸딩이)가 있는 사운드 카페 &amp; 바 · 음악 감상, 조용한 분위기 선호자",
        "sources": [
         {
@@ -8302,7 +8332,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 642
+     }
     },
     {
      "id": "299661d0-c216-492b-8259-b04c35f741fc",
@@ -8320,9 +8353,6 @@
      "address": "서울특별시 성동구 연무장5길 14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 259
-     },
      "weekly": [
       [
        1,
@@ -8381,7 +8411,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 259
+     }
     },
     {
      "id": "a023363a-2764-4300-b6fe-bc764eb8fd97",
@@ -8399,9 +8432,6 @@
      "address": "서울특별시 성동구 서울숲4길 17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1190
-     },
      "weekly": [
       [
        1,
@@ -8465,7 +8495,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1190
+     }
     },
     {
      "id": "a1d7a63a-38be-4d04-9bae-337a9cdb242e",
@@ -8483,9 +8516,6 @@
      "address": "서울특별시 성동구 성덕정9길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 811
-     },
      "weekly": [
       [
        1,
@@ -8509,7 +8539,10 @@
       19,
       6
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "seongsu": 811
+     }
     },
     {
      "id": "3ed666e4-8066-4600-9f57-3a153d02a585",
@@ -8527,9 +8560,6 @@
      "address": "서울특별시 성동구 성덕정15길 12",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 682
-     },
      "weekly": [
       [
        1,
@@ -8593,7 +8623,10 @@
        ],
        "sources_total": 18
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 682
+     }
     },
     {
      "id": "3ab7d46e-e6c0-425d-8aa6-168f2dd3b810",
@@ -8611,9 +8644,6 @@
      "address": "서울특별시 성동구 성수일로12길 26",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 414
-     },
      "weekly": [
       [
        1,
@@ -8641,7 +8671,7 @@
       {
        "ai": "Claude Haiku 5.5",
        "week": "2026-12-06",
-       "line": "리사르커피 성수점도 목록에 자주 오르는 곳입니다.",
+       "line": null,
        "full": "리사르커피 성수점도 목록에 자주 오르는 곳입니다. 리사르커피 성수점",
        "sources": [
         {
@@ -8677,7 +8707,10 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 414
+     }
     },
     {
      "id": "5ca24cab-dcc7-4864-b7f1-e18cf1ffb4b6",
@@ -8695,9 +8728,6 @@
      "address": "서울특별시 성동구 광나루로4가길 12-7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 526
-     },
      "weekly": [
       [
        0,
@@ -8761,7 +8791,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 526
+     }
     },
     {
      "id": "64e8f432-e6ec-47f4-8b6f-bc7e12df155d",
@@ -8779,9 +8812,6 @@
      "address": "서울특별시 성동구 성수이로16길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 597
-     },
      "weekly": [
       [
        0,
@@ -8830,7 +8860,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 597
+     }
     },
     {
      "id": "05f2c69a-2d2c-4760-88a6-60d30b3900e1",
@@ -8848,9 +8881,6 @@
      "address": "서울특별시 성동구 상원길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 650
-     },
      "weekly": [
       [
        0,
@@ -8914,7 +8944,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 650
+     }
     },
     {
      "id": "b9cace26-2d81-42fc-852d-c9002ad7152f",
@@ -8932,9 +8965,6 @@
      "address": "서울특별시 성동구 연무장길 35",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 273
-     },
      "weekly": [
       [
        0,
@@ -8993,7 +9023,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 273
+     }
     },
     {
      "id": "3cdd14f3-46bf-439a-90b9-81a208d0a333",
@@ -9011,9 +9044,6 @@
      "address": "서울특별시 성동구 연무장길 84",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 421
-     },
      "weekly": [
       [
        0,
@@ -9072,7 +9102,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 421
+     }
     },
     {
      "id": "a0762592-6f23-48a5-baa5-9cecd125d122",
@@ -9090,9 +9123,6 @@
      "address": "서울특별시 성동구 왕십리로14길 30-11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 845
-     },
      "weekly": [
       [
        0,
@@ -9146,7 +9176,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 845
+     }
     },
     {
      "id": "93f9d1dc-c43c-466e-9224-364b4f6ea38c",
@@ -9164,9 +9197,6 @@
      "address": "서울특별시 성동구 연무장17길 5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 574
-     },
      "weekly": [
       [
        1,
@@ -9230,7 +9260,10 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 574
+     }
     }
    ],
    "weeks": [
@@ -9268,9 +9301,6 @@
      "address": "서울특별시 성동구 성수일로8길 42",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 117
-     },
      "weekly": [
       [
        4,
@@ -9436,7 +9466,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 117
+     }
     },
     {
      "id": "0791b174-6d33-4567-83d7-c1b6428ff977",
@@ -10152,9 +10185,6 @@
      "address": "서울특별시 성동구 뚝섬로 409",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 656
-     },
      "weekly": [
       [
        1,
@@ -10242,7 +10272,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 656
+     }
     },
     {
      "id": "b59acd78-b761-4458-b73f-d87e716cbc0e",
@@ -10261,9 +10294,6 @@
      "address": "서울특별시 성동구 왕십리로4길 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 905
-     },
      "weekly": [
       [
        1,
@@ -10341,7 +10371,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 905
+     }
     },
     {
      "id": "0bd23c30-c377-41ec-bcb1-6137be959bdb",
@@ -10435,9 +10468,6 @@
      "address": "서울특별시 성동구 상원6길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 772
-     },
      "weekly": [
       [
        1,
@@ -10501,7 +10531,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 772
+     }
     },
     {
      "id": "636168cb-ddb8-4c5e-9d68-2f0c555df9ae",
@@ -10596,9 +10629,6 @@
      "address": "서울특별시 성동구 성수일로3길 2",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 709
-     },
      "weekly": [
       [
        1,
@@ -10676,7 +10706,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 709
+     }
     },
     {
      "id": "4c885842-89d7-4aa8-b871-f8bb1d63cd7d",
@@ -10695,9 +10728,6 @@
      "address": "서울특별시 성동구 연무장5가길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 209
-     },
      "weekly": [
       [
        1,
@@ -10785,7 +10815,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 209
+     }
     },
     {
      "id": "e3d2a4d7-9613-419f-9f68-8946db3c1090",
@@ -11036,9 +11069,6 @@
      "address": "서울특별시 성동구 성덕정9길 1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 885
-     },
      "weekly": [
       [
        0,
@@ -11062,7 +11092,10 @@
       13,
       22
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "seongsu": 885
+     }
     },
     {
      "id": "a023363a-2764-4300-b6fe-bc764eb8fd97",
@@ -11080,9 +11113,6 @@
      "address": "서울특별시 성동구 서울숲4길 17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1190
-     },
      "weekly": [
       [
        0,
@@ -11141,7 +11171,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1190
+     }
     },
     {
      "id": "e1683e27-a26e-425e-886f-50956c073c85",
@@ -11159,9 +11192,6 @@
      "address": "서울특별시 성동구 광나루로4가길 29",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 478
-     },
      "weekly": [
       [
        1,
@@ -11185,7 +11215,10 @@
       13,
       16
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "seongsu": 478
+     }
     },
     {
      "id": "3f9faa7f-8880-42dc-ac6d-a53c6178fbd0",
@@ -11381,9 +11414,6 @@
      "address": "서울특별시 성동구 서울숲2길 47",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1071
-     },
      "weekly": [
       [
        1,
@@ -11411,7 +11441,7 @@
       {
        "ai": "Gemini 3.5 Flash-Lite",
        "week": "2026-12-13",
-       "line": "내추럴하고 프라이빗한 무드: 꽃보배 스튜디오",
+       "line": "내추럴하고 프라이빗한 무드",
        "full": "내추럴하고 프라이빗한 무드: 꽃보배 스튜디오",
        "sources": [
         {
@@ -11432,7 +11462,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1071
+     }
     },
     {
      "id": "3eb59ef4-c804-4dba-aef7-d3191e2f51ca",
@@ -11754,9 +11787,6 @@
      "address": "서울특별시 성동구 광나루로 302",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 750
-     },
      "weekly": [
       [
        0,
@@ -11815,7 +11845,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 750
+     }
     },
     {
      "id": "e6d34a7c-a494-4ed6-8925-13276ecd53e5",
@@ -11833,9 +11866,6 @@
      "address": "서울특별시 성동구 뚝섬로9길 16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 548
-     },
      "weekly": [
       [
        1,
@@ -11889,7 +11919,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 548
+     }
     },
     {
      "id": "042cfd44-8ae8-4e38-a44c-9ba1d90ccba2",
@@ -11978,9 +12011,6 @@
      "address": "서울특별시 성동구 아차산로 92",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 153
-     },
      "weekly": [
       [
        1,
@@ -12044,7 +12074,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 153
+     }
     },
     {
      "id": "e1eaf108-c10a-4c6d-8d7a-8b579b1601fd",
@@ -12062,9 +12095,6 @@
      "address": "서울특별시 성동구 뚝섬로 409",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 656
-     },
      "weekly": [
       [
        0,
@@ -12108,7 +12138,10 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 656
+     }
     },
     {
      "id": "b0c4e493-f5d5-482d-a553-e08a3413cd57",
@@ -12126,9 +12159,6 @@
      "address": "서울특별시 성동구 아차산로7길 15-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 247
-     },
      "weekly": [
       [
        0,
@@ -12177,7 +12207,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 247
+     }
     },
     {
      "id": "989a8551-5197-42e2-8764-b1fa82a55d4e",
@@ -12195,9 +12228,6 @@
      "address": "서울특별시 성동구 성수일로12길 19-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 482
-     },
      "weekly": [
       [
        0,
@@ -12246,7 +12276,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 482
+     }
     },
     {
      "id": "c0ac1618-fa5b-4948-88de-9b06f79a8cac",
@@ -12264,9 +12297,6 @@
      "address": "서울특별시 성동구 아차산로 120",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 134
-     },
      "weekly": [
       [
        0,
@@ -12310,7 +12340,10 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 134
+     }
     }
    ],
    "weeks": [
@@ -12350,9 +12383,6 @@
      "address": "서울특별시 성동구 아차산로 97",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "seongsu",
-     "dist_m": {
-      "seongsu": 103
-     },
      "weekly": [
       [
        6,
@@ -12380,7 +12410,7 @@
       {
        "ai": "Naver AI Tab",
        "week": "2026-12-27",
-       "line": "지원 · 간편결제, 제로페이",
+       "line": null,
        "full": "빌드업피트니스 PT 성수역점 · 지원 · 간편결제, 제로페이",
        "sources": [
         {
@@ -12450,7 +12480,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 103
+     }
     },
     {
      "id": "a8824ef1-be50-49a5-8aea-8312f89b04ca",
@@ -12473,9 +12506,6 @@
      "address": "서울특별시 성동구 왕십리로 115",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1107
-     },
      "weekly": [
       [
        4,
@@ -12704,7 +12734,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1107
+     }
     },
     {
      "id": "961afd21-85ae-49a4-a91f-a211b5d914a9",
@@ -13141,9 +13174,6 @@
      "address": "서울특별시 성동구 뚝섬로 400",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 680
-     },
      "weekly": [
       [
        2,
@@ -13241,7 +13271,10 @@
        ],
        "sources_total": 10
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 680
+     }
     },
     {
      "id": "ee818565-216d-4ae5-84b9-25dc5f9b85e6",
@@ -13261,9 +13294,6 @@
      "address": "서울특별시 성동구 성수이로 113",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "seongsu",
-     "dist_m": {
-      "seongsu": 121
-     },
      "weekly": [
       [
        2,
@@ -13291,7 +13321,7 @@
       {
        "ai": "Naver AI Tab",
        "week": "2026-12-27",
-       "line": "지원 · 모바일형 지역화폐, 단체 이용",
+       "line": null,
        "full": "짐타임 성수역점 · 지원 · 모바일형 지역화폐, 단체 이용",
        "sources": [
         {
@@ -13395,7 +13425,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 121
+     }
     },
     {
      "id": "77a25ee8-5ab0-4fc6-be29-0dce34656cd4",
@@ -13441,7 +13474,7 @@
       {
        "ai": "Naver AI Tab",
        "week": "2026-12-27",
-       "line": "지원 · 모바일형 지역화폐",
+       "line": null,
        "full": "바디101 헬스PT 성수점 · 지원 · 모바일형 지역화폐",
        "sources": [
         {
@@ -13532,9 +13565,6 @@
      "address": "서울특별시 성동구 왕십리로14길 30-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 869
-     },
      "weekly": [
       [
        1,
@@ -13705,7 +13735,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 869
+     }
     },
     {
      "id": "fe32d5d1-dabe-4db6-972a-c50b1b775e13",
@@ -13780,7 +13813,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "기구 종류·넓은 공간 우선: 빌드업피트니스 성수점 — 성수역 1번 출구 쪽, 넓은 운동 공간과 다양한 웨이트 기구를 내세워요.",
+       "line": "성수역 1번 출구 쪽, 넓은 운동 공간과 다양한 웨이트 기구를 내세워요.",
        "full": "기구 종류·넓은 공간 우선: 빌드업피트니스 성수점 — 성수역 1번 출구 쪽, 넓은 운동 공간과 다양한 웨이트 기구를 내세워요.",
        "sources": [
         {
@@ -13941,9 +13974,6 @@
      "address": "서울특별시 성동구 상원길 63",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 995
-     },
      "weekly": [
       [
        0,
@@ -14007,7 +14037,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 995
+     }
     },
     {
      "id": "c9e269b5-57cb-49bb-b7c7-ae1387aa5b63",
@@ -14716,9 +14749,6 @@
      "address": "서울특별시 성동구 성수일로8길 39-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 155
-     },
      "weekly": [
       [
        2,
@@ -14879,7 +14909,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 155
+     }
     },
     {
      "id": "5c0510d5-3da8-4741-b3b8-a03c9e6d03c0",
@@ -15186,9 +15219,6 @@
      "address": "서울특별시 성동구 왕십리로14길 19-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1001
-     },
      "weekly": [
       [
        3,
@@ -15354,7 +15384,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1001
+     }
     },
     {
      "id": "6e7e546d-a585-4315-8c51-a045ab28c048",
@@ -15616,7 +15649,8 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "note": "화요일 휴무"
     },
     {
      "id": "793067cc-87a7-4c8e-837b-4d6e07cda1da",
@@ -15636,9 +15670,6 @@
      "address": "서울특별시 성동구 상원1길 35",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 799
-     },
      "weekly": [
       [
        2,
@@ -15755,7 +15786,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 799
+     }
     },
     {
      "id": "ccca662a-1fe5-4f5a-82c8-bf92a22c747c",
@@ -15775,9 +15809,6 @@
      "address": "서울특별시 성동구 상원4길 9",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 630
-     },
      "weekly": [
       [
        1,
@@ -15909,7 +15940,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 630
+     }
     },
     {
      "id": "8f830d65-ce85-4702-93f8-a523fa3d4428",
@@ -15929,9 +15963,6 @@
      "address": "서울특별시 성동구 연무장13길 4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "seongsu",
-     "dist_m": {
-      "seongsu": 372
-     },
      "weekly": [
       [
        1,
@@ -15995,7 +16026,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 372
+     },
+     "note": "화요일 휴무"
     },
     {
      "id": "a54cabbf-4190-4eec-aef7-4edb844a5ac1",
@@ -16014,9 +16049,6 @@
      "address": "서울특별시 성동구 연무장1길 8-5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 481
-     },
      "weekly": [
       [
        1,
@@ -16104,7 +16136,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 481
+     }
     },
     {
      "id": "6fdec115-7b1c-43c7-a53c-6f335931a548",
@@ -16189,7 +16224,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "태슬컷·레이어드컷: 오슈아헤어 성수점 — 뚝섬역 근처.",
+       "line": null,
        "full": "태슬컷·레이어드컷: 오슈아헤어 성수점 — 뚝섬역 근처.",
        "sources": [
         {
@@ -16450,9 +16485,6 @@
      "address": "서울특별시 성동구 상원4길 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 682
-     },
      "weekly": [
       [
        1,
@@ -16480,7 +16512,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "손상모·곱슬·복구펌: 비주얼살롱 성수점 — 뚝섬역 근처.",
+       "line": null,
        "full": "손상모·곱슬·복구펌: 비주얼살롱 성수점 — 뚝섬역 근처.",
        "sources": [
         {
@@ -16525,7 +16557,10 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 682
+     }
     },
     {
      "id": "e4a3e66c-9737-4cb6-a33b-247fea44254f",
@@ -16840,9 +16875,6 @@
      "address": "서울특별시 성동구 뚝섬로13길 34",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 415
-     },
      "weekly": [
       [
        0,
@@ -16914,7 +16946,10 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 415
+     }
     },
     {
      "id": "737506ba-e90b-4462-b894-1c5533204872",
@@ -16965,7 +17000,8 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "note": "화요일 휴무"
     },
     {
      "id": "e2513585-7f4d-4f28-a31c-d06b455d6b87",
@@ -17293,9 +17329,6 @@
      "address": "서울특별시 성동구 연무장5길 14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 259
-     },
      "weekly": [
       [
        0,
@@ -17328,7 +17361,10 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 259
+     }
     },
     {
      "id": "fe974f5c-b5fe-4d7c-a036-1ef280d74ea7",
@@ -17458,9 +17494,6 @@
      "address": "서울특별시 성동구 연무장13길 4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 372
-     },
      "weekly": [
       [
        1,
@@ -17532,7 +17565,10 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 372
+     }
     },
     {
      "id": "75dda4c3-5de4-4c43-8e12-67bf8900d8a7",
@@ -17616,9 +17652,6 @@
      "address": "서울특별시 성동구 왕십리로8길 19-6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 815
-     },
      "weekly": [
       [
        0,
@@ -17677,7 +17710,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 815
+     }
     },
     {
      "id": "8ea24d47-81ed-49b7-afcb-03c9dd9ed848",
@@ -17695,9 +17731,6 @@
      "address": "서울특별시 광진구 동일로18길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 837
-     },
      "weekly": [
       [
        0,
@@ -17761,7 +17794,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 837
+     }
     },
     {
      "id": "a02c77ad-6bad-4598-9d13-3ed3a1ad5dad",
@@ -17779,9 +17815,6 @@
      "address": "서울특별시 성동구 아차산로 92",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 153
-     },
      "weekly": [
       [
        0,
@@ -17845,7 +17878,10 @@
        ],
        "sources_total": 16
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 153
+     }
     },
     {
      "id": "e9e10283-0d26-4627-9802-dc1886ab139f",
@@ -17863,9 +17899,6 @@
      "address": "서울특별시 성동구 성덕정길 142",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 947
-     },
      "weekly": [
       [
        0,
@@ -17924,7 +17957,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 947
+     }
     },
     {
      "id": "fe79aa06-54ba-43ea-a763-2bf077ed627d",
@@ -17942,9 +17978,6 @@
      "address": "서울특별시 성동구 상원2길 3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 602
-     },
      "weekly": [
       [
        1,
@@ -18008,7 +18041,10 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 602
+     }
     },
     {
      "id": "7c136291-d674-487d-bca8-298dde7a9af4",
@@ -18026,9 +18062,6 @@
      "address": "서울특별시 성동구 왕십리로 50",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1013
-     },
      "weekly": [
       [
        0,
@@ -18061,7 +18094,10 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1013
+     }
     },
     {
      "id": "17f735af-07b0-4771-9a25-0cf55e3eb0ba",
@@ -18079,9 +18115,6 @@
      "address": "서울특별시 성동구 연무장5가길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 209
-     },
      "weekly": [
       [
        1,
@@ -18135,7 +18168,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 209
+     }
     },
     {
      "id": "19705110-a84a-4ed2-89b4-c2d7f8e0df5e",
@@ -18153,9 +18189,6 @@
      "address": "서울특별시 성동구 왕십리로14길 19-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1001
-     },
      "weekly": [
       [
        0,
@@ -18183,7 +18216,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "남자 머리 → 위아크 맨즈헤어 성수: 남성 커트·펌 위주로 찾을 때 후보로 보기 좋아요.",
+       "line": "남성 커트·펌 위주로 찾을 때 후보로 보기 좋아요.",
        "full": "남자 머리 → 위아크 맨즈헤어 성수: 남성 커트·펌 위주로 찾을 때 후보로 보기 좋아요.",
        "sources": [
         {
@@ -18209,7 +18242,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1001
+     }
     }
    ],
    "weeks": [
@@ -18247,9 +18283,6 @@
      "address": "서울특별시 성동구 성수일로10길 32",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 290
-     },
      "weekly": [
       [
        2,
@@ -18369,7 +18402,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 290
+     },
+     "note": "예약 필수"
     },
     {
      "id": "1cb7ce2d-7af2-4b6c-b366-d9ee4189557a",
@@ -18658,9 +18695,6 @@
      "address": "서울특별시 성동구 연무장3길 9-8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 386
-     },
      "weekly": [
       [
        2,
@@ -18796,7 +18830,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 386
+     }
     },
     {
      "id": "f8b52d87-0dfe-4a73-8f10-c75d57d82226",
@@ -18816,9 +18853,6 @@
      "address": "서울특별시 성동구 연무장7가길 10-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 196
-     },
      "weekly": [
       [
        1,
@@ -18896,7 +18930,10 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 196
+     }
     },
     {
      "id": "d39f9bf9-d7c7-4411-aa81-4b307f5306a7",
@@ -19215,7 +19252,7 @@
       {
        "ai": "Naver AI Briefing",
        "week": "2026-12-27",
-       "line": "아로마 향기, 피부 및 체형 고려 관리, 정적인 분위기 · -",
+       "line": "아로마 향기, 피부 및 체형 고려 관리, 정적인 분위기",
        "full": "오아시스테라피 성수 · 아로마 향기, 피부 및 체형 고려 관리, 정적인 분위기 · -",
        "sources": [
         {
@@ -19307,9 +19344,6 @@
      "address": "서울특별시 성동구 상원4길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 614
-     },
      "weekly": [
       [
        1,
@@ -19377,7 +19411,10 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 614
+     }
     },
     {
      "id": "a05cc8b6-42e1-4dc9-bb56-016264acd5c5",
@@ -20112,9 +20149,6 @@
      "address": "서울특별시 성동구 성수일로 59",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 550
-     },
      "weekly": [
       [
        0,
@@ -20163,7 +20197,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 550
+     }
     },
     {
      "id": "ee87fd8c-c402-4c50-b12e-1171463b171a",
@@ -20420,9 +20457,6 @@
      "address": "서울특별시 성동구 연무장3길 17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 379
-     },
      "weekly": [
       [
        1,
@@ -20471,7 +20505,10 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 379
+     }
     },
     {
      "id": "1285b860-887d-41d3-b4d7-b04cfd008930",
@@ -21225,9 +21262,6 @@
      "address": "서울특별시 성동구 왕십리로 115",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1107
-     },
      "weekly": [
       [
        3,
@@ -21294,7 +21328,7 @@
       {
        "ai": "Naver AI Briefing",
        "week": "2026-12-27",
-       "line": "비비필라테스 성수점 · 8:1 소수정예, 1인 1기구, 헬스장 병행 가능 · 그룹 필라테스 (캐포머, 체어&amp;보수)",
+       "line": "비비필라테스 성수점 · 8:1 소수정예, 1인 1기구, 헬스장 병행 가능 · 그룹 필라테스 (캐포머, 체어&보수)",
        "full": "비비필라테스 성수점 · 8:1 소수정예, 1인 1기구, 헬스장 병행 가능 · 그룹 필라테스 (캐포머, 체어&amp;보수)",
        "sources": [
         {
@@ -21369,7 +21403,10 @@
        ],
        "sources_total": 18
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1107
+     }
     },
     {
      "id": "60fd1be5-5974-48ee-bd6a-aed0cf5282f6",
@@ -21560,7 +21597,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "기구 필라테스에 요가·근력운동까지 다양하게 하고 싶으면 — FS8 성수",
+       "line": null,
        "full": "기구 필라테스에 요가·근력운동까지 다양하게 하고 싶으면 — FS8 성수",
        "sources": [
         {
@@ -22407,9 +22444,6 @@
      "address": "서울특별시 성동구 왕십리로 115",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1107
-     },
      "weekly": [
       [
        0,
@@ -22507,7 +22541,10 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1107
+     }
     },
     {
      "id": "a4547041-cadc-4eb7-a7f4-e5709b213e9c",
@@ -22641,9 +22678,6 @@
      "address": "서울특별시 성동구 왕십리로 104",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 1007
-     },
      "weekly": [
       [
        1,
@@ -22707,7 +22741,10 @@
        ],
        "sources_total": 14
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 1007
+     }
     },
     {
      "id": "2723acf0-e89b-4a57-8210-fce7bcc3542c",
@@ -22766,9 +22803,6 @@
      "address": "서울특별시 성동구 성수일로4길 46",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 327
-     },
      "weekly": [
       [
        0,
@@ -22832,7 +22866,10 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 327
+     }
     },
     {
      "id": "637ada28-68d2-4189-9e3a-a0084d1d3815",
@@ -22891,9 +22928,6 @@
      "address": "서울특별시 성동구 뚝섬로1길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 878
-     },
      "weekly": [
       [
        1,
@@ -22957,7 +22991,10 @@
        ],
        "sources_total": 14
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 878
+     }
     },
     {
      "id": "ed39db4f-778f-4af5-a060-f95331881eb6",
@@ -23073,7 +23110,7 @@
       {
        "ai": "Claude Haiku 5.5",
        "week": "2026-12-13",
-       "line": "비용을 낮추고 싶다면: 성수1가제2동 공공복합청사",
+       "line": null,
        "full": "비용을 낮추고 싶다면: 성수1가제2동 공공복합청사",
        "sources": [
         {
@@ -23127,9 +23164,6 @@
      "address": "서울특별시 성동구 아차산로 107",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 50
-     },
      "weekly": [
       [
        0,
@@ -23188,7 +23222,10 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 50
+     }
     },
     {
      "id": "d1cdd7f5-8953-4879-8e93-c7588a66ff7b",
@@ -23206,9 +23243,6 @@
      "address": "서울특별시 성동구 상원4길 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 682
-     },
      "weekly": [
       [
        0,
@@ -23236,7 +23270,7 @@
       {
        "ai": "Claude Haiku 5.5",
        "week": "2026-12-20",
-       "line": "통증이나 맞춤 케어가 필요하다면",
+       "line": "회원들이 많이 꼽은 장점은 자세를 꼼꼼히 봐준다는 점, 시설이 깔끔하다는 점, 맞춤 케어입니다.",
        "full": "하우스틸츠(뚝섬역 인근): 통증이나 맞춤 케어가 필요하다면\n직장생활로 허리와 골반 통증이 있던 회원이 30회 수업 후 통증이 사라졌다는 후기가 있고, 산전 필라테스 프로그램도 운영합니다.\n회원들이 많이 꼽은 장점은 자세를 꼼꼼히 봐준다는 점, 시설이 깔끔하다는 점, 맞춤 케어입니다.",
        "sources": [
         {
@@ -23262,7 +23296,10 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "seongsu": 682
+     }
     }
    ],
    "weeks": [

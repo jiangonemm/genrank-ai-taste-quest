@@ -15,7 +15,7 @@ Quotes are cut from the answers, never rewritten: only Markdown marks, footnote
 numbers and link targets are dropped, and a cut is shown with "…".
 Tests: python3 scripts/test_evidence.py
 """
-import datetime, re
+import datetime, html, re
 
 WEEKS = 4
 NEW_MIN = 2         # AIs naming a shop for the first time before it is called new; one alone is often just a varied answer
@@ -28,7 +28,8 @@ UNCHECKED = re.compile(r"[\d만천백]\s*원(?!\w*조)|₩|\d{1,2}\s*:\s*\d{2}|\
 
 # True but useless on a ticket: addresses, bare links, asides about the source, and
 # sentences that weigh several shops against each other.
-EMPTY = re.compile(r"^(?:다만|단,|방문\s?전|위치\s*:|주소\s*:)|마포구\s+\S+[동로길]\s*\d|\d+층\s*(?:\d+호)?$|\w\.(?:com|kr|net)\b|(?:확인해|문의해|비교해)\s|하나만\s?고르|한\s?글에서는|홍보성", re.I)
+EMPTY = re.compile(r"^(?:다만|단,|방문\s?전|위치\s*:|주소\s*:)|마포구\s+\S+[동로길]\s*\d|\d+층\s*(?:\d+호)?$|\w\.(?:com|kr|net)\b|(?:확인해|문의해|비교해)\s|하나만\s?고르|한\s?글에서는|홍보성"
+                   r"|^[가-힣\d]+(?:로|길)\s?\d+(?:번?길)?\s*[\d-]*\.?$|^지원\s*·|(?:다면|하면|으면)$|통증이\s*사라|자주\s*(?:언급|오르)", re.I)
 
 
 def weeks_before(week_start, n=WEEKS):
@@ -169,6 +170,47 @@ def lead_off(sentence, name):
     s = re.sub(r"^특징\s*:\s*", "", sentence)
     m = re.match(name_re(name).pattern + r"(?:\s*\([^)]*\))?\s*[:—–·|-]\s*", s, re.I)
     return s[m.end():] if m else s
+
+
+def tidy(line, name):
+    """The ticket sentence without what the ticket already shows (the shop's name, the heading
+    it stood under) and without leftovers of a table or of HTML."""
+    s = re.sub(r"(?:\s*·\s*-)+\s*$", "", html.unescape(line)).strip()
+    me = r"['‘]?" + name_re(name).pattern + r"['’]?(?:\s*\([^)]*\))?"
+    for cut_off in (re.sub(r"^.{0,30}?" + me + r"\s*[—–:]\s*", "", s, count=1, flags=re.I),
+                    re.sub(r"\s*[—–:]\s*" + me + r"\.?$", "", s, count=1, flags=re.I)):
+        if cut_off != s:  # too little left to say anything: no sentence
+            return cut_off if len(squash(cut_off)) >= 8 else ""
+    return s
+
+
+# What an AI answer says about closed days and booking. Only plain statements about the
+# shop itself; the ticket shows it as the AI's word, not as a checked fact.
+CLOSED = re.compile(r"([월화수목금토일])요일(?:은|에|에는)?\s*(?:정기\s*)?(?:휴무|쉽니다|쉬어요)(?!\s*여부)")
+NO_WEEKEND = re.compile(r"주말\s*방문은\s*불가")
+BOOKING = re.compile(r"예약제로|예약이\s*필수")
+BOOK_AHEAD = re.compile(r"(?<!주문\s)예약(?:을)?\s*권장")
+
+
+def notice(shop):
+    text = "\n".join(q["full"] for q in shop.get("quotes") or [])
+    days = sorted({m[1] for m in CLOSED.finditer(text)}, key="월화수목금토일".index)
+    out = ["·".join(days) + "요일 휴무"] if days else ["주말 휴무"] if NO_WEEKEND.search(text) else []
+    out += ["예약 필수"] if BOOKING.search(text) else ["예약 권장"] if BOOK_AHEAD.search(text) else []
+    return " · ".join(out) or None
+
+
+def polish(shop):
+    """Tidy the ticket sentences and add `note`. Safe to run again on a saved snapshot."""
+    for q in shop.get("quotes") or []:
+        line = q["line"]
+        line = tidy(line, shop["name"]) if line else None
+        if line is not None and (not line or EMPTY.search(line)):  # another sentence of the same answer, if one is better
+            line = tidy(best_line(q["full"].split("\n"), shop["name"]) or "", shop["name"])
+        q["line"] = line if line and not EMPTY.search(line) else None
+    shop.pop("note", None)
+    if notice(shop):
+        shop["note"] = notice(shop)
 
 
 def best_line(lines, name, others=()):

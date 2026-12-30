@@ -55,10 +55,6 @@
      "address": "서울특별시 마포구 새창로 8-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3849,
-      "gongdeok": 267
-     },
      "weekly": [
       [
        3,
@@ -200,7 +196,12 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3849,
+      "gongdeok": 267
+     },
+     "food": "김치찌개"
     },
     {
      "id": "da6288a5-940d-401f-8819-99147834d2b3",
@@ -405,10 +406,6 @@
      "address": "서울특별시 마포구 토정로 318",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3433,
-      "gongdeok": 874
-     },
      "weekly": [
       [
        1,
@@ -496,7 +493,12 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3433,
+      "gongdeok": 874
+     },
+     "food": "한우"
     },
     {
      "id": "548e1e3a-8528-4283-b288-e64331467ce3",
@@ -515,10 +517,6 @@
      "address": "서울특별시 마포구 독막로 331",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3695,
-      "gongdeok": 240
-     },
      "weekly": [
       [
        1,
@@ -582,7 +580,12 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3695,
+      "gongdeok": 240
+     },
+     "food": "돼지고기구이"
     },
     {
      "id": "68272272-365e-42e7-a62a-45d26cc53965",
@@ -849,7 +852,8 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "note": "예약 필수"
     },
     {
      "id": "5725dec1-206a-40d2-a2d7-db583ffa5619",
@@ -950,10 +954,6 @@
      "address": "서울특별시 마포구 마포대로 73",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3691,
-      "gongdeok": 321
-     },
      "weekly": [
       [
        1,
@@ -1056,7 +1056,12 @@
        ],
        "sources_total": 11
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3691,
+      "gongdeok": 321
+     },
+     "food": "곱창"
     },
     {
      "id": "298da71b-667f-49f8-b671-22b173695648",
@@ -1075,10 +1080,6 @@
      "address": "서울특별시 마포구 방울내로 82",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 778,
-      "gongdeok": 4514
-     },
      "weekly": [
       [
        1,
@@ -1176,7 +1177,12 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 778,
+      "gongdeok": 4514
+     },
+     "food": "뼈해장국"
     },
     {
      "id": "4646c9f0-d90c-46f7-9fb8-d1341a5cdaa7",
@@ -1518,10 +1524,6 @@
      "address": "서울특별시 마포구 마포대로12길 54",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3994,
-      "gongdeok": 362
-     },
      "weekly": [
       [
        1,
@@ -1570,7 +1572,12 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3994,
+      "gongdeok": 362
+     },
+     "food": "차돌삼합"
     },
     {
      "id": "1c8e7e28-ba57-433f-a6fc-33005bf94919",
@@ -1694,10 +1701,6 @@
      "address": "서울특별시 마포구 토정로32길 17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3180,
-      "gongdeok": 1086
-     },
      "weekly": [
       [
        1,
@@ -1761,7 +1764,12 @@
        ],
        "sources_total": 11
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3180,
+      "gongdeok": 1086
+     },
+     "food": "참치"
     },
     {
      "id": "fb6e9b10-57c2-4cae-a0d4-168dff33533b",
@@ -2088,10 +2096,6 @@
      "address": "서울특별시 마포구 도화길 12",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3718,
-      "gongdeok": 604
-     },
      "weekly": [
       [
        1,
@@ -2155,7 +2159,12 @@
        ],
        "sources_total": 14
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3718,
+      "gongdeok": 604
+     },
+     "food": "장어"
     },
     {
      "id": "e4670c54-392d-45dd-a5c8-fc7bc42e35b9",
@@ -2173,10 +2182,6 @@
      "address": "서울특별시 마포구 도화길 50-6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3893,
-      "gongdeok": 301
-     },
      "weekly": [
       [
        1,
@@ -2240,7 +2245,12 @@
        ],
        "sources_total": 11
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3893,
+      "gongdeok": 301
+     },
+     "food": "족발·보쌈"
     },
     {
      "id": "dcf21c1d-5885-4627-952c-4f5a51954b14",
@@ -2258,10 +2268,6 @@
      "address": "서울특별시 마포구 양화로7길 44-10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 478,
-      "gongdeok": 3373
-     },
      "weekly": [
       [
        1,
@@ -2325,7 +2331,12 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 478,
+      "gongdeok": 3373
+     },
+     "food": "돼지국밥"
     },
     {
      "id": "7bc985ba-e28b-448c-ab25-79c2cf8d5dd5",
@@ -2343,10 +2354,6 @@
      "address": "서울특별시 마포구 도화길 29",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3772,
-      "gongdeok": 444
-     },
      "weekly": [
       [
        1,
@@ -2395,7 +2402,12 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3772,
+      "gongdeok": 444
+     },
+     "food": "삼겹살"
     },
     {
      "id": "6d30323a-70b3-4ca4-9dbe-f86977cdd3ff",
@@ -2413,10 +2425,6 @@
      "address": "서울특별시 마포구 월드컵북로 43",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 685,
-      "gongdeok": 3320
-     },
      "weekly": [
       [
        0,
@@ -2480,7 +2488,12 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 685,
+      "gongdeok": 3320
+     },
+     "food": "해장국"
     },
     {
      "id": "de88291a-c2b8-4e85-89ab-12cbe0ad0b8d",
@@ -2662,10 +2675,6 @@
      "address": "서울특별시 마포구 도화길 48-21",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3881,
-      "gongdeok": 315
-     },
      "weekly": [
       [
        1,
@@ -2768,7 +2777,12 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3881,
+      "gongdeok": 315
+     },
+     "food": "갈매기살"
     },
     {
      "id": "e1a9a293-48a9-48f0-ad82-508b9a5998d9",
@@ -2864,10 +2878,6 @@
      "address": "서울특별시 마포구 숭문길 22-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3215,
-      "gongdeok": 607
-     },
      "weekly": [
       [
        0,
@@ -2931,7 +2941,12 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3215,
+      "gongdeok": 607
+     },
+     "food": "평양냉면"
     },
     {
      "id": "845fc06c-000e-47b8-b1c4-caa35e6ef3fa",
@@ -2949,10 +2964,6 @@
      "address": "서울특별시 마포구 독막로 291-5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3312,
-      "gongdeok": 498
-     },
      "weekly": [
       [
        0,
@@ -3001,7 +3012,12 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3312,
+      "gongdeok": 498
+     },
+     "food": "돼지고기구이"
     },
     {
      "id": "7525a969-3a89-4a58-b032-f6ea4653c4c1",
@@ -3019,10 +3035,6 @@
      "address": "서울특별시 마포구 백범로 152",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3532,
-      "gongdeok": 275
-     },
      "weekly": [
       [
        0,
@@ -3086,7 +3098,12 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3532,
+      "gongdeok": 275
+     },
+     "food": "피자"
     },
     {
      "id": "4e9b7a28-dd6f-4870-bfb2-d54becce9dd0",
@@ -3104,10 +3121,6 @@
      "address": "서울특별시 마포구 포은로8길 22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "mangwon",
-     "dist_m": {
-      "mangwon": 419,
-      "gongdeok": 4215
-     },
      "weekly": [
       [
        1,
@@ -3171,7 +3184,12 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 419,
+      "gongdeok": 4215
+     },
+     "food": "고추튀김"
     },
     {
      "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
@@ -3189,10 +3207,6 @@
      "address": "서울특별시 마포구 숭문길 22-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3215,
-      "gongdeok": 607
-     },
      "weekly": [
       [
        1,
@@ -3256,7 +3270,12 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3215,
+      "gongdeok": 607
+     },
+     "food": "평양냉면"
     },
     {
      "id": "d2015203-e81d-411a-9258-4a403ac4d52d",
@@ -3274,10 +3293,6 @@
      "address": "서울특별시 마포구 토정로 296",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3229,
-      "gongdeok": 924
-     },
      "weekly": [
       [
        1,
@@ -3321,7 +3336,12 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3229,
+      "gongdeok": 924
+     },
+     "food": "갈비"
     },
     {
      "id": "70505729-b2d3-4ecf-95cd-7db0491846c9",
@@ -3339,10 +3359,6 @@
      "address": "서울특별시 마포구 도화길 16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3719,
-      "gongdeok": 565
-     },
      "weekly": [
       [
        0,
@@ -3386,7 +3402,12 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3719,
+      "gongdeok": 565
+     },
+     "food": "한식"
     },
     {
      "id": "5cd2cac0-fd04-4a29-829d-db336f61b829",
@@ -3404,10 +3425,6 @@
      "address": "서울특별시 마포구 도화길 14-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3714,
-      "gongdeok": 578
-     },
      "weekly": [
       [
        1,
@@ -3435,7 +3452,7 @@
       {
        "ai": "Google AI Overviews",
        "week": "2026-12-06",
-       "line": "공덕 맛집 궁전갈비: 숯불 양념돼지갈비와 1++ 한우 부위를 프라이빗 룸이나 부스석에서 즐길 수 있습니다.",
+       "line": "숯불 양념돼지갈비와 1++ 한우 부위를 프라이빗 룸이나 부스석에서 즐길 수 있습니다.",
        "full": "공덕 맛집 궁전갈비: 숯불 양념돼지갈비와 1++ 한우 부위를 프라이빗 룸이나 부스석에서 즐길 수 있습니다.",
        "sources": [
         {
@@ -3446,7 +3463,12 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3714,
+      "gongdeok": 578
+     },
+     "food": "돼지갈비"
     },
     {
      "id": "978932b4-cf8e-424e-9fc4-543e7f4e70f0",
@@ -3464,10 +3486,6 @@
      "address": "서울특별시 마포구 도화길 20-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3741,
-      "gongdeok": 536
-     },
      "weekly": [
       [
        1,
@@ -3495,7 +3513,7 @@
       {
        "ai": "Google AI Overviews",
        "week": "2026-12-06",
-       "line": "공덕 맛집 김막회: 깻잎 막회 한상차림과 생연어+육회 한상차림, 탕·하이볼 등을 함께 즐길 수 있는 곳으로 늦은 시간까지 운영합니다.",
+       "line": "깻잎 막회 한상차림과 생연어+육회 한상차림, 탕·하이볼 등을 함께 즐길 수 있는 곳으로 늦은 시간까지 운영합니다.",
        "full": "공덕 맛집 김막회: 깻잎 막회 한상차림과 생연어+육회 한상차림, 탕·하이볼 등을 함께 즐길 수 있는 곳으로 늦은 시간까지 운영합니다.",
        "sources": [
         {
@@ -3506,7 +3524,12 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3741,
+      "gongdeok": 536
+     },
+     "food": "막회"
     },
     {
      "id": "6601b78d-6924-4039-9783-4190371b09b6",
@@ -3524,10 +3547,6 @@
      "address": "서울특별시 마포구 삼개로 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3727,
-      "gongdeok": 618
-     },
      "weekly": [
       [
        0,
@@ -3591,7 +3610,12 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3727,
+      "gongdeok": 618
+     },
+     "food": "초밥"
     },
     {
      "id": "4f77224c-75ce-4bc7-b955-cfbb4cc61049",
@@ -3609,10 +3633,6 @@
      "address": "서울특별시 마포구 망원로 96",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 363,
-      "gongdeok": 4144
-     },
      "weekly": [
       [
        0,
@@ -3676,7 +3696,12 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 363,
+      "gongdeok": 4144
+     },
+     "food": "돼지고기구이"
     },
     {
      "id": "c9b60db7-aaea-4c36-8edd-9dc25984415a",
@@ -3694,10 +3719,6 @@
      "address": "서울특별시 마포구 큰우물로 75",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3529,
-      "gongdeok": 570
-     },
      "weekly": [
       [
        0,
@@ -3741,7 +3762,12 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3529,
+      "gongdeok": 570
+     },
+     "food": "사시미"
     },
     {
      "id": "b2cf1d12-0395-41fd-bdd4-005b6b3d684a",
@@ -3759,10 +3785,6 @@
      "address": "서울특별시 마포구 와우산로 71",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1200,
-      "gongdeok": 2613
-     },
      "weekly": [
       [
        0,
@@ -3826,7 +3848,12 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1200,
+      "gongdeok": 2613
+     },
+     "food": "한식"
     },
     {
      "id": "ff03dc0b-148f-4138-8964-e69852831511",
@@ -3844,10 +3871,6 @@
      "address": "서울특별시 마포구 포은로 63",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "mangwon",
-     "dist_m": {
-      "mangwon": 490,
-      "gongdeok": 4088
-     },
      "weekly": [
       [
        0,
@@ -3911,7 +3934,12 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 490,
+      "gongdeok": 4088
+     },
+     "food": "한식"
     },
     {
      "id": "ffe9fc88-f6fe-4478-a956-871eef292464",
@@ -3929,10 +3957,6 @@
      "address": "서울특별시 마포구 토정로 310",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3349,
-      "gongdeok": 889
-     },
      "weekly": [
       [
        1,
@@ -3996,7 +4020,12 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3349,
+      "gongdeok": 889
+     },
+     "food": "한식"
     },
     {
      "id": "4e6a6b41-9a4b-4551-a0a1-0346ec8e54d3",
@@ -4014,10 +4043,6 @@
      "address": "서울특별시 마포구 도화2길 3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3771,
-      "gongdeok": 513
-     },
      "weekly": [
       [
        0,
@@ -4081,7 +4106,12 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3771,
+      "gongdeok": 513
+     },
+     "food": "떡볶이"
     },
     {
      "id": "958edfb5-5eab-4444-82bf-3faec453f987",
@@ -4099,10 +4129,6 @@
      "address": "서울특별시 마포구 만리재로 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3948,
-      "gongdeok": 171
-     },
      "weekly": [
       [
        0,
@@ -4166,7 +4192,12 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3948,
+      "gongdeok": 171
+     },
+     "food": "족발"
     },
     {
      "id": "4a486ef9-d93c-4cb7-b672-3dbeed779c90",
@@ -4184,10 +4215,6 @@
      "address": "서울특별시 마포구 동교로12길 21",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 302,
-      "gongdeok": 3554
-     },
      "weekly": [
       [
        0,
@@ -4246,7 +4273,12 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 302,
+      "gongdeok": 3554
+     },
+     "food": "한식"
     },
     {
      "id": "ac0cb0eb-5b0e-44d3-a7f7-1919b5f4c83e",
@@ -4264,10 +4296,6 @@
      "address": "서울특별시 마포구 마포대로 33",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3530,
-      "gongdeok": 713
-     },
      "weekly": [
       [
        0,
@@ -4331,7 +4359,12 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3530,
+      "gongdeok": 713
+     },
+     "food": "한식"
     },
     {
      "id": "be6a69d0-0662-41c1-b1b7-dc4f6e05050e",
@@ -4349,10 +4382,6 @@
      "address": "서울특별시 마포구 도화길 12-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3726,
-      "gongdeok": 592
-     },
      "weekly": [
       [
        0,
@@ -4411,7 +4440,12 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3726,
+      "gongdeok": 592
+     },
+     "food": "꽃게"
     },
     {
      "id": "f05c5afb-c534-4012-b6b8-15ba877b781c",
@@ -4429,10 +4463,6 @@
      "address": "서울특별시 마포구 백범로20길 26",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3144,
-      "gongdeok": 660
-     },
      "weekly": [
       [
        0,
@@ -4496,7 +4526,12 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3144,
+      "gongdeok": 660
+     },
+     "food": "화덕피자"
     },
     {
      "id": "f89b24e6-109a-4750-8581-10a9ccdbbc7e",
@@ -4514,10 +4549,6 @@
      "address": "서울특별시 마포구 도화길 46",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3859,
-      "gongdeok": 318
-     },
      "weekly": [
       [
        0,
@@ -4581,7 +4612,12 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3859,
+      "gongdeok": 318
+     },
+     "food": "갈매기살"
     },
     {
      "id": "8f012387-2c69-45a8-9424-27d7585c36a4",
@@ -4599,10 +4635,6 @@
      "address": "서울특별시 마포구 월드컵북로6길 42",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 962,
-      "gongdeok": 3125
-     },
      "weekly": [
       [
        0,
@@ -4666,7 +4698,12 @@
        ],
        "sources_total": 21
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 962,
+      "gongdeok": 3125
+     },
+     "food": "중식"
     },
     {
      "id": "4de5cf6f-eb41-4e63-b327-5b320a9fa12f",
@@ -4684,10 +4721,6 @@
      "address": "서울특별시 마포구 양화로 50",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 762,
-      "gongdeok": 3297
-     },
      "weekly": [
       [
        0,
@@ -4726,7 +4759,12 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 762,
+      "gongdeok": 3297
+     },
+     "food": "순댓국"
     },
     {
      "id": "40761724-749f-4d01-b1e7-849ba8095748",
@@ -4744,10 +4782,6 @@
      "address": "서울특별시 마포구 양화로 66",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 740,
-      "gongdeok": 3183
-     },
      "weekly": [
       [
        0,
@@ -4811,7 +4845,12 @@
        ],
        "sources_total": 21
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 740,
+      "gongdeok": 3183
+     },
+     "food": "카페"
     },
     {
      "id": "c8ae8462-5ec4-4ccf-9a8e-4388483abe29",
@@ -4829,10 +4868,6 @@
      "address": "서울특별시 마포구 양화로11길 14-5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 592,
-      "gongdeok": 3252
-     },
      "weekly": [
       [
        0,
@@ -4871,7 +4906,12 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 592,
+      "gongdeok": 3252
+     },
+     "food": "화덕피자"
     },
     {
      "id": "20d5ac5b-d984-45c4-b3c4-adbed1c2c2fd",
@@ -4889,10 +4929,6 @@
      "address": "서울특별시 마포구 양화로1길 21",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 674,
-      "gongdeok": 3651
-     },
      "weekly": [
       [
        0,
@@ -4951,7 +4987,12 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 674,
+      "gongdeok": 3651
+     },
+     "food": "곰탕"
     },
     {
      "id": "9383f1d5-151c-40a8-881a-a76ba2a1ca01",
@@ -4969,10 +5010,6 @@
      "address": "서울특별시 마포구 양화로6길 57-13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 948,
-      "gongdeok": 3011
-     },
      "weekly": [
       [
        0,
@@ -5036,7 +5073,12 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 948,
+      "gongdeok": 3011
+     },
+     "food": "한식"
     },
     {
      "id": "8753f467-47cc-4fcd-8d5a-32b64f088a40",
@@ -5054,10 +5096,6 @@
      "address": "서울특별시 마포구 독막로7길 5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1078,
-      "gongdeok": 2929
-     },
      "weekly": [
       [
        1,
@@ -5121,7 +5159,12 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1078,
+      "gongdeok": 2929
+     },
+     "food": "화덕피자"
     },
     {
      "id": "e150e5ed-3ee7-4ae1-ac33-40f7053e1354",
@@ -5139,10 +5182,6 @@
      "address": "서울특별시 마포구 마포대로16길 9",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 4097,
-      "gongdeok": 863
-     },
      "weekly": [
       [
        0,
@@ -5206,7 +5245,12 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 4097,
+      "gongdeok": 863
+     },
+     "food": "두부요리"
     },
     {
      "id": "727eb0f8-aa7e-4f32-b33b-799fe4666fac",
@@ -5224,10 +5268,6 @@
      "address": "서울특별시 마포구 월드컵로 143",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "mangwon",
-     "dist_m": {
-      "mangwon": 695,
-      "gongdeok": 4406
-     },
      "weekly": [
       [
        1,
@@ -5291,7 +5331,12 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 695,
+      "gongdeok": 4406
+     },
+     "food": "고기구이"
     }
    ],
    "weeks": [
@@ -6836,10 +6881,6 @@
      "address": "서울특별시 마포구 삼개로3길 9",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3799,
-      "gongdeok": 700
-     },
      "weekly": [
       [
        0,
@@ -6903,7 +6944,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3799,
+      "gongdeok": 700
+     }
     },
     {
      "id": "0a76b2cd-3edf-4167-8df3-5ab2dd2b8f35",
@@ -7065,7 +7110,7 @@
       {
        "ai": "Google AI Overviews",
        "week": "2026-12-27",
-       "line": "빈티지한 분위기와 필터 커피·원두 라인업으로 커피 애호가들에게 자주 언급됩니다.",
+       "line": null,
        "full": "퀜치 커피: 빈티지한 분위기와 필터 커피·원두 라인업으로 커피 애호가들에게 자주 언급됩니다.",
        "sources": [
         {
@@ -7441,10 +7486,6 @@
      "address": "서울특별시 마포구 월드컵로13길 22-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "mangwon",
-     "dist_m": {
-      "mangwon": 168,
-      "gongdeok": 3960
-     },
      "weekly": [
       [
        0,
@@ -7498,7 +7539,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 168,
+      "gongdeok": 3960
+     }
     },
     {
      "id": "ef970ae7-410a-475b-aca5-17a62be77600",
@@ -7516,10 +7561,6 @@
      "address": "서울특별시 마포구 잔다리로6길 5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 869,
-      "gongdeok": 2940
-     },
      "weekly": [
       [
        1,
@@ -7543,7 +7584,11 @@
       17,
       16
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "mangwon": 869,
+      "gongdeok": 2940
+     }
     },
     {
      "id": "e16c4ae1-41da-498f-b419-a50f5953b513",
@@ -7561,10 +7606,6 @@
      "address": "서울특별시 마포구 마포대로4나길 42",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3665,
-      "gongdeok": 951
-     },
      "weekly": [
       [
        0,
@@ -7608,7 +7649,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3665,
+      "gongdeok": 951
+     }
     },
     {
      "id": "acf86d57-8556-4320-a0a1-9e979f87cb02",
@@ -7859,10 +7904,6 @@
      "address": "서울특별시 마포구 마포대로4길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3703,
-      "gongdeok": 792
-     },
      "weekly": [
       [
        0,
@@ -7906,7 +7947,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3703,
+      "gongdeok": 792
+     }
     },
     {
      "id": "40761724-749f-4d01-b1e7-849ba8095748",
@@ -7924,10 +7969,6 @@
      "address": "서울특별시 마포구 양화로 66",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 740,
-      "gongdeok": 3183
-     },
      "weekly": [
       [
        0,
@@ -7991,7 +8032,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 740,
+      "gongdeok": 3183
+     }
     },
     {
      "id": "087cf16a-5f63-471c-8774-25d90115a62b",
@@ -8080,10 +8125,6 @@
      "address": "서울특별시 마포구 독막로34길 4-4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 2776,
-      "gongdeok": 1032
-     },
      "weekly": [
       [
        1,
@@ -8147,7 +8188,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 2776,
+      "gongdeok": 1032
+     }
     },
     {
      "id": "42f19b86-16ff-4456-9133-9f8de7693178",
@@ -8165,10 +8210,6 @@
      "address": "서울특별시 마포구 마포대로11길 118",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3366,
-      "gongdeok": 593
-     },
      "weekly": [
       [
        1,
@@ -8232,7 +8273,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3366,
+      "gongdeok": 593
+     }
     },
     {
      "id": "4631f69e-df1f-42fe-a61e-29dc4c843a60",
@@ -8250,10 +8295,6 @@
      "address": "서울특별시 마포구 백범로31길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3550,
-      "gongdeok": 249
-     },
      "weekly": [
       [
        1,
@@ -8317,7 +8358,11 @@
        ],
        "sources_total": 9
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3550,
+      "gongdeok": 249
+     }
     },
     {
      "id": "e3c84269-c373-4429-a52f-b6e83345118d",
@@ -8335,10 +8380,6 @@
      "address": "서울특별시 마포구 새창로4길 9",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3947,
-      "gongdeok": 313
-     },
      "weekly": [
       [
        1,
@@ -8402,7 +8443,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3947,
+      "gongdeok": 313
+     }
     },
     {
      "id": "4a18b137-58a5-4a0f-b9d6-18ce28e96165",
@@ -8420,10 +8465,6 @@
      "address": "서울특별시 마포구 도화2길 27",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3866,
-      "gongdeok": 573
-     },
      "weekly": [
       [
        0,
@@ -8472,7 +8513,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3866,
+      "gongdeok": 573
+     }
     },
     {
      "id": "15bac0da-32d1-4be1-acd7-ebc4f295f471",
@@ -8490,10 +8535,6 @@
      "address": "서울특별시 마포구 토정로 49-20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1186,
-      "gongdeok": 3073
-     },
      "weekly": [
       [
        0,
@@ -8557,7 +8598,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1186,
+      "gongdeok": 3073
+     }
     },
     {
      "id": "7e247f78-976b-48f9-8def-3435386727e7",
@@ -8575,10 +8620,6 @@
      "address": "서울특별시 마포구 동교로 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 576,
-      "gongdeok": 4108
-     },
      "weekly": [
       [
        0,
@@ -8602,7 +8643,11 @@
       34,
       null
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "mangwon": 576,
+      "gongdeok": 4108
+     }
     },
     {
      "id": "c4bac003-b9d9-488b-abea-a1d6531b1945",
@@ -8620,10 +8665,6 @@
      "address": "서울특별시 마포구 포은로 40-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 576,
-      "gongdeok": 3953
-     },
      "weekly": [
       [
        0,
@@ -8687,7 +8728,11 @@
        ],
        "sources_total": 8
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 576,
+      "gongdeok": 3953
+     }
     },
     {
      "id": "7691a4ab-0c9f-4077-b3bc-f451e7f782e5",
@@ -8705,10 +8750,6 @@
      "address": "서울특별시 마포구 광성로6길 42",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 2655,
-      "gongdeok": 1145
-     },
      "weekly": [
       [
        0,
@@ -8767,7 +8808,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 2655,
+      "gongdeok": 1145
+     }
     },
     {
      "id": "163a6c46-b3f1-40cc-b905-dd73bce63902",
@@ -8785,10 +8830,6 @@
      "address": "서울특별시 마포구 망원로 61",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 646,
-      "gongdeok": 4444
-     },
      "weekly": [
       [
        1,
@@ -8852,7 +8893,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 646,
+      "gongdeok": 4444
+     }
     },
     {
      "id": "2dd20d63-540d-4895-8e2d-e35acd5672dc",
@@ -8870,10 +8915,6 @@
      "address": "서울특별시 마포구 마포대로14길 4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3995,
-      "gongdeok": 565
-     },
      "weekly": [
       [
        1,
@@ -8927,7 +8968,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3995,
+      "gongdeok": 565
+     }
     },
     {
      "id": "3c91a2ee-b0e5-4082-aa48-2d71cca4eb7c",
@@ -8945,10 +8990,6 @@
      "address": "서울특별시 마포구 대흥로 82",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 2886,
-      "gongdeok": 914
-     },
      "weekly": [
       [
        0,
@@ -9002,7 +9043,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 2886,
+      "gongdeok": 914
+     }
     },
     {
      "id": "9587a47d-e2a8-4416-afd4-3090feee8e1a",
@@ -9020,10 +9065,6 @@
      "address": "서울특별시 마포구 동교로 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 590,
-      "gongdeok": 4121
-     },
      "weekly": [
       [
        0,
@@ -9077,7 +9118,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 590,
+      "gongdeok": 4121
+     }
     },
     {
      "id": "e12c6278-67f8-44fc-8aaa-19c40f5053e6",
@@ -9095,10 +9140,6 @@
      "address": "서울특별시 마포구 큰우물로4길 5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3379,
-      "gongdeok": 663
-     },
      "weekly": [
       [
        0,
@@ -9152,7 +9193,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3379,
+      "gongdeok": 663
+     }
     },
     {
      "id": "459f368b-d35b-4c17-900a-cf194d46c131",
@@ -9170,10 +9215,6 @@
      "address": "서울특별시 마포구 연남로1길 41",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1021,
-      "gongdeok": 3176
-     },
      "weekly": [
       [
        1,
@@ -9237,7 +9278,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1021,
+      "gongdeok": 3176
+     }
     },
     {
      "id": "4dfafed8-1a3c-419b-a598-45653acc31d0",
@@ -9255,10 +9300,6 @@
      "address": "서울특별시 마포구 새터산길 1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1076,
-      "gongdeok": 4512
-     },
      "weekly": [
       [
        1,
@@ -9322,7 +9363,11 @@
        ],
        "sources_total": 9
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1076,
+      "gongdeok": 4512
+     }
     },
     {
      "id": "eb360c8b-eb92-45b0-81a2-8ac4cb482ce8",
@@ -9340,10 +9385,6 @@
      "address": "서울특별시 마포구 포은로8길 32",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 377,
-      "gongdeok": 4175
-     },
      "weekly": [
       [
        0,
@@ -9402,7 +9443,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 377,
+      "gongdeok": 4175
+     }
     },
     {
      "id": "cfdac7de-d14e-4307-8247-99ecda5edec3",
@@ -9420,10 +9465,6 @@
      "address": "서울특별시 마포구 대흥로 80-34",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 2934,
-      "gongdeok": 865
-     },
      "weekly": [
       [
        0,
@@ -9487,7 +9528,12 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 2934,
+      "gongdeok": 865
+     },
+     "note": "월요일 휴무"
     }
    ],
    "weeks": [
@@ -9829,10 +9875,6 @@
      "address": "서울특별시 마포구 잔다리로 30-11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 923,
-      "gongdeok": 2889
-     },
      "weekly": [
       [
        1,
@@ -9930,7 +9972,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 923,
+      "gongdeok": 2889
+     }
     },
     {
      "id": "0ba3ddd6-3c43-408f-ba3e-494e049b913c",
@@ -10411,10 +10457,6 @@
      "address": "서울특별시 마포구 백범로 170",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3590,
-      "gongdeok": 223
-     },
      "weekly": [
       [
        1,
@@ -10468,7 +10510,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3590,
+      "gongdeok": 223
+     }
     },
     {
      "id": "2ccad55c-3da6-49ac-b2c1-925650ac88c2",
@@ -10486,10 +10532,6 @@
      "address": "서울특별시 마포구 양화로 156",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1131,
-      "gongdeok": 2779
-     },
      "weekly": [
       [
        1,
@@ -10543,7 +10585,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1131,
+      "gongdeok": 2779
+     }
     },
     {
      "id": "58261b26-3b86-4d3f-8871-bc78d49e1220",
@@ -10700,7 +10746,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "대흥동 — 마포란원: 후기 수가 비교적 많고, 꽃다발 크기와 색감을 상담할 수 있어요.",
+       "line": "후기 수가 비교적 많고, 꽃다발 크기와 색감을 상담할 수 있어요.",
        "full": "대흥동 — 마포란원: 후기 수가 비교적 많고, 꽃다발 크기와 색감을 상담할 수 있어요.",
        "sources": [
         {
@@ -10919,10 +10965,6 @@
      "address": "서울특별시 마포구 마포대로 143",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3854,
-      "gongdeok": 364
-     },
      "weekly": [
       [
        1,
@@ -10995,7 +11037,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3854,
+      "gongdeok": 364
+     }
     },
     {
      "id": "6c16b1e4-88b0-48bb-b458-39285492ea9d",
@@ -11129,10 +11175,6 @@
      "address": "서울특별시 마포구 양화로 56",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 762,
-      "gongdeok": 3255
-     },
      "weekly": [
       [
        1,
@@ -11196,7 +11238,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 762,
+      "gongdeok": 3255
+     }
     },
     {
      "id": "6ac3ad8f-cc83-4b27-a0e8-cf384dccc092",
@@ -11214,10 +11260,6 @@
      "address": "서울특별시 마포구 월드컵북로7길 52",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 470,
-      "gongdeok": 3508
-     },
      "weekly": [
       [
        1,
@@ -11276,7 +11318,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 470,
+      "gongdeok": 3508
+     }
     },
     {
      "id": "815e7221-bbf2-4012-8d73-0ecc08994995",
@@ -11619,10 +11665,6 @@
      "address": "서울특별시 마포구 성지길 45",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1024,
-      "gongdeok": 3379
-     },
      "weekly": [
       [
        1,
@@ -11720,7 +11762,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1024,
+      "gongdeok": 3379
+     }
     },
     {
      "id": "0984845e-2c7e-47b7-bbf9-9a8adfd994ab",
@@ -11849,10 +11895,6 @@
      "address": "서울특별시 마포구 마포대로 100",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3798,
-      "gongdeok": 6
-     },
      "weekly": [
       [
        1,
@@ -11916,7 +11958,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3798,
+      "gongdeok": 6
+     }
     },
     {
      "id": "993287f3-14d8-46ad-85ab-66f42a88b6b3",
@@ -12081,10 +12127,6 @@
      "address": "서울특별시 마포구 망원로4길 23",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 744,
-      "gongdeok": 4510
-     },
      "weekly": [
       [
        1,
@@ -12112,7 +12154,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "망원동 — 디자인바이데이즈: 후기에서 당일 급한 주문·픽업 응대와 꽃다발 디자인이 호평이에요.",
+       "line": "후기에서 당일 급한 주문·픽업 응대와 꽃다발 디자인이 호평이에요.",
        "full": "망원동 — 디자인바이데이즈: 후기에서 당일 급한 주문·픽업 응대와 꽃다발 디자인이 호평이에요.",
        "sources": [
         {
@@ -12138,7 +12180,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 744,
+      "gongdeok": 4510
+     }
     },
     {
      "id": "51e7773f-9c45-44ef-88f0-45c3a5aa7563",
@@ -12206,10 +12252,6 @@
      "address": "서울특별시 마포구 마포대로 63-8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3601,
-      "gongdeok": 399
-     },
      "weekly": [
       [
        0,
@@ -12268,7 +12310,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3601,
+      "gongdeok": 399
+     }
     },
     {
      "id": "7d2a8c90-da68-4e2c-97f2-290764587407",
@@ -12362,10 +12408,6 @@
      "address": "서울특별시 마포구 큰우물로 52",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3352,
-      "gongdeok": 664
-     },
      "weekly": [
       [
        1,
@@ -12414,7 +12456,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3352,
+      "gongdeok": 664
+     }
     },
     {
      "id": "a7c33e18-c248-41fc-ae77-9b76e693a27b",
@@ -12432,10 +12478,6 @@
      "address": "서울특별시 마포구 마포대로 100",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3798,
-      "gongdeok": 6
-     },
      "weekly": [
       [
        1,
@@ -12494,7 +12536,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3798,
+      "gongdeok": 6
+     }
     },
     {
      "id": "c4858364-6219-4aea-b01a-1aa5c0341b1b",
@@ -12512,10 +12558,6 @@
      "address": "서울특별시 마포구 잔다리로 40",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 870,
-      "gongdeok": 2943
-     },
      "weekly": [
       [
        1,
@@ -12579,7 +12621,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 870,
+      "gongdeok": 2943
+     }
     },
     {
      "id": "57d7a8ad-d041-4c55-80d4-86250c8fcbdc",
@@ -12597,10 +12643,6 @@
      "address": "서울특별시 마포구 월드컵로25길 68",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 628,
-      "gongdeok": 4426
-     },
      "weekly": [
       [
        0,
@@ -12664,7 +12706,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 628,
+      "gongdeok": 4426
+     }
     },
     {
      "id": "1cdbb22b-9132-49c1-98eb-3dd8c362878b",
@@ -12682,10 +12728,6 @@
      "address": "서울특별시 마포구 도화2길 20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3832,
-      "gongdeok": 576
-     },
      "weekly": [
       [
        0,
@@ -12749,7 +12791,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3832,
+      "gongdeok": 576
+     }
     },
     {
      "id": "6fd861a8-59d5-4008-934d-177d482ff251",
@@ -12767,10 +12813,6 @@
      "address": "서울특별시 마포구 월드컵로11길 67",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 356,
-      "gongdeok": 4014
-     },
      "weekly": [
       [
        1,
@@ -12798,7 +12840,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "월드컵로11길 67.",
+       "line": "후기에는 원하는 색감이나 분위기를 요청해 꽃다발을 맡긴 경험, 가벼운 다발부터 선물용까지 괜찮았다는 평이 있어요.",
        "full": "식물상점 — 망원동\n월드컵로11길 67. 후기에는 원하는 색감이나 분위기를 요청해 꽃다발을 맡긴 경험, 가벼운 다발부터 선물용까지 괜찮았다는 평이 있어요. (polle.com)",
        "sources": [
         {
@@ -12819,7 +12861,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 356,
+      "gongdeok": 4014
+     }
     },
     {
      "id": "6252d806-ca0f-4543-8eee-ab3ecfec171a",
@@ -12837,10 +12883,6 @@
      "address": "서울특별시 마포구 월드컵북로9길 41",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 509,
-      "gongdeok": 3562
-     },
      "weekly": [
       [
        0,
@@ -12873,7 +12915,11 @@
        "sources": [],
        "sources_total": 0
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 509,
+      "gongdeok": 3562
+     }
     }
    ],
    "weeks": [
@@ -13115,7 +13161,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "마포역·도화동 — 휘트니스엠 마포점: 큰 규모와 다양한 기구를 우선하면 후보예요.",
+       "line": "큰 규모와 다양한 기구를 우선하면 후보예요.",
        "full": "마포역·도화동 — 휘트니스엠 마포점: 큰 규모와 다양한 기구를 우선하면 후보예요.",
        "sources": [
         {
@@ -13167,10 +13213,6 @@
      "address": "서울특별시 마포구 월드컵로 155",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 812,
-      "gongdeok": 4504
-     },
      "weekly": [
       [
        1,
@@ -13321,7 +13363,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 812,
+      "gongdeok": 4504
+     }
     },
     {
      "id": "f0369b9b-59a1-4108-b524-19ddb32cf634",
@@ -13341,10 +13387,6 @@
      "address": "서울특별시 마포구 토정로 282",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3083,
-      "gongdeok": 990
-     },
      "weekly": [
       [
        2,
@@ -13442,7 +13484,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3083,
+      "gongdeok": 990
+     }
     },
     {
      "id": "0abd5f2f-1ab6-494e-b0dd-5d9b1e70ff11",
@@ -13659,7 +13705,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "공덕역 — 스포애니 공덕역점: 넓은 곳에서 웨이트·유산소를 다양하게 하고 싶다면 후보예요.",
+       "line": "넓은 곳에서 웨이트·유산소를 다양하게 하고 싶다면 후보예요.",
        "full": "공덕역 — 스포애니 공덕역점: 넓은 곳에서 웨이트·유산소를 다양하게 하고 싶다면 후보예요.",
        "sources": [
         {
@@ -14096,7 +14142,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "합정역 — 버핏그라운드 합정: 메세나폴리스에 있고, 넓은 공간과 다양한 머신을 안내하고 있어요.",
+       "line": "메세나폴리스에 있고, 넓은 공간과 다양한 머신을 안내하고 있어요.",
        "full": "합정역 — 버핏그라운드 합정: 메세나폴리스에 있고, 넓은 공간과 다양한 머신을 안내하고 있어요.",
        "sources": [
         {
@@ -14517,10 +14563,6 @@
      "address": "서울특별시 마포구 방울내로 79",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 807,
-      "gongdeok": 4542
-     },
      "weekly": [
       [
        1,
@@ -14584,7 +14626,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 807,
+      "gongdeok": 4542
+     }
     },
     {
      "id": "2f4907be-e832-4f47-a61f-e555cf139464",
@@ -14714,10 +14760,6 @@
      "address": "서울특별시 마포구 월드컵로 73",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "mangwon",
-     "dist_m": {
-      "mangwon": 35,
-      "gongdeok": 3814
-     },
      "weekly": [
       [
        0,
@@ -14781,7 +14823,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 35,
+      "gongdeok": 3814
+     }
     },
     {
      "id": "777eb061-4295-4141-875a-e13db2733d76",
@@ -15125,7 +15171,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "홍대입구역 — 짐박스피트니스 홍대입구점: 공식 안내상 홍대입구역 9번 출구에서 3분, 약 500평 규모예요.",
+       "line": "공식 안내상 홍대입구역 9번 출구에서 3분, 약 500평 규모예요.",
        "full": "홍대입구역 — 짐박스피트니스 홍대입구점: 공식 안내상 홍대입구역 9번 출구에서 3분, 약 500평 규모예요.",
        "sources": [
         {
@@ -15170,10 +15216,6 @@
      "address": "서울특별시 마포구 양화로 164",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1188,
-      "gongdeok": 2755
-     },
      "weekly": [
       [
        0,
@@ -15201,7 +15243,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "홍대입구역 — 휘트니스피플 우먼 홍대점: 여성 전용 공간을 선호한다면 추천 후보예요.",
+       "line": "여성 전용 공간을 선호한다면 추천 후보예요.",
        "full": "홍대입구역 — 휘트니스피플 우먼 홍대점: 여성 전용 공간을 선호한다면 추천 후보예요.",
        "sources": [
         {
@@ -15266,7 +15308,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1188,
+      "gongdeok": 2755
+     }
     },
     {
      "id": "62692875-b5e8-4b79-8e07-a731b140b5a8",
@@ -15355,10 +15401,6 @@
      "address": "서울특별시 마포구 포은로 75",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 489,
-      "gongdeok": 4169
-     },
      "weekly": [
       [
        0,
@@ -15412,7 +15454,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 489,
+      "gongdeok": 4169
+     }
     },
     {
      "id": "d30ae6a9-4c63-4d5f-b2aa-c9f1bf1916b0",
@@ -15734,10 +15780,6 @@
      "address": "서울특별시 마포구 월드컵로 80",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "mangwon",
-     "dist_m": {
-      "mangwon": 64,
-      "gongdeok": 3835
-     },
      "weekly": [
       [
        1,
@@ -15765,7 +15807,7 @@
       {
        "ai": "Naver AI Briefing",
        "week": "2026-12-13",
-       "line": "여성 전문 헬스장, 체형 측정 및 식단 관리 연계 · -",
+       "line": "여성 전문 헬스장, 체형 측정 및 식단 관리 연계",
        "full": "휘트니스피플 우먼 망원역점 · 여성 전문 헬스장, 체형 측정 및 식단 관리 연계 · -",
        "sources": [
         {
@@ -15801,7 +15843,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 64,
+      "gongdeok": 3835
+     }
     },
     {
      "id": "0b3bce11-4c0c-4ff0-b559-9d8f52b629ae",
@@ -15819,10 +15865,6 @@
      "address": "서울특별시 마포구 월드컵북로16길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 904,
-      "gongdeok": 3815
-     },
      "weekly": [
       [
        0,
@@ -15861,7 +15903,11 @@
        ],
        "sources_total": 1
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 904,
+      "gongdeok": 3815
+     }
     },
     {
      "id": "79715984-ea8f-4d5e-8e2c-98ac5653adca",
@@ -15879,10 +15925,6 @@
      "address": "서울특별시 마포구 새창로 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 4056,
-      "gongdeok": 352
-     },
      "weekly": [
       [
        1,
@@ -15946,7 +15988,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 4056,
+      "gongdeok": 352
+     }
     }
    ],
    "weeks": [
@@ -16155,7 +16201,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "홍대·합정에서 레이어드컷이나 탈색·염색을 생각한다면 — 무제헤어 홍대본점",
+       "line": null,
        "full": "홍대·합정에서 레이어드컷이나 탈색·염색을 생각한다면 — 무제헤어 홍대본점",
        "sources": [
         {
@@ -16279,10 +16325,6 @@
      "address": "서울특별시 마포구 백범로31길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3550,
-      "gongdeok": 250
-     },
      "weekly": [
       [
        1,
@@ -16310,7 +16352,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-27",
-       "line": "공덕에서 펌·매직 상담을 꼼꼼히 받고 싶다면 — 차홍룸 공덕점",
+       "line": null,
        "full": "공덕에서 펌·매직 상담을 꼼꼼히 받고 싶다면 — 차홍룸 공덕점",
        "sources": [
         {
@@ -16368,7 +16410,7 @@
       {
        "ai": "Claude Haiku 5.5",
        "week": "2026-12-06",
-       "line": "펌·염색: 차홍룸 공덕점이 자주 언급됩니다.",
+       "line": null,
        "full": "펌·염색: 차홍룸 공덕점이 자주 언급됩니다.",
        "sources": [
         {
@@ -16399,7 +16441,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3550,
+      "gongdeok": 250
+     }
     },
     {
      "id": "62692875-b5e8-4b79-8e07-a731b140b5a8",
@@ -16539,10 +16585,6 @@
      "address": "서울특별시 마포구 마포대로 44",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3657,
-      "gongdeok": 627
-     },
      "weekly": [
       [
        2,
@@ -16635,7 +16677,11 @@
        ],
        "sources_total": 12
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3657,
+      "gongdeok": 627
+     }
     },
     {
      "id": "fd5bffbf-1abc-4872-9206-4e8515e7bbfe",
@@ -16856,10 +16902,6 @@
      "address": "서울특별시 마포구 마포대로 109",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3735,
-      "gongdeok": 79
-     },
      "weekly": [
       [
        1,
@@ -16947,7 +16989,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3735,
+      "gongdeok": 79
+     }
     },
     {
      "id": "5dc10a07-9107-46d6-98dd-82b7e2796c1f",
@@ -16966,10 +17012,6 @@
      "address": "서울특별시 마포구 양화로8길 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 781,
-      "gongdeok": 3159
-     },
      "weekly": [
       [
        0,
@@ -17052,7 +17094,11 @@
        ],
        "sources_total": 21
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 781,
+      "gongdeok": 3159
+     }
     },
     {
      "id": "f8c6e170-f983-4af4-851c-51d61e3bb141",
@@ -17554,10 +17600,6 @@
      "address": "서울특별시 마포구 양화로19길 24",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1198,
-      "gongdeok": 2891
-     },
      "weekly": [
       [
        1,
@@ -17621,7 +17663,11 @@
        ],
        "sources_total": 21
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1198,
+      "gongdeok": 2891
+     }
     },
     {
      "id": "b4b17cc7-0bd2-44e0-a412-4295fdc1b469",
@@ -17639,10 +17685,6 @@
      "address": "서울특별시 마포구 어울마당로5길 36",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 971,
-      "gongdeok": 2937
-     },
      "weekly": [
       [
        1,
@@ -17686,7 +17728,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 971,
+      "gongdeok": 2937
+     }
     },
     {
      "id": "df095d04-930d-4032-a3d3-dca5c3ac3df4",
@@ -17872,10 +17918,6 @@
      "address": "서울특별시 마포구 양화로6길 45",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 923,
-      "gongdeok": 3086
-     },
      "weekly": [
       [
        1,
@@ -17973,7 +18015,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 923,
+      "gongdeok": 3086
+     }
     },
     {
      "id": "f861f419-2e17-4506-9f96-231e5d103e0d",
@@ -17992,10 +18038,6 @@
      "address": "서울특별시 마포구 독막로3길 45",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 855,
-      "gongdeok": 3046
-     },
      "weekly": [
       [
        0,
@@ -18067,7 +18109,12 @@
        ],
        "sources_total": 21
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 855,
+      "gongdeok": 3046
+     },
+     "note": "예약 권장"
     },
     {
      "id": "8231b8b9-544b-4258-9544-2c59d4de15ef",
@@ -18701,10 +18748,6 @@
      "address": "서울특별시 마포구 도화4길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3913,
-      "gongdeok": 381
-     },
      "weekly": [
       [
        1,
@@ -18768,7 +18811,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3913,
+      "gongdeok": 381
+     }
     },
     {
      "id": "2486da90-c72c-456c-9e76-84aaa221349c",
@@ -18786,10 +18833,6 @@
      "address": "서울특별시 마포구 양화로6길 9-14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 787,
-      "gongdeok": 3228
-     },
      "weekly": [
       [
        0,
@@ -18853,7 +18896,11 @@
        ],
        "sources_total": 21
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 787,
+      "gongdeok": 3228
+     }
     },
     {
      "id": "499675c3-dcdd-42c4-9a63-9a8dbb3ef258",
@@ -19013,10 +19060,6 @@
      "address": "서울특별시 마포구 만리재옛길 20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 4113,
-      "gongdeok": 392
-     },
      "weekly": [
       [
        0,
@@ -19080,7 +19123,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 4113,
+      "gongdeok": 392
+     }
     },
     {
      "id": "b342380b-4f0b-4701-b717-29ae448abfb1",
@@ -19098,10 +19145,6 @@
      "address": "서울특별시 마포구 독막로3길 24-11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 946,
-      "gongdeok": 3024
-     },
      "weekly": [
       [
        1,
@@ -19160,7 +19203,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 946,
+      "gongdeok": 3024
+     }
     },
     {
      "id": "90e9df3a-6b21-4bb3-925b-b4784dcf6a89",
@@ -19178,10 +19225,6 @@
      "address": "서울특별시 마포구 동교로12안길 24",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 330,
-      "gongdeok": 3482
-     },
      "weekly": [
       [
        0,
@@ -19235,7 +19278,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 330,
+      "gongdeok": 3482
+     }
     },
     {
      "id": "6bef8318-a679-4af0-b799-079957114880",
@@ -19253,10 +19300,6 @@
      "address": "서울특별시 마포구 양화로 64",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 754,
-      "gongdeok": 3199
-     },
      "weekly": [
       [
        0,
@@ -19320,7 +19363,11 @@
        ],
        "sources_total": 21
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 754,
+      "gongdeok": 3199
+     }
     },
     {
      "id": "5b1d875b-e580-43a0-a148-7ebcf8ad0d30",
@@ -19338,10 +19385,6 @@
      "address": "서울특별시 마포구 양화로6길 57-24",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 955,
-      "gongdeok": 2978
-     },
      "weekly": [
       [
        0,
@@ -19365,7 +19408,11 @@
       30,
       32
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "mangwon": 955,
+      "gongdeok": 2978
+     }
     },
     {
      "id": "1ea61beb-b796-4f15-9ac8-bcdb6f825a61",
@@ -19383,10 +19430,6 @@
      "address": "서울특별시 마포구 포은로2나길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 482,
-      "gongdeok": 3851
-     },
      "weekly": [
       [
        1,
@@ -19410,7 +19453,11 @@
       30,
       32
      ],
-     "quotes": []
+     "quotes": [],
+     "dist_m": {
+      "mangwon": 482,
+      "gongdeok": 3851
+     }
     },
     {
      "id": "d91c08ad-c901-44e9-a03a-00762502de9e",
@@ -19428,10 +19475,6 @@
      "address": "서울특별시 마포구 독막로2길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1009,
-      "gongdeok": 3255
-     },
      "weekly": [
       [
        0,
@@ -19475,7 +19518,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1009,
+      "gongdeok": 3255
+     }
     },
     {
      "id": "3aa3abaf-dbe8-4a7e-ae15-11286b1f6e48",
@@ -19493,10 +19540,6 @@
      "address": "서울특별시 마포구 토정로 295",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3215,
-      "gongdeok": 884
-     },
      "weekly": [
       [
        1,
@@ -19560,7 +19603,11 @@
        ],
        "sources_total": 12
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3215,
+      "gongdeok": 884
+     }
     },
     {
      "id": "1568393d-d474-4641-ab1b-473ca5eef366",
@@ -19578,10 +19625,6 @@
      "address": "서울특별시 마포구 양화로11길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 540,
-      "gongdeok": 3315
-     },
      "weekly": [
       [
        0,
@@ -19635,7 +19678,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 540,
+      "gongdeok": 3315
+     }
     },
     {
      "id": "2320f3ae-a098-4f2b-9343-052613994fc9",
@@ -19653,10 +19700,6 @@
      "address": "서울특별시 마포구 도화길 27",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3758,
-      "gongdeok": 454
-     },
      "weekly": [
       [
        0,
@@ -19700,7 +19743,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3758,
+      "gongdeok": 454
+     }
     },
     {
      "id": "084da6e4-785b-4359-99e2-595b19a3feb6",
@@ -19718,10 +19765,6 @@
      "address": "서울특별시 마포구 양화로 72",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 753,
-      "gongdeok": 3147
-     },
      "weekly": [
       [
        0,
@@ -19785,7 +19828,11 @@
        ],
        "sources_total": 7
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 753,
+      "gongdeok": 3147
+     }
     },
     {
      "id": "c461557e-21e1-4b8a-b099-6434a648d19f",
@@ -19803,10 +19850,6 @@
      "address": "서울특별시 마포구 독막로3길 27",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 876,
-      "gongdeok": 3080
-     },
      "weekly": [
       [
        0,
@@ -19850,7 +19893,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 876,
+      "gongdeok": 3080
+     }
     }
    ],
    "weeks": [
@@ -19886,10 +19933,6 @@
      "address": "서울특별시 마포구 삼개로 20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3746,
-      "gongdeok": 757
-     },
      "weekly": [
       [
        2,
@@ -19972,7 +20015,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3746,
+      "gongdeok": 757
+     }
     },
     {
      "id": "eb0dbce2-5133-4277-b741-fdf47574d62f",
@@ -20389,10 +20436,6 @@
      "address": "서울특별시 마포구 대흥로24길 24",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3270,
-      "gongdeok": 1100
-     },
      "weekly": [
       [
        0,
@@ -20485,7 +20528,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3270,
+      "gongdeok": 1100
+     }
     },
     {
      "id": "01bc9614-d1ac-4984-aae3-c19cb90fdb74",
@@ -20831,10 +20878,6 @@
      "address": "서울특별시 마포구 만리재로 93",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 4360,
-      "gongdeok": 854
-     },
      "weekly": [
       [
        0,
@@ -20922,7 +20965,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 4360,
+      "gongdeok": 854
+     }
     },
     {
      "id": "4e5021e3-5f8f-413f-a31e-2b01361b5efd",
@@ -21647,7 +21694,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-20",
-       "line": "건식 타이 마사지·강한 압 선호 — 아로마 타이 스파 공덕점",
+       "line": "건식 타이 마사지·강한 압 선호",
        "full": "건식 타이 마사지·강한 압 선호 — 아로마 타이 스파 공덕점",
        "sources": [
         {
@@ -22482,10 +22529,6 @@
      "address": "서울특별시 마포구 어울마당로 49",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1114,
-      "gongdeok": 2764
-     },
      "weekly": [
       [
        0,
@@ -22544,7 +22587,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1114,
+      "gongdeok": 2764
+     }
     },
     {
      "id": "f7bcf06a-3e43-4215-acbf-c0b18f2be6c0",
@@ -22562,10 +22609,6 @@
      "address": "서울특별시 마포구 월드컵로 89",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "mangwon",
-     "dist_m": {
-      "mangwon": 179,
-      "gongdeok": 3963
-     },
      "weekly": [
       [
        0,
@@ -22629,7 +22672,11 @@
        ],
        "sources_total": 20
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 179,
+      "gongdeok": 3963
+     }
     },
     {
      "id": "22ab71b9-3ba4-4988-a611-2f8689cf1cb6",
@@ -22647,10 +22694,6 @@
      "address": "서울특별시 마포구 마포대로 109",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3735,
-      "gongdeok": 79
-     },
      "weekly": [
       [
        0,
@@ -22709,7 +22752,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3735,
+      "gongdeok": 79
+     }
     },
     {
      "id": "ced2a01b-83fb-4c4c-81be-39311bf11be6",
@@ -22727,10 +22774,6 @@
      "address": "서울특별시 마포구 월드컵북로 52",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 729,
-      "gongdeok": 3366
-     },
      "weekly": [
       [
        0,
@@ -22758,7 +22801,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "연남동에서 지압·맞춤 관리를 원하면 — 홍대안마원",
+       "line": null,
        "full": "연남동에서 지압·맞춤 관리를 원하면 — 홍대안마원",
        "sources": [
         {
@@ -22779,7 +22822,11 @@
        ],
        "sources_total": 3
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 729,
+      "gongdeok": 3366
+     }
     }
    ],
    "weeks": [
@@ -22818,10 +22865,6 @@
      "address": "서울특별시 마포구 양화로 78-19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 815,
-      "gongdeok": 3037
-     },
      "weekly": [
       [
        3,
@@ -22885,7 +22928,11 @@
        ],
        "sources_total": 19
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 815,
+      "gongdeok": 3037
+     }
     },
     {
      "id": "56457dad-43c9-4eec-9c96-a217e7de9dc9",
@@ -23153,7 +23200,7 @@
       {
        "ai": "Naver AI Briefing",
        "week": "2026-12-06",
-       "line": "핏인라이프 필라테스&amp;PT 마포공덕점 · 필라테스와 웨이트 트레이닝 연계, 3D 체형 분석 · 1:1 기구 필라테스, 1:1 웨이트 트레이닝 PT",
+       "line": "핏인라이프 필라테스&PT 마포공덕점 · 필라테스와 웨이트 트레이닝 연계, 3D 체형 분석 · 1:1 기구 필라테스, 1:1 웨이트 트레이닝 PT",
        "full": "핏인라이프 필라테스&amp;PT 마포공덕점 · 필라테스와 웨이트 트레이닝 연계, 3D 체형 분석 · 1:1 기구 필라테스, 1:1 웨이트 트레이닝 PT",
        "sources": [
         {
@@ -23247,10 +23294,6 @@
      "address": "서울특별시 마포구 도화길 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3873,
-      "gongdeok": 563
-     },
      "weekly": [
       [
        2,
@@ -23333,7 +23376,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3873,
+      "gongdeok": 563
+     }
     },
     {
      "id": "608f6bbc-30e8-4a63-9463-1cb010ad1d88",
@@ -23351,10 +23398,6 @@
      "address": "서울특별시 마포구 토정로 298",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3246,
-      "gongdeok": 915
-     },
      "weekly": [
       [
        1,
@@ -23408,7 +23451,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3246,
+      "gongdeok": 915
+     }
     },
     {
      "id": "6c4d5590-94c2-40b3-b06c-ee665d8e0316",
@@ -23770,10 +23817,6 @@
      "address": "서울특별시 마포구 토정로31길 55-10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3218,
-      "gongdeok": 681
-     },
      "weekly": [
       [
        0,
@@ -23846,7 +23889,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3218,
+      "gongdeok": 681
+     }
     },
     {
      "id": "3bc3e716-3a0f-4b43-8707-ff835727c251",
@@ -24028,10 +24075,6 @@
      "address": "서울특별시 마포구 양화로6길 78",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1062,
-      "gongdeok": 2938
-     },
      "weekly": [
       [
        1,
@@ -24059,7 +24102,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "합정역 ‘제니필라테스’ — 4:1 그룹과 개인·듀엣 수업을 안내하는 소규모 스튜디오예요.",
+       "line": "4:1 그룹과 개인·듀엣 수업을 안내하는 소규모 스튜디오예요.",
        "full": "합정역 ‘제니필라테스’ — 4:1 그룹과 개인·듀엣 수업을 안내하는 소규모 스튜디오예요.",
        "sources": [
         {
@@ -24114,7 +24157,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1062,
+      "gongdeok": 2938
+     }
     },
     {
      "id": "6599ddbf-0c4f-41f8-a716-308e2bfb4ef1",
@@ -24518,10 +24565,6 @@
      "address": "서울특별시 마포구 마포대로 78",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3775,
-      "gongdeok": 322
-     },
      "weekly": [
       [
        1,
@@ -24549,7 +24592,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-13",
-       "line": "공덕역 ‘결 필라테스’ — 1:1·듀엣·소그룹을 운영하고, 체형 분석과 수업 기록을 중시하는 곳이에요.",
+       "line": "1:1·듀엣·소그룹을 운영하고, 체형 분석과 수업 기록을 중시하는 곳이에요.",
        "full": "공덕역 ‘결 필라테스’ — 1:1·듀엣·소그룹을 운영하고, 체형 분석과 수업 기록을 중시하는 곳이에요.",
        "sources": [
         {
@@ -24604,7 +24647,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3775,
+      "gongdeok": 322
+     }
     },
     {
      "id": "6bda4c46-7318-4e11-9684-185d7690407b",
@@ -24650,7 +24697,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "공덕 — 결 필라테스 공덕: 자세나 운동 기록을 꼼꼼히 챙기고 싶은 분께 후보로 추천해요.",
+       "line": "자세나 운동 기록을 꼼꼼히 챙기고 싶은 분께 후보로 추천해요.",
        "full": "공덕 — 결 필라테스 공덕: 자세나 운동 기록을 꼼꼼히 챙기고 싶은 분께 후보로 추천해요.",
        "sources": [
         {
@@ -25144,10 +25191,6 @@
      "address": "서울특별시 마포구 마포대로 68",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3745,
-      "gongdeok": 388
-     },
      "weekly": [
       [
        0,
@@ -25235,7 +25278,11 @@
        ],
        "sources_total": 5
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3745,
+      "gongdeok": 388
+     }
     },
     {
      "id": "08860538-77e8-48ae-9763-45a760ebb985",
@@ -25729,10 +25776,6 @@
      "address": "서울특별시 마포구 토정로 298",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3246,
-      "gongdeok": 915
-     },
      "weekly": [
       [
        0,
@@ -25786,7 +25829,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 3246,
+      "gongdeok": 915
+     }
     },
     {
      "id": "5b94bb74-266f-4cce-a497-b080840441a8",
@@ -25804,10 +25851,6 @@
      "address": "서울특별시 마포구 방울내로 26",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1078,
-      "gongdeok": 4875
-     },
      "weekly": [
       [
        0,
@@ -25871,7 +25914,11 @@
        ],
        "sources_total": 9
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1078,
+      "gongdeok": 4875
+     }
     },
     {
      "id": "c7bd6756-99b4-4bcd-b2d0-74fff16eea45",
@@ -25889,10 +25936,6 @@
      "address": "서울특별시 마포구 백범로16길 16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 2944,
-      "gongdeok": 855
-     },
      "weekly": [
       [
        0,
@@ -25956,7 +25999,11 @@
        ],
        "sources_total": 6
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 2944,
+      "gongdeok": 855
+     }
     },
     {
      "id": "882ee719-9121-4134-b852-ff887ecea332",
@@ -25974,10 +26021,6 @@
      "address": "서울특별시 마포구 동교로27길 8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1148,
-      "gongdeok": 2960
-     },
      "weekly": [
       [
        1,
@@ -26005,7 +26048,7 @@
       {
        "ai": "GPT-6 Luna",
        "week": "2026-12-06",
-       "line": "홍대입구 — 원더웰 필라테스 스튜디오: 최대 4명 소그룹이나 바레 수업을 원할 때 후보예요.",
+       "line": "최대 4명 소그룹이나 바레 수업을 원할 때 후보예요.",
        "full": "홍대입구 — 원더웰 필라테스 스튜디오: 최대 4명 소그룹이나 바레 수업을 원할 때 후보예요.",
        "sources": [
         {
@@ -26031,7 +26074,11 @@
        ],
        "sources_total": 4
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 1148,
+      "gongdeok": 2960
+     }
     },
     {
      "id": "a1e5c12c-2dd8-4188-b12a-e0c021edf9d9",
@@ -26049,10 +26096,6 @@
      "address": "서울특별시 마포구 만리재옛길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 4113,
-      "gongdeok": 530
-     },
      "weekly": [
       [
        0,
@@ -26096,7 +26139,11 @@
        ],
        "sources_total": 2
       }
-     ]
+     ],
+     "dist_m": {
+      "mangwon": 4113,
+      "gongdeok": 530
+     }
     }
    ],
    "weeks": [
