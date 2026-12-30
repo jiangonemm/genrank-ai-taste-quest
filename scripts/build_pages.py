@@ -59,7 +59,8 @@ def finding(districts):
     """The line on the first screen: how many places to eat all the AIs agree on.
 
     Snapshots keep only the most-mentioned shops, so check that none left out could count:
-    a shop every AI named has at least as many mentions as there are AIs."""
+    a shop every AI named has at least as many mentions as there are AIs.
+    The total counts names, not shops: AIs write some shops in two ways."""
     n = total = 0
     for d in districts:
         cat = next(c for c in d["categories"] if c["leaf"] == "places-dining")
@@ -70,7 +71,7 @@ def finding(districts):
     said = ("AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요." if not n else f"AI 6개가 다 같이 꼽은 맛집은 {n}곳뿐이에요.")
     where = "·".join(d["region_label"] for d in districts)
     return (f'<p class="slotnote fine"><b>{said} <i class="nb">그럼, 뽑아.</i></b>'
-            f'최근 4주 {where} 맛집 {total // 10 * 10}여 곳 기준<br><span class="nb">품질 순위는 아니에요.</span> 출처: GenRank.com</p>')
+            f'최근 4주 {where} 맛집 이름 {total}개 기준<br><span class="nb">품질 순위는 아니에요.</span> 출처: GenRank.com</p>')
 
 
 def main():
