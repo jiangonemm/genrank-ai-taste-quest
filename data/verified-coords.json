@@ -1,2569 +1,3851 @@
 {
  "source": "소상공인시장진흥공단_상가(상권)정보_20260930",
  "source_url": "https://www.data.go.kr/data/15083033/fileData.do",
- "checked": "2026-12-28",
- "note": "Road-name address matched against Kakao Map by shop name. Opening status not checked. dist_m is straight-line metres.",
+ "checked": "2026-12-30",
+ "note": "Matched by exact shop name to the public file only; no map service used. Addresses can be out of date and opening status is not checked.",
  "shops": [
   {
    "id": "0bb8e362-5d0f-4fd0-a368-5298a3d2a1df",
    "name": "굴다리식당",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 마포구 새창로 8-1",
    "lat": 37.5421195,
-   "lon": 126.9508123,
-   "dist_m": {
-    "mangwon": 3849,
-    "gongdeok": 267
-   }
+   "lon": 126.9508123
   },
   {
-   "id": "548e1e3a-8528-4283-b288-e64331467ce3",
-   "name": "두껍삼 마포직영점",
+   "id": "1f9a1236-860a-4334-946f-f8207277de0f",
+   "name": "마포갈매기 본점",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 독막로 331",
-   "lat": 37.5430019,
-   "lon": 126.949386,
-   "dist_m": {
-    "mangwon": 3695,
-    "gongdeok": 240
-   }
-  },
-  {
-   "id": "68272272-365e-42e7-a62a-45d26cc53965",
-   "name": "월화식당 마포본점",
-   "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 도화길 29",
-   "lat": 37.5408935,
-   "lon": 126.9491498,
-   "dist_m": {
-    "mangwon": 3772,
-    "gongdeok": 444
-   }
+   "address": "서울특별시 마포구 도화길 48-21",
+   "lat": 37.5416691,
+   "lon": 126.950971
   },
   {
    "id": "298da71b-667f-49f8-b671-22b173695648",
    "name": "일등식당",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 마포구 방울내로 82",
    "lat": 37.5605705,
-   "lon": 126.9043507,
-   "dist_m": {
-    "mangwon": 778,
-    "gongdeok": 4514
-   }
+   "lon": 126.9043507
   },
   {
-   "id": "5e4d4609-d6ce-4e06-a2a9-2449620693a8",
-   "name": "명태공 성산본점",
+   "id": "4e6a6b41-9a4b-4551-a0a1-0346ec8e54d3",
+   "name": "마포원조떡볶이",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 월드컵로30길 5",
-   "lat": 37.5615087,
-   "lon": 126.9057756,
-   "dist_m": {
-    "mangwon": 780,
-    "gongdeok": 4442
-   }
+   "address": "서울특별시 마포구 도화2길 3",
+   "lat": 37.5403347,
+   "lon": 126.9487994
   },
   {
-   "id": "84764e1f-2c92-4a97-87ea-15d07e31533e",
-   "name": "구자춘참치",
+   "id": "4e9b7a28-dd6f-4870-bfb2-d54becce9dd0",
+   "name": "우이락 망원본점",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 토정로32길 17",
-   "lat": 37.5397362,
-   "lon": 126.9405965,
-   "dist_m": {
-    "mangwon": 3180,
-    "gongdeok": 1086
-   }
+   "address": "서울특별시 마포구 포은로8길 22",
+   "lat": 37.5564363,
+   "lon": 126.9059857
   },
   {
-   "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
-   "name": "을밀대",
+   "id": "4f77224c-75ce-4bc7-b955-cfbb4cc61049",
+   "name": "대패상회",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
+   "address": "서울특별시 마포구 망원로 96",
+   "lat": 37.5576717,
+   "lon": 126.9073988
+  },
+  {
+   "id": "548e1e3a-8528-4283-b288-e64331467ce3",
+   "name": "두껍삼 마포직영점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 독막로 331",
+   "lat": 37.5430019,
+   "lon": 126.949386
+  },
+  {
+   "id": "61461728-f43f-48ea-9d1d-78ae652d277c",
+   "name": "을밀대 (마포본점)",
+   "region": "seoul-mapo",
+   "category": "맛집",
    "address": "서울특별시 마포구 숭문길 22-3",
    "lat": 37.5474962,
-   "lon": 126.9456147,
-   "dist_m": {
-    "mangwon": 3215,
-    "gongdeok": 607
-   }
+   "lon": 126.9456147
   },
   {
-   "id": "7525a969-3a89-4a58-b032-f6ea4653c4c1",
-   "name": "비보피자 공덕점",
+   "id": "6d30323a-70b3-4ca4-9dbe-f86977cdd3ff",
+   "name": "제주은희네해장국",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 백범로 152",
-   "lat": 37.5447494,
-   "lon": 126.9482645,
-   "dist_m": {
-    "mangwon": 3532,
-    "gongdeok": 275
-   }
+   "address": "서울특별시 마포구 월드컵북로 43",
+   "lat": 37.5580218,
+   "lon": 126.9177994
   },
   {
-   "id": "3e332f0d-04d4-491b-a7a6-dd76580d5e1b",
-   "name": "이태원사랑채 합정점",
+   "id": "7bc985ba-e28b-448c-ab25-79c2cf8d5dd5",
+   "name": "월화식당",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 양화로6길 73",
-   "lat": 37.5486248,
-   "lon": 126.9183076,
-   "dist_m": {
-    "mangwon": 1034,
-    "gongdeok": 2950
-   }
+   "address": "서울특별시 마포구 도화길 29",
+   "lat": 37.5408935,
+   "lon": 126.9491498
   },
   {
-   "id": "48e45080-c102-4f78-a9cd-1746ced65b03",
-   "name": "랑게",
+   "id": "845fc06c-000e-47b8-b1c4-caa35e6ef3fa",
+   "name": "고기꾼김춘배 공덕직영점",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 독막로31길 10",
-   "lat": 37.5476913,
-   "lon": 126.9390964,
-   "dist_m": {
-    "mangwon": 2661,
-    "gongdeok": 1139
-   }
+   "address": "서울특별시 마포구 독막로 291-5",
+   "lat": 37.5450996,
+   "lon": 126.9457635
   },
   {
-   "id": "4a486ef9-d93c-4cb7-b672-3dbeed779c90",
-   "name": "목포식당",
+   "id": "9383f1d5-151c-40a8-881a-a76ba2a1ca01",
+   "name": "호계 합정본점",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 동교로12길 21",
-   "lat": 37.5534681,
-   "lon": 126.9126778,
-   "dist_m": {
-    "mangwon": 302,
-    "gongdeok": 3554
-   }
+   "address": "서울특별시 마포구 양화로6길 57-13",
+   "lat": 37.5492551,
+   "lon": 126.9177411
   },
   {
-   "id": "6601b78d-6924-4039-9783-4190371b09b6",
-   "name": "김태완 스시 마포 본점",
+   "id": "958edfb5-5eab-4444-82bf-3faec453f987",
+   "name": "마포유가궁중족발",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 삼개로 7",
-   "lat": 37.5396946,
-   "lon": 126.9478041,
-   "dist_m": {
-    "mangwon": 3727,
-    "gongdeok": 618
-   }
+   "address": "서울특별시 마포구 만리재로 19",
+   "lat": 37.5447875,
+   "lon": 126.9532661
   },
   {
-   "id": "97075586-841a-4b38-bd11-c133dfe5e6a1",
-   "name": "전주향 마포점",
+   "id": "aee80b5f-d4c3-462a-8f27-d96c44330a6e",
+   "name": "모연 마포본점",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 토정로 315",
-   "lat": 37.5399452,
-   "lon": 126.9441492,
-   "dist_m": {
-    "mangwon": 3432,
-    "gongdeok": 812
-   }
+   "address": "서울특별시 마포구 토정로 318",
+   "lat": 37.5394314,
+   "lon": 126.9437649
   },
   {
-   "id": "a41d0184-acf8-4b1d-9500-e391a8961bd5",
-   "name": "소울한우 마포역본점",
+   "id": "b2cf1d12-0395-41fd-bdd4-005b6b3d684a",
+   "name": "도깨비집 홍대",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 삼개로 16",
-   "lat": 37.5392889,
-   "lon": 126.9472726,
-   "dist_m": {
-    "mangwon": 3707,
-    "gongdeok": 681
-   }
+   "address": "서울특별시 마포구 와우산로 71",
+   "lat": 37.5508803,
+   "lon": 126.9228431
   },
   {
-   "id": "abceac66-81b8-490f-84b8-60fd7b1ed7bd",
-   "name": "멕시코다이너 멕시코식당2호점",
+   "id": "e150e5ed-3ee7-4ae1-ac33-40f7053e1354",
+   "name": "황금콩밭",
+   "region": "seoul-mapo",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 토정로3안길 33",
-   "lat": 37.5460192,
-   "lon": 126.9159454,
-   "dist_m": {
-    "mangwon": 1169,
-    "gongdeok": 3127
-   }
+   "address": "서울특별시 마포구 마포대로16길 9",
+   "lat": 37.5509697,
+   "lon": 126.9567251
   },
   {
-   "id": "28b6f322-40c2-4e86-a78e-b4ecf142999b",
-   "name": "공명 망원책빵",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 마포구 월드컵로13길 22-3",
-   "lat": 37.5556996,
-   "lon": 126.9087254,
-   "dist_m": {
-    "mangwon": 168,
-    "gongdeok": 3960
-   }
+   "id": "f89b24e6-109a-4750-8581-10a9ccdbbc7e",
+   "name": "장수갈매기",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 도화길 46",
+   "lat": 37.541669,
+   "lon": 126.9506994
   },
   {
-   "id": "2004745a-f8c5-47f4-a21d-5c80a2361406",
-   "name": "탁트커피로스터스",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 마포구 삼개로3길 9",
-   "lat": 37.5387486,
-   "lon": 126.9480763,
-   "dist_m": {
-    "mangwon": 3799,
-    "gongdeok": 700
-   }
+   "id": "faf243bf-5cc9-4817-a72a-682b2256a78a",
+   "name": "진대감 마포점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 마포대로12길 54",
+   "lat": 37.546608,
+   "lon": 126.9544757
+  },
+  {
+   "id": "ff03dc0b-148f-4138-8964-e69852831511",
+   "name": "리파인 망원",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 포은로 63",
+   "lat": 37.5529496,
+   "lon": 126.906239
+  },
+  {
+   "id": "20d5ac5b-d984-45c4-b3c4-adbed1c2c2fd",
+   "name": "합정옥",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 양화로1길 21",
+   "lat": 37.5495921,
+   "lon": 126.9104529
   },
   {
    "id": "40761724-749f-4d01-b1e7-849ba8095748",
    "name": "콘피 합정점",
-   "category": "카페",
-   "purpose": "today",
+   "region": "seoul-mapo",
+   "category": "맛집",
    "address": "서울특별시 마포구 양화로 66",
    "lat": 37.5505874,
-   "lon": 126.9160874,
-   "dist_m": {
-    "mangwon": 740,
-    "gongdeok": 3183
-   }
+   "lon": 126.9160874
   },
   {
-   "id": "50c525be-ecfa-419c-a918-f83214d75e70",
-   "name": "카페꼼마 합정점",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 마포구 포은로 49",
-   "lat": 37.5519499,
-   "lon": 126.9067608,
-   "dist_m": {
-    "mangwon": 534,
-    "gongdeok": 4019
-   }
+   "id": "4a486ef9-d93c-4cb7-b672-3dbeed779c90",
+   "name": "목포식당",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 동교로12길 21",
+   "lat": 37.5534681,
+   "lon": 126.9126778
   },
   {
-   "id": "b756a033-607f-4efc-b196-11393d55606c",
-   "name": "올디스",
+   "id": "4de5cf6f-eb41-4e63-b327-5b320a9fa12f",
+   "name": "청와옥 합정역직영점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 양화로 50",
+   "lat": 37.5495231,
+   "lon": 126.9145043
+  },
+  {
+   "id": "5cd2cac0-fd04-4a29-829d-db336f61b829",
+   "name": "궁전갈비",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 도화길 14-1",
+   "lat": 37.540073,
+   "lon": 126.9478944
+  },
+  {
+   "id": "6601b78d-6924-4039-9783-4190371b09b6",
+   "name": "김태완 스시 마포 본점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 삼개로 7",
+   "lat": 37.5396946,
+   "lon": 126.9478041
+  },
+  {
+   "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
+   "name": "을밀대",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 숭문길 22-3",
+   "lat": 37.5474962,
+   "lon": 126.9456147
+  },
+  {
+   "id": "70505729-b2d3-4ecf-95cd-7db0491846c9",
+   "name": "고반식당블랙 마포본점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 도화길 16",
+   "lat": 37.5401542,
+   "lon": 126.9480075
+  },
+  {
+   "id": "727eb0f8-aa7e-4f32-b33b-799fe4666fac",
+   "name": "황제정육식당 망원점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 월드컵로 143",
+   "lat": 37.5604814,
+   "lon": 126.9056297
+  },
+  {
+   "id": "7525a969-3a89-4a58-b032-f6ea4653c4c1",
+   "name": "비보피자 공덕점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 백범로 152",
+   "lat": 37.5447494,
+   "lon": 126.9482645
+  },
+  {
+   "id": "84764e1f-2c92-4a97-87ea-15d07e31533e",
+   "name": "구자춘참치",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 토정로32길 17",
+   "lat": 37.5397362,
+   "lon": 126.9405965
+  },
+  {
+   "id": "8753f467-47cc-4fcd-8d5a-32b64f088a40",
+   "name": "홍대화덕피자",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 독막로7길 5",
+   "lat": 37.5482104,
+   "lon": 126.9184665
+  },
+  {
+   "id": "8f012387-2c69-45a8-9424-27d7585c36a4",
+   "name": "중화복춘 골드",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 월드컵북로6길 42",
+   "lat": 37.5587537,
+   "lon": 126.9208204
+  },
+  {
+   "id": "978932b4-cf8e-424e-9fc4-543e7f4e70f0",
+   "name": "김막회",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 도화길 20-1",
+   "lat": 37.5402805,
+   "lon": 126.9483808
+  },
+  {
+   "id": "ac0cb0eb-5b0e-44d3-a7f7-1919b5f4c83e",
+   "name": "산고을",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 마포대로 33",
+   "lat": 37.5400629,
+   "lon": 126.9455069
+  },
+  {
+   "id": "be6a69d0-0662-41c1-b1b7-dc4f6e05050e",
+   "name": "서산꽃게",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 도화길 12-3",
+   "lat": 37.5399018,
+   "lon": 126.9479398
+  },
+  {
+   "id": "c765c933-c847-4baa-86f4-292fede1fee2",
+   "name": "양심장어 마포점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 도화길 12",
+   "lat": 37.5398477,
+   "lon": 126.9477927
+  },
+  {
+   "id": "c8ae8462-5ec4-4ccf-9a8e-4388483abe29",
+   "name": "핏제리아오 합정역점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 양화로11길 14-5",
+   "lat": 37.552245,
+   "lon": 126.9157913
+  },
+  {
+   "id": "c9b60db7-aaea-4c36-8edd-9dc25984415a",
+   "name": "더센다이",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 큰우물로 75",
+   "lat": 37.5412706,
+   "lon": 126.9463207
+  },
+  {
+   "id": "d2015203-e81d-411a-9258-4a403ac4d52d",
+   "name": "청기와타운 마포점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 토정로 296",
+   "lat": 37.540701,
+   "lon": 126.9420327
+  },
+  {
+   "id": "dcf21c1d-5885-4627-952c-4f5a51954b14",
+   "name": "옥동식",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 양화로7길 44-10",
+   "lat": 37.5526495,
+   "lon": 126.914512
+  },
+  {
+   "id": "e03a4d69-9663-4cfe-83cd-714419dd4d08",
+   "name": "우월소곱창 마포직영점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 마포대로 73",
+   "lat": 37.542308,
+   "lon": 126.9489678
+  },
+  {
+   "id": "e4670c54-392d-45dd-a5c8-fc7bc42e35b9",
+   "name": "오목집 마포점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 도화길 50-6",
+   "lat": 37.5417773,
+   "lon": 126.9511746
+  },
+  {
+   "id": "f05c5afb-c534-4012-b6b8-15ba877b781c",
+   "name": "오르노 마포본점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 백범로20길 26",
+   "lat": 37.5458196,
+   "lon": 126.9440656
+  },
+  {
+   "id": "ffe9fc88-f6fe-4478-a956-871eef292464",
+   "name": "마포1946 마포직영점",
+   "region": "seoul-mapo",
+   "category": "맛집",
+   "address": "서울특별시 마포구 토정로 310",
+   "lat": 37.5399537,
+   "lon": 126.9430516
+  },
+  {
+   "id": "15bac0da-32d1-4be1-acd7-ebc4f295f471",
+   "name": "미니멀비",
+   "region": "seoul-mapo",
    "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 마포구 마포대로4길 30",
-   "lat": 37.5384416,
-   "lon": 126.9465943,
-   "dist_m": {
-    "mangwon": 3703,
-    "gongdeok": 792
-   }
+   "address": "서울특별시 마포구 토정로 49-20",
+   "lat": 37.5460737,
+   "lon": 126.9165677
+  },
+  {
+   "id": "2004745a-f8c5-47f4-a21d-5c80a2361406",
+   "name": "탁트커피로스터스",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 삼개로3길 9",
+   "lat": 37.5387486,
+   "lon": 126.9480763
+  },
+  {
+   "id": "7691a4ab-0c9f-4077-b3bc-f451e7f782e5",
+   "name": "비로소커피",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 광성로6길 42",
+   "lat": 37.5481238,
+   "lon": 126.9392092
+  },
+  {
+   "id": "7e247f78-976b-48f9-8def-3435386727e7",
+   "name": "버블룸",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 동교로 30",
+   "lat": 37.5521654,
+   "lon": 126.9057873
+  },
+  {
+   "id": "9587a47d-e2a8-4416-afd4-3090feee8e1a",
+   "name": "엔엘커피",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 동교로 28",
+   "lat": 37.5521292,
+   "lon": 126.9056176
+  },
+  {
+   "id": "cfdac7de-d14e-4307-8247-99ecda5edec3",
+   "name": "허그하우스",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 대흥로 80-34",
+   "lat": 37.5468368,
+   "lon": 126.9420053
+  },
+  {
+   "id": "163a6c46-b3f1-40cc-b905-dd73bce63902",
+   "name": "비전스트롤",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 망원로 61",
+   "lat": 37.5572092,
+   "lon": 126.903574
+  },
+  {
+   "id": "28b6f322-40c2-4e86-a78e-b4ecf142999b",
+   "name": "공명 망원책빵",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 월드컵로13길 22-3",
+   "lat": 37.5556996,
+   "lon": 126.9087254
+  },
+  {
+   "id": "2dd20d63-540d-4895-8e2d-e35acd5672dc",
+   "name": "비파티세리 공덕점",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 마포대로14길 4",
+   "lat": 37.5486265,
+   "lon": 126.9550743
+  },
+  {
+   "id": "3c91a2ee-b0e5-4082-aa48-2d71cca4eb7c",
+   "name": "썬마이야르",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 대흥로 82",
+   "lat": 37.5473141,
+   "lon": 126.9416315
+  },
+  {
+   "id": "42f19b86-16ff-4456-9133-9f8de7693178",
+   "name": "후엘고 (염리동)",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 마포대로11길 118",
+   "lat": 37.549047,
+   "lon": 126.9478881
+  },
+  {
+   "id": "459f368b-d35b-4c17-900a-cf194d46c131",
+   "name": "코코로카라",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 연남로1길 41",
+   "lat": 37.5597989,
+   "lon": 126.9209551
+  },
+  {
+   "id": "4631f69e-df1f-42fe-a61e-29dc4c843a60",
+   "name": "공덕 로스터리",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 백범로31길 7",
+   "lat": 37.5452271,
+   "lon": 126.9486942
   },
   {
    "id": "4a18b137-58a5-4a0f-b9d6-18ce28e96165",
    "name": "도화아파트먼트 마포",
+   "region": "seoul-mapo",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 마포구 도화2길 27",
    "lat": 37.5395421,
-   "lon": 126.9494901,
-   "dist_m": {
-    "mangwon": 3866,
-    "gongdeok": 573
-   }
+   "lon": 126.9494901
   },
   {
-   "id": "b1cc5ac1-70de-4f43-9306-50a1e4050afd",
-   "name": "위트윈스 망원",
+   "id": "4dfafed8-1a3c-419b-a598-45653acc31d0",
+   "name": "코페아 신드롬",
+   "region": "seoul-mapo",
    "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 마포구 월드컵로13길 55-26",
-   "lat": 37.5542562,
-   "lon": 126.9064977,
-   "dist_m": {
-    "mangwon": 396,
-    "gongdeok": 4102
-   }
+   "address": "서울특별시 마포구 새터산길 1",
+   "lat": 37.5649246,
+   "lon": 126.9071521
   },
   {
-   "id": "f3ac7cb8-1e46-4e5f-9be9-2e412849892d",
-   "name": "리틀블룸",
+   "id": "b756a033-607f-4efc-b196-11393d55606c",
+   "name": "올디스",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 마포대로4길 30",
+   "lat": 37.5384416,
+   "lon": 126.9465943
+  },
+  {
+   "id": "c4bac003-b9d9-488b-abea-a1d6531b1945",
+   "name": "베이커리 나무 (Bakery Namu)",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 포은로 40-1",
+   "lat": 37.5511755,
+   "lon": 126.9073276
+  },
+  {
+   "id": "cbbfe451-211d-49e8-87f2-21679a644417",
+   "name": "환대커피워크",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 독막로34길 4-4",
+   "lat": 37.5465474,
+   "lon": 126.939946
+  },
+  {
+   "id": "e12c6278-67f8-44fc-8aaa-19c40f5053e6",
+   "name": "커피 제이아이비",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 큰우물로4길 5",
+   "lat": 37.5417204,
+   "lon": 126.944691
+  },
+  {
+   "id": "e16c4ae1-41da-498f-b419-a50f5953b513",
+   "name": "뜨랑블랑",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 마포대로4나길 42",
+   "lat": 37.5374229,
+   "lon": 126.9452712
+  },
+  {
+   "id": "e3c84269-c373-4429-a52f-b6e83345118d",
+   "name": "그로토 (공덕)",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 새창로4길 9",
+   "lat": 37.5416875,
+   "lon": 126.951797
+  },
+  {
+   "id": "eb360c8b-eb92-45b0-81a2-8ac4cb482ce8",
+   "name": "포트레이트 커피바",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 포은로8길 32",
+   "lat": 37.5565358,
+   "lon": 126.9065061
+  },
+  {
+   "id": "ef970ae7-410a-475b-aca5-17a62be77600",
+   "name": "더 윈드",
+   "region": "seoul-mapo",
+   "category": "카페",
+   "address": "서울특별시 마포구 잔다리로6길 5",
+   "lat": 37.5521484,
+   "lon": 126.9194468
+  },
+  {
+   "id": "03b57081-1564-4677-be90-407695d38783",
+   "name": "로랑 홍대본점",
+   "region": "seoul-mapo",
    "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 잔다리로 30-11",
-   "lat": 37.5518424,
-   "lon": 126.9199337,
-   "dist_m": {
-    "mangwon": 923,
-    "gongdeok": 2889
-   }
+   "address": "서울특별시 마포구 양화로 56",
+   "lat": 37.5497577,
+   "lon": 126.9150472
+  },
+  {
+   "id": "14aa2ded-721a-47eb-8ebb-f7ab6eaeea08",
+   "name": "시즈더플라워",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 성지길 45",
+   "lat": 37.5466569,
+   "lon": 126.913127
+  },
+  {
+   "id": "1cdbb22b-9132-49c1-98eb-3dd8c362878b",
+   "name": "리사파크",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 도화2길 20",
+   "lat": 37.539623,
+   "lon": 126.9491054
   },
   {
    "id": "2ccad55c-3da6-49ac-b2c1-925650ac88c2",
    "name": "호노보노",
+   "region": "seoul-mapo",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 마포구 양화로 156",
    "lat": 37.5561065,
-   "lon": 126.9234489,
-   "dist_m": {
-    "mangwon": 1131,
-    "gongdeok": 2779
-   }
+   "lon": 126.9234489
   },
   {
-   "id": "6ac3ad8f-cc83-4b27-a0e8-cf384dccc092",
-   "name": "수빈플라워",
+   "id": "57d7a8ad-d041-4c55-80d4-86250c8fcbdc",
+   "name": "라뷰플라워",
+   "region": "seoul-mapo",
    "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 월드컵북로7길 52",
-   "lat": 37.5577497,
-   "lon": 126.9152532,
-   "dist_m": {
-    "mangwon": 470,
-    "gongdeok": 3508
-   }
-  },
-  {
-   "id": "6252d806-ca0f-4543-8eee-ab3ecfec171a",
-   "name": "이나꽃",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 월드컵북로9길 41",
-   "lat": 37.5585785,
-   "lon": 126.9150712,
-   "dist_m": {
-    "mangwon": 509,
-    "gongdeok": 3562
-   }
+   "address": "서울특별시 마포구 월드컵로25길 68",
+   "lat": 37.5578132,
+   "lon": 126.9040486
   },
   {
    "id": "91a46795-e6f7-41cc-9642-16bb2055a2c8",
    "name": "미림플라워",
+   "region": "seoul-mapo",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 마포구 마포대로 63-8",
    "lat": 37.5422534,
-   "lon": 126.9478136,
-   "dist_m": {
-    "mangwon": 3601,
-    "gongdeok": 399
-   }
+   "lon": 126.9478136
   },
   {
-   "id": "1e67aab3-36d4-4608-86ca-96a941c873cc",
-   "name": "바디앤짐 마포구청역점",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 마포구 월드컵로 155",
-   "lat": 37.5613819,
-   "lon": 126.9049268,
-   "dist_m": {
-    "mangwon": 812,
-    "gongdeok": 4504
-   }
+   "id": "a6e68b51-01fc-4341-a322-527a0f7e13c7",
+   "name": "디자인바이데이즈",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 망원로4길 23",
+   "lat": 37.5556583,
+   "lon": 126.902184
   },
   {
-   "id": "f0369b9b-59a1-4108-b524-19ddb32cf634",
-   "name": "버핏그라운드 마포",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 마포구 토정로 282",
-   "lat": 37.5415653,
-   "lon": 126.9407534,
-   "dist_m": {
-    "mangwon": 3083,
-    "gongdeok": 990
-   }
+   "id": "b7be2712-ae1c-4b18-9157-3eb9e67d1c2f",
+   "name": "소호앤노호 마포점",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 백범로 170",
+   "lat": 37.5444523,
+   "lon": 126.9488305
   },
   {
-   "id": "3359d8ae-9b16-4108-8002-8d155f849d4d",
-   "name": "피트니스온 마포본점",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 마포구 토정로32길 4",
-   "lat": 37.54107,
-   "lon": 126.9412856,
-   "dist_m": {
-    "mangwon": 3152,
-    "gongdeok": 966
-   }
+   "id": "e8e7a600-384e-404f-ab23-c280c69f1ad5",
+   "name": "개화기",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 마포대로 100",
+   "lat": 37.5445344,
+   "lon": 126.9513652
   },
   {
-   "id": "c2c871ab-9e68-499b-8313-a3612192ec3d",
-   "name": "시티짐 마포점",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 마포구 삼개로 20",
-   "lat": 37.538514,
-   "lon": 126.9472166,
-   "dist_m": {
-    "mangwon": 3746,
-    "gongdeok": 757
-   }
+   "id": "f2fa1054-02c4-49a1-81f9-624c15f6e0a6",
+   "name": "에머렌틴 플라워",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 마포대로 143",
+   "lat": 37.5474454,
+   "lon": 126.953106
   },
   {
-   "id": "595156b7-bfff-484b-bd21-3925588525a4",
-   "name": "짐피오 헬스&PT 마포구청점",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 마포구 방울내로 79",
-   "lat": 37.5607145,
-   "lon": 126.9040788,
-   "dist_m": {
-    "mangwon": 807,
-    "gongdeok": 4542
-   }
+   "id": "f3ac7cb8-1e46-4e5f-9be9-2e412849892d",
+   "name": "리틀블룸",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 잔다리로 30-11",
+   "lat": 37.5518424,
+   "lon": 126.9199337
   },
   {
-   "id": "90b50bad-173e-46f5-aa24-6ecd08b52751",
-   "name": "어라운드짐 망원역점",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 마포구 월드컵로 73",
-   "lat": 37.5554215,
-   "lon": 126.9103554,
-   "dist_m": {
-    "mangwon": 35,
-    "gongdeok": 3814
-   }
+   "id": "6252d806-ca0f-4543-8eee-ab3ecfec171a",
+   "name": "이나꽃",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 월드컵북로9길 41",
+   "lat": 37.5585785,
+   "lon": 126.9150712
+  },
+  {
+   "id": "6ac3ad8f-cc83-4b27-a0e8-cf384dccc092",
+   "name": "수빈플라워",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 월드컵북로7길 52",
+   "lat": 37.5577497,
+   "lon": 126.9152532
+  },
+  {
+   "id": "6fd861a8-59d5-4008-934d-177d482ff251",
+   "name": "식물상점",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 월드컵로11길 67",
+   "lat": 37.5537704,
+   "lon": 126.9073584
+  },
+  {
+   "id": "a7c33e18-c248-41fc-ae77-9b76e693a27b",
+   "name": "지수화풍",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 마포대로 100",
+   "lat": 37.5445344,
+   "lon": 126.9513652
+  },
+  {
+   "id": "c4858364-6219-4aea-b01a-1aa5c0341b1b",
+   "name": "디플리에",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 잔다리로 40",
+   "lat": 37.5519592,
+   "lon": 126.9193338
+  },
+  {
+   "id": "d035da2d-0dff-45e4-ad46-9411fdd31360",
+   "name": "시즈널블로썸",
+   "region": "seoul-mapo",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 큰우물로 52",
+   "lat": 37.5419906,
+   "lon": 126.9445211
   },
   {
    "id": "07b9c37c-1f08-436b-91c5-d8e6c844d9e9",
    "name": "휘트니스피플 우먼 홍대점",
+   "region": "seoul-mapo",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 마포구 양화로 164",
    "lat": 37.5565394,
-   "lon": 126.9240596,
-   "dist_m": {
-    "mangwon": 1188,
-    "gongdeok": 2755
-   }
+   "lon": 126.9240596
+  },
+  {
+   "id": "1e67aab3-36d4-4608-86ca-96a941c873cc",
+   "name": "바디앤짐 마포구청역점",
+   "region": "seoul-mapo",
+   "category": "헬스장",
+   "address": "서울특별시 마포구 월드컵로 155",
+   "lat": 37.5613819,
+   "lon": 126.9049268
+  },
+  {
+   "id": "90b50bad-173e-46f5-aa24-6ecd08b52751",
+   "name": "어라운드짐 망원역점",
+   "region": "seoul-mapo",
+   "category": "헬스장",
+   "address": "서울특별시 마포구 월드컵로 73",
+   "lat": 37.5554215,
+   "lon": 126.9103554
+  },
+  {
+   "id": "f0369b9b-59a1-4108-b524-19ddb32cf634",
+   "name": "버핏그라운드 마포",
+   "region": "seoul-mapo",
+   "category": "헬스장",
+   "address": "서울특별시 마포구 토정로 282",
+   "lat": 37.5415653,
+   "lon": 126.9407534
+  },
+  {
+   "id": "0b3bce11-4c0c-4ff0-b559-9d8f52b629ae",
+   "name": "바디앤짐 성산점",
+   "region": "seoul-mapo",
+   "category": "헬스장",
+   "address": "서울특별시 마포구 월드컵북로16길 11",
+   "lat": 37.5630203,
+   "lon": 126.9149416
+  },
+  {
+   "id": "595156b7-bfff-484b-bd21-3925588525a4",
+   "name": "짐피오 헬스&PT 마포구청점",
+   "region": "seoul-mapo",
+   "category": "헬스장",
+   "address": "서울특별시 마포구 방울내로 79",
+   "lat": 37.5607145,
+   "lon": 126.9040788
+  },
+  {
+   "id": "79715984-ea8f-4d5e-8e2c-98ac5653adca",
+   "name": "밸런스랩근골격운동센터",
+   "region": "seoul-mapo",
+   "category": "헬스장",
+   "address": "서울특별시 마포구 새창로 30",
+   "lat": 37.5416339,
+   "lon": 126.9531096
+  },
+  {
+   "id": "dcb590a2-5c0f-47ff-82de-d117c08b3c17",
+   "name": "휘트니스피플 우먼 망원역점",
+   "region": "seoul-mapo",
+   "category": "헬스장",
+   "address": "서울특별시 마포구 월드컵로 80",
+   "lat": 37.5562055,
+   "lon": 126.910445
   },
   {
    "id": "e37d0f8b-cf1b-47a4-930e-4598b8d55001",
    "name": "부티짐",
+   "region": "seoul-mapo",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 마포구 포은로 75",
    "lat": 37.5538501,
-   "lon": 126.9055702,
-   "dist_m": {
-    "mangwon": 489,
-    "gongdeok": 4169
-   }
+   "lon": 126.9055702
   },
   {
-   "id": "b079efba-b51b-4de4-914b-8415d587cfc6",
-   "name": "네이브핏 망원점",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 마포구 월드컵로13길 34",
-   "lat": 37.5556542,
-   "lon": 126.9082614,
-   "dist_m": {
-    "mangwon": 209,
-    "gongdeok": 3997
-   }
-  },
-  {
-   "id": "ff062d00-27c3-43fd-90ec-f75ce93262af",
-   "name": "박승철헤어스투디오 마포점",
+   "id": "084da6e4-785b-4359-99e2-595b19a3feb6",
+   "name": "유즈맨즈헤어",
+   "region": "seoul-mapo",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 마포구 마포대로 44",
-   "lat": 37.5399736,
-   "lon": 126.9470911,
-   "dist_m": {
-    "mangwon": 3657,
-    "gongdeok": 627
-   }
+   "address": "서울특별시 마포구 양화로 72",
+   "lat": 37.5507679,
+   "lon": 126.9165512
   },
   {
    "id": "0aaac8e3-54e1-4aec-8ba8-1293031d831d",
    "name": "카이정헤어 마포공덕역점",
+   "region": "seoul-mapo",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 마포구 마포대로 109",
    "lat": 37.5450658,
-   "lon": 126.9508443,
-   "dist_m": {
-    "mangwon": 3735,
-    "gongdeok": 79
-   }
+   "lon": 126.9508443
   },
   {
-   "id": "b4b17cc7-0bd2-44e0-a412-4295fdc1b469",
-   "name": "하루헤어",
+   "id": "1568393d-d474-4641-ab1b-473ca5eef366",
+   "name": "어몽헤어 홍대합정점",
+   "region": "seoul-mapo",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 마포구 어울마당로5길 36",
-   "lat": 37.5497243,
-   "lon": 126.9187138,
-   "dist_m": {
-    "mangwon": 971,
-    "gongdeok": 2937
-   }
-  },
-  {
-   "id": "9af706c4-2db3-4257-ba8c-2c3220084bec",
-   "name": "이가자헤어비스 공덕역점",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 마포구 백범로 199",
-   "lat": 37.5434899,
-   "lon": 126.9529048,
-   "dist_m": {
-    "mangwon": 3965,
-    "gongdeok": 175
-   }
-  },
-  {
-   "id": "eba0399a-5736-4cf8-8da7-58787017d5bb",
-   "name": "차홍룸 공덕점",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 마포구 백범로31길 7",
-   "lat": 37.5452631,
-   "lon": 126.9487055,
-   "dist_m": {
-    "mangwon": 3550,
-    "gongdeok": 250
-   }
-  },
-  {
-   "id": "f861f419-2e17-4506-9f96-231e5d103e0d",
-   "name": "모어온헤어 합정점",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 마포구 독막로3길 45",
-   "lat": 37.5503001,
-   "lon": 126.9175928,
-   "dist_m": {
-    "mangwon": 855,
-    "gongdeok": 3046
-   }
+   "address": "서울특별시 마포구 양화로11길 31",
+   "lat": 37.5523166,
+   "lon": 126.9150783
   },
   {
    "id": "2486da90-c72c-456c-9e76-84aaa221349c",
    "name": "아리쉬 합정뮤즈점",
+   "region": "seoul-mapo",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 마포구 양화로6길 9-14",
    "lat": 37.5496318,
-   "lon": 126.9153303,
-   "dist_m": {
-    "mangwon": 787,
-    "gongdeok": 3228
-   }
+   "lon": 126.9153303
   },
   {
    "id": "5dc10a07-9107-46d6-98dd-82b7e2796c1f",
    "name": "템드헤어룸 합정역점",
+   "region": "seoul-mapo",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 마포구 양화로8길 13",
    "lat": 37.5502271,
-   "lon": 126.9162689,
-   "dist_m": {
-    "mangwon": 781,
-    "gongdeok": 3159
-   }
+   "lon": 126.9162689
   },
   {
-   "id": "f85acee3-b6c7-4720-8745-c26be48699f0",
-   "name": "로윈헤어 마포공덕점",
+   "id": "90e9df3a-6b21-4bb3-925b-b4784dcf6a89",
+   "name": "더크라운헤어 서교점",
+   "region": "seoul-mapo",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 마포구 도화길 42-1",
-   "lat": 37.5415518,
-   "lon": 126.9504732,
-   "dist_m": {
-    "mangwon": 3847,
-    "gongdeok": 335
-   }
+   "address": "서울특별시 마포구 동교로12안길 24",
+   "lat": 37.5539734,
+   "lon": 126.9137183
   },
   {
-   "id": "5f390f83-831b-45b6-af7e-3a69b9a2f5bc",
-   "name": "온도살롱 신촌",
+   "id": "9d4a0a06-ee6f-4ba9-86d3-f04c7ce748f9",
+   "name": "차심 홍대 플래그십점",
+   "region": "seoul-mapo",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 마포구 숭문길 98",
-   "lat": 37.5502718,
-   "lon": 126.9466085,
-   "dist_m": {
-    "mangwon": 3228,
-    "gongdeok": 768
-   }
+   "address": "서울특별시 마포구 양화로19길 24",
+   "lat": 37.5584943,
+   "lon": 126.9237407
   },
   {
-   "id": "78887478-2d9b-41c4-af33-792bf08fbe2b",
-   "name": "디샛 홍대점",
+   "id": "c461557e-21e1-4b8a-b099-6434a648d19f",
+   "name": "이철헤어커커 서교점",
+   "region": "seoul-mapo",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 마포구 독막로3길 28-17",
-   "lat": 37.5497596,
-   "lon": 126.9177066,
-   "dist_m": {
-    "mangwon": 904,
-    "gongdeok": 3024
-   }
+   "address": "서울특별시 마포구 독막로3길 27",
+   "lat": 37.549624,
+   "lon": 126.9170278
   },
   {
-   "id": "8fa9ab6b-d02c-43db-ab5b-070f2467f0c2",
-   "name": "테라피하라",
-   "category": "마사지·스파",
-   "purpose": "care",
-   "address": "서울특별시 마포구 삼개로 20",
-   "lat": 37.538514,
-   "lon": 126.9472166,
-   "dist_m": {
-    "mangwon": 3746,
-    "gongdeok": 757
-   }
+   "id": "d91c08ad-c901-44e9-a03a-00762502de9e",
+   "name": "샵꽁뜨 홍대합정역점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 독막로2길 31",
+   "lat": 37.5471355,
+   "lon": 126.9145862
+  },
+  {
+   "id": "eba0399a-5736-4cf8-8da7-58787017d5bb",
+   "name": "차홍룸 공덕점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 백범로31길 7",
+   "lat": 37.5452631,
+   "lon": 126.9487055
+  },
+  {
+   "id": "ff062d00-27c3-43fd-90ec-f75ce93262af",
+   "name": "박승철헤어스투디오 마포점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 마포대로 44",
+   "lat": 37.5399736,
+   "lon": 126.9470911
+  },
+  {
+   "id": "1ea61beb-b796-4f15-9ac8-bcdb6f825a61",
+   "name": "블랙쉽바버샵",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 포은로2나길 11",
+   "lat": 37.551618,
+   "lon": 126.9086172
+  },
+  {
+   "id": "2320f3ae-a098-4f2b-9343-052613994fc9",
+   "name": "에이바헤어 마포역점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 도화길 27",
+   "lat": 37.5408664,
+   "lon": 126.9489574
+  },
+  {
+   "id": "3aa3abaf-dbe8-4a7e-ae15-11286b1f6e48",
+   "name": "안다미로헤어 마포점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 토정로 295",
+   "lat": 37.5412056,
+   "lon": 126.9422247
+  },
+  {
+   "id": "5b1d875b-e580-43a0-a148-7ebcf8ad0d30",
+   "name": "묵일재",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 양화로6길 57-24",
+   "lat": 37.5494806,
+   "lon": 126.9181709
+  },
+  {
+   "id": "6bef8318-a679-4af0-b799-079957114880",
+   "name": "로위 합정점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 양화로 64",
+   "lat": 37.5502538,
+   "lon": 126.9158162
+  },
+  {
+   "id": "9f2d8c67-b3eb-4fe1-adf1-69b2934b7dbd",
+   "name": "봄헤어샾",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 도화4길 19",
+   "lat": 37.5410655,
+   "lon": 126.951028
+  },
+  {
+   "id": "ae7866d1-28c2-4151-8c2c-1075fd0261de",
+   "name": "맨드살롱 합정점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 양화로6길 45",
+   "lat": 37.5489481,
+   "lon": 126.9168135
+  },
+  {
+   "id": "b2be410a-0e9f-46c8-ba03-b8acc611fe52",
+   "name": "궁서채 공덕점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 만리재옛길 20",
+   "lat": 37.5456714,
+   "lon": 126.9555513
+  },
+  {
+   "id": "b342380b-4f0b-4701-b717-29ae448abfb1",
+   "name": "더 부띠끄 합정점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 독막로3길 24-11",
+   "lat": 37.5491648,
+   "lon": 126.9175715
+  },
+  {
+   "id": "b4b17cc7-0bd2-44e0-a412-4295fdc1b469",
+   "name": "하루헤어",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 어울마당로5길 36",
+   "lat": 37.5497243,
+   "lon": 126.9187138
+  },
+  {
+   "id": "f861f419-2e17-4506-9f96-231e5d103e0d",
+   "name": "모어온헤어 합정점",
+   "region": "seoul-mapo",
+   "category": "미용실",
+   "address": "서울특별시 마포구 독막로3길 45",
+   "lat": 37.5503001,
+   "lon": 126.9175928
   },
   {
    "id": "3c2dc7fb-699f-4bc8-80ed-57252f1f035d",
    "name": "더하노이풋앤바디 마포프레스티지자이점",
+   "region": "seoul-mapo",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 마포구 대흥로24길 24",
    "lat": 37.5539303,
-   "lon": 126.9476584,
-   "dist_m": {
-    "mangwon": 3270,
-    "gongdeok": 1100
-   }
+   "lon": 126.9476584
+  },
+  {
+   "id": "8fa9ab6b-d02c-43db-ab5b-070f2467f0c2",
+   "name": "테라피하라",
+   "region": "seoul-mapo",
+   "category": "마사지·스파",
+   "address": "서울특별시 마포구 삼개로 20",
+   "lat": 37.538514,
+   "lon": 126.9472166
   },
   {
    "id": "d7f0b0f3-e9ba-4263-8bb7-d00011d53898",
    "name": "돌체 파 니엔테",
+   "region": "seoul-mapo",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 마포구 만리재로 93",
    "lat": 37.5488352,
-   "lon": 126.9593404,
-   "dist_m": {
-    "mangwon": 4360,
-    "gongdeok": 854
-   }
-  },
-  {
-   "id": "7f5fcdec-2ad9-4faa-b646-63e5d0902117",
-   "name": "아로마 타이 스파 공덕점",
-   "category": "마사지·스파",
-   "purpose": "care",
-   "address": "서울특별시 마포구 독막로 320",
-   "lat": 37.5429652,
-   "lon": 126.947881,
-   "dist_m": {
-    "mangwon": 3574,
-    "gongdeok": 350
-   }
+   "lon": 126.9593404
   },
   {
    "id": "22ab71b9-3ba4-4988-a611-2f8689cf1cb6",
    "name": "율뷰티앤힐링",
+   "region": "seoul-mapo",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 마포구 마포대로 109",
    "lat": 37.5450658,
-   "lon": 126.9508443,
-   "dist_m": {
-    "mangwon": 3735,
-    "gongdeok": 79
-   }
+   "lon": 126.9508443
   },
   {
-   "id": "b13cbd42-08ab-4952-8dab-465bebb2630f",
-   "name": "리본필라테스 합정&교육협회",
-   "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 마포구 양화로 78-19",
-   "lat": 37.5511834,
-   "lon": 126.9179653,
-   "dist_m": {
-    "mangwon": 815,
-    "gongdeok": 3037
-   }
+   "id": "ced2a01b-83fb-4c4c-81be-39311bf11be6",
+   "name": "홍대안마원",
+   "region": "seoul-mapo",
+   "category": "마사지·스파",
+   "address": "서울특별시 마포구 월드컵북로 52",
+   "lat": 37.5589138,
+   "lon": 126.9177984
   },
   {
-   "id": "6599ddbf-0c4f-41f8-a716-308e2bfb4ef1",
-   "name": "러브필라테스 마포점",
+   "id": "d8b0809a-9d77-4b05-a162-acc940ff3028",
+   "name": "당근테라피",
+   "region": "seoul-mapo",
+   "category": "마사지·스파",
+   "address": "서울특별시 마포구 어울마당로 49",
+   "lat": 37.5495724,
+   "lon": 126.9206717
+  },
+  {
+   "id": "f7bcf06a-3e43-4215-acbf-c0b18f2be6c0",
+   "name": "레푸스 망원역점",
+   "region": "seoul-mapo",
+   "category": "마사지·스파",
+   "address": "서울특별시 마포구 월드컵로 89",
+   "lat": 37.5567631,
+   "lon": 126.9091655
+  },
+  {
+   "id": "5b94bb74-266f-4cce-a497-b080840441a8",
+   "name": "루트필라테스 스튜디오",
+   "region": "seoul-mapo",
    "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 마포구 큰우물로 75",
-   "lat": 37.5412706,
-   "lon": 126.9463207,
-   "dist_m": {
-    "mangwon": 3529,
-    "gongdeok": 570
-   }
+   "address": "서울특별시 마포구 방울내로 26",
+   "lat": 37.5580611,
+   "lon": 126.8987855
   },
   {
    "id": "608f6bbc-30e8-4a63-9463-1cb010ad1d88",
    "name": "메디앤컬필라테스 마포역점",
+   "region": "seoul-mapo",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 마포구 토정로 298",
    "lat": 37.54062,
-   "lon": 126.9421912,
-   "dist_m": {
-    "mangwon": 3246,
-    "gongdeok": 915
-   }
+   "lon": 126.9421912
   },
   {
-   "id": "42f70d5a-5ff4-405f-a14a-ee8d702cce99",
-   "name": "바시 필라테스 공덕점",
+   "id": "9ec39843-2321-4e17-a238-f2b85a532adf",
+   "name": "필라마인드 마포공덕점",
+   "region": "seoul-mapo",
    "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 마포구 새창로 11",
-   "lat": 37.5424711,
-   "lon": 126.9513213,
-   "dist_m": {
-    "mangwon": 3875,
-    "gongdeok": 224
-   }
+   "address": "서울특별시 마포구 도화길 28",
+   "lat": 37.5396052,
+   "lon": 126.9496259
+  },
+  {
+   "id": "b13cbd42-08ab-4952-8dab-465bebb2630f",
+   "name": "리본필라테스 합정&교육협회",
+   "region": "seoul-mapo",
+   "category": "필라테스·요가",
+   "address": "서울특별시 마포구 양화로 78-19",
+   "lat": 37.5511834,
+   "lon": 126.9179653
+  },
+  {
+   "id": "b968d61e-6629-49c1-baa6-347463c46d69",
+   "name": "1312바레",
+   "region": "seoul-mapo",
+   "category": "필라테스·요가",
+   "address": "서울특별시 마포구 토정로 298",
+   "lat": 37.54062,
+   "lon": 126.9421912
+  },
+  {
+   "id": "c7bd6756-99b4-4bcd-b2d0-74fff16eea45",
+   "name": "에끌필라테스 (대흥동)",
+   "region": "seoul-mapo",
+   "category": "필라테스·요가",
+   "address": "서울특별시 마포구 백범로16길 16",
+   "lat": 37.546936,
+   "lon": 126.9421637
   },
   {
    "id": "4ee85f81-e18e-4ad7-825b-39aa08fdc94a",
    "name": "뉴얼라인 필라테스 마포점",
+   "region": "seoul-mapo",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 마포구 토정로31길 55-10",
    "lat": 37.5434679,
-   "lon": 126.9437392,
-   "dist_m": {
-    "mangwon": 3218,
-    "gongdeok": 681
-   }
+   "lon": 126.9437392
+  },
+  {
+   "id": "882ee719-9121-4134-b852-ff887ecea332",
+   "name": "원더웰 필라테스 스튜디오",
+   "region": "seoul-mapo",
+   "category": "필라테스·요가",
+   "address": "서울특별시 마포구 동교로27길 8",
+   "lat": 37.5587822,
+   "lon": 126.9230387
   },
   {
    "id": "9ba524be-d0e9-4470-b585-9c89aaec6712",
    "name": "필라테스케밍 마포점",
+   "region": "seoul-mapo",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 마포구 마포대로 68",
    "lat": 37.5414611,
-   "lon": 126.9491607,
-   "dist_m": {
-    "mangwon": 3745,
-    "gongdeok": 388
-   }
-  },
-  {
-   "id": "1f3d62ce-2385-4e04-98c4-d32afd3f0560",
-   "name": "이움필라테스&플라잉요가 공덕",
-   "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 마포구 마포대로 115-12",
-   "lat": 37.5456876,
-   "lon": 126.9511494,
-   "dist_m": {
-    "mangwon": 3740,
-    "gongdeok": 135
-   }
-  },
-  {
-   "id": "86566809-6bcf-4983-816b-efbd6d78f96a",
-   "name": "리바레 필라테스 공덕점",
-   "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 마포구 만리재로 31",
-   "lat": 37.5448511,
-   "lon": 126.9547258,
-   "dist_m": {
-    "mangwon": 4069,
-    "gongdeok": 300
-   }
+   "lon": 126.9491607
   },
   {
    "id": "a1e5c12c-2dd8-4188-b12a-e0c021edf9d9",
    "name": "포에이치필라테스",
+   "region": "seoul-mapo",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 마포구 만리재옛길 37",
    "lat": 37.5474015,
-   "lon": 126.9561161,
-   "dist_m": {
-    "mangwon": 4113,
-    "gongdeok": 530
-   }
+   "lon": 126.9561161
   },
   {
-   "id": "a868e9dc-224e-4908-a193-32960b124f5a",
-   "name": "원더웰 필라테스 스튜디오 홍대점",
+   "id": "ba7a6941-8cdc-4443-9c88-46792aaa7eed",
+   "name": "결 필라테스",
+   "region": "seoul-mapo",
    "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 마포구 동교로27길 8",
-   "lat": 37.5587822,
-   "lon": 126.9230387,
-   "dist_m": {
-    "mangwon": 1148,
-    "gongdeok": 2960
-   }
+   "address": "서울특별시 마포구 마포대로 78",
+   "lat": 37.5418758,
+   "lon": 126.9497715
   },
   {
-   "id": "e4b5aff7-89ad-4f78-979b-1aaeb16e3d76",
-   "name": "소문난성수감자탕",
-   "region": "seoul-seongdong",
-   "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 연무장길 45",
-   "lat": 37.5428651011028,
-   "lon": 127.054359341285,
-   "dist_m": {
-    "seongsu": 237
-   }
+   "id": "c7a82d6d-2135-4757-8686-db52c8c2c157",
+   "name": "제니필라테스",
+   "region": "seoul-mapo",
+   "category": "필라테스·요가",
+   "address": "서울특별시 마포구 양화로6길 78",
+   "lat": 37.5483365,
+   "lon": 126.9183871
   },
   {
-   "id": "8e09f5b2-9082-4a3e-a653-6ad21f6a073c",
-   "name": "성수다락",
+   "id": "1901a0c0-dfb0-47b9-b73d-5221b7f94b89",
+   "name": "소인수서울",
    "region": "seoul-seongdong",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 뚝섬로9길 20",
-   "lat": 37.5399269635726,
-   "lon": 127.056235496251,
-   "dist_m": {
-    "seongsu": 518
-   }
+   "address": "서울특별시 성동구 왕십리로 136",
+   "lat": 37.5496898,
+   "lon": 127.0445642
   },
   {
-   "id": "ed08e11a-3d5d-484f-b9ec-9144af665c28",
-   "name": "고우성수",
+   "id": "22f2f683-dd15-4ffb-8597-f12befd2f8c9",
+   "name": "더타코부스 성수점",
    "region": "seoul-seongdong",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 연무장길 9-1",
-   "lat": 37.5439298962767,
-   "lon": 127.05072780893,
-   "dist_m": {
-    "seongsu": 467
-   }
+   "address": "서울특별시 성동구 연무장7가길 5-1",
+   "lat": 37.5431531,
+   "lon": 127.0550837
   },
   {
-   "id": "2a24225d-6c95-4c4d-9792-12e1a34101c9",
-   "name": "뼈탄집 성수역점",
+   "id": "28214009-ee82-41c6-9ba5-3af2e6484020",
+   "name": "행복한식당",
    "region": "seoul-seongdong",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 아차산로13길 2",
-   "lat": 37.5434206451245,
-   "lon": 127.060673802663,
-   "dist_m": {
-    "seongsu": 435
-   }
+   "address": "서울특별시 성동구 아차산로9길 30",
+   "lat": 37.546638,
+   "lon": 127.0591148
   },
   {
-   "id": "322bddf2-e0d5-4163-af74-2fd992c40bcf",
-   "name": "세디치",
+   "id": "2c7b6a8f-f533-4373-aab8-692f711065d4",
+   "name": "코노미스시 성수",
    "region": "seoul-seongdong",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 성수이로22길 37",
-   "lat": 37.543924877238,
-   "lon": 127.061307884465,
-   "dist_m": {
-    "seongsu": 477
-   }
+   "address": "서울특별시 성동구 뚝섬로13길 36",
+   "lat": 37.5412776,
+   "lon": 127.0580809
   },
   {
-   "id": "93441837-d480-47de-baf2-6204af37d567",
-   "name": "달맞이광장바베큐 성수점",
+   "id": "4d68b691-f114-465a-ac7c-1ad15d394976",
+   "name": "대낚식당",
    "region": "seoul-seongdong",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 아차산로 82",
-   "lat": 37.5451361187607,
-   "lon": 127.053263360021,
-   "dist_m": {
-    "seongsu": 246
-   }
+   "address": "서울특별시 성동구 성수이로7가길 15",
+   "lat": 37.5415583,
+   "lon": 127.0551844
+  },
+  {
+   "id": "514851c7-b06e-4a03-bf09-e7c13c0ba0d7",
+   "name": "남영동양문",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 성수이로 51",
+   "lat": 37.5402789,
+   "lon": 127.0551043
+  },
+  {
+   "id": "56eb2161-50bf-49d2-bb13-a93d5e5fb6ac",
+   "name": "오밀 성수",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 아차산로5길 37-1",
+   "lat": 37.5487397,
+   "lon": 127.0542731
   },
   {
    "id": "6067e077-e36d-408c-a89c-a6c50caf8690",
    "name": "오르노 성수점",
    "region": "seoul-seongdong",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 성동구 뚝섬로17가길 49",
-   "lat": 37.540808641221,
-   "lon": 127.058906527086,
-   "dist_m": {
-    "seongsu": 493
-   }
+   "lat": 37.5408086,
+   "lon": 127.0589065
   },
   {
-   "id": "4d42ce42-7813-4479-92b2-de7ab59ddc46",
-   "name": "기러기둥지 성수",
+   "id": "6f9a5cf3-3b3a-4203-a9c7-219cf4adba84",
+   "name": "버티샌드위치하우스",
    "region": "seoul-seongdong",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 연무장길 38",
-   "lat": 37.5428564941071,
-   "lon": 127.053476731411,
-   "dist_m": {
-    "seongsu": 291
-   }
+   "address": "서울특별시 성동구 뚝섬로17길 31-22",
+   "lat": 37.5407629,
+   "lon": 127.0602077
+  },
+  {
+   "id": "8e09f5b2-9082-4a3e-a653-6ad21f6a073c",
+   "name": "성수다락",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 뚝섬로9길 20",
+   "lat": 37.539927,
+   "lon": 127.0562355
+  },
+  {
+   "id": "93441837-d480-47de-baf2-6204af37d567",
+   "name": "달맞이광장바베큐 성수점",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 아차산로 82",
+   "lat": 37.5451361,
+   "lon": 127.0532634
+  },
+  {
+   "id": "99b8c40f-5314-4049-9121-c7698334e64d",
+   "name": "다로베",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 왕십리로11길 7",
+   "lat": 37.5485189,
+   "lon": 127.043398
+  },
+  {
+   "id": "c70b14d7-56ac-484c-aa12-1d5d600edc2a",
+   "name": "오근내7닭갈비",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 아차산로17길 48",
+   "lat": 37.5463912,
+   "lon": 127.0658816
+  },
+  {
+   "id": "e4b5aff7-89ad-4f78-979b-1aaeb16e3d76",
+   "name": "소문난성수감자탕",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 연무장길 45",
+   "lat": 37.5428651,
+   "lon": 127.0543593
+  },
+  {
+   "id": "ff274908-4dd2-4695-80c7-7a9751934f66",
+   "name": "오마카세 오사이초밥 성수점",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 연무장3길 9-14",
+   "lat": 37.5448395,
+   "lon": 127.0515658
+  },
+  {
+   "id": "1f9710ab-d5c4-4707-8d20-091485fff062",
+   "name": "심퍼티쿠시 성수점",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 아차산로 6",
+   "lat": 37.5476803,
+   "lon": 127.0451062
   },
   {
    "id": "24c7d0ad-e30a-481c-b265-de7f6bd95883",
    "name": "실비옥",
    "region": "seoul-seongdong",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 성동구 아차산로 126",
-   "lat": 37.5435030491516,
-   "lon": 127.058059982356,
-   "dist_m": {
-    "seongsu": 220
-   }
+   "lat": 37.543503,
+   "lon": 127.05806
+  },
+  {
+   "id": "27f34f25-bc8e-428b-bdd5-73852943dd9a",
+   "name": "대성갈비",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 상원1길 26",
+   "lat": 37.5461203,
+   "lon": 127.0484435
+  },
+  {
+   "id": "28998d61-6cc0-4b31-9166-4fe6efb44af3",
+   "name": "성수장",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 아차산로11길 11",
+   "lat": 37.5447728,
+   "lon": 127.0593396
+  },
+  {
+   "id": "2a24225d-6c95-4c4d-9792-12e1a34101c9",
+   "name": "뼈탄집 성수역점",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 아차산로13길 2",
+   "lat": 37.5434206,
+   "lon": 127.0606738
+  },
+  {
+   "id": "2fca823b-47d8-4dab-929a-a31f2b9b5c7b",
+   "name": "돈벼락맛집",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 상원길 24",
+   "lat": 37.5461471,
+   "lon": 127.0490659
+  },
+  {
+   "id": "322bddf2-e0d5-4163-af74-2fd992c40bcf",
+   "name": "세디치",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 성수이로22길 37",
+   "lat": 37.5439249,
+   "lon": 127.0613079
+  },
+  {
+   "id": "44c875b7-94ec-452f-99f8-b084a46fa18e",
+   "name": "스시도쿠 더성수",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 서울숲6길 13",
+   "lat": 37.5477171,
+   "lon": 127.0430693
+  },
+  {
+   "id": "4d42ce42-7813-4479-92b2-de7ab59ddc46",
+   "name": "기러기둥지 성수",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 연무장길 38",
+   "lat": 37.5428565,
+   "lon": 127.0534767
+  },
+  {
+   "id": "81b0e514-e4c6-4031-89fc-915a1f45a7a6",
+   "name": "정선부뚜막",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 서울숲6길 14",
+   "lat": 37.5475279,
+   "lon": 127.0430353
+  },
+  {
+   "id": "827db4f1-c68e-447b-8809-44e3cbbd7c89",
+   "name": "핫쵸 성수점",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 왕십리로5길 9-20",
+   "lat": 37.5464734,
+   "lon": 127.0440418
+  },
+  {
+   "id": "a22af4b3-37a4-4005-9abd-15e4c48cb809",
+   "name": "페레힐",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 연무장길 37-22",
+   "lat": 37.54346,
+   "lon": 127.0538279
+  },
+  {
+   "id": "a84a7955-0221-4d11-9d0e-a7840ec0d082",
+   "name": "고로고로 성수",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 아차산로13길 16",
+   "lat": 37.5446817,
+   "lon": 127.0613538
+  },
+  {
+   "id": "b274f590-edd6-4d7e-a096-bb583fe28f81",
+   "name": "고집132 성수본점",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 왕십리로8길 5",
+   "lat": 37.546545,
+   "lon": 127.0452866
   },
   {
    "id": "c256f861-869b-4a45-b99a-0b70cf47ab45",
    "name": "따우전드 성수점",
    "region": "seoul-seongdong",
-   "category": "카페",
-   "purpose": "today",
+   "category": "맛집",
    "address": "서울특별시 성동구 연무장1길 7",
-   "lat": 37.5446418646063,
-   "lon": 127.05030961041,
-   "dist_m": {
-    "seongsu": 498
-   }
+   "lat": 37.5446419,
+   "lon": 127.0503096
   },
   {
-   "id": "993bc6af-83f3-4dcc-af0d-ffa13ea3d2f4",
-   "name": "삼옥",
+   "id": "e4272262-a7ef-4b18-a2bf-52c384add2b7",
+   "name": "그리노",
    "region": "seoul-seongdong",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 성동구 아차산로7길 17-1",
-   "lat": 37.5467302451909,
-   "lon": 127.054667680302,
-   "dist_m": {
-    "seongsu": 265
-   }
+   "category": "맛집",
+   "address": "서울특별시 성동구 성수이로 147",
+   "lat": 37.5480714,
+   "lon": 127.0575656
+  },
+  {
+   "id": "ed08e11a-3d5d-484f-b9ec-9144af665c28",
+   "name": "고우성수",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 연무장길 9-1",
+   "lat": 37.5439299,
+   "lon": 127.0507278
+  },
+  {
+   "id": "f86e078d-47a5-45bc-9bc3-7aedc8e4e574",
+   "name": "킷포우",
+   "region": "seoul-seongdong",
+   "category": "맛집",
+   "address": "서울특별시 성동구 성수일로12길 26",
+   "lat": 37.5478839,
+   "lon": 127.0537972
   },
   {
    "id": "3778719e-a72a-4cc8-b3f3-1b7bf2938a12",
    "name": "단일서울",
    "region": "seoul-seongdong",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 성동구 왕십리로 66-33",
-   "lat": 37.543031027162,
-   "lon": 127.045499458425,
-   "dist_m": {
-    "seongsu": 938
-   }
+   "lat": 37.543031,
+   "lon": 127.0454995
   },
   {
-   "id": "eb79fe15-d04a-4176-a33e-de2c4d8b2d9c",
-   "name": "브루잉 세레모니",
+   "id": "b9cace26-2d81-42fc-852d-c9002ad7152f",
+   "name": "코코카이",
    "region": "seoul-seongdong",
    "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 성동구 연무장5가길 22-1",
-   "lat": 37.5432701887117,
-   "lon": 127.055140404459,
-   "dist_m": {
-    "seongsu": 163
-   }
-  },
-  {
-   "id": "e38201fc-4404-4ef3-9c8b-19028cbd9c0d",
-   "name": "라에비뉴",
-   "region": "seoul-seongdong",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 성동구 성수일로10길 33",
-   "lat": 37.5465593730143,
-   "lon": 127.053977280083,
-   "dist_m": {
-    "seongsu": 281
-   }
+   "address": "서울특별시 성동구 연무장길 35",
+   "lat": 37.5431088,
+   "lon": 127.0534769
   },
   {
    "id": "d9a3e3bf-49b0-4b17-9767-cbd3c8755f54",
    "name": "터틀힙 성수",
    "region": "seoul-seongdong",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 성동구 왕십리로14길 23",
-   "lat": 37.5486078975895,
-   "lon": 127.046306305424,
-   "dist_m": {
-    "seongsu": 962
-   }
+   "lat": 37.5486079,
+   "lon": 127.0463063
+  },
+  {
+   "id": "e38201fc-4404-4ef3-9c8b-19028cbd9c0d",
+   "name": "라에비뉴",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 성수일로10길 33",
+   "lat": 37.5465594,
+   "lon": 127.0539773
+  },
+  {
+   "id": "eb79fe15-d04a-4176-a33e-de2c4d8b2d9c",
+   "name": "브루잉 세레모니",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 연무장5가길 22-1",
+   "lat": 37.5432702,
+   "lon": 127.0551404
+  },
+  {
+   "id": "edf7bb29-9062-4b90-a08e-2c18b7c4df7a",
+   "name": "커피냅로스터스 성수",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 성수일로4길 35-11",
+   "lat": 37.542262,
+   "lon": 127.053069
   },
   {
    "id": "f5c2f801-a43a-4b7c-9bc9-dd1e92d673f4",
    "name": "사운드프로바이더",
    "region": "seoul-seongdong",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 성동구 뚝섬로7길 6",
-   "lat": 37.5388365592999,
-   "lon": 127.056642010989,
-   "dist_m": {
-    "seongsu": 642
-   }
+   "lat": 37.5388366,
+   "lon": 127.056642
+  },
+  {
+   "id": "05f2c69a-2d2c-4760-88a6-60d30b3900e1",
+   "name": "카페비앤에스",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 상원길 19",
+   "lat": 37.5458769,
+   "lon": 127.0487715
   },
   {
    "id": "299661d0-c216-492b-8259-b04c35f741fc",
    "name": "차백도 성수점",
    "region": "seoul-seongdong",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 성동구 연무장5길 14",
-   "lat": 37.5442892765774,
-   "lon": 127.053047760222,
-   "dist_m": {
-    "seongsu": 259
-   }
+   "lat": 37.5442893,
+   "lon": 127.0530478
+  },
+  {
+   "id": "3ab7d46e-e6c0-425d-8aa6-168f2dd3b810",
+   "name": "리사르커피 성수점",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 성수일로12길 26",
+   "lat": 37.5478839,
+   "lon": 127.0537972
+  },
+  {
+   "id": "3cdd14f3-46bf-439a-90b9-81a208d0a333",
+   "name": "퍼프아웃",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 연무장길 84",
+   "lat": 37.5413855,
+   "lon": 127.0585223
+  },
+  {
+   "id": "3ed666e4-8066-4600-9f57-3a153d02a585",
+   "name": "뉴요크",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 성덕정15길 12",
+   "lat": 37.5386757,
+   "lon": 127.0538698
+  },
+  {
+   "id": "5ca24cab-dcc7-4864-b7f1-e18cf1ffb4b6",
+   "name": "북극의열대어",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 광나루로4가길 12-7",
+   "lat": 37.5491361,
+   "lon": 127.0543639
+  },
+  {
+   "id": "64e8f432-e6ec-47f4-8b6f-bc7e12df155d",
+   "name": "성수율 카페",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 성수이로16길 31",
+   "lat": 37.5403035,
+   "lon": 127.0600489
+  },
+  {
+   "id": "93f9d1dc-c43c-466e-9224-364b4f6ea38c",
+   "name": "프롤라",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 연무장17길 5",
+   "lat": 37.5412491,
+   "lon": 127.0609323
+  },
+  {
+   "id": "a023363a-2764-4300-b6fe-bc764eb8fd97",
+   "name": "카페 마트리",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 서울숲4길 17",
+   "lat": 37.5474198,
+   "lon": 127.0429447
+  },
+  {
+   "id": "a0762592-6f23-48a5-baa5-9cecd125d122",
+   "name": "포어플랜",
+   "region": "seoul-seongdong",
+   "category": "카페",
+   "address": "서울특별시 성동구 왕십리로14길 30-11",
+   "lat": 37.548202,
+   "lon": 127.0475395
   },
   {
    "id": "a1d7a63a-38be-4d04-9bae-337a9cdb242e",
    "name": "하이라인 (Highline)",
    "region": "seoul-seongdong",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 성동구 성덕정9길 10",
-   "lat": 37.5390648321518,
-   "lon": 127.049943787664,
-   "dist_m": {
-    "seongsu": 811
-   }
-  },
-  {
-   "id": "60da9a5a-a2f5-4ad3-b3c8-f6df95d6a808",
-   "name": "꽃향기플라워",
-   "region": "seoul-seongdong",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 성수일로8길 42",
-   "lat": 37.5453515384802,
-   "lon": 127.055051410979,
-   "dist_m": {
-    "seongsu": 117
-   }
-  },
-  {
-   "id": "b59acd78-b761-4458-b73f-d87e716cbc0e",
-   "name": "샌프란시스코 플라워",
-   "region": "seoul-seongdong",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 왕십리로4길 13",
-   "lat": 37.5459861682998,
-   "lon": 127.045852047493,
-   "dist_m": {
-    "seongsu": 905
-   }
-  },
-  {
-   "id": "deb8f181-acd0-4db6-bcf5-2e7e7173bcd1",
-   "name": "바인딩가든",
-   "region": "seoul-seongdong",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 성수일로3길 2",
-   "lat": 37.5421107958326,
-   "lon": 127.048542719923,
-   "dist_m": {
-    "seongsu": 709
-   }
+   "lat": 37.5390648,
+   "lon": 127.0499438
   },
   {
    "id": "4c885842-89d7-4aa8-b871-f8bb1d63cd7d",
    "name": "소호앤노호 성수점",
    "region": "seoul-seongdong",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 성동구 연무장5가길 7",
-   "lat": 37.5440907755774,
-   "lon": 127.053669978542,
-   "dist_m": {
-    "seongsu": 209
-   }
+   "lat": 37.5440908,
+   "lon": 127.05367
   },
   {
-   "id": "ef24742c-d6e9-441d-b499-278dda735272",
-   "name": "일로브",
+   "id": "5162535f-42ac-4504-bfeb-265c3bcb7c5c",
+   "name": "에오르",
    "region": "seoul-seongdong",
    "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 상원6길 7",
-   "lat": 37.5487689997684,
-   "lon": 127.048977057805,
-   "dist_m": {
-    "seongsu": 772
-   }
+   "address": "서울특별시 성동구 성덕정9길 1",
+   "lat": 37.5385695,
+   "lon": 127.049389
+  },
+  {
+   "id": "60da9a5a-a2f5-4ad3-b3c8-f6df95d6a808",
+   "name": "꽃향기플라워",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 성수일로8길 42",
+   "lat": 37.5453515,
+   "lon": 127.0550514
+  },
+  {
+   "id": "989a8551-5197-42e2-8764-b1fa82a55d4e",
+   "name": "쁠라와",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 성수일로12길 19-1",
+   "lat": 37.5484247,
+   "lon": 127.0534354
+  },
+  {
+   "id": "b59acd78-b761-4458-b73f-d87e716cbc0e",
+   "name": "샌프란시스코 플라워",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 왕십리로4길 13",
+   "lat": 37.5459862,
+   "lon": 127.045852
+  },
+  {
+   "id": "d3257773-1482-450c-becd-115997b2381c",
+   "name": "구자미 플라워",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 뚝섬로 409",
+   "lat": 37.5386836,
+   "lon": 127.056144
   },
   {
    "id": "e1683e27-a26e-425e-886f-50956c073c85",
    "name": "플무드",
    "region": "seoul-seongdong",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 성동구 광나루로4가길 29",
-   "lat": 37.5488472910422,
-   "lon": 127.055314257592,
-   "dist_m": {
-    "seongsu": 478
-   }
-  },
-  {
-   "id": "a7218165-c6e1-42e6-b983-e9ee42e4b0bf",
-   "name": "비틀즈뱅크",
-   "region": "seoul-seongdong",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 성동구 광나루로 302",
-   "lat": 37.5479062097201,
-   "lon": 127.063359376174,
-   "dist_m": {
-    "seongsu": 750
-   }
+   "lat": 37.5488473,
+   "lon": 127.0553143
   },
   {
    "id": "e6d34a7c-a494-4ed6-8925-13276ecd53e5",
    "name": "셉템버선셋",
    "region": "seoul-seongdong",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 성동구 뚝섬로9길 16",
-   "lat": 37.53966558193,
-   "lon": 127.056427654075,
-   "dist_m": {
-    "seongsu": 548
-   }
+   "lat": 37.5396656,
+   "lon": 127.0564277
   },
   {
-   "id": "1d254014-8473-47df-800c-05fe4df026c5",
-   "name": "빌드업피트니스 PT 성수역점",
+   "id": "ef24742c-d6e9-441d-b499-278dda735272",
+   "name": "일로브",
    "region": "seoul-seongdong",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 성동구 아차산로 97",
-   "lat": 37.5452343716836,
-   "lon": 127.055130535353,
-   "dist_m": {
-    "seongsu": 103
-   }
+   "category": "꽃집",
+   "address": "서울특별시 성동구 상원6길 7",
+   "lat": 37.548769,
+   "lon": 127.0489771
+  },
+  {
+   "id": "4c46235a-0bdd-4f92-9af5-d8b6da7bf1db",
+   "name": "코롤스 성수동꽃집",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 아차산로 92",
+   "lat": 37.5447482,
+   "lon": 127.0542362
+  },
+  {
+   "id": "a7218165-c6e1-42e6-b983-e9ee42e4b0bf",
+   "name": "비틀즈뱅크",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 광나루로 302",
+   "lat": 37.5479062,
+   "lon": 127.0633594
+  },
+  {
+   "id": "b0c4e493-f5d5-482d-a553-e08a3413cd57",
+   "name": "노블레스",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 아차산로7길 15-1",
+   "lat": 37.54646,
+   "lon": 127.0544751
+  },
+  {
+   "id": "c0ac1618-fa5b-4948-88de-9b06f79a8cac",
+   "name": "틸테이블",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 아차산로 120",
+   "lat": 37.5439089,
+   "lon": 127.0572229
+  },
+  {
+   "id": "deb8f181-acd0-4db6-bcf5-2e7e7173bcd1",
+   "name": "바인딩가든",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 성수일로3길 2",
+   "lat": 37.5421108,
+   "lon": 127.0485427
+  },
+  {
+   "id": "e1eaf108-c10a-4c6d-8d7a-8b579b1601fd",
+   "name": "구자미 플라워 (Kuzami Flower)",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 뚝섬로 409",
+   "lat": 37.5386836,
+   "lon": 127.056144
+  },
+  {
+   "id": "e37dedf5-ef30-424e-a933-7444e49914d5",
+   "name": "꽃보배 스튜디오",
+   "region": "seoul-seongdong",
+   "category": "꽃집",
+   "address": "서울특별시 성동구 서울숲2길 47",
+   "lat": 37.5463473,
+   "lon": 127.0440191
   },
   {
    "id": "03c50ec6-b8c4-4a24-80f5-a1c295dc032a",
    "name": "쓰리짐",
    "region": "seoul-seongdong",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 성동구 왕십리로14길 30-3",
-   "lat": 37.5483732296742,
-   "lon": 127.047335940395,
-   "dist_m": {
-    "seongsu": 869
-   }
+   "lat": 37.5483732,
+   "lon": 127.0473359
+  },
+  {
+   "id": "1d254014-8473-47df-800c-05fe4df026c5",
+   "name": "빌드업피트니스 PT 성수역점",
+   "region": "seoul-seongdong",
+   "category": "헬스장",
+   "address": "서울특별시 성동구 아차산로 97",
+   "lat": 37.5452344,
+   "lon": 127.0551305
+  },
+  {
+   "id": "23a28ed7-ad2e-4f7b-919a-ad7100d2b2ff",
+   "name": "짐퍼스트헬스&골프 성수점",
+   "region": "seoul-seongdong",
+   "category": "헬스장",
+   "address": "서울특별시 성동구 상원길 63",
+   "lat": 37.5501303,
+   "lon": 127.0471107
+  },
+  {
+   "id": "a8824ef1-be50-49a5-8aea-8312f89b04ca",
+   "name": "빅브로짐 성수점",
+   "region": "seoul-seongdong",
+   "category": "헬스장",
+   "address": "서울특별시 성동구 왕십리로 115",
+   "lat": 37.547924,
+   "lon": 127.0441332
   },
   {
    "id": "c1a91de8-2d96-45d5-929d-6f0de7182463",
    "name": "데일리피트니스 PT 성수점",
    "region": "seoul-seongdong",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 성동구 뚝섬로 400",
-   "lat": 37.5385129749127,
-   "lon": 127.055001123905,
-   "dist_m": {
-    "seongsu": 680
-   }
+   "lat": 37.538513,
+   "lon": 127.0550011
   },
   {
    "id": "ee818565-216d-4ae5-84b9-25dc5f9b85e6",
    "name": "짐타임 성수역점",
    "region": "seoul-seongdong",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 성동구 성수이로 113",
-   "lat": 37.545143319715,
-   "lon": 127.05713336076,
-   "dist_m": {
-    "seongsu": 121
-   }
+   "lat": 37.5451433,
+   "lon": 127.0571334
   },
   {
-   "id": "03c6c0c3-907d-4ee9-8a76-df274127a62e",
-   "name": "어낵",
+   "id": "19705110-a84a-4ed2-89b4-c2d7f8e0df5e",
+   "name": "위아크 맨즈헤어 성수",
    "region": "seoul-seongdong",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 성동구 성수일로1길 3",
-   "lat": 37.541390236703,
-   "lon": 127.047953861854,
-   "dist_m": {
-    "seongsu": 790
-   }
+   "address": "서울특별시 성동구 왕십리로14길 19-1",
+   "lat": 37.5487702,
+   "lon": 127.0459103
   },
   {
-   "id": "8b5bb75c-bc89-459f-a7a6-c987968e0861",
-   "name": "온야드 성수점",
+   "id": "5070c117-022f-4e38-89ba-03b90d93e39c",
+   "name": "성수에뜰",
    "region": "seoul-seongdong",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 성동구 성수일로8길 39-1",
-   "lat": 37.545757003736,
-   "lon": 127.055017761538,
-   "dist_m": {
-    "seongsu": 155
-   }
+   "address": "서울특별시 성동구 왕십리로14길 19-1",
+   "lat": 37.5487702,
+   "lon": 127.0459103
   },
   {
    "id": "793067cc-87a7-4c8e-837b-4d6e07cda1da",
    "name": "토니앤가이 성수점",
    "region": "seoul-seongdong",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 성동구 상원1길 35",
-   "lat": 37.5466163096921,
-   "lon": 127.04726693342,
-   "dist_m": {
-    "seongsu": 799
-   }
+   "lat": 37.5466163,
+   "lon": 127.0472669
   },
   {
-   "id": "ccca662a-1fe5-4f5a-82c8-bf92a22c747c",
-   "name": "아르결 성수점",
+   "id": "8213aa73-9876-4240-99a8-ba2942edd9df",
+   "name": "딘컴헤어",
    "region": "seoul-seongdong",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 성동구 상원4길 9",
-   "lat": 37.5472910644659,
-   "lon": 127.04968900522,
-   "dist_m": {
-    "seongsu": 630
-   }
+   "address": "서울특별시 성동구 왕십리로8길 19-6",
+   "lat": 37.546265,
+   "lon": 127.0469612
+  },
+  {
+   "id": "89621313-b504-4223-8dd5-8c609fa3df79",
+   "name": "더 부띠끄 성수점",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 뚝섬로13길 34",
+   "lat": 37.5411965,
+   "lon": 127.0579564
+  },
+  {
+   "id": "8b5bb75c-bc89-459f-a7a6-c987968e0861",
+   "name": "온야드 성수점",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 성수일로8길 39-1",
+   "lat": 37.545757,
+   "lon": 127.0550178
+  },
+  {
+   "id": "8ea24d47-81ed-49b7-afcb-03c9dd9ed848",
+   "name": "박준뷰티랩 성수퍼퓸점",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 광진구 동일로18길 11",
+   "lat": 37.5400854,
+   "lon": 127.0635791
   },
   {
    "id": "8f830d65-ce85-4702-93f8-a523fa3d4428",
    "name": "온야드 연무장점",
    "region": "seoul-seongdong",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 성동구 연무장13길 4",
-   "lat": 37.5418450489517,
-   "lon": 127.058386839693,
-   "dist_m": {
-    "seongsu": 372
-   }
+   "lat": 37.541845,
+   "lon": 127.0583868
+  },
+  {
+   "id": "a54cabbf-4190-4eec-aef7-4edb844a5ac1",
+   "name": "뷰티포스마일",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 연무장1길 8-5",
+   "lat": 37.5445877,
+   "lon": 127.0505019
+  },
+  {
+   "id": "ccca662a-1fe5-4f5a-82c8-bf92a22c747c",
+   "name": "아르결 성수점",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 상원4길 9",
+   "lat": 37.5472911,
+   "lon": 127.049689
+  },
+  {
+   "id": "e9e10283-0d26-4627-9802-dc1886ab139f",
+   "name": "사부작",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 성덕정길 142",
+   "lat": 37.5364207,
+   "lon": 127.0590162
+  },
+  {
+   "id": "fc00382b-6499-42e2-928f-b3d626c2f04c",
+   "name": "와이오유 성수",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 연무장5길 14",
+   "lat": 37.5442893,
+   "lon": 127.0530478
+  },
+  {
+   "id": "17f735af-07b0-4771-9a25-0cf55e3eb0ba",
+   "name": "오클리먼33바버샵 성수점",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 연무장5가길 7",
+   "lat": 37.5440908,
+   "lon": 127.05367
   },
   {
    "id": "45c35e88-a792-4b00-b909-031c64e2ab83",
    "name": "비주얼살롱 성수점",
    "region": "seoul-seongdong",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 성동구 상원4길 6",
-   "lat": 37.5472553129785,
-   "lon": 127.048998699622,
-   "dist_m": {
-    "seongsu": 682
-   }
+   "lat": 37.5472553,
+   "lon": 127.0489987
+  },
+  {
+   "id": "7c136291-d674-487d-bca8-298dde7a9af4",
+   "name": "아이디헤어 서울숲점",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 왕십리로 50",
+   "lat": 37.541896,
+   "lon": 127.0449783
+  },
+  {
+   "id": "a02c77ad-6bad-4598-9d13-3ed3a1ad5dad",
+   "name": "로위 성수점",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 아차산로 92",
+   "lat": 37.5447482,
+   "lon": 127.0542362
+  },
+  {
+   "id": "e91a27ae-40c5-4650-ac8e-477b025d5585",
+   "name": "피오피오",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 연무장13길 4",
+   "lat": 37.541845,
+   "lon": 127.0583868
+  },
+  {
+   "id": "fe79aa06-54ba-43ea-a763-2bf077ed627d",
+   "name": "성수살롱",
+   "region": "seoul-seongdong",
+   "category": "미용실",
+   "address": "서울특별시 성동구 상원2길 3",
+   "lat": 37.5460208,
+   "lon": 127.0493826
   },
   {
    "id": "0bd270bd-653e-4d1b-a319-7bb591aa5ede",
    "name": "윤정문안마원",
    "region": "seoul-seongdong",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 성동구 성수일로10길 32",
-   "lat": 37.5462172559301,
-   "lon": 127.053399920511,
-   "dist_m": {
-    "seongsu": 290
-   }
-  },
-  {
-   "id": "394d32cd-91ed-4f2c-b575-f0b2ac03cdb2",
-   "name": "버선발",
-   "region": "seoul-seongdong",
-   "category": "마사지·스파",
-   "purpose": "care",
-   "address": "서울특별시 성동구 연무장3길 9-8",
-   "lat": 37.544704382831,
-   "lon": 127.05158832771,
-   "dist_m": {
-    "seongsu": 386
-   }
-  },
-  {
-   "id": "f8b52d87-0dfe-4a73-8f10-c75d57d82226",
-   "name": "노을의회복공간 성수",
-   "region": "seoul-seongdong",
-   "category": "마사지·스파",
-   "purpose": "care",
-   "address": "서울특별시 성동구 연무장7가길 10-1",
-   "lat": 37.5428645960516,
-   "lon": 127.055445622414,
-   "dist_m": {
-    "seongsu": 196
-   }
+   "lat": 37.5462173,
+   "lon": 127.0533999
   },
   {
    "id": "2aaa02b9-74fc-4d38-b9cd-059a04c59cc7",
    "name": "매끄롬 성수점",
    "region": "seoul-seongdong",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 성동구 상원4길 11",
-   "lat": 37.5472189178092,
-   "lon": 127.0498473826,
-   "dist_m": {
-    "seongsu": 614
-   }
+   "lat": 37.5472189,
+   "lon": 127.0498474
+  },
+  {
+   "id": "394d32cd-91ed-4f2c-b575-f0b2ac03cdb2",
+   "name": "버선발",
+   "region": "seoul-seongdong",
+   "category": "마사지·스파",
+   "address": "서울특별시 성동구 연무장3길 9-8",
+   "lat": 37.5447044,
+   "lon": 127.0515883
   },
   {
    "id": "6142e34e-42ff-4aad-b261-18438f72c423",
    "name": "더스파쎄(theSPAce)",
    "region": "seoul-seongdong",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 성동구 성수일로 59",
-   "lat": 37.5458403563836,
-   "lon": 127.049925675831,
-   "dist_m": {
-    "seongsu": 550
-   }
+   "lat": 37.5458404,
+   "lon": 127.0499257
+  },
+  {
+   "id": "f8b52d87-0dfe-4a73-8f10-c75d57d82226",
+   "name": "노을의회복공간 성수",
+   "region": "seoul-seongdong",
+   "category": "마사지·스파",
+   "address": "서울특별시 성동구 연무장7가길 10-1",
+   "lat": 37.5428646,
+   "lon": 127.0554456
   },
   {
    "id": "c38e5ff1-ebd9-4569-a669-fe71502355f8",
    "name": "알엑스퍼트 스킨라운지 성수",
    "region": "seoul-seongdong",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 성동구 연무장3길 17",
-   "lat": 37.5451458128845,
-   "lon": 127.051724421224,
-   "dist_m": {
-    "seongsu": 379
-   }
+   "lat": 37.5451458,
+   "lon": 127.0517244
+  },
+  {
+   "id": "7a03c3a5-58e4-4fec-b3eb-0138b965f5ed",
+   "name": "비비필라테스",
+   "region": "seoul-seongdong",
+   "category": "필라테스·요가",
+   "address": "서울특별시 성동구 왕십리로 115",
+   "lat": 37.547924,
+   "lon": 127.0441332
   },
   {
    "id": "f0e50b18-0dd8-418d-b0d0-c34a0abd0f76",
    "name": "리유필라테스 (RE:YOU PILATES)",
    "region": "seoul-seongdong",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 성동구 성수일로4길 46",
-   "lat": 37.5421445195398,
-   "lon": 127.053883574528,
-   "dist_m": {
-    "seongsu": 327
-   }
+   "lat": 37.5421445,
+   "lon": 127.0538836
   },
   {
    "id": "2cfa7ce4-80f4-4abf-9712-e7106f01dd13",
    "name": "벨로체필라테스",
    "region": "seoul-seongdong",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 성동구 뚝섬로1길 10",
-   "lat": 37.5421386499669,
-   "lon": 127.046494664541,
-   "dist_m": {
-    "seongsu": 878
-   }
+   "lat": 37.5421386,
+   "lon": 127.0464947
+  },
+  {
+   "id": "4cfc5216-1636-4ed8-a196-788198695fed",
+   "name": "로시필라테스",
+   "region": "seoul-seongdong",
+   "category": "필라테스·요가",
+   "address": "서울특별시 성동구 왕십리로 104",
+   "lat": 37.5468245,
+   "lon": 127.0448907
   },
   {
    "id": "6a4d88ab-8ab3-4521-9f3e-259fcb6e161d",
    "name": "핏앤주 필라테스 스튜디오",
    "region": "seoul-seongdong",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 성동구 아차산로 107",
-   "lat": 37.544945507554,
-   "lon": 127.056284528796,
-   "dist_m": {
-    "seongsu": 50
-   }
+   "lat": 37.5449455,
+   "lon": 127.0562845
   },
   {
    "id": "d1cdd7f5-8953-4879-8e93-c7588a66ff7b",
    "name": "하우스틸츠",
    "region": "seoul-seongdong",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 성동구 상원4길 6",
-   "lat": 37.5472553129785,
-   "lon": 127.048998699622,
-   "dist_m": {
-    "seongsu": 682
-   }
+   "lat": 37.5472553,
+   "lon": 127.0489987
   },
   {
    "id": "10903d0a-7a8d-4948-abed-633d71daa4b5",
    "name": "담산 신촌본점",
    "region": "seoul-seodaemun",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 서대문구 연세로5다길 5",
-   "lat": 37.5562125342758,
-   "lon": 126.935026513892,
-   "dist_m": {
-    "sinchon": 206
-   }
-  },
-  {
-   "id": "963ce16b-ab7f-43e3-a931-f2a631920aed",
-   "name": "평안도식당 신촌점",
-   "region": "seoul-seodaemun",
-   "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로4길 12",
-   "lat": 37.5570339108953,
-   "lon": 126.937753336065,
-   "dist_m": {
-    "sinchon": 224
-   }
-  },
-  {
-   "id": "abd7e0a9-791b-4b2e-8385-44a887918ced",
-   "name": "야바이",
-   "region": "seoul-seodaemun",
-   "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로7안길 37",
-   "lat": 37.5581134188735,
-   "lon": 126.934628742585,
-   "dist_m": {
-    "sinchon": 389
-   }
+   "lat": 37.5562125,
+   "lon": 126.9350265
   },
   {
    "id": "1439b380-abaa-4663-9f0e-f95c15cde58d",
    "name": "소신이쏘",
    "region": "seoul-seodaemun",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 서대문구 연세로5가길 19",
-   "lat": 37.5571949000318,
-   "lon": 126.935534952864,
-   "dist_m": {
-    "sinchon": 260
-   }
+   "lat": 37.5571949,
+   "lon": 126.935535
   },
   {
    "id": "1a359453-f4c3-4148-b838-310dcc1a50e8",
    "name": "카라멘야",
    "region": "seoul-seodaemun",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 서대문구 연세로7안길 34-1",
-   "lat": 37.5582306673003,
-   "lon": 126.934843677498,
-   "dist_m": {
-    "sinchon": 390
-   }
+   "lat": 37.5582307,
+   "lon": 126.9348437
   },
   {
-   "id": "1ac2755f-d3bb-462c-9d34-a860f481b99c",
-   "name": "신촌부추곱창 신촌본점",
+   "id": "523f22de-96ef-4fda-a071-2e5f5bb7e377",
+   "name": "유닭스토리",
    "region": "seoul-seodaemun",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로5나길 30-16",
-   "lat": 37.5575730270507,
-   "lon": 126.935002697305,
-   "dist_m": {
-    "sinchon": 320
-   }
+   "address": "서울특별시 서대문구 연세로4길 7",
+   "lat": 37.5570788,
+   "lon": 126.9373798
+  },
+  {
+   "id": "5435faa7-611a-4905-8396-f5c255b9e566",
+   "name": "우동가조쿠 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로5나길 30-6",
+   "lat": 37.5572035,
+   "lon": 126.934788
+  },
+  {
+   "id": "767fc332-f603-4820-a391-953181ae02e3",
+   "name": "청화원",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 명물길 10",
+   "lat": 37.5574212,
+   "lon": 126.9375267
+  },
+  {
+   "id": "7808c8f1-341b-48bb-a0d0-e6fd82d205b9",
+   "name": "가미분식",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 이화여대8길 2",
+   "lat": 37.5586507,
+   "lon": 126.9459574
+  },
+  {
+   "id": "783d3694-0491-4af5-a76c-233c24cbc652",
+   "name": "샤브보트R 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 신촌로 109",
+   "lat": 37.5558356,
+   "lon": 126.9377996
+  },
+  {
+   "id": "963ce16b-ab7f-43e3-a931-f2a631920aed",
+   "name": "평안도식당 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로4길 12",
+   "lat": 37.5570339,
+   "lon": 126.9377533
+  },
+  {
+   "id": "98129644-bb43-41ed-b049-164d3326f7ba",
+   "name": "완차이",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 명물길 50-7",
+   "lat": 37.5587196,
+   "lon": 126.9393704
+  },
+  {
+   "id": "a64b93a6-1605-4550-a77d-86035d25faf0",
+   "name": "죽해수산",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로5길 30",
+   "lat": 37.556519,
+   "lon": 126.9353205
+  },
+  {
+   "id": "abd7e0a9-791b-4b2e-8385-44a887918ced",
+   "name": "야바이",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로7안길 37",
+   "lat": 37.5581134,
+   "lon": 126.9346287
+  },
+  {
+   "id": "ad392244-4ecc-4355-a6f6-82a6736c916a",
+   "name": "정육면체",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로5다길 22-8",
+   "lat": 37.556825,
+   "lon": 126.9345846
   },
   {
    "id": "f2be9814-b5c3-440b-80de-5236ab4f0490",
    "name": "신촌수제비",
    "region": "seoul-seodaemun",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 서대문구 신촌로 87-8",
-   "lat": 37.5558708583443,
-   "lon": 126.936316993929,
-   "dist_m": {
-    "sinchon": 98
-   }
+   "lat": 37.5558709,
+   "lon": 126.936317
+  },
+  {
+   "id": "f507a152-0bd7-4071-a4a4-eacca9c8a489",
+   "name": "미도인 신촌",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 명물길 33",
+   "lat": 37.5584037,
+   "lon": 126.9382275
+  },
+  {
+   "id": "0b8d22f9-bff8-41bb-9878-ea258672e1d5",
+   "name": "김광석신촌칼국수",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 마포구 신촌로 124",
+   "lat": 37.5556743,
+   "lon": 126.9394521
+  },
+  {
+   "id": "1442b872-66c1-4999-9250-cb9a4afac47e",
+   "name": "온방샤브칼국수",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로5나길 6",
+   "lat": 37.5570419,
+   "lon": 126.9359086
+  },
+  {
+   "id": "1ac2755f-d3bb-462c-9d34-a860f481b99c",
+   "name": "신촌부추곱창 신촌본점",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로5나길 30-16",
+   "lat": 37.557573,
+   "lon": 126.9350027
+  },
+  {
+   "id": "1ae00218-0715-42bd-a8f3-d5101250f20e",
+   "name": "대파곱창",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로5가길 28",
+   "lat": 37.5574109,
+   "lon": 126.93515
+  },
+  {
+   "id": "1d50dbb8-73ce-4a40-b683-c731cff7c148",
+   "name": "호탕마라탕",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로7안길 14",
+   "lat": 37.5581592,
+   "lon": 126.9360547
+  },
+  {
+   "id": "2304dc55-2036-4308-91c5-303e6bd4424a",
+   "name": "마더린러 베이글",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 이화여대5길 5",
+   "lat": 37.5583171,
+   "lon": 126.9453691
+  },
+  {
+   "id": "2308a4f1-b81a-4f6f-a37f-5df4a7bd881f",
+   "name": "월계수식당 신촌홍대점",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 신촌로 61-1",
+   "lat": 37.5566891,
+   "lon": 126.9333172
+  },
+  {
+   "id": "334453f0-8464-4507-a503-07c38aeef39c",
+   "name": "등촌샤브칼국수 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 신촌역로 43",
+   "lat": 37.5589545,
+   "lon": 126.9406378
+  },
+  {
+   "id": "38bdc0b4-4e65-454a-a319-87a9eabc2302",
+   "name": "라구식당",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로 42-24",
+   "lat": 37.5592417,
+   "lon": 126.9384419
+  },
+  {
+   "id": "3949b566-021f-425c-8d0f-6fa870df0b33",
+   "name": "비아 메렝게",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 명물길 27-18",
+   "lat": 37.5586289,
+   "lon": 126.9381029
+  },
+  {
+   "id": "4c711df1-c37e-41ed-a2b5-359b4a7b2780",
+   "name": "해누리",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로5다길 28-4",
+   "lat": 37.5568338,
+   "lon": 126.9341885
+  },
+  {
+   "id": "5be24ce5-0cce-48cc-a97c-5ae56f48da5b",
+   "name": "돈뼈공방",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로11길 30",
+   "lat": 37.5590147,
+   "lon": 126.9351712
+  },
+  {
+   "id": "614ea9be-2d7f-4f87-a093-661d6d7e24cd",
+   "name": "호코 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 명물길 41",
+   "lat": 37.5586652,
+   "lon": 126.9385895
+  },
+  {
+   "id": "65bec0c0-76f3-4f1c-8b85-cc7d96c57ca4",
+   "name": "아소비바",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로11길 27",
+   "lat": 37.5588706,
+   "lon": 126.9352958
   },
   {
    "id": "6a97231d-b708-4f24-af83-46c4541a6d86",
    "name": "마라여우 신촌본점",
    "region": "seoul-seodaemun",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 서대문구 연세로5가길 16",
-   "lat": 37.557402301889,
-   "lon": 126.935851667823,
-   "dist_m": {
-    "sinchon": 270
-   }
+   "lat": 37.5574023,
+   "lon": 126.9358517
   },
   {
-   "id": "f77dc04b-3da1-470c-a35a-e60e88bb51e7",
-   "name": "부엉이산장 신촌점",
+   "id": "6c10d441-2e55-4c20-9515-02f824d4d4dc",
+   "name": "태양곱창 신촌점",
    "region": "seoul-seodaemun",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로7길 17",
-   "lat": 37.5575644259225,
-   "lon": 126.935749669953,
-   "dist_m": {
-    "sinchon": 290
-   }
+   "address": "서울특별시 서대문구 연세로7안길 34-3",
+   "lat": 37.5583118,
+   "lon": 126.9348549
+  },
+  {
+   "id": "77f0b5aa-25c8-465b-860e-a60d428d90ad",
+   "name": "기꾸스시",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로5길 26-17",
+   "lat": 37.5568161,
+   "lon": 126.934777
+  },
+  {
+   "id": "7f776bff-0e55-4f30-a5fb-60c864a7bf05",
+   "name": "막걸리싸롱",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로11길 10",
+   "lat": 37.5590424,
+   "lon": 126.9362917
+  },
+  {
+   "id": "8482ea1b-8e9b-465c-8e56-a850df76b8f4",
+   "name": "파샤케밥",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로7안길 31",
+   "lat": 37.5580416,
+   "lon": 126.9350589
+  },
+  {
+   "id": "86bd1b67-4754-4adf-918c-c203f30b7f27",
+   "name": "남도가는길 김형순",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 마포구 백범로 18",
+   "lat": 37.5532042,
+   "lon": 126.9368964
+  },
+  {
+   "id": "92404f49-7268-4a8e-8f3d-42cfe42ebaf2",
+   "name": "타코로코",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로7안길 37",
+   "lat": 37.5581134,
+   "lon": 126.9346287
+  },
+  {
+   "id": "9a4b58c2-8fbe-418f-a588-16f9fe1a88c8",
+   "name": "진돈부리",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 신촌로 149",
+   "lat": 37.5568651,
+   "lon": 126.9424955
   },
   {
    "id": "9ee4f984-e00b-4ef3-a11c-05d32fb12b46",
    "name": "오늘의샤브 신촌점",
    "region": "seoul-seodaemun",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 마포구 백범로 13",
-   "lat": 37.5534478047619,
-   "lon": 126.937496027091,
-   "dist_m": {
-    "sinchon": 194
-   }
+   "lat": 37.5534478,
+   "lon": 126.937496
   },
   {
-   "id": "b1eb8300-6852-4c0b-a60b-f7c2b484836a",
-   "name": "콜린스커피",
+   "id": "aa65034b-0527-48d4-af5d-8aec9b8041d4",
+   "name": "왕건카레 신촌본점",
    "region": "seoul-seodaemun",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 마포구 신촌로12가길 18",
-   "lat": 37.5556440682886,
-   "lon": 126.933521798077,
-   "dist_m": {
-    "sinchon": 305
-   }
+   "category": "맛집",
+   "address": "서울특별시 서대문구 명물길 33",
+   "lat": 37.5584037,
+   "lon": 126.9382275
   },
   {
-   "id": "f0ebf753-d987-4ea4-98d9-08a0beb2dcab",
-   "name": "독수리다방",
+   "id": "ba9f1c54-a9e4-4aa6-bb9d-a9aa0188ec71",
+   "name": "비아37",
    "region": "seoul-seodaemun",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로 36",
-   "lat": 37.5587815749505,
-   "lon": 126.937242579517,
-   "dist_m": {
-    "sinchon": 407
-   }
+   "category": "맛집",
+   "address": "서울특별시 서대문구 이화여대길 77-1",
+   "lat": 37.5589652,
+   "lon": 126.9441463
   },
   {
-   "id": "f4b57de0-ad9b-47e5-a0d2-533108ed4c94",
-   "name": "라우하",
+   "id": "d3d52d9b-d2ea-42d3-9c3e-1339e3e96175",
+   "name": "상무초밥 신촌점",
    "region": "seoul-seodaemun",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 마포구 서강로 138",
-   "lat": 37.5541587801522,
-   "lon": 126.935978936646,
-   "dist_m": {
-    "sinchon": 137
-   }
+   "category": "맛집",
+   "address": "서울특별시 서대문구 명물길 37",
+   "lat": 37.5585748,
+   "lon": 126.9381708
   },
   {
-   "id": "0ddd2a33-39ce-4f54-aaff-11e41190f227",
-   "name": "트리클 (신촌)",
+   "id": "dd9f9462-30a1-43c7-b2bf-293484fd8641",
+   "name": "산장물갈비",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 마포구 양화로19길 2",
+   "lat": 37.5579363,
+   "lon": 126.9246806
+  },
+  {
+   "id": "f77dc04b-3da1-470c-a35a-e60e88bb51e7",
+   "name": "부엉이산장 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로7길 17",
+   "lat": 37.5575644,
+   "lon": 126.9357497
+  },
+  {
+   "id": "fdcae581-9fae-4da9-b8a0-2cbda6212ade",
+   "name": "송준옥",
+   "region": "seoul-seodaemun",
+   "category": "맛집",
+   "address": "서울특별시 서대문구 연세로7안길 34-4",
+   "lat": 37.5582668,
+   "lon": 126.9350587
+  },
+  {
+   "id": "12372e25-1cd6-44dd-b2ed-7b611cd2c1ed",
+   "name": "포티드 (POTED)",
    "region": "seoul-seodaemun",
    "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로 3-3",
-   "lat": 37.5558890305487,
-   "lon": 126.936599913487,
-   "dist_m": {
-    "sinchon": 89
-   }
+   "address": "서울특별시 서대문구 명물길 36-3",
+   "lat": 37.5582598,
+   "lon": 126.9388275
   },
   {
    "id": "3779d4f1-aaf7-4789-b0a9-bfd04965e322",
    "name": "에이닐",
    "region": "seoul-seodaemun",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 마포구 고산길 13",
-   "lat": 37.5535561215564,
-   "lon": 126.937869399219,
-   "dist_m": {
-    "sinchon": 194
-   }
+   "lat": 37.5535561,
+   "lon": 126.9378694
   },
   {
-   "id": "72694772-6764-4cd8-a0df-432c58e9c0e1",
-   "name": "미네르바",
+   "id": "3fda4725-d54b-41b7-b7f7-6f3464f584cb",
+   "name": "아우어베이커리 신촌숲길점",
    "region": "seoul-seodaemun",
    "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 명물길 18",
-   "lat": 37.5576916862726,
-   "lon": 126.937843330289,
-   "dist_m": {
-    "sinchon": 296
-   }
+   "address": "서울특별시 마포구 서강로 121",
+   "lat": 37.5539324,
+   "lon": 126.933976
   },
   {
-   "id": "9e4808fa-2b56-4624-a257-475b6cf80a1b",
-   "name": "블랙번즈",
+   "id": "47c0011f-2d4b-4fa1-92fc-d553c44a834c",
+   "name": "투썸플레이스 신촌연세로점",
    "region": "seoul-seodaemun",
    "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로7안길 42",
-   "lat": 37.5583656665848,
-   "lon": 126.934571933338,
-   "dist_m": {
-    "sinchon": 415
-   }
+   "address": "서울특별시 서대문구 연세로 28",
+   "lat": 37.5580877,
+   "lon": 126.9371187
+  },
+  {
+   "id": "4cf8dcd9-1427-46bb-b995-bdec7e311e0f",
+   "name": "커피빈 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "카페",
+   "address": "서울특별시 서대문구 연세로 8-1",
+   "lat": 37.5563399,
+   "lon": 126.9373012
   },
   {
    "id": "6126f6ba-a188-49e4-b53e-274b3b32d009",
    "name": "프롬하츠커피 신촌점",
    "region": "seoul-seodaemun",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 서대문구 연세로12길 19",
-   "lat": 37.5590433595354,
-   "lon": 126.938181743832,
-   "dist_m": {
-    "sinchon": 449
-   }
+   "lat": 37.5590434,
+   "lon": 126.9381817
   },
   {
-   "id": "217648cd-f8a3-446b-8ada-9dcf0c6a8223",
-   "name": "삼티",
+   "id": "72694772-6764-4cd8-a0df-432c58e9c0e1",
+   "name": "미네르바",
    "region": "seoul-seodaemun",
    "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 마포구 와우산로 168",
-   "lat": 37.5557327398903,
-   "lon": 126.931031896367,
-   "dist_m": {
-    "sinchon": 524
-   }
+   "address": "서울특별시 서대문구 명물길 18",
+   "lat": 37.5576917,
+   "lon": 126.9378433
   },
   {
-   "id": "c7682be4-a67f-4844-921d-5926a7d5050e",
-   "name": "스노우폭스플라워 신촌점",
+   "id": "78081d03-ce04-40db-b362-b3b5588a2bc5",
+   "name": "식물가 테라스",
    "region": "seoul-seodaemun",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로 19",
-   "lat": 37.5573937621728,
-   "lon": 126.936723132534,
-   "dist_m": {
-    "sinchon": 252
-   }
+   "category": "카페",
+   "address": "서울특별시 서대문구 명물길 36-6",
+   "lat": 37.5580795,
+   "lon": 126.9386579
   },
   {
-   "id": "df2e14bd-17db-4c20-81e7-50f6cbd0056b",
-   "name": "라벨플레르",
+   "id": "79aa44b8-c020-482d-b2f4-a8c13ebfdb79",
+   "name": "포티드",
    "region": "seoul-seodaemun",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로9길 10-7",
-   "lat": 37.5588711043296,
-   "lon": 126.936178626348,
-   "dist_m": {
-    "sinchon": 421
-   }
+   "category": "카페",
+   "address": "서울특별시 서대문구 명물길 36-3",
+   "lat": 37.5582598,
+   "lon": 126.9388275
   },
   {
-   "id": "b19a2f2d-22cd-4072-9f7a-aa21ad985b9a",
-   "name": "리안플라워",
+   "id": "b1eb8300-6852-4c0b-a60b-f7c2b484836a",
+   "name": "콜린스커피",
    "region": "seoul-seodaemun",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 연세로12길 28",
-   "lat": 37.5589444389814,
-   "lon": 126.938543997175,
-   "dist_m": {
-    "sinchon": 447
-   }
+   "category": "카페",
+   "address": "서울특별시 마포구 신촌로12가길 18",
+   "lat": 37.5556441,
+   "lon": 126.9335218
   },
   {
-   "id": "7a6d0a60-f67d-4c46-be40-47501ba1e032",
-   "name": "아꼼플라워",
+   "id": "f0ebf753-d987-4ea4-98d9-08a0beb2dcab",
+   "name": "독수리다방",
    "region": "seoul-seodaemun",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 마포구 신촌로20길 34",
-   "lat": 37.5538808241827,
-   "lon": 126.9385255213,
-   "dist_m": {
-    "sinchon": 198
-   }
+   "category": "카페",
+   "address": "서울특별시 서대문구 연세로 36",
+   "lat": 37.5587816,
+   "lon": 126.9372426
+  },
+  {
+   "id": "f4b57de0-ad9b-47e5-a0d2-533108ed4c94",
+   "name": "라우하",
+   "region": "seoul-seodaemun",
+   "category": "카페",
+   "address": "서울특별시 마포구 서강로 138",
+   "lat": 37.5541588,
+   "lon": 126.9359789
+  },
+  {
+   "id": "0ddd2a33-39ce-4f54-aaff-11e41190f227",
+   "name": "트리클 (신촌)",
+   "region": "seoul-seodaemun",
+   "category": "카페",
+   "address": "서울특별시 서대문구 연세로 3-3",
+   "lat": 37.555889,
+   "lon": 126.9365999
+  },
+  {
+   "id": "2785d88f-5971-450c-af8d-e675a9c015bd",
+   "name": "라플로레종",
+   "region": "seoul-seodaemun",
+   "category": "카페",
+   "address": "서울특별시 서대문구 연세로12길 37-3",
+   "lat": 37.559242,
+   "lon": 126.9389512
+  },
+  {
+   "id": "9e4808fa-2b56-4624-a257-475b6cf80a1b",
+   "name": "블랙번즈",
+   "region": "seoul-seodaemun",
+   "category": "카페",
+   "address": "서울특별시 서대문구 연세로7안길 42",
+   "lat": 37.5583657,
+   "lon": 126.9345719
+  },
+  {
+   "id": "dcf32692-07bd-425f-a78a-3fc22f450338",
+   "name": "와플잇업",
+   "region": "seoul-seodaemun",
+   "category": "카페",
+   "address": "서울특별시 서대문구 이화여대3길 42-19",
+   "lat": 37.5582441,
+   "lon": 126.9433433
+  },
+  {
+   "id": "ed3e1e4c-993c-48dd-a1e4-6462c6d76c4f",
+   "name": "크레스타운 이대점",
+   "region": "seoul-seodaemun",
+   "category": "카페",
+   "address": "서울특별시 서대문구 이화여대길 45",
+   "lat": 37.5589389,
+   "lon": 126.9455498
+  },
+  {
+   "id": "f17a76b1-65d5-497a-a859-f97d38857a3f",
+   "name": "호밀밭",
+   "region": "seoul-seodaemun",
+   "category": "카페",
+   "address": "서울특별시 서대문구 신촌역로 43",
+   "lat": 37.5589545,
+   "lon": 126.9406378
   },
   {
    "id": "44f16b53-0187-4c3b-b200-55ca45e5b602",
    "name": "일공구 나의꽃작업실",
    "region": "seoul-seodaemun",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 서대문구 이화여대7길 31",
-   "lat": 37.5586317552468,
-   "lon": 126.943897580936,
-   "dist_m": {
-    "sinchon": 727
-   }
-  },
-  {
-   "id": "6eaf76dd-a164-424e-97d4-7cd4232be940",
-   "name": "아누이플라워",
-   "region": "seoul-seodaemun",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 명물길 41",
-   "lat": 37.558665153587,
-   "lon": 126.93858949784,
-   "dist_m": {
-    "sinchon": 419
-   }
-  },
-  {
-   "id": "678522c2-2bd6-4cf1-9a15-290cdf60e3fa",
-   "name": "엘랑플라워",
-   "region": "seoul-seodaemun",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 서대문구 신촌로 149",
-   "lat": 37.5568651262505,
-   "lon": 126.942495529372,
-   "dist_m": {
-    "sinchon": 527
-   }
+   "lat": 37.5586318,
+   "lon": 126.9438976
   },
   {
    "id": "4a8f35d5-a737-4b65-83ce-d820f943ac24",
    "name": "라초아플라워",
    "region": "seoul-seodaemun",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 서대문구 연세로2다길 100",
-   "lat": 37.558964043526,
-   "lon": 126.941667712135,
-   "dist_m": {
-    "sinchon": 597
-   }
+   "lat": 37.558964,
+   "lon": 126.9416677
+  },
+  {
+   "id": "6eaf76dd-a164-424e-97d4-7cd4232be940",
+   "name": "아누이플라워",
+   "region": "seoul-seodaemun",
+   "category": "꽃집",
+   "address": "서울특별시 서대문구 명물길 41",
+   "lat": 37.5586652,
+   "lon": 126.9385895
+  },
+  {
+   "id": "7a6d0a60-f67d-4c46-be40-47501ba1e032",
+   "name": "아꼼플라워",
+   "region": "seoul-seodaemun",
+   "category": "꽃집",
+   "address": "서울특별시 마포구 신촌로20길 34",
+   "lat": 37.5538808,
+   "lon": 126.9385255
+  },
+  {
+   "id": "b19a2f2d-22cd-4072-9f7a-aa21ad985b9a",
+   "name": "리안플라워",
+   "region": "seoul-seodaemun",
+   "category": "꽃집",
+   "address": "서울특별시 서대문구 연세로12길 28",
+   "lat": 37.5589444,
+   "lon": 126.938544
+  },
+  {
+   "id": "c7682be4-a67f-4844-921d-5926a7d5050e",
+   "name": "스노우폭스플라워 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "꽃집",
+   "address": "서울특별시 서대문구 연세로 19",
+   "lat": 37.5573938,
+   "lon": 126.9367231
+  },
+  {
+   "id": "df2e14bd-17db-4c20-81e7-50f6cbd0056b",
+   "name": "라벨플레르",
+   "region": "seoul-seodaemun",
+   "category": "꽃집",
+   "address": "서울특별시 서대문구 연세로9길 10-7",
+   "lat": 37.5588711,
+   "lon": 126.9361786
+  },
+  {
+   "id": "678522c2-2bd6-4cf1-9a15-290cdf60e3fa",
+   "name": "엘랑플라워",
+   "region": "seoul-seodaemun",
+   "category": "꽃집",
+   "address": "서울특별시 서대문구 신촌로 149",
+   "lat": 37.5568651,
+   "lon": 126.9424955
+  },
+  {
+   "id": "6df9afab-916c-4dff-b287-312b44b5bdc5",
+   "name": "꽃시절",
+   "region": "seoul-seodaemun",
+   "category": "꽃집",
+   "address": "서울특별시 서대문구 이화여대7길 30",
+   "lat": 37.558812,
+   "lon": 126.9439314
   },
   {
    "id": "b4b2ef34-9cb3-40b8-9d60-1c1c8e78e260",
    "name": "플라워니즈워터",
    "region": "seoul-seodaemun",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 마포구 서강로11길 22",
-   "lat": 37.5538324797193,
-   "lon": 126.932493552134,
-   "dist_m": {
-    "sinchon": 417
-   }
+   "lat": 37.5538325,
+   "lon": 126.9324936
+  },
+  {
+   "id": "e7613ebf-aa67-4646-9207-32c0d8818fc4",
+   "name": "연세꽃화원",
+   "region": "seoul-seodaemun",
+   "category": "꽃집",
+   "address": "서울특별시 서대문구 연세로9길 3",
+   "lat": 37.5583938,
+   "lon": 126.9366317
   },
   {
    "id": "70ec17cc-8c04-4129-b80f-44ccb331f820",
    "name": "에이블짐 신촌점",
    "region": "seoul-seodaemun",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 마포구 신촌로 134",
-   "lat": 37.5559180753555,
-   "lon": 126.940470441524,
-   "dist_m": {
-    "sinchon": 324
-   }
+   "lat": 37.5559181,
+   "lon": 126.9404704
   },
   {
    "id": "c60215e8-6e52-4ef3-8e4c-3369f9cf1572",
    "name": "크로스핏 런신촌",
    "region": "seoul-seodaemun",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 서대문구 연세로9길 37",
-   "lat": 37.5585368622095,
-   "lon": 126.934583101448,
-   "dist_m": {
-    "sinchon": 431
-   }
+   "lat": 37.5585369,
+   "lon": 126.9345831
   },
   {
    "id": "cc3d5612-b275-4298-9e6f-f361a172779d",
    "name": "오늘부터핏 PT",
    "region": "seoul-seodaemun",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 서대문구 이화여대2길 10",
-   "lat": 37.5572724479254,
-   "lon": 126.946479015271,
-   "dist_m": {
-    "sinchon": 875
-   }
+   "lat": 37.5572724,
+   "lon": 126.946479
   },
   {
-   "id": "4fbf9005-d39e-4adb-b4ee-61ac15ef7c3e",
-   "name": "차홍룸 신촌점",
+   "id": "dc0ac0f1-b6a9-455a-a321-86c80de46a9a",
+   "name": "클라우드짐",
    "region": "seoul-seodaemun",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 서대문구 신촌로 99",
-   "lat": 37.5556911136919,
-   "lon": 126.937165949711,
-   "dist_m": {
-    "sinchon": 66
-   }
-  },
-  {
-   "id": "86462e4f-7768-4a06-9a97-6add7a5f182f",
-   "name": "헤어더뷰 신촌점",
-   "region": "seoul-seodaemun",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 서대문구 연세로 37",
-   "lat": 37.5588803884976,
-   "lon": 126.936687921828,
-   "dist_m": {
-    "sinchon": 417
-   }
-  },
-  {
-   "id": "e8944245-a314-4b71-8b9b-791121221d99",
-   "name": "제오헤어 신촌점",
-   "region": "seoul-seodaemun",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 서대문구 연세로 26-1",
-   "lat": 37.5579886316575,
-   "lon": 126.937118749648,
-   "dist_m": {
-    "sinchon": 318
-   }
+   "category": "헬스장",
+   "address": "서울특별시 서대문구 신촌로 13",
+   "lat": 37.5584072,
+   "lon": 126.9285395
   },
   {
    "id": "0cddf8c8-f1b0-40fc-98d1-782346674b05",
    "name": "카이정헤어 연세신촌점",
    "region": "seoul-seodaemun",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 서대문구 연세로5가길 1",
-   "lat": 37.557051042021,
-   "lon": 126.936089638047,
-   "dist_m": {
-    "sinchon": 226
-   }
-  },
-  {
-   "id": "a220760d-571d-4bde-bd7b-367684271018",
-   "name": "로위 신촌점",
-   "region": "seoul-seodaemun",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 서대문구 신촌로 77",
-   "lat": 37.5560413635319,
-   "lon": 126.93506061478,
-   "dist_m": {
-    "sinchon": 193
-   }
+   "lat": 37.557051,
+   "lon": 126.9360896
   },
   {
    "id": "1e2f26b0-bc2d-4ec2-890e-bedf4241edc0",
    "name": "샾머무르다 신촌명물거리점",
    "region": "seoul-seodaemun",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 서대문구 명물길 19",
-   "lat": 37.5580339456557,
-   "lon": 126.937616691483,
-   "dist_m": {
-    "sinchon": 328
-   }
+   "lat": 37.5580339,
+   "lon": 126.9376167
+  },
+  {
+   "id": "4fbf9005-d39e-4adb-b4ee-61ac15ef7c3e",
+   "name": "차홍룸 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 신촌로 99",
+   "lat": 37.5556911,
+   "lon": 126.9371659
+  },
+  {
+   "id": "86462e4f-7768-4a06-9a97-6add7a5f182f",
+   "name": "헤어더뷰 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 연세로 37",
+   "lat": 37.5588804,
+   "lon": 126.9366879
+  },
+  {
+   "id": "a220760d-571d-4bde-bd7b-367684271018",
+   "name": "로위 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 신촌로 77",
+   "lat": 37.5560414,
+   "lon": 126.9350606
   },
   {
    "id": "e420b005-803b-4ae6-bcd2-5ed8fd2daed4",
    "name": "나나로그 신촌점",
    "region": "seoul-seodaemun",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 서대문구 연세로 21",
-   "lat": 37.5575739372589,
-   "lon": 126.936677709553,
-   "dist_m": {
-    "sinchon": 273
-   }
+   "lat": 37.5575739,
+   "lon": 126.9366777
+  },
+  {
+   "id": "e8944245-a314-4b71-8b9b-791121221d99",
+   "name": "제오헤어 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 연세로 26-1",
+   "lat": 37.5579886,
+   "lon": 126.9371187
+  },
+  {
+   "id": "fbd379d2-3383-47b3-9e8e-887e3062f103",
+   "name": "떼뜨베르",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 이화여대길 6",
+   "lat": 37.5572092,
+   "lon": 126.946015
+  },
+  {
+   "id": "10df6e80-39b8-4895-a3ac-09727879f0f9",
+   "name": "살롱 달빛정원",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 마포구 광성로 17",
+   "lat": 37.5503203,
+   "lon": 126.9355182
+  },
+  {
+   "id": "197de00b-2270-4949-8193-b405552544af",
+   "name": "박승철헤어스투디오 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 연세로 8",
+   "lat": 37.5561866,
+   "lon": 126.9371316
+  },
+  {
+   "id": "4db3cb47-5ab2-4264-9fcf-1d9793d0161b",
+   "name": "모네헤어",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 마포구 신촌로 118-2",
+   "lat": 37.5553677,
+   "lon": 126.938977
+  },
+  {
+   "id": "549b96b5-856a-4912-ba5b-7063cb091fd2",
+   "name": "나도헤어",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 명물길 72",
+   "lat": 37.5589273,
+   "lon": 126.9401738
+  },
+  {
+   "id": "9de99cba-9e5d-40f9-8236-6461918ed3d9",
+   "name": "샾머무르다 신촌역점",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 신촌로 73",
+   "lat": 37.5563114,
+   "lon": 126.9345171
+  },
+  {
+   "id": "b60d2009-fef3-414d-b46d-0c946c020b24",
+   "name": "어헤스에살롱",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 신촌로 13",
+   "lat": 37.5584072,
+   "lon": 126.9285395
+  },
+  {
+   "id": "dade662c-91f7-461d-83ce-653c96d6cdcf",
+   "name": "카누헤어 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "미용실",
+   "address": "서울특별시 서대문구 연세로 32",
+   "lat": 37.5584391,
+   "lon": 126.937141
   },
   {
    "id": "e512253e-79dd-4360-b225-a082f77258c0",
    "name": "에끌레르헤어",
    "region": "seoul-seodaemun",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 서대문구 이화여대7길 46",
-   "lat": 37.5585593726489,
-   "lon": 126.943263838119,
-   "dist_m": {
-    "sinchon": 676
-   }
-  },
-  {
-   "id": "6a54f215-d06d-4caa-ac47-09bbcafea635",
-   "name": "신촌마사지 밸런스테라피",
-   "region": "seoul-seodaemun",
-   "category": "마사지·스파",
-   "purpose": "care",
-   "address": "서울특별시 마포구 서강로 135",
-   "lat": 37.5545188770685,
-   "lon": 126.93542408611,
-   "dist_m": {
-    "sinchon": 149
-   }
-  },
-  {
-   "id": "850426ef-35a2-47da-9605-3e4375cbf64a",
-   "name": "약손119",
-   "region": "seoul-seodaemun",
-   "category": "마사지·스파",
-   "purpose": "care",
-   "address": "서울특별시 서대문구 신촌역로 4",
-   "lat": 37.5571086914983,
-   "lon": 126.94310649183,
-   "dist_m": {
-    "sinchon": 588
-   }
+   "lat": 37.5585594,
+   "lon": 126.9432638
   },
   {
    "id": "3f507b4c-0667-4e1d-af1d-ebd7a92d30d7",
    "name": "더하노이풋앤바디 마포 프레스티지자이점",
    "region": "seoul-seodaemun",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 마포구 대흥로24길 24",
-   "lat": 37.5539302758249,
-   "lon": 126.947658384435,
-   "dist_m": {
-    "sinchon": 955
-   }
+   "lat": 37.5539303,
+   "lon": 126.9476584
   },
   {
-   "id": "48ba633d-6719-496e-b0e7-02a697e28556",
-   "name": "라온필라테스 신촌점",
+   "id": "6a54f215-d06d-4caa-ac47-09bbcafea635",
+   "name": "신촌마사지 밸런스테라피",
    "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 서대문구 연세로5길 26",
-   "lat": 37.5565821665157,
-   "lon": 126.935433623162,
-   "dist_m": {
-    "sinchon": 208
-   }
+   "category": "마사지·스파",
+   "address": "서울특별시 마포구 서강로 135",
+   "lat": 37.5545189,
+   "lon": 126.9354241
   },
   {
-   "id": "9dad71e8-4643-4871-9de2-bb8a7c4cfeb1",
-   "name": "바른몸 재활필라테스",
+   "id": "850426ef-35a2-47da-9605-3e4375cbf64a",
+   "name": "약손119",
    "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 서대문구 이화여대5길 35",
-   "lat": 37.558127132448,
-   "lon": 126.943762146402,
-   "dist_m": {
-    "sinchon": 689
-   }
+   "category": "마사지·스파",
+   "address": "서울특별시 서대문구 신촌역로 4",
+   "lat": 37.5571087,
+   "lon": 126.9431065
   },
   {
-   "id": "1a7d02b8-34d3-4b9a-9000-c2682e0dd466",
-   "name": "초월필라테스",
+   "id": "b9c09b95-6b4f-4073-bd4c-e8753c1f449f",
+   "name": "챠밍센터",
    "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 마포구 신촌로 160",
-   "lat": 37.5563700099509,
-   "lon": 126.943389990284,
-   "dist_m": {
-    "sinchon": 586
-   }
-  },
-  {
-   "id": "67784e9f-ee48-40ef-9aa7-28f40431de74",
-   "name": "벨릭스 필라테스",
-   "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 마포구 광성로 41",
-   "lat": 37.5499069676154,
-   "lon": 126.937657414939,
-   "dist_m": {
-    "sinchon": 584
-   }
+   "category": "마사지·스파",
+   "address": "서울특별시 서대문구 연세로5길 38",
+   "lat": 37.5561316,
+   "lon": 126.9352529
   },
   {
    "id": "17277752-c9aa-42cb-9a87-1624e2d1bf8b",
    "name": "리프롬핏",
    "region": "seoul-seodaemun",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 서대문구 이화여대길 79",
-   "lat": 37.5590462620831,
-   "lon": 126.943999131061,
-   "dist_m": {
-    "sinchon": 760
-   }
+   "lat": 37.5590463,
+   "lon": 126.9439991
+  },
+  {
+   "id": "1a7d02b8-34d3-4b9a-9000-c2682e0dd466",
+   "name": "초월필라테스",
+   "region": "seoul-seodaemun",
+   "category": "필라테스·요가",
+   "address": "서울특별시 마포구 신촌로 160",
+   "lat": 37.55637,
+   "lon": 126.94339
+  },
+  {
+   "id": "48ba633d-6719-496e-b0e7-02a697e28556",
+   "name": "라온필라테스 신촌점",
+   "region": "seoul-seodaemun",
+   "category": "필라테스·요가",
+   "address": "서울특별시 서대문구 연세로5길 26",
+   "lat": 37.5565822,
+   "lon": 126.9354336
+  },
+  {
+   "id": "67784e9f-ee48-40ef-9aa7-28f40431de74",
+   "name": "벨릭스 필라테스",
+   "region": "seoul-seodaemun",
+   "category": "필라테스·요가",
+   "address": "서울특별시 마포구 광성로 41",
+   "lat": 37.549907,
+   "lon": 126.9376574
+  },
+  {
+   "id": "9dad71e8-4643-4871-9de2-bb8a7c4cfeb1",
+   "name": "바른몸 재활필라테스",
+   "region": "seoul-seodaemun",
+   "category": "필라테스·요가",
+   "address": "서울특별시 서대문구 이화여대5길 35",
+   "lat": 37.5581271,
+   "lon": 126.9437621
   },
   {
    "id": "20b0e529-43d5-426d-8527-c2a4d26eb3d5",
    "name": "신촌무인필라테스",
    "region": "seoul-seodaemun",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 마포구 백범로 13",
-   "lat": 37.5534478047619,
-   "lon": 126.937496027091,
-   "dist_m": {
-    "sinchon": 194
-   }
+   "lat": 37.5534478,
+   "lon": 126.937496
+  },
+  {
+   "id": "07eff7d8-624d-4c75-bf00-c9d19a52741e",
+   "name": "도치피자 강남",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로98길 27",
+   "lat": 37.5010315,
+   "lon": 127.0288835
+  },
+  {
+   "id": "0f939b77-cae2-4b6e-81e3-57cd7ba33b68",
+   "name": "태양곱창 신논현점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 봉은사로1길 27",
+   "lat": 37.5065016,
+   "lon": 127.0242938
   },
   {
    "id": "1bfe6649-31c0-4aed-bc7c-105517000d30",
    "name": "을지다락 강남",
    "region": "seoul-gangnam",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 강남구 강남대로96길 22",
-   "lat": 37.4999503310172,
-   "lon": 127.028781289265,
-   "dist_m": {
-    "gangnam": 231
-   }
-  },
-  {
-   "id": "5ab0e52d-5f3b-4450-abfd-880172f0132e",
-   "name": "강남진해장",
-   "region": "seoul-gangnam",
-   "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 강남구 테헤란로5길 11",
-   "lat": 37.4994907012556,
-   "lon": 127.029256086019,
-   "dist_m": {
-    "gangnam": 205
-   }
-  },
-  {
-   "id": "df82d9a1-aa60-46ac-a863-4b35e213869f",
-   "name": "정희 강남역점",
-   "region": "seoul-gangnam",
-   "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 강남구 강남대로102길 15",
-   "lat": 37.5022032700706,
-   "lon": 127.026983976278,
-   "dist_m": {
-    "gangnam": 476
-   }
-  },
-  {
-   "id": "a3111428-6f0a-4643-877d-baadd889e28f",
-   "name": "알렉스루카",
-   "region": "seoul-gangnam",
-   "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 강남구 강남대로 338",
-   "lat": 37.4933815710233,
-   "lon": 127.030463655045,
-   "dist_m": {
-    "gangnam": 560
-   }
-  },
-  {
-   "id": "ce8dd178-eeb1-4e38-a68c-8251de99ae8e",
-   "name": "일편등심",
-   "region": "seoul-gangnam",
-   "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 강남구 테헤란로1길 20",
-   "lat": 37.49966224203,
-   "lon": 127.027808612358,
-   "dist_m": {
-    "gangnam": 186
-   }
+   "lat": 37.4999503,
+   "lon": 127.0287813
   },
   {
    "id": "2919c550-4d96-425e-b056-99a3621bbd30",
    "name": "농민백암순대 (강남역)",
    "region": "seoul-gangnam",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 강남구 역삼로3길 20-4",
-   "lat": 37.4949130129002,
-   "lon": 127.031493322789,
-   "dist_m": {
-    "gangnam": 466
-   }
+   "lat": 37.494913,
+   "lon": 127.0314933
   },
   {
-   "id": "ab40f515-fe11-46a6-b390-92688764c8a5",
-   "name": "다몽집",
+   "id": "393e1100-3e82-4a11-ae0a-0b05df14fe6d",
+   "name": "무월식탁 강남점",
    "region": "seoul-gangnam",
    "category": "맛집",
-   "purpose": "today",
-   "address": "서울특별시 강남구 강남대로100길 13",
-   "lat": 37.5018338136541,
-   "lon": 127.027176100371,
-   "dist_m": {
-    "gangnam": 432
-   }
+   "address": "서울특별시 강남구 강남대로102길 23",
+   "lat": 37.5026267,
+   "lon": 127.0273121
+  },
+  {
+   "id": "5ab0e52d-5f3b-4450-abfd-880172f0132e",
+   "name": "강남진해장",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로5길 11",
+   "lat": 37.4994907,
+   "lon": 127.0292561
+  },
+  {
+   "id": "5aef9feb-9a2e-4118-8abe-81fd3eeac56f",
+   "name": "오제제 강남점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로 358",
+   "lat": 37.4950576,
+   "lon": 127.0297972
+  },
+  {
+   "id": "7304d3d6-4106-42ac-a7f6-5922803ffaf5",
+   "name": "전설의 우대갈비 강남",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로94길 10",
+   "lat": 37.4991936,
+   "lon": 127.0282269
   },
   {
    "id": "85b3c9e6-6753-4e6e-901b-c4e5400fe7e4",
    "name": "반포김치찌개",
    "region": "seoul-gangnam",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 서초구 사평대로 365",
-   "lat": 37.5042764426938,
-   "lon": 127.022913263939,
-   "dist_m": {
-    "gangnam": 826
-   }
+   "lat": 37.5042764,
+   "lon": 127.0229133
+  },
+  {
+   "id": "ae7fc954-5569-4c00-8828-63d6709e8c78",
+   "name": "일품 강남점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 서초구 서초대로74길 23",
+   "lat": 37.4956259,
+   "lon": 127.0270947
+  },
+  {
+   "id": "af449df8-7068-4341-b7cc-4ddbfbf92cfb",
+   "name": "뱅뱅막국수",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 도곡로 112",
+   "lat": 37.4896598,
+   "lon": 127.0328367
+  },
+  {
+   "id": "ce8dd178-eeb1-4e38-a68c-8251de99ae8e",
+   "name": "일편등심",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로1길 20",
+   "lat": 37.4996622,
+   "lon": 127.0278086
+  },
+  {
+   "id": "d72517a0-9a74-4b27-a2be-13cc06b5c584",
+   "name": "마노디셰프 강남점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로 129",
+   "lat": 37.4999314,
+   "lon": 127.0323662
+  },
+  {
+   "id": "df82d9a1-aa60-46ac-a863-4b35e213869f",
+   "name": "정희 강남역점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로102길 15",
+   "lat": 37.5022033,
+   "lon": 127.026984
+  },
+  {
+   "id": "013c881e-4dbf-4371-8b64-ce950e45d346",
+   "name": "떡도리탕",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로1길 28-9",
+   "lat": 37.5005001,
+   "lon": 127.0280803
+  },
+  {
+   "id": "126b3010-f83d-4905-9a74-713fb6a87011",
+   "name": "류창희국수 역삼본점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 역삼로 216",
+   "lat": 37.4963968,
+   "lon": 127.0408347
+  },
+  {
+   "id": "2859668e-32b3-4cda-aa3f-41fafff48faf",
+   "name": "선덕칼국수",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로27길 29",
+   "lat": 37.5032457,
+   "lon": 127.0372307
+  },
+  {
+   "id": "30b149ae-bef0-430a-8e13-2ab035a13a22",
+   "name": "바리에가타 신논현점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 서초구 사평대로55길 37",
+   "lat": 37.5056822,
+   "lon": 127.0220315
+  },
+  {
+   "id": "31fd4516-c9a1-4e05-9f00-dc503b9fb522",
+   "name": "정돈 강남점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로110길 19-1",
+   "lat": 37.5039333,
+   "lon": 127.0264417
+  },
+  {
+   "id": "44d732c0-3b7b-4e99-a07c-ea3c488422c5",
+   "name": "우니도 강남점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 서초구 서초대로78길 28",
+   "lat": 37.4952653,
+   "lon": 127.0278183
+  },
+  {
+   "id": "4c1c69c7-c2bd-4f8e-831b-7cabb86f5280",
+   "name": "후라토식당 GFC역삼직영점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로 152",
+   "lat": 37.5000203,
+   "lon": 127.0365053
+  },
+  {
+   "id": "5646374a-06d4-4bd4-969b-aabf70b4eb93",
+   "name": "미도인 강남",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로102길 16",
+   "lat": 37.5021041,
+   "lon": 127.0271762
+  },
+  {
+   "id": "570869d4-8482-4cfb-8228-268696fb4ebd",
+   "name": "뽕족 강남역본점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로4길 15",
+   "lat": 37.4973911,
+   "lon": 127.0302504
+  },
+  {
+   "id": "57fae576-f9c3-4b68-96e4-35edde1725da",
+   "name": "청류벽",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 서초구 서초대로74길 29",
+   "lat": 37.4949501,
+   "lon": 127.0274224
   },
   {
    "id": "7f4ff955-3b53-4b40-a55f-24d45804236c",
    "name": "나주본가왕갈비탕 강남본점",
    "region": "seoul-gangnam",
    "category": "맛집",
-   "purpose": "today",
    "address": "서울특별시 강남구 역삼로1길 19",
-   "lat": 37.4944898907651,
-   "lon": 127.030147477549,
-   "dist_m": {
-    "gangnam": 436
-   }
+   "lat": 37.4944899,
+   "lon": 127.0301475
+  },
+  {
+   "id": "855bb9ea-0021-43e6-a3fb-0e540b659deb",
+   "name": "목포명가 강남역점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로6길 7",
+   "lat": 37.4982019,
+   "lon": 127.0307596
+  },
+  {
+   "id": "89383382-63ae-4f79-9ab5-d4db2efc56e9",
+   "name": "육미안 강남점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로106길 9",
+   "lat": 37.5030143,
+   "lon": 127.0263396
+  },
+  {
+   "id": "8de56df9-0cc2-45c1-a9e0-4a4cf5ece2be",
+   "name": "경상도 갈비국밥 본점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로25길 15-3",
+   "lat": 37.5016425,
+   "lon": 127.0350812
+  },
+  {
+   "id": "8eb6f525-40ec-449d-99c1-1a05d0cdf94c",
+   "name": "무한미니훠궈 (강남역)",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 테헤란로1길 28-5",
+   "lat": 37.5004281,
+   "lon": 127.0277863
+  },
+  {
+   "id": "9a58254d-c8a2-45b7-85ae-96d192fa0d68",
+   "name": "고수닭갈비",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로96길 12",
+   "lat": 37.4997343,
+   "lon": 127.0280687
+  },
+  {
+   "id": "a3111428-6f0a-4643-877d-baadd889e28f",
+   "name": "알렉스루카",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로 338",
+   "lat": 37.4933816,
+   "lon": 127.0304637
+  },
+  {
+   "id": "ab40f515-fe11-46a6-b390-92688764c8a5",
+   "name": "다몽집",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로100길 13",
+   "lat": 37.5018338,
+   "lon": 127.0271761
+  },
+  {
+   "id": "b5c6a781-0449-409f-9c8c-226ba867eb0f",
+   "name": "산호초 논현점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 학동로2길 56",
+   "lat": 37.5079344,
+   "lon": 127.023593
+  },
+  {
+   "id": "b64f0073-6958-4d82-a33f-948e6dbfaec0",
+   "name": "고래불",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 논현로79길 62",
+   "lat": 37.4962729,
+   "lon": 127.0339591
+  },
+  {
+   "id": "ec0a2c2f-fd18-48fc-90db-62d14d519e0e",
+   "name": "한사발포차 논현점",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로120길 12",
+   "lat": 37.5070512,
+   "lon": 127.0245428
+  },
+  {
+   "id": "f6b2e595-b3fa-4f37-9021-418b90d158ac",
+   "name": "진남관",
+   "region": "seoul-gangnam",
+   "category": "맛집",
+   "address": "서울특별시 강남구 강남대로84길 28",
+   "lat": 37.4969855,
+   "lon": 127.0309062
   },
   {
    "id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
    "name": "셀렉티드닉스",
    "region": "seoul-gangnam",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 강남구 테헤란로4길 37",
-   "lat": 37.4961925976705,
-   "lon": 127.030905823966,
-   "dist_m": {
-    "gangnam": 331
-   }
-  },
-  {
-   "id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
-   "name": "썸띵어바웃커피",
-   "region": "seoul-gangnam",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 강남구 강남대로102길 30",
-   "lat": 37.5028337825467,
-   "lon": 127.027809788604,
-   "dist_m": {
-    "gangnam": 539
-   }
-  },
-  {
-   "id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
-   "name": "알베르",
-   "region": "seoul-gangnam",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 강남구 강남대로102길 34",
-   "lat": 37.5030499542938,
-   "lon": 127.02810391375,
-   "dist_m": {
-    "gangnam": 563
-   }
-  },
-  {
-   "id": "64d35328-3350-4020-8f90-8e02c67de96d",
-   "name": "베이커스트 브라운",
-   "region": "seoul-gangnam",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 강남구 강남대로102길 21",
-   "lat": 37.5025005474511,
-   "lon": 127.027221579382,
-   "dist_m": {
-    "gangnam": 505
-   }
-  },
-  {
-   "id": "a3af1ad0-2c96-4953-8ab6-f3a3deadbaed",
-   "name": "사운즈커피 프리미어 강남",
-   "region": "seoul-gangnam",
-   "category": "카페",
-   "purpose": "today",
-   "address": "서울특별시 강남구 강남대로 358",
-   "lat": 37.495057613987,
-   "lon": 127.029797151045,
-   "dist_m": {
-    "gangnam": 366
-   }
+   "lat": 37.4961926,
+   "lon": 127.0309058
   },
   {
    "id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
    "name": "프라텔리",
    "region": "seoul-gangnam",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 강남구 봉은사로4길 31",
-   "lat": 37.5028429995557,
-   "lon": 127.026916350165,
-   "dist_m": {
-    "gangnam": 547
-   }
+   "lat": 37.502843,
+   "lon": 127.0269164
+  },
+  {
+   "id": "64d35328-3350-4020-8f90-8e02c67de96d",
+   "name": "베이커스트 브라운",
+   "region": "seoul-gangnam",
+   "category": "카페",
+   "address": "서울특별시 강남구 강남대로102길 21",
+   "lat": 37.5025005,
+   "lon": 127.0272216
+  },
+  {
+   "id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
+   "name": "퍼스트커피랩",
+   "region": "seoul-gangnam",
+   "category": "카페",
+   "address": "서울특별시 강남구 봉은사로6길 39",
+   "lat": 37.5026806,
+   "lon": 127.0279454
+  },
+  {
+   "id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
+   "name": "알베르",
+   "region": "seoul-gangnam",
+   "category": "카페",
+   "address": "서울특별시 강남구 강남대로102길 34",
+   "lat": 37.50305,
+   "lon": 127.0281039
+  },
+  {
+   "id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
+   "name": "썸띵어바웃커피",
+   "region": "seoul-gangnam",
+   "category": "카페",
+   "address": "서울특별시 강남구 강남대로102길 30",
+   "lat": 37.5028338,
+   "lon": 127.0278098
+  },
+  {
+   "id": "6688a497-984d-4018-b3f8-3003bf9bee19",
+   "name": "평화다방",
+   "region": "seoul-gangnam",
+   "category": "카페",
+   "address": "서울특별시 강남구 강남대로94길 10",
+   "lat": 37.4991936,
+   "lon": 127.0282269
+  },
+  {
+   "id": "a3af1ad0-2c96-4953-8ab6-f3a3deadbaed",
+   "name": "사운즈커피 프리미어 강남",
+   "region": "seoul-gangnam",
+   "category": "카페",
+   "address": "서울특별시 강남구 강남대로 358",
+   "lat": 37.4950576,
+   "lon": 127.0297972
   },
   {
    "id": "c5b9707d-e93c-42f1-9f90-7d90ac825e24",
    "name": "카페온화",
    "region": "seoul-gangnam",
    "category": "카페",
-   "purpose": "today",
    "address": "서울특별시 강남구 봉은사로4길 37",
-   "lat": 37.5024375030626,
-   "lon": 127.027108463199,
-   "dist_m": {
-    "gangnam": 500
-   }
+   "lat": 37.5024375,
+   "lon": 127.0271085
+  },
+  {
+   "id": "238fe973-0140-41c4-ae87-7acf943b2d54",
+   "name": "삼성플라워",
+   "region": "seoul-gangnam",
+   "category": "꽃집",
+   "address": "서울특별시 강남구 테헤란로 101",
+   "lat": 37.4986621,
+   "lon": 127.0280344
+  },
+  {
+   "id": "37f82911-a43c-43e3-b55e-f5040c00f6bb",
+   "name": "플레르완",
+   "region": "seoul-gangnam",
+   "category": "꽃집",
+   "address": "서울특별시 강남구 강남대로114길 19",
+   "lat": 37.506186,
+   "lon": 127.0258318
+  },
+  {
+   "id": "8fab8aa6-7f43-4f51-8d2e-a23c8a7652b2",
+   "name": "보로플라워마켓",
+   "region": "seoul-gangnam",
+   "category": "꽃집",
+   "address": "서울특별시 강남구 테헤란로 101",
+   "lat": 37.4986621,
+   "lon": 127.0280344
   },
   {
    "id": "fcfcbb71-ce0e-4d72-96be-8ad4bd8f0682",
    "name": "스노우폭스 플라워 강남역점",
    "region": "seoul-gangnam",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 강남구 강남대로 340",
-   "lat": 37.4935708232089,
-   "lon": 127.03030542002,
-   "dist_m": {
-    "gangnam": 535
-   }
+   "lat": 37.4935708,
+   "lon": 127.0303054
   },
   {
-   "id": "de3b62dc-fd09-4abe-bb3e-9be152305797",
-   "name": "플로 아줄",
+   "id": "270484a2-8d73-42e9-a330-2a4bef968754",
+   "name": "라포레드희아틀리에",
    "region": "seoul-gangnam",
    "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 강남구 논현로79길 62",
-   "lat": 37.4962728500385,
-   "lon": 127.033959124933,
-   "dist_m": {
-    "gangnam": 567
-   }
-  },
-  {
-   "id": "802bd22f-c8bf-4681-bf40-4fa448fc2ead",
-   "name": "엘이태원",
-   "region": "seoul-gangnam",
-   "category": "꽃집",
-   "purpose": "today",
-   "address": "서울특별시 강남구 봉은사로 123",
-   "lat": 37.5055189389907,
-   "lon": 127.027120887157,
-   "dist_m": {
-    "gangnam": 840
-   }
+   "address": "서울특별시 강남구 논현로95길 29-13",
+   "lat": 37.5010751,
+   "lon": 127.0341875
   },
   {
    "id": "67993971-4745-465b-b00f-15bdf7af8eae",
    "name": "김미경플라워",
    "region": "seoul-gangnam",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 강남구 테헤란로19길 30",
-   "lat": 37.5020125250159,
-   "lon": 127.033023055284,
-   "dist_m": {
-    "gangnam": 635
-   }
+   "lat": 37.5020125,
+   "lon": 127.0330231
+  },
+  {
+   "id": "802bd22f-c8bf-4681-bf40-4fa448fc2ead",
+   "name": "엘이태원",
+   "region": "seoul-gangnam",
+   "category": "꽃집",
+   "address": "서울특별시 강남구 봉은사로 123",
+   "lat": 37.5055189,
+   "lon": 127.0271209
   },
   {
    "id": "de31cfb4-682b-48bb-b113-4bd9fed530ba",
    "name": "로플라워",
    "region": "seoul-gangnam",
    "category": "꽃집",
-   "purpose": "today",
    "address": "서울특별시 서초구 사평대로55길 10",
-   "lat": 37.5046458483099,
-   "lon": 127.022947305824,
-   "dist_m": {
-    "gangnam": 860
-   }
+   "lat": 37.5046458,
+   "lon": 127.0229473
   },
   {
-   "id": "4fac9a6a-e873-4357-b9fb-8b1a19275e3a",
-   "name": "에이블짐 강남역점",
+   "id": "de3b62dc-fd09-4abe-bb3e-9be152305797",
+   "name": "플로 아줄",
    "region": "seoul-gangnam",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 강남구 강남대로 382",
-   "lat": 37.4970491293837,
-   "lon": 127.028621856567,
-   "dist_m": {
-    "gangnam": 122
-   }
-  },
-  {
-   "id": "23265de2-c17f-488a-9b3a-ec854db85c31",
-   "name": "화이트짐 강남점",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 강남구 도곡로3길 19",
-   "lat": 37.491371779584,
-   "lon": 127.032509525377,
-   "dist_m": {
-    "gangnam": 840
-   }
-  },
-  {
-   "id": "346bd01d-13c8-40b8-a4ea-50f548ffbe09",
-   "name": "저스트짐",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "purpose": "care",
-   "address": "서울특별시 강남구 역삼로8길 15",
-   "lat": 37.4930922341533,
-   "lon": 127.034172535308,
-   "dist_m": {
-    "gangnam": 776
-   }
+   "category": "꽃집",
+   "address": "서울특별시 강남구 논현로79길 62",
+   "lat": 37.4962729,
+   "lon": 127.0339591
   },
   {
    "id": "161c329a-5992-4a32-80cd-085076aed0ac",
    "name": "휴메이크 휘트니스 강남점",
    "region": "seoul-gangnam",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 서초구 강남대로 327",
-   "lat": 37.4920752808587,
-   "lon": 127.029795966258,
-   "dist_m": {
-    "gangnam": 678
-   }
+   "lat": 37.4920753,
+   "lon": 127.029796
   },
   {
    "id": "adf7364e-d65e-4cb2-9ee2-8e5edd37483e",
    "name": "드림팩토리짐",
    "region": "seoul-gangnam",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 강남구 논현로 513",
-   "lat": 37.5024261633944,
-   "lon": 127.035850569343,
-   "dist_m": {
-    "gangnam": 857
-   }
+   "lat": 37.5024262,
+   "lon": 127.0358506
+  },
+  {
+   "id": "d9dce62f-df2a-47a2-930d-38e0e0acec4d",
+   "name": "애니타임 피트니스 역삼점",
+   "region": "seoul-gangnam",
+   "category": "헬스장",
+   "address": "서울특별시 강남구 논현로 406",
+   "lat": 37.4965235,
+   "lon": 127.0392968
   },
   {
    "id": "1615a5c5-d36f-4b33-b7df-4495e69e3dcd",
    "name": "버핏그라운드 역삼GFC",
    "region": "seoul-gangnam",
    "category": "헬스장",
-   "purpose": "care",
    "address": "서울특별시 강남구 테헤란로 152",
-   "lat": 37.5000202771389,
-   "lon": 127.036505339012,
-   "dist_m": {
-    "gangnam": 791
-   }
+   "lat": 37.5000203,
+   "lon": 127.0365053
   },
   {
-   "id": "cdf2dd0d-d021-4446-ac5a-ab130d01cd97",
-   "name": "차홍룸 강남점",
+   "id": "23265de2-c17f-488a-9b3a-ec854db85c31",
+   "name": "화이트짐 강남점",
    "region": "seoul-gangnam",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 강남구 강남대로 376",
-   "lat": 37.4965625501644,
-   "lon": 127.028768680628,
-   "dist_m": {
-    "gangnam": 176
-   }
+   "category": "헬스장",
+   "address": "서울특별시 강남구 도곡로3길 19",
+   "lat": 37.4913718,
+   "lon": 127.0325095
+  },
+  {
+   "id": "346bd01d-13c8-40b8-a4ea-50f548ffbe09",
+   "name": "저스트짐",
+   "region": "seoul-gangnam",
+   "category": "헬스장",
+   "address": "서울특별시 강남구 역삼로8길 15",
+   "lat": 37.4930922,
+   "lon": 127.0341725
+  },
+  {
+   "id": "4fac9a6a-e873-4357-b9fb-8b1a19275e3a",
+   "name": "에이블짐 강남역점",
+   "region": "seoul-gangnam",
+   "category": "헬스장",
+   "address": "서울특별시 강남구 강남대로 382",
+   "lat": 37.4970491,
+   "lon": 127.0286219
   },
   {
    "id": "1f94d8cd-e868-4fc3-a11d-d45947c7eff2",
    "name": "헤어더뷰 강남점",
    "region": "seoul-gangnam",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 강남구 테헤란로6길 47",
-   "lat": 37.4955796638972,
-   "lon": 127.031844159877,
-   "dist_m": {
-    "gangnam": 438
-   }
-  },
-  {
-   "id": "67b14c7c-b10b-4c8f-9ac1-7c48b5bc93f8",
-   "name": "고아라헤어케어 강남점",
-   "region": "seoul-gangnam",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 강남구 테헤란로 105",
-   "lat": 37.4986349251635,
-   "lon": 127.028520683015,
-   "dist_m": {
-    "gangnam": 90
-   }
-  },
-  {
-   "id": "edb78b3f-919d-425b-82ba-17d08f34d8a0",
-   "name": "깔살롱 강남역점",
-   "region": "seoul-gangnam",
-   "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 강남구 테헤란로1길 28-8",
-   "lat": 37.5002838612207,
-   "lon": 127.028125495016,
-   "dist_m": {
-    "gangnam": 256
-   }
+   "lat": 37.4955797,
+   "lon": 127.0318442
   },
   {
    "id": "5b64f917-14de-4521-b1b9-b21bece83eb5",
    "name": "아이디헤어 강남대로점",
    "region": "seoul-gangnam",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 강남구 강남대로 340",
-   "lat": 37.4935708232089,
-   "lon": 127.03030542002,
-   "dist_m": {
-    "gangnam": 535
-   }
+   "lat": 37.4935708,
+   "lon": 127.0303054
+  },
+  {
+   "id": "67b14c7c-b10b-4c8f-9ac1-7c48b5bc93f8",
+   "name": "고아라헤어케어 강남점",
+   "region": "seoul-gangnam",
+   "category": "미용실",
+   "address": "서울특별시 강남구 테헤란로 105",
+   "lat": 37.4986349,
+   "lon": 127.0285207
   },
   {
    "id": "728dfaa1-91ce-4a11-b0e1-7c1b09c8b1cc",
    "name": "에이치브라운헤어 강남역점",
    "region": "seoul-gangnam",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 서초구 서초대로74길 45",
-   "lat": 37.4936704790448,
-   "lon": 127.028100398859,
-   "dist_m": {
-    "gangnam": 481
-   }
+   "lat": 37.4936705,
+   "lon": 127.0281004
   },
   {
-   "id": "43980f89-b408-4004-8aa8-22599abdcb42",
-   "name": "맨드살롱 강남점",
+   "id": "8ac0496a-e8b7-4ccc-84ff-3c6d87914b28",
+   "name": "해피니언 강남역점",
    "region": "seoul-gangnam",
    "category": "미용실",
-   "purpose": "care",
-   "address": "서울특별시 강남구 강남대로102길 22",
-   "lat": 37.5023833722567,
-   "lon": 127.027413795302,
-   "dist_m": {
-    "gangnam": 490
-   }
+   "address": "서울특별시 강남구 테헤란로4길 40",
+   "lat": 37.4958233,
+   "lon": 127.0305212
   },
   {
    "id": "cb52d48b-5ffc-4021-b849-4ddc634b9454",
    "name": "박준뷰티랩 강남점",
    "region": "seoul-gangnam",
    "category": "미용실",
-   "purpose": "care",
    "address": "서울특별시 강남구 강남대로110길 14",
-   "lat": 37.5037441978014,
-   "lon": 127.026057149674,
-   "dist_m": {
-    "gangnam": 660
-   }
+   "lat": 37.5037442,
+   "lon": 127.0260571
+  },
+  {
+   "id": "cdf2dd0d-d021-4446-ac5a-ab130d01cd97",
+   "name": "차홍룸 강남점",
+   "region": "seoul-gangnam",
+   "category": "미용실",
+   "address": "서울특별시 강남구 강남대로 376",
+   "lat": 37.4965626,
+   "lon": 127.0287687
+  },
+  {
+   "id": "edb78b3f-919d-425b-82ba-17d08f34d8a0",
+   "name": "깔살롱 강남역점",
+   "region": "seoul-gangnam",
+   "category": "미용실",
+   "address": "서울특별시 강남구 테헤란로1길 28-8",
+   "lat": 37.5002839,
+   "lon": 127.0281255
+  },
+  {
+   "id": "f73a445d-b8f5-4283-880b-00964f63873d",
+   "name": "온야드 강남점",
+   "region": "seoul-gangnam",
+   "category": "미용실",
+   "address": "서울특별시 강남구 강남대로98길 28",
+   "lat": 37.5008694,
+   "lon": 127.0286686
+  },
+  {
+   "id": "1b1da199-5fb6-4ab3-a043-732045fb87ed",
+   "name": "차홍룸 신논현점",
+   "region": "seoul-gangnam",
+   "category": "미용실",
+   "address": "서울특별시 서초구 강남대로 463",
+   "lat": 37.5034472,
+   "lon": 127.0244511
+  },
+  {
+   "id": "43980f89-b408-4004-8aa8-22599abdcb42",
+   "name": "맨드살롱 강남점",
+   "region": "seoul-gangnam",
+   "category": "미용실",
+   "address": "서울특별시 강남구 강남대로102길 22",
+   "lat": 37.5023834,
+   "lon": 127.0274138
+  },
+  {
+   "id": "de0de09e-3cc5-445c-8357-5a63ff22459b",
+   "name": "차홍룸 강남대로점",
+   "region": "seoul-gangnam",
+   "category": "미용실",
+   "address": "서울특별시 서초구 강남대로 337",
+   "lat": 37.4931025,
+   "lon": 127.0295024
   },
   {
    "id": "53ae599a-a7ac-4754-a327-bedcd658b0c5",
    "name": "플로우스파",
    "region": "seoul-gangnam",
    "category": "마사지·스파",
-   "purpose": "care",
    "address": "서울특별시 서초구 사임당로 158",
-   "lat": 37.4918506615556,
-   "lon": 127.027172482978,
-   "dist_m": {
-    "gangnam": 686
-   }
+   "lat": 37.4918507,
+   "lon": 127.0271725
   },
   {
-   "id": "e9d8fc9d-f32a-412e-9284-5f34147c8ecf",
-   "name": "리앳필라테스",
+   "id": "05f7bd3a-3e56-4845-b9ae-db1c3305d5ed",
+   "name": "캐나다필라테스",
    "region": "seoul-gangnam",
    "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 서초구 사임당로 178",
-   "lat": 37.4921295160284,
-   "lon": 127.029094905752,
-   "dist_m": {
-    "gangnam": 660
-   }
+   "address": "서울특별시 강남구 강남대로94길 86",
+   "lat": 37.5006517,
+   "lon": 127.0341534
   },
   {
-   "id": "52c7ecd2-3ab4-466d-9391-a94b1093a69e",
-   "name": "고마워, 필라테스 (강남점)",
+   "id": "1b47d217-cfd5-4afe-b6ae-aa066c68fbf7",
+   "name": "플랭크 필라테스",
    "region": "seoul-gangnam",
    "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 서초구 사임당로 175",
-   "lat": 37.4929855751178,
-   "lon": 127.028676845368,
-   "dist_m": {
-    "gangnam": 561
-   }
+   "address": "서울특별시 강남구 테헤란로8길 22",
+   "lat": 37.4974178,
+   "lon": 127.0315962
   },
   {
-   "id": "11987496-2ed5-49ba-9236-5a99b161f7b6",
-   "name": "유어바레 강남본점",
+   "id": "3c0aa8d1-f908-44a9-ab85-c2087f7b0cef",
+   "name": "필라테스이즘 (강남구청점)",
    "region": "seoul-gangnam",
    "category": "필라테스·요가",
-   "purpose": "care",
-   "address": "서울특별시 강남구 강남대로116길 34",
-   "lat": 37.5066993305094,
-   "lon": 127.02679332498,
-   "dist_m": {
-    "gangnam": 973
-   }
+   "address": "서울특별시 서초구 강남대로51길 10",
+   "lat": 37.4912735,
+   "lon": 127.0292755
   },
   {
    "id": "9d1156a3-8baf-4df6-8f52-4bb436c69f74",
    "name": "윤앤필라테스",
    "region": "seoul-gangnam",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 서초구 사임당로 143",
-   "lat": 37.4918510928784,
-   "lon": 127.02522755304,
-   "dist_m": {
-    "gangnam": 723
-   }
+   "lat": 37.4918511,
+   "lon": 127.0252276
+  },
+  {
+   "id": "da471c27-b68f-45c8-935f-a1edc0e82daf",
+   "name": "필라테스이즘",
+   "region": "seoul-gangnam",
+   "category": "필라테스·요가",
+   "address": "서울특별시 서초구 강남대로51길 10",
+   "lat": 37.4912735,
+   "lon": 127.0292755
+  },
+  {
+   "id": "e9d8fc9d-f32a-412e-9284-5f34147c8ecf",
+   "name": "리앳필라테스",
+   "region": "seoul-gangnam",
+   "category": "필라테스·요가",
+   "address": "서울특별시 서초구 사임당로 178",
+   "lat": 37.4921295,
+   "lon": 127.0290949
+  },
+  {
+   "id": "0fe57eed-df59-446e-98fc-265c5c837d4d",
+   "name": "도아 필라테스",
+   "region": "seoul-gangnam",
+   "category": "필라테스·요가",
+   "address": "서울특별시 서초구 강남대로55길 9-11",
+   "lat": 37.4950851,
+   "lon": 127.027773
+  },
+  {
+   "id": "11987496-2ed5-49ba-9236-5a99b161f7b6",
+   "name": "유어바레 강남본점",
+   "region": "seoul-gangnam",
+   "category": "필라테스·요가",
+   "address": "서울특별시 강남구 강남대로116길 34",
+   "lat": 37.5066993,
+   "lon": 127.0267933
+  },
+  {
+   "id": "158a653d-ac85-4c5b-94bb-afddcec312d1",
+   "name": "르망필라테스",
+   "region": "seoul-gangnam",
+   "category": "필라테스·요가",
+   "address": "서울특별시 강남구 테헤란로33길 7",
+   "lat": 37.5022989,
+   "lon": 127.0392772
+  },
+  {
+   "id": "52c7ecd2-3ab4-466d-9391-a94b1093a69e",
+   "name": "고마워, 필라테스 (강남점)",
+   "region": "seoul-gangnam",
+   "category": "필라테스·요가",
+   "address": "서울특별시 서초구 사임당로 175",
+   "lat": 37.4929856,
+   "lon": 127.0286768
+  },
+  {
+   "id": "7c89fb63-438f-4706-8061-354a11bd4a18",
+   "name": "리디파인 필라테스 & PT 스튜디오",
+   "region": "seoul-gangnam",
+   "category": "필라테스·요가",
+   "address": "서울특별시 강남구 도곡로25길 31",
+   "lat": 37.49473,
+   "lon": 127.0406302
   },
   {
    "id": "d4949fcd-a074-4239-887a-7faf8724b102",
    "name": "지혜로운 필라테스",
    "region": "seoul-gangnam",
    "category": "필라테스·요가",
-   "purpose": "care",
    "address": "서울특별시 강남구 논현로85길 11",
-   "lat": 37.499002154309,
-   "lon": 127.036459608129,
-   "dist_m": {
-    "gangnam": 762
-   }
+   "lat": 37.4990022,
+   "lon": 127.0364596
+  },
+  {
+   "id": "fd5b073b-d4e6-478f-9dd3-577b1fc16c2e",
+   "name": "이너모션필라테스&PT",
+   "region": "seoul-gangnam",
+   "category": "필라테스·요가",
+   "address": "서울특별시 강남구 도곡로 120",
+   "lat": 37.4898308,
+   "lon": 127.0335491
   }
  ]
 }

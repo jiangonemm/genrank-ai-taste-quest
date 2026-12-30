@@ -22,7 +22,7 @@ def path_of(station, purpose):
 
 
 def near_shops(cat, station, cats):
-    """Shops the page can draw: checked location within NEAR_M, mentioned by an AI.
+    """Shops the page can draw: a location within NEAR_M, mentioned by an AI.
     A shop named under two questions counts once, as in shops() in index.html."""
     def home(shop):
         both = [(c, s["mentions_4w"]) for c in cats for s in c["shops"] if s["id"] == shop["id"]]

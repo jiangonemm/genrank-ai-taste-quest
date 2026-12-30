@@ -5,8 +5,11 @@ Usage (all four districts; add names such as seoul-seongdong to refresh only tho
   GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py
 
 The key is read only from the environment and never written to disk.
-Shop locations come from data/verified-coords.json (public data, checked by
-hand), so a refresh does not lose them. To apply that file again without
+Shop locations come from data/verified-coords.json, which holds public data only.
+To match all shops again, new ones included, give the public shop file (locate.py
+says where to get it):
+  GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --places=서울.csv
+Without --places the saved locations are used. To apply them again without
 calling GenRank (no key needed):
   python3 scripts/fetch_data.py --coords-only
 To refresh only the quotes, weekly counts and positions of the shops already in
@@ -17,7 +20,7 @@ measurement week and source credit.
 """
 import json, math, os, sys, time, urllib.error, urllib.request
 
-import build_pages, evidence
+import build_pages, evidence, locate
 
 BASE = "https://www.genrank.com/api/v2"
 # GenRank district -> the name it uses in its questions, the data file, and its stations.
@@ -47,7 +50,7 @@ LEAVES = {  # leaf key -> (label, purpose)
     "services-beauty-spa": ("마사지·스파", "care"),
     "services-fitness-yoga": ("필라테스·요가", "care"),
 }
-TOP_N = 30          # most-mentioned shops kept per leaf, besides those with a checked location
+TOP_N = 30          # most-mentioned shops kept per leaf, besides those with a location
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 COORDS = os.path.join(DATA_DIR, "verified-coords.json")
 
@@ -98,12 +101,12 @@ def haversine_m(a_lat, a_lon, b_lat, b_lon):
 def apply_verified_coords(snapshot):
     """Set locations from data/verified-coords.json and clear all others.
 
-    The site draws only from shops with a location, so an unchecked geocoder
-    guess must not get in. Shops not in the file keep no location.
+    The site draws only from shops with a location, so a geocoder guess must
+    not get in. Shops not in the file keep no location.
     """
     with open(COORDS, encoding="utf-8") as f:
         verified = json.load(f)
-    by_id = {s["id"]: s for s in verified["shops"] if s.get("region", "seoul-mapo") == snapshot["region"]}
+    by_id = {s["id"]: s for s in verified["shops"] if s["region"] == snapshot["region"]}
     used = set()
     for cat in snapshot["categories"]:
         for shop in cat["shops"]:
@@ -121,7 +124,7 @@ def apply_verified_coords(snapshot):
 
 
 def keep(shops, located):
-    """The TOP_N most-mentioned shops, plus every mentioned shop whose location was checked.
+    """The TOP_N most-mentioned shops, plus every mentioned shop with a location.
 
     GenRank does not list shops by mentions, so taking its first 30 would swap half of
     them every week and lose shops that can be drawn.
@@ -129,6 +132,19 @@ def keep(shops, located):
     shops = sorted((s for s in shops if s["mentions_4w"]),
                    key=lambda s: (-s["mentions_4w"], -s["models_agreeing"], s["name"]))
     return [s for i, s in enumerate(shops) if i < TOP_N or s["id"] in located]
+
+
+def save_locations(region, found):
+    """Replace this district's entries in data/verified-coords.json."""
+    with open(COORDS, encoding="utf-8") as f:
+        saved = json.load(f)
+    saved["note"] = ("Matched by exact shop name to the public file only; no map service used. "
+                     "Addresses can be out of date and opening status is not checked.")
+    saved["checked"] = time.strftime("%Y-%m-%d")
+    saved["shops"] = [s for s in saved["shops"] if s.get("region", "seoul-mapo") != region] + found
+    with open(COORDS, "w", encoding="utf-8") as f:
+        json.dump(saved, f, ensure_ascii=False, indent=1)
+    print(region, "locations matched:", len(found))
 
 
 def write_snapshot(snapshot):
@@ -166,11 +182,13 @@ def main():
             add_evidence(snapshot, key, model_names)
             write_snapshot(snapshot)
         return
+    places = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--places=")), None)
+    rows = locate.read_rows(places) if places else None
     for region in chosen:
-        refresh(region, key, models, model_names)
+        refresh(region, key, models, model_names, rows)
 
 
-def refresh(region, key, models, model_names):
+def refresh(region, key, models, model_names, rows=None):
     stations = REGIONS[region]["stations"]
     snapshot = {
         "source": "GenRank.com",
@@ -182,8 +200,6 @@ def refresh(region, key, models, model_names):
                      for k, v in stations.items()},
         "categories": [],
     }
-    with open(COORDS, encoding="utf-8") as f:
-        located = {s["id"] for s in json.load(f)["shops"]}
     for leaf, (label, purpose) in LEAVES.items():
         d = get(f"/questions/{leaf}--{region}/results?language=ko", key)
         cells = d.get("cells_4w", {}).get("cells", [])
@@ -215,7 +231,6 @@ def refresh(region, key, models, model_names):
                 "station_hint": next((s for s, v in stations.items()
                                       if any(h in ent["name"] for h in v["hints"])), None),
             })
-        shops = keep(shops, located)
         snapshot["categories"].append({
             "leaf": leaf, "label": label, "purpose": purpose,
             "question": d["question"]["text"], "week_start": d.get("week_start"),
@@ -223,9 +238,14 @@ def refresh(region, key, models, model_names):
             "genrank_url": f"https://www.genrank.com/ko-kr/q/{leaf}--{region}",
             "shops": shops,
         })
-        print(leaf, "week", d.get("week_start"), "entities", len(d.get("entities", [])),
-              "kept", len(shops))
+        print(leaf, "week", d.get("week_start"), "entities", len(d.get("entities", [])))
         time.sleep(65 / per_minute)
+    if rows:
+        save_locations(region, locate.locate(rows, region, snapshot["categories"], stations, haversine_m))
+    with open(COORDS, encoding="utf-8") as f:
+        located = {s["id"] for s in json.load(f)["shops"]}
+    for cat in snapshot["categories"]:
+        cat["shops"] = keep(cat["shops"], located)
     apply_verified_coords(snapshot)
     write_snapshot(snapshot)  # kept even if the longer step below fails; then run --evidence-only
     add_evidence(snapshot, key, model_names)

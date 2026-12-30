@@ -2,7 +2,7 @@
  "source": "GenRank.com",
  "region": "seoul-seodaemun",
  "region_label": "신촌",
- "fetched_at": "2026-12-28T13:08:28Z",
+ "fetched_at": "2026-12-30T04:43:31Z",
  "panel": [
   "GPT-6 Luna",
   "Naver AI Briefing",
@@ -475,8 +475,8 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5581134188735,
-     "lon": 126.934628742585,
+     "lat": 37.5581134,
+     "lon": 126.9346287,
      "address": "서울특별시 서대문구 연세로7안길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -590,8 +590,8 @@
      "mentions_4w": 7,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5562125342758,
-     "lon": 126.935026513892,
+     "lat": 37.5562125,
+     "lon": 126.9350265,
      "address": "서울특별시 서대문구 연세로5다길 5",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -875,8 +875,8 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5570339108953,
-     "lon": 126.937753336065,
+     "lat": 37.5570339,
+     "lon": 126.9377533,
      "address": "서울특별시 서대문구 연세로4길 12",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -1290,8 +1290,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5571949000318,
-     "lon": 126.935534952864,
+     "lat": 37.5571949,
+     "lon": 126.935535,
      "address": "서울특별시 서대문구 연세로5가길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -1404,13 +1404,13 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5582306673003,
-     "lon": 126.934843677498,
+     "lat": 37.5582307,
+     "lon": 126.9348437,
      "address": "서울특별시 서대문구 연세로7안길 34-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
-      "sinchon": 390
+      "sinchon": 391
      },
      "weekly": [
       [
@@ -1644,8 +1644,8 @@
      "mentions_4w": 4,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5575730270507,
-     "lon": 126.935002697305,
+     "lat": 37.557573,
+     "lon": 126.9350027,
      "address": "서울특별시 서대문구 연세로5나길 30-16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -1923,11 +1923,14 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5558356,
+     "lon": 126.9377996,
+     "address": "서울특별시 서대문구 신촌로 109",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 110
+     },
      "weekly": [
       [
        1,
@@ -2085,11 +2088,14 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.556825,
+     "lon": 126.9345846,
+     "address": "서울특별시 서대문구 연세로5다길 22-8",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 279
+     },
      "weekly": [
       [
        1,
@@ -2156,11 +2162,14 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.556519,
+     "lon": 126.9353205,
+     "address": "서울특별시 서대문구 연세로5길 30",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 209
+     },
      "weekly": [
       [
        1,
@@ -2511,8 +2520,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5558708583443,
-     "lon": 126.936316993929,
+     "lat": 37.5558709,
+     "lon": 126.936317,
      "address": "서울특별시 서대문구 신촌로 87-8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -2967,11 +2976,14 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5590424,
+     "lon": 126.9362917,
+     "address": "서울특별시 서대문구 연세로11길 10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 439
+     },
      "weekly": [
       [
        1,
@@ -3048,11 +3060,14 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5584037,
+     "lon": 126.9382275,
+     "address": "서울특별시 서대문구 명물길 33",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 382
+     },
      "weekly": [
       [
        1,
@@ -3291,11 +3306,14 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5584037,
+     "lon": 126.9382275,
+     "address": "서울특별시 서대문구 명물길 33",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 382
+     },
      "weekly": [
       [
        1,
@@ -3373,8 +3391,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.557402301889,
-     "lon": 126.935851667823,
+     "lat": 37.5574023,
+     "lon": 126.9358517,
      "address": "서울특별시 서대문구 연세로5가길 16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -3497,8 +3515,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5575644259225,
-     "lon": 126.935749669953,
+     "lat": 37.5575644,
+     "lon": 126.9357497,
      "address": "서울특별시 서대문구 연세로7길 17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -3621,8 +3639,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5534478047619,
-     "lon": 126.937496027091,
+     "lat": 37.5534478,
+     "lon": 126.937496,
      "address": "서울특별시 마포구 백범로 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -3720,6 +3738,2163 @@
         }
        ],
        "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "5435faa7-611a-4905-8396-f5c255b9e566",
+     "name": "우동가조쿠 신촌점",
+     "slug": "우동가조쿠-신촌점-seoul-seodaemun",
+     "models_agreeing": 2,
+     "model_names": [
+      "GPT-6 Luna",
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "contested",
+     "lat": 37.5572035,
+     "lon": 126.934788,
+     "address": "서울특별시 서대문구 연세로5나길 30-6",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 298
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      35,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-27",
+       "line": "우동: 우동가조쿠 신촌점 — 매일 면을 뽑는 사누키 우동집.",
+       "full": "우동: 우동가조쿠 신촌점 — 매일 면을 뽑는 사누키 우동집.",
+       "sources": [
+        {
+         "title": "담산 신촌본점 - 신촌 등갈비, 등갈비찜 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=ZJqQVlkw2H6m"
+        },
+        {
+         "title": "청화원 - 신촌 딤섬, 우육면 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=4BxGZbO8eADg"
+        },
+        {
+         "title": "우동가조쿠 신촌점 - 신촌 우동, 붓가케우동 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=CCrLhEYxX9ln"
+        },
+        {
+         "title": "소코아 신촌점 - 신촌 카레, 냉우동 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=HOKKGdTdwLDe"
+        },
+        {
+         "title": "베지나랑 신촌 - 이대 비건 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=3AgzI1FMnKZn"
+        }
+       ],
+       "sources_total": 5
+      },
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "쫄깃한 우동 면발이 강점이며, 해장용으로 꼽히는 토마토육육우동 같은 메뉴도 있어요.",
+       "full": "우동가조쿠 신촌점: 쫄깃한 우동 면발이 강점이며, 해장용으로 꼽히는 토마토육육우동 같은 메뉴도 있어요. (서대문구 연세로5나길 30-6)",
+       "sources": [
+        {
+         "title": "신촌 맛집 베스트 10 현지 후기 기반 추천 | 식신",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/9875"
+        },
+        {
+         "title": "6 Restaurants in Sinchon with 'Unchanging Taste'",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?t=458&v=6k0aHpVT2xc"
+        },
+        {
+         "title": "도합 신촌 10년차 커플이 추천하는 신촌 찐 맛집, 술집 리스트 방출(내돈내산) : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/PostView.nhn?blogId=hungry1389&logNo=224083156628&redirect=Dlog&widgetTypeCall=true"
+        },
+        {
+         "title": "믿고먹는 풍자픽 맛집! 또간집 신촌편 리스트 총정리 (가격, 근황) < 숙소&맛집 < 기사본문 - 여행톡톡",
+         "domain": "tourtoctoc.com",
+         "url": "https://www.tourtoctoc.com/news/articleView.html?idxno=239"
+        },
+        {
+         "title": "신촌 맛집 베스트10 추천 2025 플레이스 맛집",
+         "domain": "jdblue2022.tistory.com",
+         "url": "https://jdblue2022.tistory.com/entry/%EC%8B%A0%EC%B4%8C-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B810"
+        },
+        {
+         "title": "연대 졸업생이 정리하는 신촌 맛집 연대생의 신촌 또간집 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/teethofwisdom/223468762291"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "614ea9be-2d7f-4f87-a093-661d6d7e24cd",
+     "name": "호코 신촌점",
+     "slug": "호코-신촌점-seoul-seodaemun",
+     "models_agreeing": 2,
+     "model_names": [
+      "Naver AI Briefing",
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "contested",
+     "lat": 37.5586652,
+     "lon": 126.9385895,
+     "address": "서울특별시 서대문구 명물길 41",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 419
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      35,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-13",
+       "line": "호코 신촌점은 등심과 안심을 함께 맛볼 수 있는 로스히레카츠와 라멘 세트가 합리적입니다.",
+       "full": "호코 신촌점은 등심과 안심을 함께 맛볼 수 있는 로스히레카츠와 라멘 세트가 합리적입니다.",
+       "sources": [
+        {
+         "title": "신촌역 맛집 호코 신촌점, 직장인 점심부터 데이트 맛집까지 추천하는 일본식 돈카츠와 라멘",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/haeonlog_/224513800927"
+        },
+        {
+         "title": "신촌 맛집 연말 데이트 코스 아마 신촌본점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/mywhayoung/224507125829"
+        },
+        {
+         "title": "[신촌 맛집] 매운갈비찜 안주에 술 한잔 하기 좋은 술집 '소신이쏘' 내돈내산",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/eodus0712/224508950992"
+        },
+        {
+         "title": "서울 신촌 맛집 추천 치히로 신촌직영점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jh1989j/224501409736"
+        },
+        {
+         "title": "[신촌 맛집] 7년째 방문 중인 찐 단골집 |  신촌부추곱창 내돈내산 솔직후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/eunmochan/224490273981"
+        },
+        {
+         "title": "서울 신촌역 데이트 놀거리 가볼만한곳 연세대 맛집 왕건카레",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/lv5photo/224479099962"
+        }
+       ],
+       "sources_total": 9
+      },
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "호코 신촌점\n호코 신촌점",
+       "sources": [
+        {
+         "title": "왕건카레 신촌본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2092406503?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "쭈탄",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2033917396?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "댄싱홍콩 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1198813653?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "호코 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2005534342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오늘의샤브 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2033518177?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "상무초밥 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2099892736?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "77f0b5aa-25c8-465b-860e-a60d428d90ad",
+     "name": "기꾸스시",
+     "slug": "기꾸스시-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5568161,
+     "lon": 126.934777,
+     "address": "서울특별시 서대문구 연세로5길 26-17",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 266
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      35,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "두툼한 회 식감을 좋아한다면 고려해볼 만합니다.",
+       "full": "기꾸스시: 두툼한 회 식감을 좋아한다면 고려해볼 만합니다.",
+       "sources": [
+        {
+         "title": "신촌역 맛집 추천 코스 해산물부터 혼밥까지 TOP ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12394"
+        },
+        {
+         "title": "2026년 신촌 추천 식당 (3월 업데이트)| Trip Moments",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/poi-sinchon-99799-restaurant-993134/"
+        },
+        {
+         "title": "신촌역 데이트 맛집 분위기·메뉴별 추천 TOP 4",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12424"
+        },
+        {
+         "title": "신촌 맛집 추천 노포·가성비·초밥 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/15003"
+        },
+        {
+         "title": "2026 신촌",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/poi-sinchon-25447816/"
+        },
+        {
+         "title": "신촌 가성비 맛집, 현지인 추천 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/14968"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "7808c8f1-341b-48bb-a0d0-e6fd82d205b9",
+     "name": "가미분식",
+     "slug": "가미분식-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5586507,
+     "lon": 126.9459574,
+     "address": "서울특별시 서대문구 이화여대8길 2",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 887
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": "오래된 노포 식당으로는 1975년부터 운영된 가미분식 등이 있으며, 우동이나 주먹밥을 맛볼 수 있습니다。",
+       "full": "오래된 노포 식당으로는 1975년부터 운영된 가미분식 등이 있으며, 우동이나 주먹밥을 맛볼 수 있습니다。",
+       "sources": [
+        {
+         "title": "신촌 맛집 연말 데이트 코스 아마 신촌본점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/mywhayoung/224507125829"
+        },
+        {
+         "title": "서울 신촌 맛집 추천 치히로 신촌직영점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jh1989j/224501409736"
+        },
+        {
+         "title": "신촌 맛집 추천 유닭스토리 솔직 후기, 특제 양념장 & 모듬사리·죽 필수 코스 (신촌 주차꿀팁까지)",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/hdkhooc/224506081201"
+        },
+        {
+         "title": "신촌 맛집 4곳, 1988년 수제비부터 이대 앞 노포 우동·신촌역 만두까지",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jaeyong2011/224528195852"
+        },
+        {
+         "title": "신촌역 맛집 추천 리스트",
+         "domain": "rockpin.ai",
+         "url": "https://rockpin.ai/ko-kr/%EC%8B%A0%EC%B4%8C%EC%97%AD/%EB%A7%9B%EC%A7%91"
+        },
+        {
+         "title": "신촌역 맛집 15곳",
+         "domain": "matdori.apporbit.co.kr",
+         "url": "https://matdori.apporbit.co.kr/station/seoul-sinchon"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "0b8d22f9-bff8-41bb-9878-ea258672e1d5",
+     "name": "김광석신촌칼국수",
+     "slug": "김광석신촌칼국수-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5556743,
+     "lon": 126.9394521,
+     "address": "서울특별시 마포구 신촌로 124",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 231
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "샤브샤브 · 오늘의샤브 신촌점, 김광석신촌칼국수 · 1인 냄비 샤브샤브, 칼국수/볶음밥 포함 · 혼밥, 깔끔한 식사 선호",
+       "sources": [
+        {
+         "title": "서울 신촌역 데이트 놀거리 가볼만한곳 연세대 맛집 왕건카레",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/lv5photo/224479099962"
+        },
+        {
+         "title": "신촌 맛집 추천 BEST 5(+신촌역·점심·저녁)",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/sjk88000/224499656051"
+        },
+        {
+         "title": "[틈만 나면 맛집] 신촌 형제식당, 비가 추천한 백반 맛집! 폭탄계란찜까지 유명한 한식 맛집",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/broncolor/224491008594"
+        },
+        {
+         "title": "서강대맛집 혼밥으로 즐기기 좋은 오늘의샤브 신촌점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/ssodaram/224505548127"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "86bd1b67-4754-4adf-918c-c203f30b7f27",
+     "name": "남도가는길 김형순",
+     "slug": "남도가는길-김형순-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5532042,
+     "lon": 126.9368964,
+     "address": "서울특별시 마포구 백범로 18",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 214
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "남도가는길 김형순\n남도가는길 김형순",
+       "sources": [
+        {
+         "title": "미도인 신촌",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1679026287?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "머노까머나 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/12791076?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "왕건카레 신촌본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2092406503?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "훠궈먹고 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2014993701?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "쭈탄",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2033917396?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "댄싱홍콩 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1198813653?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "1ae00218-0715-42bd-a8f3-d5101250f20e",
+     "name": "대파곱창",
+     "slug": "대파곱창-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5574109,
+     "lon": 126.93515,
+     "address": "서울특별시 서대문구 연세로5가길 28",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 298
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "대파곱창\n추천 포인트: 대파김치와 특제소스를 곁들인 곱창구이와 라곱면(7,000원) 등이 있어요.\n가격대·영업시간 : 3만~4만 원대 / 매일 15:00~익일 00:30",
+       "sources": [
+        {
+         "title": "연대생들은 다 알고 있는 맛집 모음 신촌은 맛집이 너무 많아서 어디 갈지 고민되는데 이 ...",
+         "domain": "facebook.com",
+         "url": "https://www.facebook.com/seoulplanets/posts/%EC%97%B0%EB%8C%80%EC%83%9D%EB%93%A4%EC%9D%80-%EB%8B%A4-%EC%95%8C%EA%B3%A0-%EC%9E%88%EB%8A%94-%EB%A7%9B%EC%A7%91-%EB%AA%A8%EC%9D%8C-%EC%8B%A0%EC%B4%8C%EC%9D%80-%EB%A7%9B%EC%A7%91%EC%9D%B4-%EB%84%88%EB%AC%B4-%EB%A7%8E%EC%95%84%EC%84%9C-%EC%96%B4%EB%94%94-%EA%B0%88%EC%A7%80-%EA%B3%A0%EB%AF%BC%EB%90%98%EB%8A%94%EB%8D%B0-%EC%9D%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8%EB%A7%8C-%EC%A0%80%EC%9E%A5%ED%95%B4%EB%86%94%EB%8F%84-%EB%8B%B9%EB%B6%84%EA%B0%84-%EC%8B%9D%EB%8B%B9-%EA%B3%A0%EB%AF%BC-%EB%81%9D-%EC%97%B0%EB%8C%80%EC%83%9D-%EC%B6%94%EC%B2%9C-%EB%A7%9B/1339107028417122/"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "5be24ce5-0cce-48cc-a97c-5ae56f48da5b",
+     "name": "돈뼈공방",
+     "slug": "돈뼈공방-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5590147,
+     "lon": 126.9351712,
+     "address": "서울특별시 서대문구 연세로11길 30",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 459
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "돈뼈공방\n추천 포인트: 10시간 이상 끓여낸 국물과 뼈찜·해장국·감자탕이 특징이며, 맑은뼈해장국(10,000원)이나 공방 매콤뼈찜(35,000원) 등을 즐길 수 있어요.\n가격대·영업시간 : 1만~2만 원대 / 매일 11:00~22:30",
+       "sources": [
+        {
+         "title": "연대생들은 다 알고 있는 맛집 모음 신촌은 맛집이 너무 많아서 어디 갈지 고민되는데 이 ...",
+         "domain": "facebook.com",
+         "url": "https://www.facebook.com/seoulplanets/posts/%EC%97%B0%EB%8C%80%EC%83%9D%EB%93%A4%EC%9D%80-%EB%8B%A4-%EC%95%8C%EA%B3%A0-%EC%9E%88%EB%8A%94-%EB%A7%9B%EC%A7%91-%EB%AA%A8%EC%9D%8C-%EC%8B%A0%EC%B4%8C%EC%9D%80-%EB%A7%9B%EC%A7%91%EC%9D%B4-%EB%84%88%EB%AC%B4-%EB%A7%8E%EC%95%84%EC%84%9C-%EC%96%B4%EB%94%94-%EA%B0%88%EC%A7%80-%EA%B3%A0%EB%AF%BC%EB%90%98%EB%8A%94%EB%8D%B0-%EC%9D%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8%EB%A7%8C-%EC%A0%80%EC%9E%A5%ED%95%B4%EB%86%94%EB%8F%84-%EB%8B%B9%EB%B6%84%EA%B0%84-%EC%8B%9D%EB%8B%B9-%EA%B3%A0%EB%AF%BC-%EB%81%9D-%EC%97%B0%EB%8C%80%EC%83%9D-%EC%B6%94%EC%B2%9C-%EB%A7%9B/1339107028417122/"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "334453f0-8464-4507-a503-07c38aeef39c",
+     "name": "등촌샤브칼국수 신촌점",
+     "slug": "등촌샤브칼국수-신촌점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5589545,
+     "lon": 126.9406378,
+     "address": "서울특별시 서대문구 신촌역로 43",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 536
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "등촌샤브칼국수 신촌점\n등촌샤브칼국수 신촌점",
+       "sources": [
+        {
+         "title": "왕건카레 신촌본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2092406503?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "댄싱홍콩 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1198813653?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "샤브온미 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2075562743?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "멘츠루 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1230364563?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "유닭스토리 닭한마리 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/13440707?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "등촌샤브칼국수 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1969187632?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "38bdc0b4-4e65-454a-a319-87a9eabc2302",
+     "name": "라구식당",
+     "slug": "라구식당-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5592417,
+     "lon": 126.9384419,
+     "address": "서울특별시 서대문구 연세로 42-24",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 476
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-06",
+       "line": "파스타·데이트: 라구식당 — 라구파스타와 라자냐가 유명한 골목 식당이에요.",
+       "full": "파스타·데이트: 라구식당 — 라구파스타와 라자냐가 유명한 골목 식당이에요.",
+       "sources": [
+        {
+         "title": "신촌역 맛집 순위 TOP 10, 추천 190곳",
+         "domain": "eatrank.co.kr",
+         "url": "https://eatrank.co.kr/%EC%8B%A0%EC%B4%8C%EC%97%AD-%EB%A7%9B%EC%A7%91"
+        },
+        {
+         "title": "카츠업 - 신촌 카츠, 돈까스 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=AhrEbNqlLWwG"
+        },
+        {
+         "title": "정육면체 신촌점 메뉴·가격·영업시간",
+         "domain": "eatrank.co.kr",
+         "url": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%A0%95%EC%9C%A1%EB%A9%B4%EC%B2%B4-%EC%8B%A0%EC%B4%8C%EC%A0%90"
+        },
+        {
+         "title": "라구식당 - 신촌 뇨끼, 라자냐 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=zb0GnlpHGK11"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "2304dc55-2036-4308-91c5-303e6bd4424a",
+     "name": "마더린러 베이글",
+     "slug": "마더린러-베이글-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5583171,
+     "lon": 126.9453691,
+     "address": "서울특별시 서대문구 이화여대5길 5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 824
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-13",
+       "line": "가볍게 브런치나 베이글 샌드위치 먹고 싶을 때 좋아요.",
+       "full": "마더린러 베이글 — 가볍게 브런치나 베이글 샌드위치 먹고 싶을 때 좋아요. 이대 쪽이라 신촌역에서는 조금 걸어요. (matple.com)",
+       "sources": [
+        {
+         "title": "고삼이 | 서울 공식 관광정보 웹사이트",
+         "domain": "stage-kr.visitseoul.net",
+         "url": "https://stage-kr.visitseoul.net/restaurants/GosameSinchon/KOP658741"
+        },
+        {
+         "title": "담산 신촌본점 - 신촌 등갈비, 등갈비찜 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=ZJqQVlkw2H6m"
+        },
+        {
+         "title": "신촌역 맛집 순위 TOP 10, 추천 190곳",
+         "domain": "eatrank.co.kr",
+         "url": "https://eatrank.co.kr/%EC%8B%A0%EC%B4%8C%EC%97%AD-%EB%A7%9B%EC%A7%91"
+        },
+        {
+         "title": "신촌역 맛집 추천 TOP 20 — 경의중앙선 | 맛플",
+         "domain": "matple.com",
+         "url": "https://matple.com/station/%EC%8B%A0%EC%B4%8C%EC%97%AD-%EA%B2%BD%EC%9D%98%EC%A4%91%EC%95%99%EC%84%A0"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "3949b566-021f-425c-8d0f-6fa870df0b33",
+     "name": "비아 메렝게",
+     "slug": "비아-메렝게-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5586289,
+     "lon": 126.9381029,
+     "address": "서울특별시 서대문구 명물길 27-18",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 403
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "비아메렝게: 타코(2pcs 9,500원대), 과카몰레(11,000원) 등과 함께 맥주·마가리타를 곁들이기 좋아요.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "ba9f1c54-a9e4-4aa6-bb9d-a9aa0188ec71",
+     "name": "비아37",
+     "slug": "비아37-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5589652,
+     "lon": 126.9441463,
+     "address": "서울특별시 서대문구 이화여대길 77-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 766
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": "화덕피자와 생면·건면 파스타 위주로 데이트나 조용한 식사에 어울려요.",
+       "full": "비아37: 화덕피자와 생면·건면 파스타 위주로 데이트나 조용한 식사에 어울려요. 월~토 11:30~21:00(브레이크타임 14:30~17:00).",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "dd9f9462-30a1-43c7-b2bf-293484fd8641",
+     "name": "산장물갈비",
+     "slug": "산장물갈비-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5579363,
+     "lon": 126.9246806,
+     "address": "서울특별시 마포구 양화로19길 2",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 1124
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "산장물갈비\n산장물갈비",
+       "sources": [
+        {
+         "title": "왕건카레 신촌본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2092406503?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "댄싱홍콩 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1198813653?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "샤브온미 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2075562743?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "멘츠루 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1230364563?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "유닭스토리 닭한마리 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/13440707?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "등촌샤브칼국수 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1969187632?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "d3d52d9b-d2ea-42d3-9c3e-1339e3e96175",
+     "name": "상무초밥 신촌점",
+     "slug": "상무초밥-신촌점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5585748,
+     "lon": 126.9381708,
+     "address": "서울특별시 서대문구 명물길 37",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 398
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "상무초밥 신촌점\n상무초밥 신촌점",
+       "sources": [
+        {
+         "title": "왕건카레 신촌본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2092406503?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "쭈탄",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2033917396?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "댄싱홍콩 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1198813653?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "호코 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2005534342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오늘의샤브 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2033518177?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "상무초밥 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2099892736?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "fdcae581-9fae-4da9-b8a0-2cbda6212ade",
+     "name": "송준옥",
+     "slug": "송준옥-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5582668,
+     "lon": 126.9350587,
+     "address": "서울특별시 서대문구 연세로7안길 34-4",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 386
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "송준옥: 깔끔한 국물 스타일의 뼛국 계열 국밥집으로, 뼈국(9,000원)과 특(12,000원) 구성이 있어요. 월~금 12:00~20:00 운영.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "65bec0c0-76f3-4f1c-8b85-cc7d96c57ca4",
+     "name": "아소비바",
+     "slug": "아소비바-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5588706,
+     "lon": 126.9352958,
+     "address": "서울특별시 서대문구 연세로11길 27",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 440
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "부드러운 안심과 풍미 있는 특등심카츠 등 돈까스를 깔끔하게 즐길 수 있어요.",
+       "full": "아소비바: 부드러운 안심과 풍미 있는 특등심카츠 등 돈까스를 깔끔하게 즐길 수 있어요. (서대문구 연세로11길 27)",
+       "sources": [
+        {
+         "title": "신촌 맛집 베스트 10 현지 후기 기반 추천 | 식신",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/9875"
+        },
+        {
+         "title": "6 Restaurants in Sinchon with 'Unchanging Taste'",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?t=458&v=6k0aHpVT2xc"
+        },
+        {
+         "title": "도합 신촌 10년차 커플이 추천하는 신촌 찐 맛집, 술집 리스트 방출(내돈내산) : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/PostView.nhn?blogId=hungry1389&logNo=224083156628&redirect=Dlog&widgetTypeCall=true"
+        },
+        {
+         "title": "믿고먹는 풍자픽 맛집! 또간집 신촌편 리스트 총정리 (가격, 근황) < 숙소&맛집 < 기사본문 - 여행톡톡",
+         "domain": "tourtoctoc.com",
+         "url": "https://www.tourtoctoc.com/news/articleView.html?idxno=239"
+        },
+        {
+         "title": "신촌 맛집 베스트10 추천 2025 플레이스 맛집",
+         "domain": "jdblue2022.tistory.com",
+         "url": "https://jdblue2022.tistory.com/entry/%EC%8B%A0%EC%B4%8C-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B810"
+        },
+        {
+         "title": "연대 졸업생이 정리하는 신촌 맛집 연대생의 신촌 또간집 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/teethofwisdom/223468762291"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "1442b872-66c1-4999-9250-cb9a4afac47e",
+     "name": "온방샤브칼국수",
+     "slug": "온방샤브칼국수-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5570419,
+     "lon": 126.9359086,
+     "address": "서울특별시 서대문구 연세로5나길 6",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 231
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "따끈한 국물에 가성비 좋은 점심으로 소개됩니다.",
+       "full": "온방샤브칼국수: 따끈한 국물에 가성비 좋은 점심으로 소개됩니다.",
+       "sources": [
+        {
+         "title": "신촌역 맛집 추천 코스 해산물부터 혼밥까지 TOP ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12394"
+        },
+        {
+         "title": "2026년 신촌 추천 식당 (3월 업데이트)| Trip Moments",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/poi-sinchon-99799-restaurant-993134/"
+        },
+        {
+         "title": "신촌역 데이트 맛집 분위기·메뉴별 추천 TOP 4",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12424"
+        },
+        {
+         "title": "신촌 맛집 추천 노포·가성비·초밥 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/15003"
+        },
+        {
+         "title": "2026 신촌",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/poi-sinchon-25447816/"
+        },
+        {
+         "title": "신촌 가성비 맛집, 현지인 추천 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/14968"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "98129644-bb43-41ed-b049-164d3326f7ba",
+     "name": "완차이",
+     "slug": "완차이-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5587196,
+     "lon": 126.9393704,
+     "address": "서울특별시 서대문구 명물길 50-7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 453
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": "매콤한 홍콩식 홍합볶음으로 입소문 난 중식당이에요 (서울 서대문구 명물길 50-7 1층).",
+       "full": "완차이: 매콤한 홍콩식 홍합볶음으로 입소문 난 중식당이에요 (서울 서대문구 명물길 50-7 1층).",
+       "sources": [
+        {
+         "title": "연대 졸업생이 정리하는 신촌 맛집 연대생의 신촌 또간집 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/teethofwisdom/223468762291"
+        },
+        {
+         "title": "신촌 맛집 베스트10 추천 2025 플레이스 맛집",
+         "domain": "jdblue2022.tistory.com",
+         "url": "https://jdblue2022.tistory.com/entry/%EC%8B%A0%EC%B4%8C-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B810"
+        },
+        {
+         "title": "2026 신촌에서 꼭 가봐야 할 맛집 36곳을 소개합니다. 오랜 시간 자리를 지켜온 노포부터 ...",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/p/DcvTzIJgc4D/"
+        },
+        {
+         "title": "신촌역 맛집 Top100",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EC%8B%A0%EC%B4%8C%EC%97%AD"
+        },
+        {
+         "title": "신촌 맛집 베스트 10 현지 후기 기반 추천 | 식신",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/9875"
+        },
+        {
+         "title": "6 Restaurants in Sinchon with 'Unchanging Taste'",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?t=458&v=6k0aHpVT2xc"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "2308a4f1-b81a-4f6f-a37f-5df4a7bd881f",
+     "name": "월계수식당 신촌홍대점",
+     "slug": "월계수식당-신촌홍대점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5566891,
+     "lon": 126.9333172,
+     "address": "서울특별시 서대문구 신촌로 61-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 362
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-20",
+       "line": "돈까스, 볶음밥, 짬뽕국을 한 번에 먹을 수 있는 세트가 든든한 편이에요(돈까스·볶음밥·짬뽕국 조합).",
+       "full": "월계수식당 신촌홍대점: 돈까스, 볶음밥, 짬뽕국을 한 번에 먹을 수 있는 세트가 든든한 편이에요(돈까스·볶음밥·짬뽕국 조합).",
+       "sources": [
+        {
+         "title": "신촌 가성비 맛집, 현지인 추천 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/14968"
+        },
+        {
+         "title": "신촌 맛집 추천 노포·가성비·초밥 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/15003"
+        },
+        {
+         "title": "신촌 맛집 베스트 10 현지인 추천·분위기/가성비별 ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12395"
+        },
+        {
+         "title": "2026년 신촌 추천 식당 (3월 업데이트)| Trip Moments",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/poi-sinchon-99799-restaurant-993134/"
+        },
+        {
+         "title": "신촌 맛집 베스트 10 현지 후기 기반 추천",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/9875"
+        },
+        {
+         "title": "신촌역 맛집 추천 코스 해산물부터 혼밥까지 TOP ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12394"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "523f22de-96ef-4fda-a071-2e5f5bb7e377",
+     "name": "유닭스토리",
+     "slug": "유닭스토리-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5570788,
+     "lon": 126.9373798,
+     "address": "서울특별시 서대문구 연세로4길 7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 220
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": "닭한마리 전문점으로는 유닭스토리가 있으며, 맑은 국물과 특제 양념 조합이 특징입니다 。",
+       "full": "닭한마리 전문점으로는 유닭스토리가 있으며, 맑은 국물과 특제 양념 조합이 특징입니다 。",
+       "sources": [
+        {
+         "title": "신촌 맛집 연말 데이트 코스 아마 신촌본점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/mywhayoung/224507125829"
+        },
+        {
+         "title": "서울 신촌 맛집 추천 치히로 신촌직영점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jh1989j/224501409736"
+        },
+        {
+         "title": "신촌 맛집 추천 유닭스토리 솔직 후기, 특제 양념장 & 모듬사리·죽 필수 코스 (신촌 주차꿀팁까지)",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/hdkhooc/224506081201"
+        },
+        {
+         "title": "신촌 맛집 4곳, 1988년 수제비부터 이대 앞 노포 우동·신촌역 만두까지",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jaeyong2011/224528195852"
+        },
+        {
+         "title": "신촌역 맛집 추천 리스트",
+         "domain": "rockpin.ai",
+         "url": "https://rockpin.ai/ko-kr/%EC%8B%A0%EC%B4%8C%EC%97%AD/%EB%A7%9B%EC%A7%91"
+        },
+        {
+         "title": "신촌역 맛집 15곳",
+         "domain": "matdori.apporbit.co.kr",
+         "url": "https://matdori.apporbit.co.kr/station/seoul-sinchon"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "9a4b58c2-8fbe-418f-a588-16f9fe1a88c8",
+     "name": "진돈부리",
+     "slug": "진돈부리-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5568651,
+     "lon": 126.9424955,
+     "address": "서울특별시 서대문구 신촌로 149",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 527
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "진돈부리 (서울 서대문구 신촌로 149 자이엘라 B104): 아부리 사케동 등 덮밥 위주로 찾는 곳이며, 브레이크타임(14:00~17:00)을 피해 방문하는 편이 좋아요.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "767fc332-f603-4820-a391-953181ae02e3",
+     "name": "청화원",
+     "slug": "청화원-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5574212,
+     "lon": 126.9375267,
+     "address": "서울특별시 서대문구 명물길 10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 260
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-27",
+       "line": "중식·딤섬: 청화원 — 우육도삭면, 딤섬, 크림새우 등을 먹을 수 있어요.",
+       "full": "중식·딤섬: 청화원 — 우육도삭면, 딤섬, 크림새우 등을 먹을 수 있어요.",
+       "sources": [
+        {
+         "title": "담산 신촌본점 - 신촌 등갈비, 등갈비찜 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=ZJqQVlkw2H6m"
+        },
+        {
+         "title": "청화원 - 신촌 딤섬, 우육면 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=4BxGZbO8eADg"
+        },
+        {
+         "title": "우동가조쿠 신촌점 - 신촌 우동, 붓가케우동 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=CCrLhEYxX9ln"
+        },
+        {
+         "title": "소코아 신촌점 - 신촌 카레, 냉우동 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=HOKKGdTdwLDe"
+        },
+        {
+         "title": "베지나랑 신촌 - 이대 비건 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=3AgzI1FMnKZn"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "92404f49-7268-4a8e-8f3d-42cfe42ebaf2",
+     "name": "타코로코",
+     "slug": "타코로코-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5581134,
+     "lon": 126.9346287,
+     "address": "서울특별시 서대문구 연세로7안길 37",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 389
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": "타코·부리또·퀘사디아 중심의 멕시칸 스트리트 푸드 집으로, 채식·돼지고기 제외 옵션 안내가 있어요.",
+       "full": "타코로코: 타코·부리또·퀘사디아 중심의 멕시칸 스트리트 푸드 집으로, 채식·돼지고기 제외 옵션 안내가 있어요.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "6c10d441-2e55-4c20-9515-02f824d4d4dc",
+     "name": "태양곱창 신촌점",
+     "slug": "태양곱창-신촌점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5583118,
+     "lon": 126.9348549,
+     "address": "서울특별시 서대문구 연세로7안길 34-3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 398
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "태양곱창 신촌점\n추천 포인트: 돼지곱창전골(35,000원)과 야채곱창(15,000원), 점심 곱창국밥(10,000원) 등을 판매해요.\n영업시간 : 매일 15:00~익일 02:00",
+       "sources": [
+        {
+         "title": "연대생들은 다 알고 있는 맛집 모음 신촌은 맛집이 너무 많아서 어디 갈지 고민되는데 이 ...",
+         "domain": "facebook.com",
+         "url": "https://www.facebook.com/seoulplanets/posts/%EC%97%B0%EB%8C%80%EC%83%9D%EB%93%A4%EC%9D%80-%EB%8B%A4-%EC%95%8C%EA%B3%A0-%EC%9E%88%EB%8A%94-%EB%A7%9B%EC%A7%91-%EB%AA%A8%EC%9D%8C-%EC%8B%A0%EC%B4%8C%EC%9D%80-%EB%A7%9B%EC%A7%91%EC%9D%B4-%EB%84%88%EB%AC%B4-%EB%A7%8E%EC%95%84%EC%84%9C-%EC%96%B4%EB%94%94-%EA%B0%88%EC%A7%80-%EA%B3%A0%EB%AF%BC%EB%90%98%EB%8A%94%EB%8D%B0-%EC%9D%B4-%EB%A6%AC%EC%8A%A4%ED%8A%B8%EB%A7%8C-%EC%A0%80%EC%9E%A5%ED%95%B4%EB%86%94%EB%8F%84-%EB%8B%B9%EB%B6%84%EA%B0%84-%EC%8B%9D%EB%8B%B9-%EA%B3%A0%EB%AF%BC-%EB%81%9D-%EC%97%B0%EB%8C%80%EC%83%9D-%EC%B6%94%EC%B2%9C-%EB%A7%9B/1339107028417122/"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "8482ea1b-8e9b-465c-8e56-a850df76b8f4",
+     "name": "파샤케밥",
+     "slug": "파샤케밥-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5580416,
+     "lon": 126.9350589,
+     "address": "서울특별시 서대문구 연세로7안길 31",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 363
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-20",
+       "line": "파샤케밥은 양고기케밥과 더블비프버거를 판매하며, 현지식 고기 맛을 느낄 수 있는 곳으로 평가받고 있습니다.",
+       "full": "파샤케밥은 양고기케밥과 더블비프버거를 판매하며, 현지식 고기 맛을 느낄 수 있는 곳으로 평가받고 있습니다.",
+       "sources": [
+        {
+         "title": "신촌 맛집 연말 데이트 코스 아마 신촌본점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/mywhayoung/224507125829"
+        },
+        {
+         "title": "[신촌 맛집] 매운갈비찜 안주에 술 한잔 하기 좋은 술집 '소신이쏘' 내돈내산",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/eodus0712/224508950992"
+        },
+        {
+         "title": "서울 신촌 맛집 추천 치히로 신촌직영점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jh1989j/224501409736"
+        },
+        {
+         "title": "신촌 닭한마리 맛집 유닭스토리 신촌점ㅣ블루리본 연속 선정 30년 전통 찐맛집 풀코스 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/bcg0325/224512061283"
+        },
+        {
+         "title": "[신촌 맛집] 7년째 방문 중인 찐 단골집 |  신촌부추곱창 내돈내산 솔직후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/eunmochan/224490273981"
+        },
+        {
+         "title": "틈만나면 신촌 맛집 형제식당 어디? 비가 반한 오징어볶음 백반 알고 보니 생활의 달인 맛집",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/zhuyinglog/224491205147"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "4c711df1-c37e-41ed-a2b5-359b4a7b2780",
+     "name": "해누리",
+     "slug": "해누리-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5568338,
+     "lon": 126.9341885,
+     "address": "서울특별시 서대문구 연세로5다길 28-4",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 307
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": "제철 대방어와 숙성회가 강점으로 소개됩니다.",
+       "full": "해누리: 제철 대방어와 숙성회가 강점으로 소개됩니다.",
+       "sources": [
+        {
+         "title": "신촌역 맛집 추천 코스 해산물부터 혼밥까지 TOP ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12394"
+        },
+        {
+         "title": "신촌 가성비 맛집, 현지인 추천 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/14968"
+        },
+        {
+         "title": "2026년 신촌 추천 식당 (3월 업데이트)| Trip Moments",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/poi-sinchon-99799-restaurant-993134/"
+        },
+        {
+         "title": "신촌 맛집 추천 노포·가성비·초밥 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/15003"
+        },
+        {
+         "title": "신촌 맛집 베스트 10 현지 후기 기반 추천",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/9875"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "1d50dbb8-73ce-4a40-b683-c731cff7c148",
+     "name": "호탕마라탕",
+     "slug": "호탕마라탕-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5581592,
+     "lon": 126.9360547,
+     "address": "서울특별시 서대문구 연세로7안길 14",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 345
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      49,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-13",
+       "line": "호탕마라탕은 국물이 진하고 걸쭉한 스타일이며, 꿔바로우와의 조합이 좋습니다.",
+       "full": "호탕마라탕은 국물이 진하고 걸쭉한 스타일이며, 꿔바로우와의 조합이 좋습니다.",
+       "sources": [
+        {
+         "title": "신촌역 맛집 호코 신촌점, 직장인 점심부터 데이트 맛집까지 추천하는 일본식 돈카츠와 라멘",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/haeonlog_/224513800927"
+        },
+        {
+         "title": "신촌 맛집 연말 데이트 코스 아마 신촌본점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/mywhayoung/224507125829"
+        },
+        {
+         "title": "[신촌 맛집] 매운갈비찜 안주에 술 한잔 하기 좋은 술집 '소신이쏘' 내돈내산",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/eodus0712/224508950992"
+        },
+        {
+         "title": "서울 신촌 맛집 추천 치히로 신촌직영점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jh1989j/224501409736"
+        },
+        {
+         "title": "[신촌 맛집] 7년째 방문 중인 찐 단골집 |  신촌부추곱창 내돈내산 솔직후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/eunmochan/224490273981"
+        },
+        {
+         "title": "서울 신촌역 데이트 놀거리 가볼만한곳 연세대 맛집 왕건카레",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/lv5photo/224479099962"
+        }
+       ],
+       "sources_total": 9
       }
      ]
     }
@@ -4425,8 +6600,8 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5556440682886,
-     "lon": 126.933521798077,
+     "lat": 37.5556441,
+     "lon": 126.9335218,
      "address": "서울특별시 마포구 신촌로12가길 18",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -4607,11 +6782,14 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5582598,
+     "lon": 126.9388275,
+     "address": "서울특별시 서대문구 명물길 36-3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 386
+     },
      "weekly": [
       [
        1,
@@ -4725,8 +6903,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5587815749505,
-     "lon": 126.937242579517,
+     "lat": 37.5587816,
+     "lon": 126.9372426,
      "address": "서울특별시 서대문구 연세로 36",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -5033,8 +7211,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5541587801522,
-     "lon": 126.935978936646,
+     "lat": 37.5541588,
+     "lon": 126.9359789,
      "address": "서울특별시 마포구 서강로 138",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -5396,8 +7574,8 @@
      "mentions_4w": 4,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5558890305487,
-     "lon": 126.936599913487,
+     "lat": 37.555889,
+     "lon": 126.9365999,
      "address": "서울특별시 서대문구 연세로 3-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -5937,8 +8115,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5535561215564,
-     "lon": 126.937869399219,
+     "lat": 37.5535561,
+     "lon": 126.9378694,
      "address": "서울특별시 마포구 고산길 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -6369,8 +8547,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5590433595354,
-     "lon": 126.938181743832,
+     "lat": 37.5590434,
+     "lon": 126.9381817,
      "address": "서울특별시 서대문구 연세로12길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -6560,8 +8738,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5576916862726,
-     "lon": 126.937843330289,
+     "lat": 37.5576917,
+     "lon": 126.9378433,
      "address": "서울특별시 서대문구 명물길 18",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -6669,8 +8847,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5583656665848,
-     "lon": 126.934571933338,
+     "lat": 37.5583657,
+     "lon": 126.9345719,
      "address": "서울특별시 서대문구 연세로7안길 42",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -6768,11 +8946,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5582441,
+     "lon": 126.9433433,
+     "address": "서울특별시 서대문구 이화여대3길 42-19",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 663
+     },
      "weekly": [
       [
        1,
@@ -6939,14 +9120,11 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5557327398903,
-     "lon": 126.931031896367,
-     "address": "서울특별시 마포구 와우산로 168",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "sinchon": 524
-     },
      "weekly": [
       [
        1,
@@ -7009,6 +9187,638 @@
         }
        ],
        "sources_total": 12
+      }
+     ]
+    },
+    {
+     "id": "78081d03-ce04-40db-b362-b3b5588a2bc5",
+     "name": "식물가 테라스",
+     "slug": "식물가-테라스-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5580795,
+     "lon": 126.9386579,
+     "address": "서울특별시 서대문구 명물길 36-6",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 362
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      25,
+      37
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": "차분하고 고즈넉한 분위기에서 한국차와 다과를 즐기고 싶다면 '식물가 테라스'를 추천합니다.",
+       "full": "차분하고 고즈넉한 분위기에서 한국차와 다과를 즐기고 싶다면 '식물가 테라스'를 추천합니다.",
+       "sources": [
+        {
+         "title": "홍대 신촌역 근처에 예쁜 카페 추천해주세요 | 궁금할 땐, 아하!",
+         "domain": "a-ha.io",
+         "url": "https://www.a-ha.io/questions/4dd59e9024095282bf0a05a9de3fb477"
+        },
+        {
+         "title": "신촌 이색 카페 식물가 테라스｜한 번 더 우려주는 하동차에 다과까지 챙겨주는 창천동 찻집",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/tjrgml604/224515258288"
+        },
+        {
+         "title": "[신촌 카페] 라우하 커피, 드립커피와 에그타르트에 반한 곳",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/halfthesyrup/224441764788"
+        },
+        {
+         "title": "[카페|신촌] ☕️ 가에서울｜소품샵과 감성 인테리어가 예쁜 디저트 카페!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/duessel10/224528031175"
+        },
+        {
+         "title": "신촌 데이트 카페 호기심 HOKISIM, 서강대역 까눌레 디저트 맛집 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/gb9670/224509149699"
+        },
+        {
+         "title": "신촌카페 스타벅스 현대신촌점 신촌역카페 블랙글레이즈드 라떼 티라미수 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/min_woa/224505599354"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "2785d88f-5971-450c-af8d-e675a9c015bd",
+     "name": "라플로레종",
+     "slug": "라플로레종-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.559242,
+     "lon": 126.9389512,
+     "address": "서울특별시 서대문구 연세로12길 37-3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 491
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      37
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "라플로레종\n라플로레종",
+       "sources": [
+        {
+         "title": "버터앤쉘터 신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2059198868?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "꾼낚시카페 홍대신촌점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/37762110?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "라플로레종",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1985504489?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "삼티",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2021721464?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "콜린스커피",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/439563774?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "구수서울",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2018168281?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 12
+      }
+     ]
+    },
+    {
+     "id": "3fda4725-d54b-41b7-b7f7-6f3464f584cb",
+     "name": "아우어베이커리 신촌숲길점",
+     "slug": "아우어베이커리-신촌숲길점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5539324,
+     "lon": 126.933976,
+     "address": "서울특별시 마포구 서강로 121",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 292
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": "가벼운 브런치나 따뜻한 식사를 원한다면, 주황빛 벽돌 건물에 위치한 '아우어베이커리 신촌숲길점'에서 스프와 빵을 즐길 수 있습니다.",
+       "full": "가벼운 브런치나 따뜻한 식사를 원한다면, 주황빛 벽돌 건물에 위치한 '아우어베이커리 신촌숲길점'에서 스프와 빵을 즐길 수 있습니다.",
+       "sources": [
+        {
+         "title": "홍대 신촌역 근처에 예쁜 카페 추천해주세요 | 궁금할 땐, 아하!",
+         "domain": "a-ha.io",
+         "url": "https://www.a-ha.io/questions/4dd59e9024095282bf0a05a9de3fb477"
+        },
+        {
+         "title": "신촌 이색 카페 식물가 테라스｜한 번 더 우려주는 하동차에 다과까지 챙겨주는 창천동 찻집",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/tjrgml604/224515258288"
+        },
+        {
+         "title": "[신촌 카페] 라우하 커피, 드립커피와 에그타르트에 반한 곳",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/halfthesyrup/224441764788"
+        },
+        {
+         "title": "[카페|신촌] ☕️ 가에서울｜소품샵과 감성 인테리어가 예쁜 디저트 카페!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/duessel10/224528031175"
+        },
+        {
+         "title": "신촌 데이트 카페 호기심 HOKISIM, 서강대역 까눌레 디저트 맛집 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/gb9670/224509149699"
+        },
+        {
+         "title": "신촌카페 스타벅스 현대신촌점 신촌역카페 블랙글레이즈드 라떼 티라미수 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/min_woa/224505599354"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "4cf8dcd9-1427-46bb-b995-bdec7e311e0f",
+     "name": "커피빈 신촌점",
+     "slug": "커피빈-신촌점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5563399,
+     "lon": 126.9373012,
+     "address": "서울특별시 서대문구 연세로 8-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 138
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "투썸플레이스 신촌연세로점 / 커피빈 신촌점 등",
+       "sources": [
+        {
+         "title": "myteatime.kr",
+         "domain": "myteatime.kr",
+         "url": "https://myteatime.kr/date-course/?bmode=view&idx=166567180"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/detail/seoul-234-130348787/"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/detail/seoul-234-135372813/"
+        },
+        {
+         "title": "junsungki.com",
+         "domain": "junsungki.com",
+         "url": "https://www.junsungki.com/magazine/post-detail.do?id=2126"
+        },
+        {
+         "title": "cagong.kr",
+         "domain": "cagong.kr",
+         "url": "https://cagong.kr/index"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "ed3e1e4c-993c-48dd-a1e4-6462c6d76c4f",
+     "name": "크레스타운 이대점",
+     "slug": "크레스타운-이대점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5589389,
+     "lon": 126.9455498,
+     "address": "서울특별시 서대문구 이화여대길 45",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 870
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      37
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "크레스타운 이대점\n분위기 및 특징: 이른 아침(07:00~22:00)부터 문을 열어 아침 커피나 샌드위치, 공부하기 좋은 조용한 공간을 찾는 분께 잘 맞아요.\n평점 : 5.0 / 5 (228개 리뷰)",
+       "sources": [
+        {
+         "title": "신촌카페추천 수카페&쿠킹스튜디오에서 향기로운 꽃차 데이트 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/bluerain0107/221706970665?viewType=pc"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "47c0011f-2d4b-4fa1-92fc-d553c44a834c",
+     "name": "투썸플레이스 신촌연세로점",
+     "slug": "투썸플레이스-신촌연세로점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5580877,
+     "lon": 126.9371187,
+     "address": "서울특별시 서대문구 연세로 28",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 329
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "투썸플레이스 신촌연세로점 / 커피빈 신촌점 등",
+       "sources": [
+        {
+         "title": "myteatime.kr",
+         "domain": "myteatime.kr",
+         "url": "https://myteatime.kr/date-course/?bmode=view&idx=166567180"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/detail/seoul-234-130348787/"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/detail/seoul-234-135372813/"
+        },
+        {
+         "title": "junsungki.com",
+         "domain": "junsungki.com",
+         "url": "https://www.junsungki.com/magazine/post-detail.do?id=2126"
+        },
+        {
+         "title": "cagong.kr",
+         "domain": "cagong.kr",
+         "url": "https://cagong.kr/index"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "12372e25-1cd6-44dd-b2ed-7b611cd2c1ed",
+     "name": "포티드 (POTED)",
+     "slug": "포티드-poted-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5582598,
+     "lon": 126.9388275,
+     "address": "서울특별시 서대문구 명물길 36-3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 386
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "어두운 조명과 빈티지한 소품들로 구경하는 재미가 쏠쏠합니다.",
+       "full": "포티드 (POTED)\n특징: 외관부터 내부까지 영화 '해리포터'의 마법 세계관을 고스란히 옮겨놓은 듯한 이색 컨셉 카페입니다. 어두운 조명과 빈티지한 소품들로 구경하는 재미가 쏠쏠합니다.",
+       "sources": [
+        {
+         "title": "myteatime.kr",
+         "domain": "myteatime.kr",
+         "url": "https://myteatime.kr/date-course/?bmode=view&idx=166567180"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/detail/seoul-234-130348787/"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/detail/seoul-234-135372813/"
+        },
+        {
+         "title": "junsungki.com",
+         "domain": "junsungki.com",
+         "url": "https://www.junsungki.com/magazine/post-detail.do?id=2126"
+        },
+        {
+         "title": "cagong.kr",
+         "domain": "cagong.kr",
+         "url": "https://cagong.kr/index"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "f17a76b1-65d5-497a-a859-f97d38857a3f",
+     "name": "호밀밭",
+     "slug": "호밀밭-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5589545,
+     "lon": 126.9406378,
+     "address": "서울특별시 서대문구 신촌역로 43",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 536
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      26
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-20",
+       "line": "고즈넉한 분위기, 빙수 전문점 · 가성비 좋은 디저트 및 데이트",
+       "full": "호밀밭 · 고즈넉한 분위기, 빙수 전문점 · 가성비 좋은 디저트 및 데이트",
+       "sources": [
+        {
+         "title": "홍대 신촌역 근처에 예쁜 카페 추천해주세요 | 궁금할 땐, 아하!",
+         "domain": "a-ha.io",
+         "url": "https://www.a-ha.io/questions/4dd59e9024095282bf0a05a9de3fb477"
+        },
+        {
+         "title": "신촌 이색 카페 식물가 테라스｜한 번 더 우려주는 하동차에 다과까지 챙겨주는 창천동 찻집",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/tjrgml604/224515258288"
+        },
+        {
+         "title": "신촌카페 호밀밭 내돈내산 후기, 신촌빙수·딸기빙수·크리스마스데이트·연말데이트 추천 7900원 가성비 신촌데....",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/daejangduck/224519025644"
+        },
+        {
+         "title": "신촌 데이트 카페 호기심 HOKISIM, 서강대역 까눌레 디저트 맛집 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/gb9670/224509149699"
+        },
+        {
+         "title": "샌드커피 논탄토 신촌 | 신촌역 카페, 모래 위에서 끓이는 커피와 카이막, 신메뉴 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/n00nsong/224512355384"
+        },
+        {
+         "title": "신촌역 카페 ㅣ 통창뷰 작업하기 좋은 라우하 에그타르트 카페라떼 내돈내산 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/ong_zip/224519153939"
+        }
+       ],
+       "sources_total": 6
       }
      ]
     }
@@ -7204,8 +10014,8 @@
      "mentions_4w": 12,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5573937621728,
-     "lon": 126.936723132534,
+     "lat": 37.5573938,
+     "lon": 126.9367231,
      "address": "서울특별시 서대문구 연세로 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -7367,8 +10177,8 @@
      "mentions_4w": 10,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5588711043296,
-     "lon": 126.936178626348,
+     "lat": 37.5588711,
+     "lon": 126.9361786,
      "address": "서울특별시 서대문구 연세로9길 10-7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -7506,8 +10316,8 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5589444389814,
-     "lon": 126.938543997175,
+     "lat": 37.5589444,
+     "lon": 126.938544,
      "address": "서울특별시 서대문구 연세로12길 28",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -7650,8 +10460,8 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5538808241827,
-     "lon": 126.9385255213,
+     "lat": 37.5538808,
+     "lon": 126.9385255,
      "address": "서울특별시 마포구 신촌로20길 34",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -7894,8 +10704,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5586317552468,
-     "lon": 126.943897580936,
+     "lat": 37.5586318,
+     "lon": 126.9438976,
      "address": "서울특별시 서대문구 이화여대7길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8346,8 +11156,8 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.558665153587,
-     "lon": 126.93858949784,
+     "lat": 37.5586652,
+     "lon": 126.9385895,
      "address": "서울특별시 서대문구 명물길 41",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8820,8 +11630,8 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5568651262505,
-     "lon": 126.942495529372,
+     "lat": 37.5568651,
+     "lon": 126.9424955,
      "address": "서울특별시 서대문구 신촌로 149",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -9066,8 +11876,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.558964043526,
-     "lon": 126.941667712135,
+     "lat": 37.558964,
+     "lon": 126.9416677,
      "address": "서울특별시 서대문구 연세로2다길 100",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -9226,8 +12036,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5538324797193,
-     "lon": 126.932493552134,
+     "lat": 37.5538325,
+     "lon": 126.9324936,
      "address": "서울특별시 마포구 서강로11길 22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -9522,11 +12332,14 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.558812,
+     "lon": 126.9439314,
+     "address": "서울특별시 서대문구 이화여대7길 30",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 741
+     },
      "weekly": [
       [
        0,
@@ -9773,6 +12586,90 @@
        "sources_total": 0
       }
      ]
+    },
+    {
+     "id": "e7613ebf-aa67-4646-9207-32c0d8818fc4",
+     "name": "연세꽃화원",
+     "slug": "연세꽃화원-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5583938,
+     "lon": 126.9366317,
+     "address": "서울특별시 서대문구 연세로9길 3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 364
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      27,
+      25
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "전통 화원 스타일 및 화환: 연세꽃화원.",
+       "full": "전통 화원 스타일 및 화환: 연세꽃화원.",
+       "sources": [
+        {
+         "title": "신촌꽃집/연대꽃집/라벨플레르 (@la.belle.fleur_) • Instagram photos and videos",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/la.belle.fleur_/"
+        },
+        {
+         "title": "스노우폭스 플라워, 내돈내산 소확행 신촌 꽃집 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/rightdoit/222868813828"
+        },
+        {
+         "title": "라벨플레르 :: 신촌 꽃집 추천 / 2년간 샀던 꽃다발 리뷰 ( ) : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/2018_99years/222215637628"
+        },
+        {
+         "title": "신촌 아이리스 플라워ㅣ신촌꽃집ㅣ이대꽃집ㅣ연대꽃집ㅣ서강대꽃집ㅣ홍대꽃집ㅣ졸업식꽃다발ㅣ기념일꽃다발ㅣ전국꽃배달 (@irisflower_shinchon)",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/irisflower_shinchon/"
+        },
+        {
+         "title": "신촌 꽃집 리안플라워 추천합니다. 여자친구 꽃선물은 여기에서! - 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/bigchoi0304/220912891216?viewType=pc"
+        },
+        {
+         "title": "소소록록 마포꽃집 아현꽃집 이대꽃집 신촌꽃집 부케 꽃다발 꽃바구니 달항아리 (@sosorokrok) - Threads",
+         "domain": "threads.com",
+         "url": "https://www.threads.com/@sosorokrok"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
     }
    ],
    "weeks": [
@@ -9807,8 +12704,8 @@
      "mentions_4w": 21,
      "in_latest_week": true,
      "rarity": "consensus",
-     "lat": 37.5559180753555,
-     "lon": 126.940470441524,
+     "lat": 37.5559181,
+     "lon": 126.9404704,
      "address": "서울특별시 마포구 신촌로 134",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -11484,8 +14381,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5585368622095,
-     "lon": 126.934583101448,
+     "lat": 37.5585369,
+     "lon": 126.9345831,
      "address": "서울특별시 서대문구 연세로9길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -11827,11 +14724,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5584072,
+     "lon": 126.9285395,
+     "address": "서울특별시 서대문구 신촌로 13",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 824
+     },
      "weekly": [
       [
        0,
@@ -12147,8 +15047,8 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5572724479254,
-     "lon": 126.946479015271,
+     "lat": 37.5572724,
+     "lon": 126.946479,
      "address": "서울특별시 서대문구 이화여대2길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -12607,8 +15507,8 @@
      "mentions_4w": 15,
      "in_latest_week": true,
      "rarity": "consensus",
-     "lat": 37.5556911136919,
-     "lon": 126.937165949711,
+     "lat": 37.5556911,
+     "lon": 126.9371659,
      "address": "서울특별시 서대문구 신촌로 99",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -12965,8 +15865,8 @@
      "mentions_4w": 9,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5579886316575,
-     "lon": 126.937118749648,
+     "lat": 37.5579886,
+     "lon": 126.9371187,
      "address": "서울특별시 서대문구 연세로 26-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -13095,8 +15995,8 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5588803884976,
-     "lon": 126.936687921828,
+     "lat": 37.5588804,
+     "lon": 126.9366879,
      "address": "서울특별시 서대문구 연세로 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -13379,8 +16279,8 @@
      "mentions_4w": 7,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.557051042021,
-     "lon": 126.936089638047,
+     "lat": 37.557051,
+     "lon": 126.9360896,
      "address": "서울특별시 서대문구 연세로5가길 1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -13759,8 +16659,8 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5560413635319,
-     "lon": 126.93506061478,
+     "lat": 37.5560414,
+     "lon": 126.9350606,
      "address": "서울특별시 서대문구 신촌로 77",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -14115,8 +17015,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5580339456557,
-     "lon": 126.937616691483,
+     "lat": 37.5580339,
+     "lon": 126.9376167,
      "address": "서울특별시 서대문구 명물길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -14394,8 +17294,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5575739372589,
-     "lon": 126.936677709553,
+     "lat": 37.5575739,
+     "lon": 126.9366777,
      "address": "서울특별시 서대문구 연세로 21",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -14568,11 +17468,14 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5561866,
+     "lon": 126.9371316,
+     "address": "서울특별시 서대문구 연세로 8",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 119
+     },
      "weekly": [
       [
        1,
@@ -14964,8 +17867,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5585593726489,
-     "lon": 126.943263838119,
+     "lat": 37.5585594,
+     "lon": 126.9432638,
      "address": "서울특별시 서대문구 이화여대7길 46",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -15047,11 +17950,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5589273,
+     "lon": 126.9401738,
+     "address": "서울특별시 서대문구 명물길 72",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 510
+     },
      "weekly": [
       [
        1,
@@ -15225,11 +18131,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5503203,
+     "lon": 126.9355182,
+     "address": "서울특별시 마포구 광성로 17",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 549
+     },
      "weekly": [
       [
        1,
@@ -15372,11 +18281,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5563114,
+     "lon": 126.9345171,
+     "address": "서울특별시 서대문구 신촌로 73",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 250
+     },
      "weekly": [
       [
        1,
@@ -15517,6 +18429,262 @@
        "sources_total": 20
       }
      ]
+    },
+    {
+     "id": "dade662c-91f7-461d-83ce-653c96d6cdcf",
+     "name": "카누헤어 신촌점",
+     "slug": "카누헤어-신촌점-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5584391,
+     "lon": 126.937141,
+     "address": "서울특별시 서대문구 연세로 32",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "sinchon",
+     "dist_m": {
+      "sinchon": 368
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      21,
+      19
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": "원장 1:1 전담제로 운영되며 두상과 모질, 평소 손질 습관을 고려한 맞춤형 스타일링을 제안합니다.",
+       "full": "카누헤어 신촌점: 원장 1:1 전담제로 운영되며 두상과 모질, 평소 손질 습관을 고려한 맞춤형 스타일링을 제안합니다.",
+       "sources": [
+        {
+         "title": "신촌 미용실 베스트 추천 top 10",
+         "domain": "hotel-iu.tistory.com",
+         "url": "https://hotel-iu.tistory.com/6269"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "fbd379d2-3383-47b3-9e8e-887e3062f103",
+     "name": "떼뜨베르",
+     "slug": "떼뜨베르-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5572092,
+     "lon": 126.946015,
+     "address": "서울특별시 서대문구 이화여대길 6",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 834
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      31
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": "같은 글에서 이대 앞 떼뜨베르를 추천하며 컷 실력이 특히 좋다는 평이 있었습니다.",
+       "full": "떼뜨베르 (이대 앞): 같은 글에서 이대 앞 떼뜨베르를 추천하며 컷 실력이 특히 좋다는 평이 있었습니다.",
+       "sources": [
+        {
+         "title": "신촌 미용실 추천해주실 만한 곳 있으실까요..",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/community/%EC%8B%A0%EC%B4%8C-%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C%ED%95%B4%EC%A3%BC%EC%8B%A4-%EB%A7%8C%ED%95%9C-%EA%B3%B3-%EC%9E%88%EC%9C%BC%EC%8B%A4%EA%B9%8C%EC%9A%94-gpih254m8w6s/"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "4db3cb47-5ab2-4264-9fcf-1d9793d0161b",
+     "name": "모네헤어",
+     "slug": "모네헤어-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5553677,
+     "lon": 126.938977,
+     "address": "서울특별시 마포구 신촌로 118-2",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 183
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      31
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-20",
+       "line": "노고산동에 있으며, 곱슬머리나 볼륨매직 키워드가 붙어 있습니다.",
+       "full": "모네헤어: 노고산동에 있으며, 곱슬머리나 볼륨매직 키워드가 붙어 있습니다.",
+       "sources": [
+        {
+         "title": "'신촌 미용실' 가격 비교",
+         "domain": "seoulprice.com",
+         "url": "https://seoulprice.com/sc/stores/?keyword=%EB%AF%B8%EC%9A%A9%EC%8B%A4"
+        },
+        {
+         "title": "신촌역 미용실 - 인기순위 추천 순위닷",
+         "domain": "soonwidot.co.kr",
+         "url": "http://www.soonwidot.co.kr/rank/search.php?stx=%EC%8B%A0%EC%B4%8C%EC%97%AD+%EB%AF%B8%EC%9A%A9%EC%8B%A4"
+        },
+        {
+         "title": "더피엘헤어 : 신촌동 미용실 추천 - 인기순위 추천 ...",
+         "domain": "soonwidot.co.kr",
+         "url": "http://soonwidot.co.kr/rank/detail.php?stx=%EC%8B%A0%EC%B4%8C%EC%97%AD%EB%AF%B8%EC%9A%A9%EC%8B%A4&id=19817244&rcid=1012"
+        }
+       ],
+       "sources_total": 3
+      }
+     ]
+    },
+    {
+     "id": "b60d2009-fef3-414d-b46d-0c946c020b24",
+     "name": "어헤스에살롱",
+     "slug": "어헤스에살롱-seoul-seodaemun",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5584072,
+     "lon": 126.9285395,
+     "address": "서울특별시 서대문구 신촌로 13",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "sinchon": 824
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      31
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "염색, 커트, 펌을 주로 하는 곳으로 소개되어 있습니다.",
+       "full": "어헤스에살롱: 염색, 커트, 펌을 주로 하는 곳으로 소개되어 있습니다. 다만 영업일 정보가 자주 바뀌므로 방문 전 확인이 필요합니다. 어헤스에살롱 미용실 염색 커트 펌",
+       "sources": [
+        {
+         "title": "더피엘헤어 : 신촌동 미용실 추천 - 인기순위 추천 ...",
+         "domain": "soonwidot.co.kr",
+         "url": "http://soonwidot.co.kr/rank/detail.php?stx=%EC%8B%A0%EC%B4%8C%EC%97%AD%EB%AF%B8%EC%9A%A9%EC%8B%A4&id=19817244&rcid=1012"
+        },
+        {
+         "title": "어헤스에살롱 : 신촌역 미용실 추천 - 인기순위 추천 ...",
+         "domain": "soonwidot.co.kr",
+         "url": "http://soonwidot.co.kr/rank/detail.php?stx=%EC%8B%A0%EC%B4%8C%EB%8F%99%EB%AF%B8%EC%9A%A9%EC%8B%A4&id=20867692&rcid=1021"
+        },
+        {
+         "title": "'신촌 미용실' 가격 비교",
+         "domain": "seoulprice.com",
+         "url": "https://seoulprice.com/sc/stores/?keyword=%EB%AF%B8%EC%9A%A9%EC%8B%A4"
+        }
+       ],
+       "sources_total": 3
+      }
+     ]
     }
    ],
    "weeks": [
@@ -15647,8 +18815,8 @@
      "mentions_4w": 13,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5545188770685,
-     "lon": 126.93542408611,
+     "lat": 37.5545189,
+     "lon": 126.9354241,
      "address": "서울특별시 마포구 서강로 135",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -15909,8 +19077,8 @@
      "mentions_4w": 10,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5571086914983,
-     "lon": 126.94310649183,
+     "lat": 37.5571087,
+     "lon": 126.9431065,
      "address": "서울특별시 서대문구 신촌역로 4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -17014,8 +20182,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5539302758249,
-     "lon": 126.947658384435,
+     "lat": 37.5539303,
+     "lon": 126.9476584,
      "address": "서울특별시 마포구 대흥로24길 24",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -17291,11 +20459,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5561316,
+     "lon": 126.9352529,
+     "address": "서울특별시 서대문구 연세로5길 38",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "sinchon": 185
+     },
      "weekly": [
       [
        1,
@@ -18822,8 +21993,8 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5565821665157,
-     "lon": 126.935433623162,
+     "lat": 37.5565822,
+     "lon": 126.9354336,
      "address": "서울특별시 서대문구 연세로5길 26",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",
@@ -19135,8 +22306,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.558127132448,
-     "lon": 126.943762146402,
+     "lat": 37.5581271,
+     "lon": 126.9437621,
      "address": "서울특별시 서대문구 이화여대5길 35",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19219,8 +22390,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5563700099509,
-     "lon": 126.943389990284,
+     "lat": 37.55637,
+     "lon": 126.94339,
      "address": "서울특별시 마포구 신촌로 160",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19475,8 +22646,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5499069676154,
-     "lon": 126.937657414939,
+     "lat": 37.549907,
+     "lon": 126.9376574,
      "address": "서울특별시 마포구 광성로 41",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -20244,8 +23415,8 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5590462620831,
-     "lon": 126.943999131061,
+     "lat": 37.5590463,
+     "lon": 126.9439991,
      "address": "서울특별시 서대문구 이화여대길 79",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -20632,8 +23803,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5534478047619,
-     "lon": 126.937496027091,
+     "lat": 37.5534478,
+     "lon": 126.937496,
      "address": "서울특별시 마포구 백범로 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "sinchon",

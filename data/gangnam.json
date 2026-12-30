@@ -2,7 +2,7 @@
  "source": "GenRank.com",
  "region": "seoul-gangnam",
  "region_label": "강남",
- "fetched_at": "2026-12-28T13:10:21Z",
+ "fetched_at": "2026-12-30T04:45:24Z",
  "panel": [
   "GPT-6 Luna",
   "Naver AI Briefing",
@@ -42,8 +42,8 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.4999503310172,
-     "lon": 127.028781289265,
+     "lat": 37.4999503,
+     "lon": 127.0287813,
      "address": "서울특별시 강남구 강남대로96길 22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -789,8 +789,8 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.49966224203,
-     "lon": 127.027808612358,
+     "lat": 37.4996622,
+     "lon": 127.0278086,
      "address": "서울특별시 강남구 테헤란로1길 20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -863,11 +863,14 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5065016,
+     "lon": 127.0242938,
+     "address": "서울특별시 강남구 봉은사로1길 27",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 999
+     },
      "weekly": [
       [
        1,
@@ -1133,8 +1136,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.4994907012556,
-     "lon": 127.029256086019,
+     "lat": 37.4994907,
+     "lon": 127.0292561,
      "address": "서울특별시 강남구 테헤란로5길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -1252,8 +1255,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5022032700706,
-     "lon": 127.026983976278,
+     "lat": 37.5022033,
+     "lon": 127.026984,
      "address": "서울특별시 강남구 강남대로102길 15",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
@@ -1577,8 +1580,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.4949130129002,
-     "lon": 127.031493322789,
+     "lat": 37.494913,
+     "lon": 127.0314933,
      "address": "서울특별시 강남구 역삼로3길 20-4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
@@ -1742,8 +1745,8 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5018338136541,
-     "lon": 127.027176100371,
+     "lat": 37.5018338,
+     "lon": 127.0271761,
      "address": "서울특별시 강남구 강남대로100길 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -1876,8 +1879,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5042764426938,
-     "lon": 127.022913263939,
+     "lat": 37.5042764,
+     "lon": 127.0229133,
      "address": "서울특별시 서초구 사평대로 365",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -1960,11 +1963,14 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.4896598,
+     "lon": 127.0328367,
+     "address": "서울특별시 강남구 도곡로 112",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 1023
+     },
      "weekly": [
       [
        0,
@@ -2430,8 +2436,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.4933815710233,
-     "lon": 127.030463655045,
+     "lat": 37.4933816,
+     "lon": 127.0304637,
      "address": "서울특별시 강남구 강남대로 338",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -2649,8 +2655,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.4944898907651,
-     "lon": 127.030147477549,
+     "lat": 37.4944899,
+     "lon": 127.0301475,
      "address": "서울특별시 강남구 역삼로1길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -2721,6 +2727,1728 @@
        "sources_total": 7
       }
      ]
+    },
+    {
+     "id": "393e1100-3e82-4a11-ae0a-0b05df14fe6d",
+     "name": "무월식탁 강남점",
+     "slug": "무월식탁-강남점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5026267,
+     "lon": 127.0273121,
+     "address": "서울특별시 강남구 강남대로102길 23",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 518
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      25,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "무월식탁 강남점: 직화 제육 쌈밥(14,800원)과 보쌈정식 등 정갈한 1인 반상 위주. 매일 11:00~22:00(라스트 오더 21:00) 운영하며, 웨이팅이 생길 수 있어 피크 시간대 예약이 유리합니다.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "5aef9feb-9a2e-4118-8abe-81fd3eeac56f",
+     "name": "오제제 강남점",
+     "slug": "오제제-강남점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.4950576,
+     "lon": 127.0297972,
+     "address": "서울특별시 강남구 강남대로 358",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 366
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      25,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "두툼하면서도 극상의 부드러움을 자랑하는 돈카츠와 독특한 풍미의 말차 자루우동으로 유명한 웨이팅 맛집입니다.",
+       "full": "오제제 강남점\n특징: 두툼하면서도 극상의 부드러움을 자랑하는 돈카츠와 독특한 풍미의 말차 자루우동으로 유명한 웨이팅 맛집입니다.",
+       "sources": [
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=S41HtS7e7jY"
+        },
+        {
+         "title": "get-korea-guide.com",
+         "domain": "get-korea-guide.com",
+         "url": "https://get-korea-guide.com/%EC%A7%81%EC%9E%A5%EC%9D%B8%EB%93%A4%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B0%95%EB%82%A8%EC%97%AD-%EA%B7%BC%EC%B2%98-%EB%A7%9B%EC%A7%91-top-7-%EA%B0%80%EC%84%B1%EB%B9%84%C2%B7%EC%A0%90%EC%8B%AC%C2%B7/"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/20834"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/taste"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/taste?convCode=12010"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16463"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "89383382-63ae-4f79-9ab5-d4db2efc56e9",
+     "name": "육미안 강남점",
+     "slug": "육미안-강남점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5030143,
+     "lon": 127.0263396,
+     "address": "서울특별시 강남구 강남대로106길 9",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 576
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      25,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "연기가 적고 직원이 고기를 구워주어 데이트나 모임에 깔끔한 곳이에요.",
+       "full": "육미안 강남점: 연기가 적고 직원이 고기를 구워주어 데이트나 모임에 깔끔한 곳이에요. 본갈비살(250g 27,000원), 한우대창(200g 27,000원), 커플 세트(69,000원)와 치즈폭탄 볶음밥(11,000원)이 인기예요.",
+       "sources": [
+        {
+         "title": "강남역 내돈내산 맛집 16군데 모음 (5탄) - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/twin_couple/223025790505"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "f6b2e595-b3fa-4f37-9021-418b90d158ac",
+     "name": "진남관",
+     "slug": "진남관-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4969855,
+     "lon": 127.0309062,
+     "address": "서울특별시 강남구 강남대로84길 28",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 287
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      25,
+      null
+     ],
+     "quotes": []
+    },
+    {
+     "id": "8de56df9-0cc2-45c1-a9e0-4a4cf5ece2be",
+     "name": "경상도 갈비국밥 본점",
+     "slug": "경상도-갈비국밥-본점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5016425,
+     "lon": 127.0350812,
+     "address": "서울특별시 강남구 테헤란로25길 15-3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 752
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "맑은 한돈 육수에 살코기나 돼지갈비를 넣은 국밥을 선보여요.",
+       "full": "경상도 갈비국밥 본점: 맑은 한돈 육수에 살코기나 돼지갈비를 넣은 국밥을 선보여요. 맑은 한돈 살코기 국밥(12,000원), 한정 판매 맑은 한돈 돼지 갈비 국밥(16,000원) 등이 있어요.",
+       "sources": [
+        {
+         "title": "강남역 내돈내산 맛집 16군데 모음 (5탄) - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/twin_couple/223025790505"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "b64f0073-6958-4d82-a33f-948e6dbfaec0",
+     "name": "고래불",
+     "slug": "고래불-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4962729,
+     "lon": 127.0339591,
+     "address": "서울특별시 강남구 논현로79길 62",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 567
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-20",
+       "line": "해산물·룸 식사 — 고래불: 동해안 해산물과 점심 돌솥밥 메뉴가 있고, 전 좌석이 룸이라 모임이나 조용한 식사에 잘 맞아요.",
+       "full": "해산물·룸 식사 — 고래불: 동해안 해산물과 점심 돌솥밥 메뉴가 있고, 전 좌석이 룸이라 모임이나 조용한 식사에 잘 맞아요.",
+       "sources": [
+        {
+         "title": "미식 스폿\n\n스폿 지도 QR\n\n여행의 가장 큰 즐거움은 식도락, 글로벌 트렌드를 주도하는",
+         "domain": "visitgangnam.net",
+         "url": "https://visitgangnam.net/images/guidebooks/gangnam-guide-2026.pdf#page=25"
+        },
+        {
+         "title": "강남 해산물 파인다이닝 고래불 역삼 프라이빗룸 맛집 | 서울 공식 관광정보 웹사이트",
+         "domain": "korean.visitseoul.net",
+         "url": "https://korean.visitseoul.net/area/koraebul/KOPxxcfmq"
+        },
+        {
+         "title": "2026 강남 한류관광 가이드북_내지_국문.indd",
+         "domain": "visitgangnam.net",
+         "url": "https://visitgangnam.net/images/guidebooks/2026-hallyu-guide-ko.pdf#page=20"
+        }
+       ],
+       "sources_total": 3
+      }
+     ]
+    },
+    {
+     "id": "9a58254d-c8a2-45b7-85ae-96d192fa0d68",
+     "name": "고수닭갈비",
+     "slug": "고수닭갈비-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4997343,
+     "lon": 127.0280687,
+     "address": "서울특별시 강남구 강남대로96길 12",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 194
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "닭갈비에 치즈를 올린 메뉴로 특이한 맛을 원하면 좋습니다.",
+       "full": "고수닭갈비: 닭갈비에 치즈를 올린 메뉴로 특이한 맛을 원하면 좋습니다.",
+       "sources": [
+        {
+         "title": "강남 맛집 추천 TOP 6: 곱창·딤섬·오마카세·김치...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16920"
+        },
+        {
+         "title": "2026년 강남 지역 식당 추천| Trip Moments",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-restaurants-993134/"
+        },
+        {
+         "title": "강남역 맛집 TOP 10: 실패 없는 미식 로드, 당신의 ...",
+         "domain": "wikidocs.net",
+         "url": "https://wikidocs.net/blog/@jeradcho/6341/"
+        },
+        {
+         "title": "강남역 점심 맛집 추천 BEST 7 — 실사용자 후기로 ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11183"
+        },
+        {
+         "title": "2026년 강남 지역 식당 추천| Trip Moments - 트립닷컴",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-restaurant-993134/"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "07eff7d8-624d-4c75-bf00-c9d19a52741e",
+     "name": "도치피자 강남",
+     "slug": "도치피자-강남-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5010315,
+     "lon": 127.0288835,
+     "address": "서울특별시 강남구 강남대로98길 27",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 349
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": []
+    },
+    {
+     "id": "013c881e-4dbf-4371-8b64-ce950e45d346",
+     "name": "떡도리탕",
+     "slug": "떡도리탕-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5005001,
+     "lon": 127.0280803,
+     "address": "서울특별시 강남구 테헤란로1길 28-9",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 280
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-20",
+       "line": "매콤한 닭도리탕 안에 쫄깃한 떡이 가득 들어 있어, 식사와 반주를 동시에 해결하기 좋은 강남의 터줏대감 같은 맛집입니다.",
+       "full": "떡도리탕\n특징: 매콤한 닭도리탕 안에 쫄깃한 떡이 가득 들어 있어, 식사와 반주를 동시에 해결하기 좋은 강남의 터줏대감 같은 맛집입니다.",
+       "sources": [
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/20834"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/23801"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16463"
+        },
+        {
+         "title": "hotplacehunter.co.kr",
+         "domain": "hotplacehunter.co.kr",
+         "url": "https://hotplacehunter.co.kr/sns/article/58645/"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-restaurants-993134/"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "126b3010-f83d-4905-9a74-713fb6a87011",
+     "name": "류창희국수 역삼본점",
+     "slug": "류창희국수-역삼본점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4963968,
+     "lon": 127.0408347,
+     "address": "서울특별시 강남구 역삼로 216",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 1154
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "류창희국수 역삼본점: 멸치 육수 기반의 국수·칼국수·수제비와 보쌈을 1~3만 원대에 내는 한식당이에요. 오사리멸치칼국수·수제비(10,500원)와 칼국수보쌈정식(15,000원)이 인기예요.",
+       "sources": [
+        {
+         "title": "강남역 내돈내산 맛집 16군데 모음 (5탄) - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/twin_couple/223025790505"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "d72517a0-9a74-4b27-a2be-13cc06b5c584",
+     "name": "마노디셰프 강남점",
+     "slug": "마노디셰프-강남점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.4999314,
+     "lon": 127.0323662,
+     "address": "서울특별시 강남구 테헤란로 129",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 448
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": "뇨끼·파스타·한우 스테이크 중심의 모임용 레스토랑.",
+       "full": "마노디셰프 강남점: 뇨끼·파스타·한우 스테이크 중심의 모임용 레스토랑. 평일 11:00~15:00·17:00~21:30, 주말 11:00~15:50·17:00~21:00(일요일 ~21:00).",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "855bb9ea-0021-43e6-a3fb-0e540b659deb",
+     "name": "목포명가 강남역점",
+     "slug": "목포명가-강남역점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4982019,
+     "lon": 127.0307596,
+     "address": "서울특별시 강남구 테헤란로6길 7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gangnam",
+     "dist_m": {
+      "gangnam": 252
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "목포명가 강남역점\n목포명가 강남역점",
+       "sources": [
+        {
+         "title": "구구당 강남본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1074002248?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "베이징덕 압구정 본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/18485199?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "이치규 본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1204687706?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "목포명가 강남역점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2002303807?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "깡촌무쇠곱창",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2096966996?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "일편뎅심 신사직영점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2048433326?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "8eb6f525-40ec-449d-99c1-1a05d0cdf94c",
+     "name": "무한미니훠궈 (강남역)",
+     "slug": "무한미니훠궈-강남역-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5004281,
+     "lon": 127.0277863,
+     "address": "서울특별시 강남구 테헤란로1길 28-5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gangnam",
+     "dist_m": {
+      "gangnam": 271
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "무한미니훠궈 (강남역): 1인 16,900원(무한리필 기준)으로 혼밥하기 편한 가성비 맛집입니다.",
+       "sources": [
+        {
+         "title": "강남 맛집 추천 TOP 6: 곱창·딤섬·오마카세·김치...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16920"
+        },
+        {
+         "title": "강남역 점심 맛집 추천 BEST 7 — 실사용자 후기로 ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11183"
+        },
+        {
+         "title": "2026 강남 맛집 추천 10곳｜메뉴·가격·주차 비교",
+         "domain": "dafood.co.kr",
+         "url": "https://dafood.co.kr/seoul/gangnam/"
+        },
+        {
+         "title": "강남역 맛집 TOP 10: 실패 없는 미식 로드, 당신의 ...",
+         "domain": "wikidocs.net",
+         "url": "https://wikidocs.net/blog/@jeradcho/6341/"
+        },
+        {
+         "title": "강남역 맛집 Top100 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/list.dc?query=%EA%B0%95%EB%82%A8%EC%97%AD"
+        },
+        {
+         "title": "2026년 강남 지역 식당 추천| Trip Moments",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-restaurants-993134/"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "5646374a-06d4-4bd4-969b-aabf70b4eb93",
+     "name": "미도인 강남",
+     "slug": "미도인-강남-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5021041,
+     "lon": 127.0271762,
+     "address": "서울특별시 강남구 강남대로102길 16",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 462
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "10곳 묶음 추천: 땀땀 본점, 농민백암순대 강남직영점, 태양곱창 신논현점, 동어동락 삼성본점, 신동궁감자탕 선릉직영점, 홍명, 뱃고동, 미도인 강남, 압구정하루, 수다 삼성1호점이 함께 꼽혔습니다 강남 맛집 추천 10곳은 땀땀 본점, 농민백암순대 강남직영점, 태양곱창 신논현점, 동어동락 삼성본점, 신동궁감자탕뼈숯불구이 선릉직영점, 홍명, 뱃고동, 미도인 강남, 압구정하루, 수다 삼성1호점입니다.",
+       "sources": [
+        {
+         "title": "2026 강남 맛집 추천 10곳｜메뉴·가격·주차 비교",
+         "domain": "dafood.co.kr",
+         "url": "https://dafood.co.kr/seoul/gangnam/"
+        },
+        {
+         "title": "강남 맛집 추천 TOP 6: 곱창·딤섬·오마카세·김치...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16920"
+        },
+        {
+         "title": "강남역 맛집 TOP 10: 실패 없는 미식 로드, 당신의 ...",
+         "domain": "wikidocs.net",
+         "url": "https://wikidocs.net/blog/@jeradcho/6341/"
+        },
+        {
+         "title": "2026년 강남 지역 음식 추천| Trip Moments - 트립닷컴",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-food-993052/"
+        },
+        {
+         "title": "강남 맛집 Top100 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EA%B0%95%EB%82%A8"
+        },
+        {
+         "title": "서울 강남맛집 - 강남역맛집 추천 베스트10",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/taste/?hpSchCate=1%2C5%2C3%2C2%2C7&hptFaciCode=00001"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "30b149ae-bef0-430a-8e13-2ab035a13a22",
+     "name": "바리에가타 신논현점",
+     "slug": "바리에가타-신논현점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5056822,
+     "lon": 127.0220315,
+     "address": "서울특별시 서초구 사평대로55길 37",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 1000
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "휴양지 감성의 인테리어와 와인·에이드 페어링이 돋보이는 이탈리안 레스토랑이에요.",
+       "full": "바리에가타 신논현점: 휴양지 감성의 인테리어와 와인·에이드 페어링이 돋보이는 이탈리안 레스토랑이에요. 명란감자 스폴리아텔라(16,000원), 보따르가 봉골레 링귀니(22,000원), 채끝등심 스테이크(35,000원)가 있어요.",
+       "sources": [
+        {
+         "title": "강남역 내돈내산 맛집 16군데 모음 (5탄) - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/twin_couple/223025790505"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "570869d4-8482-4cfb-8228-268696fb4ebd",
+     "name": "뽕족 강남역본점",
+     "slug": "뽕족-강남역본점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4973911,
+     "lon": 127.0302504,
+     "address": "서울특별시 강남구 테헤란로4길 15",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gangnam",
+     "dist_m": {
+      "gangnam": 217
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "뽕족 강남역본점: 족발 맛집으로, 셀프바가 있어 술모임에 적합하다는 평이 있습니다(녹진하고 부드러운 족발 리뷰).",
+       "sources": [
+        {
+         "title": "강남 맛집 추천 TOP 6: 곱창·딤섬·오마카세·김치...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16920"
+        },
+        {
+         "title": "강남역 점심 맛집 추천 BEST 7 — 실사용자 후기로 ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11183"
+        },
+        {
+         "title": "2026 강남 맛집 추천 10곳｜메뉴·가격·주차 비교",
+         "domain": "dafood.co.kr",
+         "url": "https://dafood.co.kr/seoul/gangnam/"
+        },
+        {
+         "title": "강남역 맛집 TOP 10: 실패 없는 미식 로드, 당신의 ...",
+         "domain": "wikidocs.net",
+         "url": "https://wikidocs.net/blog/@jeradcho/6341/"
+        },
+        {
+         "title": "강남역 맛집 Top100 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/list.dc?query=%EA%B0%95%EB%82%A8%EC%97%AD"
+        },
+        {
+         "title": "2026년 강남 지역 식당 추천| Trip Moments",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-restaurants-993134/"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "b5c6a781-0449-409f-9c8c-226ba867eb0f",
+     "name": "산호초 논현점",
+     "slug": "산호초-논현점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5079344,
+     "lon": 127.023593,
+     "address": "서울특별시 강남구 학동로2길 56",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 1170
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-06",
+       "line": "통영 직송 제철 해산물과 활고등어회, 밀치 사시미, 소금김밥 등을 다루며 늦은 시간까지 운영해 모임이나 한잔하기 좋아요.",
+       "full": "산호초 논현점\n특징: 통영 직송 제철 해산물과 활고등어회, 밀치 사시미, 소금김밥 등을 다루며 늦은 시간까지 운영해 모임이나 한잔하기 좋아요.\n가격대/운영 : 주요 메뉴 33,000원~70,000원대 / 매일 14:00~03:00.",
+       "sources": [
+        {
+         "title": "서울 강남맛집 - 강남역맛집 추천 베스트10 - 식신",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/taste?convCode=12029"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "2859668e-32b3-4cda-aa3f-41fafff48faf",
+     "name": "선덕칼국수",
+     "slug": "선덕칼국수-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5032457,
+     "lon": 127.0372307,
+     "address": "서울특별시 강남구 테헤란로27길 29",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 1009
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "선덕칼국수: 닭칼국수(12,000원)와 보양닭곰탕(13,000원)에 감자전(22,000원)이나 한우육전(38,000원)을 곁들이기 좋은 곳이에요.",
+       "sources": [
+        {
+         "title": "강남역 내돈내산 맛집 16군데 모음 (5탄) - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/twin_couple/223025790505"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "44d732c0-3b7b-4e99-a07c-ea3c488422c5",
+     "name": "우니도 강남점",
+     "slug": "우니도-강남점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4952653,
+     "lon": 127.0278183,
+     "address": "서울특별시 서초구 서초대로78길 28",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 303
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-20",
+       "line": "신선한 우니(성게알)와 해산물을 듬뿍 올린 카이센동 전문점입니다.",
+       "full": "우니도 강남점\n특징: 신선한 우니(성게알)와 해산물을 듬뿍 올린 카이센동 전문점입니다. 깔끔하고 고급스러운 한 끼를 원할 때 추천합니다.",
+       "sources": [
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/20834"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/23801"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16463"
+        },
+        {
+         "title": "hotplacehunter.co.kr",
+         "domain": "hotplacehunter.co.kr",
+         "url": "https://hotplacehunter.co.kr/sns/article/58645/"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-restaurants-993134/"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "ae7fc954-5569-4c00-8828-63d6709e8c78",
+     "name": "일품 강남점",
+     "slug": "일품-강남점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.4956259,
+     "lon": 127.0270947,
+     "address": "서울특별시 서초구 서초대로74길 23",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 273
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "일품 강남점: 카이센동(26,000원)·오마카세(50,000원) 등 해산물 구성이 탄탄하나 평일(11:00~15:00, 17:30~21:30)만 운영해 주말 방문은 불가합니다.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "7304d3d6-4106-42ac-a7f6-5922803ffaf5",
+     "name": "전설의 우대갈비 강남",
+     "slug": "전설의-우대갈비-강남-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.4991936,
+     "lon": 127.0282269,
+     "address": "서울특별시 강남구 강남대로94길 10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 137
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "깔끔한 인테리어로 모임이나 데이트로 좋습니다.",
+       "full": "전설의 우대갈비 강남\n특징: 뼈에 붙은 두툼한 꽃갈비(우대갈비)를 직원이 처음부터 끝까지 직접 구워주어 편하게 즐길 수 있는 곳입니다. 깔끔한 인테리어로 모임이나 데이트로 좋습니다.",
+       "sources": [
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=S41HtS7e7jY"
+        },
+        {
+         "title": "get-korea-guide.com",
+         "domain": "get-korea-guide.com",
+         "url": "https://get-korea-guide.com/%EC%A7%81%EC%9E%A5%EC%9D%B8%EB%93%A4%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B0%95%EB%82%A8%EC%97%AD-%EA%B7%BC%EC%B2%98-%EB%A7%9B%EC%A7%91-top-7-%EA%B0%80%EC%84%B1%EB%B9%84%C2%B7%EC%A0%90%EC%8B%AC%C2%B7/"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/20834"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/taste"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/taste?convCode=12010"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16463"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "31fd4516-c9a1-4e05-9f00-dc503b9fb522",
+     "name": "정돈 강남점",
+     "slug": "정돈-강남점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5039333,
+     "lon": 127.0264417,
+     "address": "서울특별시 강남구 강남대로110길 19-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 673
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-06",
+       "line": "프리미엄 수제 돈카츠 전문점입니다.",
+       "full": "정돈 강남점\n특징: 프리미엄 수제 돈카츠 전문점입니다. 육즙이 가득 갇혀 있어 부드럽고 촉촉한 안심카츠와 등심카츠를 트러블 소금 등에 찍어 먹으면 매우 맛있습니다.",
+       "sources": [
+        {
+         "title": "tistory.com",
+         "domain": "jdblue2022.tistory.com",
+         "url": "https://jdblue2022.tistory.com/entry/%EA%B0%95%EB%82%A8%EC%97%AD-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B810"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/taste"
+        }
+       ],
+       "sources_total": 2
+      }
+     ]
+    },
+    {
+     "id": "57fae576-f9c3-4b68-96e4-35edde1725da",
+     "name": "청류벽",
+     "slug": "청류벽-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4949501,
+     "lon": 127.0274224,
+     "address": "서울특별시 서초구 서초대로74길 29",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 341
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-20",
+       "line": "들기름 막국수와 제복쟁반(보쌈)으로 유명한 맛집입니다.",
+       "full": "청류벽\n특징: 들기름 막국수와 제복쟁반(보쌈)으로 유명한 맛집입니다. 깔끔하면서도 깊은 맛의 한식을 찾을 때 좋습니다.",
+       "sources": [
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/20834"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/23801"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16463"
+        },
+        {
+         "title": "hotplacehunter.co.kr",
+         "domain": "hotplacehunter.co.kr",
+         "url": "https://hotplacehunter.co.kr/sns/article/58645/"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-restaurants-993134/"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "ec0a2c2f-fd18-48fc-90db-62d14d519e0e",
+     "name": "한사발포차 논현점",
+     "slug": "한사발포차-논현점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5070512,
+     "lon": 127.0245428,
+     "address": "서울특별시 강남구 강남대로120길 12",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 1050
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "한사발포차 논현점\n한사발포차 논현점",
+       "sources": [
+        {
+         "title": "인량훠궈",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1290591526?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "삼신 가로수길점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2085364406?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오스테리아 에덴",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1073371702?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "임옥정 역삼역점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2079752897?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "고우가 강남 역삼역점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1193392480?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "청담백송",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1041740236?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "4c1c69c7-c2bd-4f8e-831b-7cabb86f5280",
+     "name": "후라토식당 GFC역삼직영점",
+     "slug": "후라토식당-gfc역삼직영점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5000203,
+     "lon": 127.0365053,
+     "address": "서울특별시 강남구 테헤란로 152",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 791
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      47,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "후라토식당 GFC역삼직영점\n후라토식당 GFC역삼직영점",
+       "sources": [
+        {
+         "title": "띤꾸이",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2019995308?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "크래버대게나라 강남점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/33408380?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "알렉스루카",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2092502028?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "진남관",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2046981460?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "후라토식당 GFC역삼직영점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1726910546?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "구구당 강남본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1074002248?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
     }
    ],
    "weeks": [
@@ -2755,8 +4483,8 @@
      "mentions_4w": 14,
      "in_latest_week": true,
      "rarity": "consensus",
-     "lat": 37.4961925976705,
-     "lon": 127.030905823966,
+     "lat": 37.4961926,
+     "lon": 127.0309058,
      "address": "서울특별시 강남구 테헤란로4길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -3212,8 +4940,8 @@
      "mentions_4w": 9,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5028337825467,
-     "lon": 127.027809788604,
+     "lat": 37.5028338,
+     "lon": 127.0278098,
      "address": "서울특별시 강남구 강남대로102길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -3385,11 +5113,14 @@
      "mentions_4w": 9,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5026806,
+     "lon": 127.0279454,
+     "address": "서울특별시 강남구 봉은사로6길 39",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 522
+     },
      "weekly": [
       [
        3,
@@ -3554,8 +5285,8 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5025005474511,
-     "lon": 127.027221579382,
+     "lat": 37.5025005,
+     "lon": 127.0272216,
      "address": "서울특별시 강남구 강남대로102길 21",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -3719,8 +5450,8 @@
      "mentions_4w": 7,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5030499542938,
-     "lon": 127.02810391375,
+     "lat": 37.50305,
+     "lon": 127.0281039,
      "address": "서울특별시 강남구 강남대로102길 34",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -4966,8 +6697,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.495057613987,
-     "lon": 127.029797151045,
+     "lat": 37.4950576,
+     "lon": 127.0297972,
      "address": "서울특별시 강남구 강남대로 358",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -5530,8 +7261,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5028429995557,
-     "lon": 127.026916350165,
+     "lat": 37.502843,
+     "lon": 127.0269164,
      "address": "서울특별시 강남구 봉은사로4길 31",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -5761,8 +7492,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5024375030626,
-     "lon": 127.027108463199,
+     "lat": 37.5024375,
+     "lon": 127.0271085,
      "address": "서울특별시 강남구 봉은사로4길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -5833,6 +7564,85 @@
        "sources_total": 6
       }
      ]
+    },
+    {
+     "id": "6688a497-984d-4018-b3f8-3003bf9bee19",
+     "name": "평화다방",
+     "slug": "평화다방-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4991936,
+     "lon": 127.0282269,
+     "address": "서울특별시 강남구 강남대로94길 10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 137
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      29,
+      23
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": "전통 다방을 현대적으로 재해석한 뉴트로 콘셉트 카페로 소개돼요.",
+       "full": "평화다방 (강남역): 전통 다방을 현대적으로 재해석한 뉴트로 콘셉트 카페로 소개돼요.",
+       "sources": [
+        {
+         "title": "강남에서 들리기 좋은 고품질 카페 4",
+         "domain": "v.daum.net",
+         "url": "https://v.daum.net/v/5LasUwvaiB"
+        },
+        {
+         "title": "서울 커피 가이드: 강남 카페 편 - 디에디트",
+         "domain": "the-edit.co.kr",
+         "url": "https://the-edit.co.kr/73444"
+        },
+        {
+         "title": "강남 디저트 카페 BEST 5곳! 웨이팅 각오하고 가야",
+         "domain": "brunch.co.kr",
+         "url": "https://brunch.co.kr/@happyer16/4"
+        },
+        {
+         "title": "강남에서 카페 데이트 하기 좋은곳!",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/detail/gangnam-gu-2016458-133670847/"
+        },
+        {
+         "title": "강남역카페의 사진 검색결과 45개",
+         "domain": "ohou.se",
+         "url": "https://ohou.se/cards/feed?query=%EA%B0%95%EB%82%A8%EC%97%AD%EC%B9%B4%ED%8E%98"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
     }
    ],
    "weeks": [
@@ -5865,11 +7675,14 @@
      "mentions_4w": 10,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.4986621,
+     "lon": 127.0280344,
+     "address": "서울특별시 강남구 테헤란로 101",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 76
+     },
      "weekly": [
       [
        2,
@@ -6161,8 +7974,8 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.4935708232089,
-     "lon": 127.03030542002,
+     "lat": 37.4935708,
+     "lon": 127.0303054,
      "address": "서울특별시 강남구 강남대로 340",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
@@ -7217,8 +9030,8 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.4962728500385,
-     "lon": 127.033959124933,
+     "lat": 37.4962729,
+     "lon": 127.0339591,
      "address": "서울특별시 강남구 논현로79길 62",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -7542,11 +9355,14 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.506186,
+     "lon": 127.0258318,
+     "address": "서울특별시 강남구 강남대로114길 19",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 930
+     },
      "weekly": [
       [
        1,
@@ -8394,8 +10210,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5055189389907,
-     "lon": 127.027120887157,
+     "lat": 37.5055189,
+     "lon": 127.0271209,
      "address": "서울특별시 강남구 봉은사로 123",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8675,8 +10491,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5020125250159,
-     "lon": 127.033023055284,
+     "lat": 37.5020125,
+     "lon": 127.0330231,
      "address": "서울특별시 강남구 테헤란로19길 30",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8749,6 +10565,90 @@
      ]
     },
     {
+     "id": "270484a2-8d73-42e9-a330-2a4bef968754",
+     "name": "라포레드희아틀리에",
+     "slug": "라포레드희아틀리에-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5010751,
+     "lon": 127.0341875,
+     "address": "서울특별시 강남구 논현로95길 29-13",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 651
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      20
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "라포레드희 아틀리에\n라포레드희 아틀리에",
+       "sources": [
+        {
+         "title": "다경플라워 24시",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/13391170?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "까사데이피오리 압구정",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/36453769?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "플라워페이지",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/20633014?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "솔화플라워 강남점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1605273371?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "라포레드희 아틀리에",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1038550782?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "다경플라워 24시",
+         "domain": "m.place.naver.com",
+         "url": "https://m.place.naver.com/place/13391170/home?entry=pai"
+        }
+       ],
+       "sources_total": 10
+      }
+     ]
+    },
+    {
      "id": "de31cfb4-682b-48bb-b113-4bd9fed530ba",
      "name": "로플라워",
      "slug": "로플라워-seoul-gangnam",
@@ -8759,8 +10659,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5046458483099,
-     "lon": 127.022947305824,
+     "lat": 37.5046458,
+     "lon": 127.0229473,
      "address": "서울특별시 서초구 사평대로55길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8829,6 +10729,85 @@
         }
        ],
        "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "238fe973-0140-41c4-ae87-7acf943b2d54",
+     "name": "삼성플라워",
+     "slug": "삼성플라워-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.4986621,
+     "lon": 127.0280344,
+     "address": "서울특별시 강남구 테헤란로 101",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 76
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "다경플라워, 삼성플라워: 2024년 기준 강남역 주변 추천 목록에 올라 있습니다(예: 삼성플라워는 강남역지하쇼핑센터 내 위치).",
+       "sources": [
+        {
+         "title": "플레르완, 2026 강남구 우수 꽃집으로 선정...[독창...",
+         "domain": "besttimes.co.kr",
+         "url": "https://www.besttimes.co.kr/10480"
+        },
+        {
+         "title": "담다플레르, 2026 강남구 우수화훼업체로 선정......",
+         "domain": "besttimes.co.kr",
+         "url": "https://www.besttimes.co.kr/10107"
+        },
+        {
+         "title": "5월, 꽃으로 전하는 따뜻한 마음! 강남역 지하 꽃집 ...",
+         "domain": "welfarehello.com",
+         "url": "https://www.welfarehello.com/community/hometownNews/7c6b18df-92d7-4f97-8528-6e860fcbf02a"
+        },
+        {
+         "title": "강남 꽃배달",
+         "domain": "lesfleurs.co.kr",
+         "url": "https://lesfleurs.co.kr/delivery/gangnam"
+        },
+        {
+         "title": "2024 강남역 주변 추천 꽃집과 꽃 배달 서비스 252곳",
+         "domain": "roronews.co.kr",
+         "url": "https://roronews.co.kr/2025/07/02/2024-%EA%B0%95%EB%82%A8%EC%97%AD-%EC%A3%BC%EB%B3%80-%EC%B6%94%EC%B2%9C-%EA%BD%83%EC%A7%91%EA%B3%BC-%EA%BD%83-%EB%B0%B0%EB%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-252%EA%B3%B3/"
+        }
+       ],
+       "sources_total": 5
       }
      ]
     }
@@ -9217,11 +11196,14 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.4965235,
+     "lon": 127.0392968,
+     "address": "서울특별시 강남구 논현로 406",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 1018
+     },
      "weekly": [
       [
        1,
@@ -9523,8 +11505,8 @@
      "mentions_4w": 4,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.4970491293837,
-     "lon": 127.028621856567,
+     "lat": 37.4970491,
+     "lon": 127.0286219,
      "address": "서울특별시 강남구 강남대로 382",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
@@ -9662,8 +11644,8 @@
      "mentions_4w": 4,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.491371779584,
-     "lon": 127.032509525377,
+     "lat": 37.4913718,
+     "lon": 127.0325095,
      "address": "서울특별시 강남구 도곡로3길 19",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -10170,8 +12152,8 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.4920752808587,
-     "lon": 127.029795966258,
+     "lat": 37.4920753,
+     "lon": 127.029796,
      "address": "서울특별시 서초구 강남대로 327",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -10534,8 +12516,8 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.4930922341533,
-     "lon": 127.034172535308,
+     "lat": 37.4930922,
+     "lon": 127.0341725,
      "address": "서울특별시 강남구 역삼로8길 15",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -10743,8 +12725,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5024261633944,
-     "lon": 127.035850569343,
+     "lat": 37.5024262,
+     "lon": 127.0358506,
      "address": "서울특별시 강남구 논현로 513",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -11565,8 +13547,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5000202771389,
-     "lon": 127.036505339012,
+     "lat": 37.5000203,
+     "lon": 127.0365053,
      "address": "서울특별시 강남구 테헤란로 152",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -12182,8 +14164,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.4965625501644,
-     "lon": 127.028768680628,
+     "lat": 37.4965626,
+     "lon": 127.0287687,
      "address": "서울특별시 강남구 강남대로 376",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -12329,8 +14311,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.4955796638972,
-     "lon": 127.031844159877,
+     "lat": 37.4955797,
+     "lon": 127.0318442,
      "address": "서울특별시 강남구 테헤란로6길 47",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -13276,8 +15258,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.4986349251635,
-     "lon": 127.028520683015,
+     "lat": 37.4986349,
+     "lon": 127.0285207,
      "address": "서울특별시 강남구 테헤란로 105",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -13475,8 +15457,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5002838612207,
-     "lon": 127.028125495016,
+     "lat": 37.5002839,
+     "lon": 127.0281255,
      "address": "서울특별시 강남구 테헤란로1길 28-8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
@@ -13670,8 +15652,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.4935708232089,
-     "lon": 127.03030542002,
+     "lat": 37.4935708,
+     "lon": 127.0303054,
      "address": "서울특별시 강남구 강남대로 340",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -13810,8 +15792,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.4936704790448,
-     "lon": 127.028100398859,
+     "lat": 37.4936705,
+     "lon": 127.0281004,
      "address": "서울특별시 서초구 서초대로74길 45",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gangnam",
@@ -14223,8 +16205,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5023833722567,
-     "lon": 127.027413795302,
+     "lat": 37.5023834,
+     "lon": 127.0274138,
      "address": "서울특별시 강남구 강남대로102길 22",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -14297,13 +16279,324 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5037441978014,
-     "lon": 127.026057149674,
+     "lat": 37.5037442,
+     "lon": 127.0260571,
      "address": "서울특별시 강남구 강남대로110길 14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
       "gangnam": 660
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      29,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "이 목록에는 해피니언 강남역점, 블루클럽 역삼로점, 박준뷰티랩 강남점 등도 포함되어 있습니다.",
+       "sources": [
+        {
+         "title": "서울 강남구 역삼동 미용실·헤어샵 추천·비교",
+         "domain": "prup.co.kr",
+         "url": "https://prup.co.kr/seoul/gangnam-gu/yeoksam-dong/hair/"
+        },
+        {
+         "title": "2024 서울 강남역 주변 미용실 추천 모음 (카카오헤...",
+         "domain": "wooyit.com",
+         "url": "https://www.wooyit.com/6966/2024-%EC%84%9C%EC%9A%B8-%EA%B0%95%EB%82%A8%EC%97%AD-%EC%A3%BC%EB%B3%80-%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C-%EB%AA%A8%EC%9D%8C-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%97%A4%EC%96%B4%EC%83%B5/"
+        },
+        {
+         "title": "rarien hair gangnam - 강남대로92길31 2 층 - 서울특별시 ...",
+         "domain": "fresha.com",
+         "url": "https://www.fresha.com/ko/a/rarien-hair-gangnam-seoulteugbyeolsi-gangnamdaero92gil31-fezpdj6g"
+        }
+       ],
+       "sources_total": 3
+      }
+     ]
+    },
+    {
+     "id": "f73a445d-b8f5-4283-880b-00964f63873d",
+     "name": "온야드 강남점",
+     "slug": "온야드-강남점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5008694,
+     "lon": 127.0286686,
+     "address": "서울특별시 강남구 강남대로98길 28",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 327
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      29,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": "헤어 컨설팅 제공, 세련된 분위기 · 커트, 다운펌, 헤어 컨설팅",
+       "full": "온야드 강남점 · 헤어 컨설팅 제공, 세련된 분위기 · 커트, 다운펌, 헤어 컨설팅",
+       "sources": [
+        {
+         "title": "여자 긴머리 웨이브 고데기펌 맛집 내돈내산 강남 미용실 반함 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/kimhb9189/224529370262"
+        },
+        {
+         "title": "강남역 헤어컨설팅까지 해주는 미용실 추천, 강남 온야드 솔직후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/ekruddlsmscj/224509708430"
+        },
+        {
+         "title": "[404강남 태이]풀어도 예쁘지만 묶으면 더 매력적인 히피펌강남미용실 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/mua_taei/224513606337"
+        },
+        {
+         "title": "강남미용실 'MUI 무이 대치본점' ✅신디 수석디자이너 모발클리닉 후기✅ #대치동미용실 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/23lovelygang/224528617431"
+        },
+        {
+         "title": "대치동 미용실 추천 | MUI 대치본점 신디수석 디자이너님께 받은 레이어드펌 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/wsjj_/224527969338"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "de0de09e-3cc5-445c-8357-5a63ff22459b",
+     "name": "차홍룸 강남대로점",
+     "slug": "차홍룸-강남대로점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4931025,
+     "lon": 127.0295024,
+     "address": "서울특별시 서초구 강남대로 337",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 561
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      29,
+      33
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "차홍룸 강남대로점 (김은진 디자이너님) · 컷트, 컴포트 헤어 케어 클리닉 · 강남역 근처, 세련된 분위기, 투명한 가격 공개",
+       "sources": [
+        {
+         "title": "개포동미용실추천 미용실계의 파리 파리꾸아프헤어 개포퍼스티어점 소담부실장님 재회 후기 강남미용실 클리닉....",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jhj6131/224507821938"
+        },
+        {
+         "title": "강남역 미용실 차홍룸 강남대로점| 클리닉 컷트 잘하는 김은진 디자이너님! 전후 비교",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/fankm/224519081232"
+        },
+        {
+         "title": "강남미용실 '아데르 강남점' 25년 경력 최민선 원장님히피펌 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/ownerlee0099/224517510556"
+        },
+        {
+         "title": "강남역 미용실 추천, 제가 고객님의 헤어스타일을 디자인할 때 절대 타협하지 않는 다섯 가지 기준 / 오은 수석실....",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/ky6399/224518502978"
+        },
+        {
+         "title": "강남 <신논현> 헤어스타일 대만족 준오헤어 컷트후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/iolokk/224514211652"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "1b1da199-5fb6-4ab3-a043-732045fb87ed",
+     "name": "차홍룸 신논현점",
+     "slug": "차홍룸-신논현점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5034472,
+     "lon": 127.0244511,
+     "address": "서울특별시 서초구 강남대로 463",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 679
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      29,
+      33
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "차홍룸 신논현점\n차홍룸 신논현점",
+       "sources": [
+        {
+         "title": "준오헤어 강남역스퀘어점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1700494654?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "준오헤어 가로수길점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/33938157?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "준오헤어 압구정로데오스트리트점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/31399606?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "헤어더뷰 강남점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1329001579?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "에코쟈뎅 대치테라스점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1699403704?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "차홍룸 신논현점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1524045876?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "8ac0496a-e8b7-4ccc-84ff-3c6d87914b28",
+     "name": "해피니언 강남역점",
+     "slug": "해피니언-강남역점-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.4958233,
+     "lon": 127.0305212,
+     "address": "서울특별시 강남구 테헤란로4길 40",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gangnam",
+     "dist_m": {
+      "gangnam": 333
      },
      "weekly": [
       [
@@ -16872,8 +19165,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.4918506615556,
-     "lon": 127.027172482978,
+     "lat": 37.4918507,
+     "lon": 127.0271725,
      "address": "서울특별시 서초구 사임당로 158",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -16956,11 +19249,14 @@
      "mentions_4w": 9,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.4912735,
+     "lon": 127.0292755,
+     "address": "서울특별시 서초구 강남대로51길 10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 756
+     },
      "weekly": [
       [
        2,
@@ -17136,11 +19432,14 @@
      "mentions_4w": 5,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.4898308,
+     "lon": 127.0335491,
+     "address": "서울특별시 강남구 도곡로 120",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 1035
+     },
      "weekly": [
       [
        3,
@@ -17525,11 +19824,14 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.4974178,
+     "lon": 127.0315962,
+     "address": "서울특별시 강남구 테헤란로8길 22",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 331
+     },
      "weekly": [
       [
        0,
@@ -18153,8 +20455,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.4921295160284,
-     "lon": 127.029094905752,
+     "lat": 37.4921295,
+     "lon": 127.0290949,
      "address": "서울특별시 서초구 사임당로 178",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19518,11 +21820,14 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.4912735,
+     "lon": 127.0292755,
+     "address": "서울특별시 서초구 강남대로51길 10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "gangnam": 756
+     },
      "weekly": [
       [
        0,
@@ -19665,8 +21970,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.4929855751178,
-     "lon": 127.028676845368,
+     "lat": 37.4929856,
+     "lon": 127.0286768,
      "address": "서울특별시 서초구 사임당로 175",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19724,6 +22029,243 @@
      ]
     },
     {
+     "id": "0fe57eed-df59-446e-98fc-265c5c837d4d",
+     "name": "도아 필라테스",
+     "slug": "도아-필라테스-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.4950851,
+     "lon": 127.027773,
+     "address": "서울특별시 서초구 강남대로55길 9-11",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 323
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      12
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": "역삼동 쪽에서 측정·분석 기반의 체형 교정이나 거북목·라운드 숄더 관리 관점으로 언급되는 곳입니다(도아 필라테스 체형교정 후기…",
+       "full": "역삼동 쪽에서 측정·분석 기반의 체형 교정이나 거북목·라운드 숄더 관리 관점으로 언급되는 곳입니다(도아 필라테스 체형교정 후기 wOUma9jFMZm9ptQP6P6VoA8_34 ).",
+       "sources": [
+        {
+         "title": "강남역 필라테스 추천! 리앳필라테스에서 1:1 기구 필라테스 체험 후기 - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/sophies_adventure30/224363872469?rvid=B16C02AA666DB1B0D45D54B4FE93C88458F2&targetKeyword=%EC%98%81%EC%83%81%EA%B0%9C%EC%9D%B8%EB%A0%88%EC%8A%A8"
+        },
+        {
+         "title": "강남 논현 필라테스 필라테스케밍 강남논현점 1:1 체형분석 후기 - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/se7enkin/224349760188?targetKeyword=%EC%9E%90%EC%84%B8%EA%B5%90%EC%A0%95%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4"
+        },
+        {
+         "title": "강남역 필라테스 : 내 몸에 맞는 처방으로 몸매 교정+다이어트! 역삼동 필라테스 끝판왕 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/nada5333/221912393230"
+        },
+        {
+         "title": "시설 좋은 기구필라테스 전문 \"아쥬르필라테스 강남역점\" : 네이버 블로그 - NAVER",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/sumincc/222881129333"
+        },
+        {
+         "title": "강남 필라테스 진짜 잘 하는 곳 좀 추천해주세요 - 네이버 지식iN",
+         "domain": "m.kin.naver.com",
+         "url": "https://m.kin.naver.com/qna/dirs/70702/docs/372899145?answerNo=1&qnaDetailTrackingCode=profile_home"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "158a653d-ac85-4c5b-94bb-afddcec312d1",
+     "name": "르망필라테스",
+     "slug": "르망필라테스-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5022989,
+     "lon": 127.0392772,
+     "address": "서울특별시 강남구 테헤란로33길 7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 1111
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      30
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "르망필라테스 · 8:1 그룹 수업 운영, 세심한 강사 케어, 여성 전용 그룹 · 강남역/역삼역 사이, 개별 샤워실 완비",
+       "sources": [
+        {
+         "title": "강남 바디다운 필라테스&바레 | 신나게 50분 순삭,소도구 무시하지말라..땀 빼기 좋은 역삼동 바레 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/aus2763/224505211786"
+        },
+        {
+         "title": "일원동 필라테스 지루할 틈 없는 수업 추천 필라이브 강남일원점 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/dear4840/224493303877"
+        },
+        {
+         "title": "[강남/양재] 프라이빗 1:1 강남필라테스 추천 : 이너모션 필라테스&PT",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/senieland/224479650867"
+        },
+        {
+         "title": "강남역 남자 필라테스, 남자도 편하게 시작할 수 있습니다!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/palmer017/224489760543"
+        },
+        {
+         "title": "강남 바레 바레필라테스 역삼동 운동 추천 바디다움 필라테스&바레",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/white_choco_ball/224505616633"
+        },
+        {
+         "title": "강남역필라테스 역삼필라테스 역삼역필라테스 | 르망필라테스 8:1 그룹수업 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/dbrud2688/224501799070"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "7c89fb63-438f-4706-8061-354a11bd4a18",
+     "name": "리디파인 필라테스 & PT 스튜디오",
+     "slug": "리디파인-필라테스-pt-스튜디오-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.49473,
+     "lon": 127.0406302,
+     "address": "서울특별시 강남구 도곡로25길 31",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 1179
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      12
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": "체형 맞춤 움직임을 제안하는 곳으로 소개되었습니다.",
+       "full": "리디파인 필라테스 & PT 스튜디오\n체형 맞춤 움직임을 제안하는 곳으로 소개되었습니다. 근력 강화뿐 아니라 일상의 삶의 질을 높이는 데 초점을 둔다고 설명되어 있습니다.",
+       "sources": [
+        {
+         "title": "피트니스에비뉴 PT&필라테스, 2026 강남구 우수 ...",
+         "domain": "besttimes.co.kr",
+         "url": "https://www.besttimes.co.kr/15674"
+        },
+        {
+         "title": "이너모션필라테스&PT, 2026 강남구 우수 필라테스로 ...",
+         "domain": "besttimes.co.kr",
+         "url": "https://www.besttimes.co.kr/15080"
+        },
+        {
+         "title": "리디파인 필라테스 & PT 스튜디오, 2026 강남구 우수 ...",
+         "domain": "besttimes.co.kr",
+         "url": "https://www.besttimes.co.kr/15962"
+        },
+        {
+         "title": "피치플레이헬스&필라테스 역삼점, 2026 강남구 우수 ...",
+         "domain": "besttimes.co.kr",
+         "url": "https://www.besttimes.co.kr/12840"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
      "id": "11987496-2ed5-49ba-9236-5a99b161f7b6",
      "name": "유어바레 강남본점",
      "slug": "유어바레-강남본점-seoul-gangnam",
@@ -19734,8 +22276,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5066993305094,
-     "lon": 127.02679332498,
+     "lat": 37.5066993,
+     "lon": 127.0267933,
      "address": "서울특별시 강남구 강남대로116길 34",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19818,8 +22360,8 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.4918510928784,
-     "lon": 127.02522755304,
+     "lat": 37.4918511,
+     "lon": 127.0252276,
      "address": "서울특별시 서초구 사임당로 143",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19902,8 +22444,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.499002154309,
-     "lon": 127.036459608129,
+     "lat": 37.4990022,
+     "lon": 127.0364596,
      "address": "서울특별시 강남구 논현로85길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19957,6 +22499,80 @@
         }
        ],
        "sources_total": 3
+      }
+     ]
+    },
+    {
+     "id": "05f7bd3a-3e56-4845-b9ae-db1c3305d5ed",
+     "name": "캐나다필라테스",
+     "slug": "캐나다필라테스-seoul-gangnam",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5006517,
+     "lon": 127.0341534,
+     "address": "서울특별시 강남구 강남대로94길 86",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "gangnam": 625
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-27",
+       "line": "역삼역 — 캐나다필라테스: 6:1 그룹 수업과 개인 레슨을 운영해요.",
+       "full": "역삼역 — 캐나다필라테스: 6:1 그룹 수업과 개인 레슨을 운영해요.",
+       "sources": [
+        {
+         "title": "캐나다필라테스 - Home",
+         "domain": "canadapilates.co.kr",
+         "url": "https://www.canadapilates.co.kr/home"
+        },
+        {
+         "title": "플랭크 필라테스 - PLANK PILATES",
+         "domain": "plankpilates.co.kr",
+         "url": "https://plankpilates.co.kr/"
+        },
+        {
+         "title": "My Pilates 청담 — 프리미엄 프라이빗 필라테스",
+         "domain": "mypilates.kr",
+         "url": "https://www.mypilates.kr/"
+        },
+        {
+         "title": "레지나 필라테스 청담 — Classical Pilates Private Studio",
+         "domain": "reginapilates.co.kr",
+         "url": "https://reginapilates.co.kr/"
+        }
+       ],
+       "sources_total": 4
       }
      ]
     }

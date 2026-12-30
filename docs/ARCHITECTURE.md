@@ -14,8 +14,8 @@ first course around an unfamiliar neighborhood.
   `REGIONS` in `scripts/fetch_data.py`. GenRank asks about 마포, 성수, 신촌 and 강남, and
   the page uses those names for the district. GenRank measures at district
   level, not station level, so station proximity is derived: a shop counts
-  as "near" when verified coordinates put it within 1000 m straight-line of
-  the station. When 5 or more location-confirmed shops exist, only those are
+  as "near" when its location in the public shop file is within 1000 m straight-line of
+  the station. When 5 or more located near shops exist, only those are
   drawn; a station name in the shop name is a guess and is used only to fill
   a thinner pool. If fewer than 5 near shops exist for a purpose, the pool
   honestly expands to the whole district and the UI says so with counts, including
@@ -42,6 +42,7 @@ first course around an unfamiliar neighborhood.
   one pre-fetched GenRank snapshot per district, loaded when its station is chosen (measurement week,
   source credit, per-shop AI-mention counts).
 - `scripts/fetch_data.py` — stdlib-only Python refresh script.
+- `scripts/locate.py` — finds shop locations in the public shop file; `test_locate.py` tests it.
 - `scripts/evidence.py` — quotes, weekly counts and positions; `test_evidence.py` tests it.
 - `scripts/build_pages.py` — writes the station pages and `sitemap.xml` from
   `index.html`; run after editing `index.html`.
@@ -55,8 +56,9 @@ first course around an unfamiliar neighborhood.
 services-fitness-gyms, services-beauty-hair, services-beauty-spa,
 services-fitness-yoga). Per-entity `cells_4w` gives mentions per AI surface;
 `models_agreeing` = surfaces with mentions > 0. Coordinates come only from
-`data/verified-coords.json` (public data, address-checked), applied at the end of
-every refresh; shops not in the file have no location. The browser never calls GenRank and never sees a key.
+`data/verified-coords.json`, applied at the end of every refresh; shops not in the file
+have no location. `scripts/locate.py` fills that file from the public shop file by exact
+name, single address and fitting trade (`fetch_data.py --places=서울.csv`). No map service is used. The browser never calls GenRank and never sees a key.
 
 `evidence.py` then reads the same questions with `week=` for the five weeks up to the
 snapshot's week and adds, per shop: `weekly` ([AIs that named it, AIs that answered];
@@ -83,7 +85,7 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
 - Panel: 6 AI surfaces (ChatGPT, Claude, Gemini, Google AI Overviews,
   Naver AI Briefing, Naver AI Tab), Korean index, weekly editions.
 - Snapshot keeps the 30 most-mentioned shops per leaf and every mentioned shop with a
-  checked location; full entity counts are recorded
+  location; full entity counts are recorded
   per category in the snapshot and shown in the UI pool message.
 - Near threshold: 1000 m straight-line. Redraws: 1. Keep: 3 of 5.
 
@@ -100,7 +102,7 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
 
 - GenRank has no coordinates, addresses, opening hours, or prices. Opening
   status is never promised; map links let users verify. Distances appear
-  only for shops with verified coordinates and are straight-line, labelled
+  only for shops with a location and are straight-line, labelled
   직선거리 (straight-line distance) on screen. Walking time via TMAP is
   planned but needs a provisioned TMAP app key; the fallback shipped first.
   TMAP terms constraint: TMAP results must not be stored, and stored results
@@ -110,9 +112,11 @@ null = not measured, never zero), `trend`, `place` and `quotes`.
   as an estimate (추정).
 - Region granularity is district (for example 마포구), so some cards are farther than
   a walk when the near pool is thin; the UI discloses pool size and scope.
-- 197 shops have a verified location: 62 near 망원역 and 공덕역, 46 near 성수역, 48 near
-  신촌역, 41 near 강남역. Many more shops are named by the AIs than were checked. New shops from a refresh have none
-  until they are added to `data/verified-coords.json`.
+- 427 shops have a location: 134 near 망원역 and 공덕역, 103 near 성수역, 103 near 신촌역,
+  87 near 강남역. They were matched by name only, so some addresses may be out of date. In a
+  check on 2026-12-30, 21 of the matched shops also had an address in GenRank's AI answers:
+  20 were the same, and the other one is left out (`SKIP` in `scripts/locate.py`). New shops
+  get a location when `fetch_data.py` runs with `--places`.
 - Rarity reflects AI mentions, not quality, sales, or reviews.
 
 ## Test matrix

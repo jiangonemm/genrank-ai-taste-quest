@@ -2,7 +2,7 @@
  "source": "GenRank.com",
  "region": "seoul-mapo",
  "region_label": "마포",
- "fetched_at": "2026-12-28T12:42:41Z",
+ "fetched_at": "2026-12-30T04:39:45Z",
  "panel": [
   "GPT-6 Luna",
   "Naver AI Briefing",
@@ -400,11 +400,15 @@
      "mentions_4w": 7,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5394314,
+     "lon": 126.9437649,
+     "address": "서울특별시 마포구 토정로 318",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3433,
+      "gongdeok": 874
+     },
      "weekly": [
       [
        1,
@@ -592,15 +596,11 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5408935,
-     "lon": 126.9491498,
-     "address": "서울특별시 마포구 도화길 29",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3772,
-      "gongdeok": 444
-     },
      "weekly": [
       [
        2,
@@ -945,11 +945,15 @@
      "mentions_4w": 4,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.542308,
+     "lon": 126.9489678,
+     "address": "서울특별시 마포구 마포대로 73",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3691,
+      "gongdeok": 321
+     },
      "weekly": [
       [
        1,
@@ -1306,15 +1310,11 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5615087,
-     "lon": 126.9057756,
-     "address": "서울특별시 마포구 월드컵로30길 5",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 779,
-      "gongdeok": 4442
-     },
      "weekly": [
       [
        1,
@@ -1513,11 +1513,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.546608,
+     "lon": 126.9544757,
+     "address": "서울특별시 마포구 마포대로12길 54",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3994,
+      "gongdeok": 362
+     },
      "weekly": [
       [
        1,
@@ -2079,11 +2083,15 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5398477,
+     "lon": 126.9477927,
+     "address": "서울특별시 마포구 도화길 12",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3718,
+      "gongdeok": 604
+     },
      "weekly": [
       [
        1,
@@ -2160,11 +2168,15 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5417773,
+     "lon": 126.9511746,
+     "address": "서울특별시 마포구 도화길 50-6",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3893,
+      "gongdeok": 301
+     },
      "weekly": [
       [
        1,
@@ -2241,11 +2253,15 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5526495,
+     "lon": 126.914512,
+     "address": "서울특별시 마포구 양화로7길 44-10",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 478,
+      "gongdeok": 3373
+     },
      "weekly": [
       [
        1,
@@ -2322,11 +2338,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5408935,
+     "lon": 126.9491498,
+     "address": "서울특별시 마포구 도화길 29",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3772,
+      "gongdeok": 444
+     },
      "weekly": [
       [
        1,
@@ -2388,11 +2408,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5580218,
+     "lon": 126.9177994,
+     "address": "서울특별시 마포구 월드컵북로 43",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 685,
+      "gongdeok": 3320
+     },
      "weekly": [
       [
        0,
@@ -2633,11 +2657,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5416691,
+     "lon": 126.950971,
+     "address": "서울특별시 마포구 도화길 48-21",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3881,
+      "gongdeok": 315
+     },
      "weekly": [
       [
        1,
@@ -2831,11 +2859,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5474962,
+     "lon": 126.9456147,
+     "address": "서울특별시 마포구 숭문길 22-3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3215,
+      "gongdeok": 607
+     },
      "weekly": [
       [
        0,
@@ -2898,6 +2930,76 @@
         }
        ],
        "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "845fc06c-000e-47b8-b1c4-caa35e6ef3fa",
+     "name": "고기꾼김춘배 공덕직영점",
+     "slug": "고기꾼김춘배-공덕직영점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5450996,
+     "lon": 126.9457635,
+     "address": "서울특별시 마포구 독막로 291-5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3312,
+      "gongdeok": 498
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      27,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "고기꾼김춘배 공덕직영점: 매일 11:30~23:00 영업하며 특목살 17,000원, 가브리살 22,000원 수준입니다. 경의선숲길 인근이라 모임·가족 외식 모두 편하고 무료 주차가 지원됩니다.",
+       "sources": [
+        {
+         "title": "서울 마포 역 근처 맛집 Best 10 - Tripadvisor",
+         "domain": "tripadvisor.co.kr",
+         "url": "https://www.tripadvisor.co.kr/RestaurantsNear-g294197-d9579636-Mapo-Seoul.html"
+        },
+        {
+         "title": "[마포/공덕] 마포역 근처 맛집 총정리 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/kayom/220911376844"
+        },
+        {
+         "title": "마포 맛집 Top100",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EB%A7%88%ED%8F%AC"
+        }
+       ],
+       "sources_total": 3
       }
      ]
     },
@@ -2980,6 +3082,91 @@
          "title": "마포 맛집 진대감 한우 소고기 고기집 연말 회식장소",
          "domain": "blog.naver.com",
          "url": "https://blog.naver.com/kizaki56/224499825226"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "4e9b7a28-dd6f-4870-bfb2-d54becce9dd0",
+     "name": "우이락 망원본점",
+     "slug": "우이락-망원본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5564363,
+     "lon": 126.9059857,
+     "address": "서울특별시 마포구 포은로8길 22",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 419,
+      "gongdeok": 4215
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      27,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "우이락 망원본점 — 고추튀김·막걸리",
+       "sources": [
+        {
+         "title": "역전회관 – Seoul - 의 미쉐린 가이드 레스토랑",
+         "domain": "guide.michelin.com",
+         "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yukjeon-hoekwan"
+        },
+        {
+         "title": "굴다리식당｜공덕역 김치찌개 노포, 마포 맛집 | 서울 공식 관광정보 웹사이트",
+         "domain": "korean.visitseoul.net",
+         "url": "https://korean.visitseoul.net/attractions/Guldari/KOPvroqkg"
+        },
+        {
+         "title": "족발골목 | 서울 공식 관광정보 웹사이트",
+         "domain": "korean.visitseoul.net",
+         "url": "https://korean.visitseoul.net/attractions/%EC%A1%B1%EB%B0%9C%EA%B3%A8%EB%AA%A9_/28336?curPage=1"
+        },
+        {
+         "title": "진미식당 – Seoul - 의 미쉐린 가이드 레스토랑",
+         "domain": "guide.michelin.com",
+         "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jinmi-sikdang"
+        },
+        {
+         "title": "망원시장 | 서울 공식 관광정보 웹사이트",
+         "domain": "korean.visitseoul.net",
+         "url": "https://korean.visitseoul.net/shopping/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5_/37950"
+        },
+        {
+         "title": "우이락 망원본점 | 망원시장 고추튀김·크림막걸리 맛집 | 서울 공식 관광정보 웹사이트",
+         "domain": "korean.visitseoul.net",
+         "url": "https://korean.visitseoul.net/restaurants/WooyirakMangwon/KOPqv9fch"
         }
        ],
        "sources_total": 6
@@ -3072,40 +3259,40 @@
      ]
     },
     {
-     "id": "3e332f0d-04d4-491b-a7a6-dd76580d5e1b",
-     "name": "이태원사랑채 합정점",
-     "slug": "이태원사랑채-합정점-seoul-mapo",
+     "id": "d2015203-e81d-411a-9258-4a403ac4d52d",
+     "name": "청기와타운 마포점",
+     "slug": "청기와타운-마포점-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "Naver AI Tab"
+      "Claude Haiku 5.5"
      ],
      "mentions_4w": 2,
-     "in_latest_week": true,
+     "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5486248,
-     "lon": 126.9183076,
-     "address": "서울특별시 마포구 양화로6길 73",
+     "lat": 37.540701,
+     "lon": 126.9420327,
+     "address": "서울특별시 마포구 토정로 296",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
-      "mangwon": 1034,
-      "gongdeok": 2950
+      "mangwon": 3229,
+      "gongdeok": 924
      },
      "weekly": [
       [
-       0,
-       6
-      ],
-      [
-       0,
-       6
-      ],
-      [
        1,
        6
       ],
       [
        1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
        6
       ]
      ],
@@ -3116,43 +3303,208 @@
      ],
      "quotes": [
       {
-       "ai": "Naver AI Tab",
-       "week": "2026-12-27",
-       "line": null,
-       "full": "이태원사랑채 합정점\n이태원사랑채 합정점",
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "LA 한인타운 분위기로 꾸민 갈비집입니다.",
+       "full": "청기와타운 마포점: LA 한인타운 분위기로 꾸민 갈비집입니다.",
        "sources": [
         {
-         "title": "도깨비집 홍대",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/2069910314?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+         "title": "봄날의 미식 산책, 마포 한식 맛집 BEST 5 (2026년 최신 ...",
+         "domain": "happyuj.com",
+         "url": "https://happyuj.com/mapo-korean-food/"
         },
         {
-         "title": "만로 홍대점",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/2002918850?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "리파인 망원",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1933700256?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "산장물갈비",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/2041086085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "이태원사랑채 합정점",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/2053575342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "대패상회",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1705969669?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+         "title": "마포 맛집 추천 TOP 5 확인하세요.",
+         "domain": "youfoodyou.com",
+         "url": "https://youfoodyou.com/%EB%A7%88%ED%8F%AC-%EB%A7%9B%EC%A7%91-%EC%B6%94%EC%B2%9C-top-5-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94/"
         }
        ],
-       "sources_total": 20
+       "sources_total": 2
+      }
+     ]
+    },
+    {
+     "id": "70505729-b2d3-4ecf-95cd-7db0491846c9",
+     "name": "고반식당블랙 마포본점",
+     "slug": "고반식당블랙-마포본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5401542,
+     "lon": 126.9480075,
+     "address": "서울특별시 마포구 도화길 16",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3719,
+      "gongdeok": 565
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "우월소곱창 마포직영점, 구자춘참치, 오목집 마포점, 고반식당블랙 마포본점 등이 회식 장소로 많이 꼽힙니다.",
+       "sources": [
+        {
+         "title": "봄날의 미식 산책, 마포 한식 맛집 BEST 5 (2026년 최신 ...",
+         "domain": "happyuj.com",
+         "url": "https://happyuj.com/mapo-korean-food/"
+        },
+        {
+         "title": "마포 맛집 추천 TOP 5 확인하세요.",
+         "domain": "youfoodyou.com",
+         "url": "https://youfoodyou.com/%EB%A7%88%ED%8F%AC-%EB%A7%9B%EC%A7%91-%EC%B6%94%EC%B2%9C-top-5-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94/"
+        }
+       ],
+       "sources_total": 2
+      }
+     ]
+    },
+    {
+     "id": "5cd2cac0-fd04-4a29-829d-db336f61b829",
+     "name": "궁전갈비",
+     "slug": "궁전갈비-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.540073,
+     "lon": 126.9478944,
+     "address": "서울특별시 마포구 도화길 14-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3714,
+      "gongdeok": 578
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-06",
+       "line": "공덕 맛집 궁전갈비: 숯불 양념돼지갈비와 1++ 한우 부위를 프라이빗 룸이나 부스석에서 즐길 수 있습니다.",
+       "full": "공덕 맛집 궁전갈비: 숯불 양념돼지갈비와 1++ 한우 부위를 프라이빗 룸이나 부스석에서 즐길 수 있습니다.",
+       "sources": [
+        {
+         "title": "분위기 있던 마포역 맛집 모음 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/realnogun/222161607177"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "978932b4-cf8e-424e-9fc4-543e7f4e70f0",
+     "name": "김막회",
+     "slug": "김막회-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5402805,
+     "lon": 126.9483808,
+     "address": "서울특별시 마포구 도화길 20-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3741,
+      "gongdeok": 536
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-06",
+       "line": "공덕 맛집 김막회: 깻잎 막회 한상차림과 생연어+육회 한상차림, 탕·하이볼 등을 함께 즐길 수 있는 곳으로 늦은 시간까지 운영합니다.",
+       "full": "공덕 맛집 김막회: 깻잎 막회 한상차림과 생연어+육회 한상차림, 탕·하이볼 등을 함께 즐길 수 있는 곳으로 늦은 시간까지 운영합니다.",
+       "sources": [
+        {
+         "title": "분위기 있던 마포역 맛집 모음 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/realnogun/222161607177"
+        }
+       ],
+       "sources_total": 1
       }
      ]
     },
@@ -3242,24 +3594,24 @@
      ]
     },
     {
-     "id": "48e45080-c102-4f78-a9cd-1746ced65b03",
-     "name": "랑게",
-     "slug": "랑게-seoul-mapo",
+     "id": "4f77224c-75ce-4bc7-b955-cfbb4cc61049",
+     "name": "대패상회",
+     "slug": "대패상회-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "Gemini 3.5 Flash-Lite"
+      "Naver AI Tab"
      ],
      "mentions_4w": 1,
-     "in_latest_week": false,
+     "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5476913,
-     "lon": 126.9390964,
-     "address": "서울특별시 마포구 독막로31길 10",
+     "lat": 37.5576717,
+     "lon": 126.9073988,
+     "address": "서울특별시 마포구 망원로 96",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
-      "mangwon": 2661,
-      "gongdeok": 1139
+      "mangwon": 363,
+      "gongdeok": 4144
      },
      "weekly": [
       [
@@ -3271,7 +3623,92 @@
        6
       ],
       [
+       0,
+       6
+      ],
+      [
        1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "대패상회\n대패상회",
+       "sources": [
+        {
+         "title": "도깨비집 홍대",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2069910314?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "만로 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2002918850?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "리파인 망원",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1933700256?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "산장물갈비",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2041086085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "이태원사랑채 합정점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2053575342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "대패상회",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1705969669?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "c9b60db7-aaea-4c36-8edd-9dc25984415a",
+     "name": "더센다이",
+     "slug": "더센다이-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5412706,
+     "lon": 126.9463207,
+     "address": "서울특별시 마포구 큰우물로 75",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3529,
+      "gongdeok": 570
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
        6
       ],
       [
@@ -3286,65 +3723,45 @@
      ],
      "quotes": [
       {
-       "ai": "Gemini 3.5 Flash-Lite",
-       "week": "2026-12-20",
-       "line": "한적한 골목에 위치한 생면 파스타 전문점입니다.",
-       "full": "랑게 (대흥역)\n특징: 한적한 골목에 위치한 생면 파스타 전문점입니다. 우니·감태 파스타나 화이트 라구 등 개성 있고 완성도 높은 이탈리안 요리와 와인을 곁들이기 좋습니다.",
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "코스 요리 중심의 사시미 전문점으로, 시간을 여유 있게 잡고 가는 편이 좋습니다.",
+       "full": "더센다이: 코스 요리 중심의 사시미 전문점으로, 시간을 여유 있게 잡고 가는 편이 좋습니다.",
        "sources": [
         {
-         "title": "youtube.com",
-         "domain": "youtube.com",
-         "url": "https://www.youtube.com/watch?v=qm2LDnQat1w"
+         "title": "봄날의 미식 산책, 마포 한식 맛집 BEST 5 (2026년 최신 ...",
+         "domain": "happyuj.com",
+         "url": "https://happyuj.com/mapo-korean-food/"
         },
         {
-         "title": "mk.co.kr",
-         "domain": "view.mk.co.kr",
-         "url": "https://view.mk.co.kr/trip-food/article/301847/"
-        },
-        {
-         "title": "hankyung.com",
-         "domain": "hankyung.com",
-         "url": "https://www.hankyung.com/article/2019011433421"
-        },
-        {
-         "title": "siksinhot.com",
-         "domain": "siksinhot.com",
-         "url": "https://www.siksinhot.com/toplists/best/041991_mapo"
-        },
-        {
-         "title": "siksinhot.com",
-         "domain": "siksinhot.com",
-         "url": "https://www.siksinhot.com/theme/magazine/18415"
-        },
-        {
-         "title": "siksinhot.com",
-         "domain": "siksinhot.com",
-         "url": "https://www.siksinhot.com/theme/magazine/18299"
+         "title": "마포 맛집 추천 TOP 5 확인하세요.",
+         "domain": "youfoodyou.com",
+         "url": "https://youfoodyou.com/%EB%A7%88%ED%8F%AC-%EB%A7%9B%EC%A7%91-%EC%B6%94%EC%B2%9C-top-5-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94/"
         }
        ],
-       "sources_total": 6
+       "sources_total": 2
       }
      ]
     },
     {
-     "id": "abceac66-81b8-490f-84b8-60fd7b1ed7bd",
-     "name": "멕시코다이너 멕시코식당2호점",
-     "slug": "멕시코다이너-멕시코식당2호점-seoul-mapo",
+     "id": "b2cf1d12-0395-41fd-bdd4-005b6b3d684a",
+     "name": "도깨비집 홍대",
+     "slug": "도깨비집-홍대-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
       "Naver AI Tab"
      ],
      "mentions_4w": 1,
-     "in_latest_week": false,
+     "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5460192,
-     "lon": 126.9159454,
-     "address": "서울특별시 마포구 토정로3안길 33",
+     "lat": 37.5508803,
+     "lon": 126.9228431,
+     "address": "서울특별시 마포구 와우산로 71",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
-      "mangwon": 1169,
-      "gongdeok": 3127
+      "mangwon": 1200,
+      "gongdeok": 2613
      },
      "weekly": [
       [
@@ -3356,7 +3773,177 @@
        6
       ],
       [
+       0,
+       6
+      ],
+      [
        1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "도깨비집 홍대\n도깨비집 홍대",
+       "sources": [
+        {
+         "title": "도깨비집 홍대",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2069910314?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "만로 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2002918850?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "리파인 망원",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1933700256?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "산장물갈비",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2041086085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "이태원사랑채 합정점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2053575342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "대패상회",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1705969669?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "ff03dc0b-148f-4138-8964-e69852831511",
+     "name": "리파인 망원",
+     "slug": "리파인-망원-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5529496,
+     "lon": 126.906239,
+     "address": "서울특별시 마포구 포은로 63",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 490,
+      "gongdeok": 4088
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "리파인 망원\n리파인 망원",
+       "sources": [
+        {
+         "title": "도깨비집 홍대",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2069910314?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "만로 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2002918850?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "리파인 망원",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1933700256?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "산장물갈비",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2041086085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "이태원사랑채 합정점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2053575342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "대패상회",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1705969669?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "ffe9fc88-f6fe-4478-a956-871eef292464",
+     "name": "마포1946 마포직영점",
+     "slug": "마포1946-마포직영점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5399537,
+     "lon": 126.9430516,
+     "address": "서울특별시 마포구 토정로 310",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3349,
+      "gongdeok": 889
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
        6
       ],
       [
@@ -3372,42 +3959,212 @@
      "quotes": [
       {
        "ai": "Naver AI Tab",
-       "week": "2026-12-20",
+       "week": "2026-12-06",
        "line": null,
-       "full": "멕시코다이너 멕시코식당2호점\n멕시코다이너 멕시코식당2호점",
+       "full": "마포1946 마포직영점\n마포1946 마포직영점",
        "sources": [
         {
-         "title": "산장물갈비",
+         "title": "쭈탄",
          "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/2041086085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+         "url": "https://map.naver.com/p/entry/place/2033917396?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
         },
         {
-         "title": "이태원사랑채 합정점",
+         "title": "산울림1992",
          "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/2053575342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "일체마부시",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1296202702?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "숙성회 화도",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1395674701?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "멕시코다이너 멕시코식당2호점",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1795366632?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+         "url": "https://map.naver.com/p/entry/place/13123910?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
         },
         {
          "title": "양심장어 마포점",
          "domain": "map.naver.com",
          "url": "https://map.naver.com/p/entry/place/2038288010?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "홍대화덕피자",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/30837368?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "연하동 연남본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1668003266?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "해옫 공덕",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2036733868?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
         }
        ],
-       "sources_total": 14
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "4e6a6b41-9a4b-4551-a0a1-0346ec8e54d3",
+     "name": "마포원조떡볶이",
+     "slug": "마포원조떡볶이-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5403347,
+     "lon": 126.9487994,
+     "address": "서울특별시 마포구 도화2길 3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3771,
+      "gongdeok": 513
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "백종원의 3대 천왕 등 여러 방송에 소개된 매콤달콤한 옛날 스타일 떡볶이 집입니다.",
+       "full": "마포원조떡볶이\n특징: 백종원의 3대 천왕 등 여러 방송에 소개된 매콤달콤한 옛날 스타일 떡볶이 집입니다. 굵은 밀떡을 가위로 잘라 먹는 재미가 있고, 김밥과 튀김을 떡볶이 국물에 찍어 먹으면 잘 어울립니다.",
+       "sources": [
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=n_nTgxRR0yI"
+        },
+        {
+         "title": "hotplacehunter.co.kr",
+         "domain": "hotplacehunter.co.kr",
+         "url": "https://hotplacehunter.co.kr/seoul/article/92928/"
+        },
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=qm2LDnQat1w"
+        },
+        {
+         "title": "autoreserve.com",
+         "domain": "autoreserve.com",
+         "url": "https://autoreserve.com/ko/kr/seoul/mapo-station"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/toplists/best/041991_mapo"
+        },
+        {
+         "title": "mk.co.kr",
+         "domain": "mk.co.kr",
+         "url": "https://www.mk.co.kr/news/business/4864176"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "958edfb5-5eab-4444-82bf-3faec453f987",
+     "name": "마포유가궁중족발",
+     "slug": "마포유가궁중족발-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5447875,
+     "lon": 126.9532661,
+     "address": "서울특별시 마포구 만리재로 19",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3948,
+      "gongdeok": 171
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "공덕시장 족발골목 (마포유가궁중족발 등)",
+       "full": "공덕시장 족발골목 (마포유가궁중족발 등)",
+       "sources": [
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=n_nTgxRR0yI"
+        },
+        {
+         "title": "hotplacehunter.co.kr",
+         "domain": "hotplacehunter.co.kr",
+         "url": "https://hotplacehunter.co.kr/seoul/article/92928/"
+        },
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=qm2LDnQat1w"
+        },
+        {
+         "title": "autoreserve.com",
+         "domain": "autoreserve.com",
+         "url": "https://autoreserve.com/ko/kr/seoul/mapo-station"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/toplists/best/041991_mapo"
+        },
+        {
+         "title": "mk.co.kr",
+         "domain": "mk.co.kr",
+         "url": "https://www.mk.co.kr/news/business/4864176"
+        }
+       ],
+       "sources_total": 8
       }
      ]
     },
@@ -3492,9 +4249,94 @@
      ]
     },
     {
-     "id": "a41d0184-acf8-4b1d-9500-e391a8961bd5",
-     "name": "소울한우 마포역본점",
-     "slug": "소울한우-마포역본점-seoul-mapo",
+     "id": "ac0cb0eb-5b0e-44d3-a7f7-1919b5f4c83e",
+     "name": "산고을",
+     "slug": "산고을-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5400629,
+     "lon": 126.9455069,
+     "address": "서울특별시 마포구 마포대로 33",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3530,
+      "gongdeok": 713
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "한식/기타 · 산고을 · 가성비 좋은 한식 점심, 계란 듬뿍 볶음밥 인기",
+       "sources": [
+        {
+         "title": "공덕역 맛집 추천 고독한 미식가 마츠시게 유타카 장도연 일본 방송 삼겹살 맛집 줄 서는 서울 3대 고기집",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/booby504/224497379056"
+        },
+        {
+         "title": "마포역 맛집 요즘 가볼 만한 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16877"
+        },
+        {
+         "title": "마포구 맛집 추천해주세요!!!!!",
+         "domain": "a-ha.io",
+         "url": "https://www.a-ha.io/questions/4d8cc7fe19f4a127aeaf7ee1ed7e56b2"
+        },
+        {
+         "title": "마포구 맛집 5선 | 마포구맛집 공덕맛집 연남맛집 망원맛집 합정맛집",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/hodun_yuki/224512152740"
+        },
+        {
+         "title": "마포소곱창 맛집 우월소곱창 마포직영점 곱이 꽉 찬 한우곱창에 육회와 순두부찌개까지 기본으로 나오는 공덕역....",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/pong3614/224523297383"
+        },
+        {
+         "title": "마포 맛집 진대감 한우 소고기 고기집 연말 회식장소",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/kizaki56/224499825226"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "be6a69d0-0662-41c1-b1b7-dc4f6e05050e",
+     "name": "서산꽃게",
+     "slug": "서산꽃게-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
       "Google AI Overviews"
@@ -3502,14 +4344,14 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5392889,
-     "lon": 126.9472726,
-     "address": "서울특별시 마포구 삼개로 16",
+     "lat": 37.5399018,
+     "lon": 126.9479398,
+     "address": "서울특별시 마포구 도화길 12-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
-     "station_hint": "gongdeok",
+     "station_hint": null,
      "dist_m": {
-      "mangwon": 3707,
-      "gongdeok": 681
+      "mangwon": 3726,
+      "gongdeok": 592
      },
      "weekly": [
       [
@@ -3539,7 +4381,7 @@
        "ai": "Google AI Overviews",
        "week": "2026-12-20",
        "line": null,
-       "full": "소울한우 마포역본점: 마포역 인근에서 점심 산채나물 전복비빔밥(15,000원) 같은 메뉴를 찾는 분들에게 무난해요.",
+       "full": "목포식당 · 서산꽃게 — 해산물이나 예약제 게장 정식처럼 결이 다른 한 끼를 원할 때 후보로 볼 수 있어요.",
        "sources": [
         {
          "title": "마포 맛집 추천 요즘 주목받는 TOP 5 - 식신",
@@ -3572,24 +4414,24 @@
      ]
     },
     {
-     "id": "97075586-841a-4b38-bd11-c133dfe5e6a1",
-     "name": "전주향 마포점",
-     "slug": "전주향-마포점-seoul-mapo",
+     "id": "f05c5afb-c534-4012-b6b8-15ba877b781c",
+     "name": "오르노 마포본점",
+     "slug": "오르노-마포본점-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "Claude Haiku 5.5"
+      "Gemini 3.5 Flash-Lite"
      ],
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5399452,
-     "lon": 126.9441492,
-     "address": "서울특별시 마포구 토정로 315",
+     "lat": 37.5458196,
+     "lon": 126.9440656,
+     "address": "서울특별시 마포구 백범로20길 26",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
-      "mangwon": 3432,
-      "gongdeok": 812
+      "mangwon": 3144,
+      "gongdeok": 660
      },
      "weekly": [
       [
@@ -3616,43 +4458,273 @@
      ],
      "quotes": [
       {
-       "ai": "Claude Haiku 5.5",
+       "ai": "Gemini 3.5 Flash-Lite",
        "week": "2026-12-20",
-       "line": "한우 생등심을 다루는 곳으로, 가성비 좋은 한우집이라 단체로 편하게 먹기 좋다는 후기가 있습니다.",
-       "full": "전주향 마포점: 한우 생등심을 다루는 곳으로, 가성비 좋은 한우집이라 단체로 편하게 먹기 좋다는 후기가 있습니다.",
+       "line": "화덕피자와 파스타를 즐길 수 있는 이탈리안 레스토랑입니다.",
+       "full": "오르노 마포본점 (대흥역/경의선숲길)\n특징: 화덕피자와 파스타를 즐길 수 있는 이탈리안 레스토랑입니다. 경의선숲길 산책 전후로 들러 깔끔하고 분위기 있는 식사를 하기에 좋습니다.",
        "sources": [
         {
-         "title": "마포 맛집 추천 요즘 주목받는 TOP 5",
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=qm2LDnQat1w"
+        },
+        {
+         "title": "mk.co.kr",
+         "domain": "view.mk.co.kr",
+         "url": "https://view.mk.co.kr/trip-food/article/301847/"
+        },
+        {
+         "title": "hankyung.com",
+         "domain": "hankyung.com",
+         "url": "https://www.hankyung.com/article/2019011433421"
+        },
+        {
+         "title": "siksinhot.com",
          "domain": "siksinhot.com",
-         "url": "https://www.siksinhot.com/theme/magazine/16919"
+         "url": "https://www.siksinhot.com/toplists/best/041991_mapo"
         },
         {
-         "title": "2025-2026 마포 회식장소 추천 BEST 15",
-         "domain": "slate.st",
-         "url": "https://slate.st/ko/lists/0129ce70-7baa-4ded-939f-3bd1d62fabf7"
-        },
-        {
-         "title": "마포역 가성비좋은 맛집 Top100 - 다이닝코드",
-         "domain": "diningcode.com",
-         "url": "https://www.diningcode.com/list.dc?query=%EB%A7%88%ED%8F%AC%EC%97%AD+%EA%B0%80%EC%84%B1%EB%B9%84%EC%A2%8B%EC%9D%80"
-        },
-        {
-         "title": "마포구청 가성비 맛집 현지인 추천 TOP 5",
+         "title": "siksinhot.com",
          "domain": "siksinhot.com",
-         "url": "https://www.siksinhot.com/theme/magazine/13096"
+         "url": "https://www.siksinhot.com/theme/magazine/18415"
         },
         {
-         "title": "마포 맛집 추천 TOP 5 확인하세요.",
-         "domain": "youfoodyou.com",
-         "url": "https://youfoodyou.com/%EB%A7%88%ED%8F%AC-%EB%A7%9B%EC%A7%91-%EC%B6%94%EC%B2%9C-top-5-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94/"
-        },
-        {
-         "title": "마포역 맛집 현지인 추천 베스트 10 (2024)",
-         "domain": "cncjsgody.mannerguard.com",
-         "url": "https://cncjsgody.mannerguard.com/entry/%EB%A7%88%ED%8F%AC%EC%97%AD-%EB%A7%9B%EC%A7%91-%ED%98%84%EC%A7%80%EC%9D%B8-%EC%B6%94%EC%B2%9C-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-2024-1"
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/18299"
         }
        ],
-       "sources_total": 11
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "f89b24e6-109a-4750-8581-10a9ccdbbc7e",
+     "name": "장수갈매기",
+     "slug": "장수갈매기-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.541669,
+     "lon": 126.9506994,
+     "address": "서울특별시 마포구 도화길 46",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3859,
+      "gongdeok": 318
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "공덕역 경의선숲길 근처의 갈매기살 골목을 대표하는 노포입니다.",
+       "full": "장수갈매기\n특징: 공덕역 경의선숲길 근처의 갈매기살 골목을 대표하는 노포입니다. 불판 테두리에 계란물을 부어 즉석에서 익혀 먹는 계란크러스트와 쫄깃한 갈매기살의 조화가 매력적입니다.",
+       "sources": [
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=n_nTgxRR0yI"
+        },
+        {
+         "title": "hotplacehunter.co.kr",
+         "domain": "hotplacehunter.co.kr",
+         "url": "https://hotplacehunter.co.kr/seoul/article/92928/"
+        },
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=qm2LDnQat1w"
+        },
+        {
+         "title": "autoreserve.com",
+         "domain": "autoreserve.com",
+         "url": "https://autoreserve.com/ko/kr/seoul/mapo-station"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/toplists/best/041991_mapo"
+        },
+        {
+         "title": "mk.co.kr",
+         "domain": "mk.co.kr",
+         "url": "https://www.mk.co.kr/news/business/4864176"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "8f012387-2c69-45a8-9424-27d7585c36a4",
+     "name": "중화복춘 골드",
+     "slug": "중화복춘-골드-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5587537,
+     "lon": 126.9208204,
+     "address": "서울특별시 마포구 월드컵북로6길 42",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 962,
+      "gongdeok": 3125
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "중화복춘 골드\n중화복춘 골드",
+       "sources": [
+        {
+         "title": "산장물갈비",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2041086085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "양심장어 마포점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2038288010?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "해옫 공덕",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2036733868?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "육해집",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1298851101?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "중화복춘 골드",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1038777225?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "철길부산집 숲길점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1712238389?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 21
+      }
+     ]
+    },
+    {
+     "id": "4de5cf6f-eb41-4e63-b327-5b320a9fa12f",
+     "name": "청와옥 합정역직영점",
+     "slug": "청와옥-합정역직영점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5495231,
+     "lon": 126.9145043,
+     "address": "서울특별시 마포구 양화로 50",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 762,
+      "gongdeok": 3297
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "순댓국과 편백수육 조합이 인기 있으며, 매장 앞에 주차 공간이 마련되어 있습니다.",
+       "full": "청와옥 합정역직영점\n특징: 순댓국과 편백수육 조합이 인기 있으며, 매장 앞에 주차 공간이 마련되어 있습니다.\n대표 메뉴 및 가격: 얼큰순댓국 12,000원, 편백정식 16,000원, 편백수육+순대 28,000원 (평점 4.9/5, 리뷰 106개).",
+       "sources": [
+        {
+         "title": "[마포/공덕] 마포역 근처 맛집 총정리 - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/kayom/220911376844"
+        }
+       ],
+       "sources_total": 1
       }
      ]
     },
@@ -3738,6 +4810,486 @@
         }
        ],
        "sources_total": 21
+      }
+     ]
+    },
+    {
+     "id": "c8ae8462-5ec4-4ccf-9a8e-4388483abe29",
+     "name": "핏제리아오 합정역점",
+     "slug": "핏제리아오-합정역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.552245,
+     "lon": 126.9157913,
+     "address": "서울특별시 마포구 양화로11길 14-5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 592,
+      "gongdeok": 3252
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "화덕피자와 파스타를 중심으로 캐주얼하고 활기찬 분위기라 친구나 연인과 방문하기 좋습니다.",
+       "full": "핏제리아오 합정역점\n특징: 화덕피자와 파스타를 중심으로 캐주얼하고 활기찬 분위기라 친구나 연인과 방문하기 좋습니다.\n운영시간: 화~금 11:00~15:00, 17:00~21:30 / 토~일 11:00~21:30 (평점 4.9/5, 리뷰 254개).",
+       "sources": [
+        {
+         "title": "[마포/공덕] 마포역 근처 맛집 총정리 - 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/kayom/220911376844"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "20d5ac5b-d984-45c4-b3c4-adbed1c2c2fd",
+     "name": "합정옥",
+     "slug": "합정옥-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5495921,
+     "lon": 126.9104529,
+     "address": "서울특별시 마포구 양화로1길 21",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 674,
+      "gongdeok": 3651
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-13",
+       "line": "든든한 국물 한식이 당길 때 추천해요.",
+       "full": "합정옥 (합정) — 진한 곰탕과 수육. 든든한 국물 한식이 당길 때 추천해요. (guide.michelin.com)",
+       "sources": [
+        {
+         "title": "옥동식 – Seoul - 의 미쉐린 가이드 레스토랑",
+         "domain": "guide.michelin.com",
+         "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/okdongsik"
+        },
+        {
+         "title": "합정옥 – Seoul - 의 미쉐린 가이드 레스토랑",
+         "domain": "guide.michelin.com",
+         "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hapjeongok"
+        },
+        {
+         "title": "일등식당｜1986년부터 한결같은 뼈해장국 맛집 | 서울 공식 관광정보 웹사이트",
+         "domain": "stage-kr.visitseoul.net",
+         "url": "https://stage-kr.visitseoul.net/restaurants/IlDeungSikdang/KOPooociy"
+        },
+        {
+         "title": "청어람 망원점 - 망원동 곱창전골 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=hI8HuREl1vU7"
+        },
+        {
+         "title": "서울 마포구 맛집 14곳 — 카테고리별 전체 정리 | 어라운드툴",
+         "domain": "aroundtool.com",
+         "url": "https://www.aroundtool.com/mapo.html"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "9383f1d5-151c-40a8-881a-a76ba2a1ca01",
+     "name": "호계 합정본점",
+     "slug": "호계-합정본점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5492551,
+     "lon": 126.9177411,
+     "address": "서울특별시 마포구 양화로6길 57-13",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 948,
+      "gongdeok": 3011
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "호계 합정본점\n호계 합정본점",
+       "sources": [
+        {
+         "title": "도깨비집 홍대",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2069910314?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "만로 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2002918850?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "리파인 망원",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1933700256?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "산장물갈비",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2041086085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "이태원사랑채 합정점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2053575342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "대패상회",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1705969669?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "8753f467-47cc-4fcd-8d5a-32b64f088a40",
+     "name": "홍대화덕피자",
+     "slug": "홍대화덕피자-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5482104,
+     "lon": 126.9184665,
+     "address": "서울특별시 마포구 독막로7길 5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1078,
+      "gongdeok": 2929
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "홍대화덕피자\n홍대화덕피자",
+       "sources": [
+        {
+         "title": "쭈탄",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2033917396?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "산울림1992",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/13123910?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "양심장어 마포점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2038288010?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "홍대화덕피자",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/30837368?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "연하동 연남본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1668003266?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "해옫 공덕",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2036733868?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "e150e5ed-3ee7-4ae1-ac33-40f7053e1354",
+     "name": "황금콩밭",
+     "slug": "황금콩밭-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5509697,
+     "lon": 126.9567251,
+     "address": "서울특별시 마포구 마포대로16길 9",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 4097,
+      "gongdeok": 863
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": "두부 요리로 알려진 곳입니다.",
+       "full": "황금콩밭: 두부 요리로 알려진 곳입니다.",
+       "sources": [
+        {
+         "title": "마포구청 가성비 맛집 현지인 추천 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/13096"
+        },
+        {
+         "title": "마포 맛집 추천 TOP 5 확인하세요.",
+         "domain": "youfoodyou.com",
+         "url": "https://youfoodyou.com/%EB%A7%88%ED%8F%AC-%EB%A7%9B%EC%A7%91-%EC%B6%94%EC%B2%9C-top-5-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94/"
+        },
+        {
+         "title": "봄날의 미식 산책, 마포 한식 맛집 BEST 5 (2026년 최신 ...",
+         "domain": "happyuj.com",
+         "url": "https://happyuj.com/mapo-korean-food/"
+        },
+        {
+         "title": "마포 맛집 추천 요즘 주목받는 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16919"
+        },
+        {
+         "title": "마포 맛집 원조부터 한우 다이닝까지 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/6581"
+        },
+        {
+         "title": "마포 맛집 추천 TOP 4 회식·가족·데이트까지",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/6582"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "727eb0f8-aa7e-4f32-b33b-799fe4666fac",
+     "name": "황제정육식당 망원점",
+     "slug": "황제정육식당-망원점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5604814,
+     "lon": 126.9056297,
+     "address": "서울특별시 마포구 월드컵로 143",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 695,
+      "gongdeok": 4406
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      45,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "황제정육식당 망원점: 돼지 550g 세트가 19,900원이라 고기를 푸짐하게 먹고 싶을 때 좋습니다.",
+       "sources": [
+        {
+         "title": "마포구청 가성비 맛집 현지인 추천 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/13096"
+        },
+        {
+         "title": "마포옥",
+         "domain": "guide.michelin.com",
+         "url": "https://guide.michelin.com/us/en/seoul-capital-area/kr-seoul/restaurant/mapo-ok"
+        },
+        {
+         "title": "봄날의 미식 산책, 마포 한식 맛집 BEST 5 (2026년 최신 ...",
+         "domain": "happyuj.com",
+         "url": "https://happyuj.com/mapo-korean-food/"
+        },
+        {
+         "title": "2025-2026 마포 회식장소 추천 BEST 15",
+         "domain": "slate.st",
+         "url": "https://slate.st/ko/lists/0129ce70-7baa-4ded-939f-3bd1d62fabf7"
+        },
+        {
+         "title": "마포 맛집 추천 현지식부터 한우까지 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12164"
+        },
+        {
+         "title": "마포 맛집 추천 TOP 4 회식·가족·데이트까지",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/6582"
+        }
+       ],
+       "sources_total": 7
       }
      ]
     }
@@ -5959,11 +7511,15 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5521484,
+     "lon": 126.9194468,
+     "address": "서울특별시 마포구 잔다리로6길 5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 869,
+      "gongdeok": 2940
+     },
      "weekly": [
       [
        1,
@@ -6000,11 +7556,15 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5374229,
+     "lon": 126.9452712,
+     "address": "서울특별시 마포구 마포대로4나길 42",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3665,
+      "gongdeok": 951
+     },
      "weekly": [
       [
        0,
@@ -6505,6 +8065,346 @@
      ]
     },
     {
+     "id": "cbbfe451-211d-49e8-87f2-21679a644417",
+     "name": "환대커피워크",
+     "slug": "환대커피워크-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5465474,
+     "lon": 126.939946,
+     "address": "서울특별시 마포구 독막로34길 4-4",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 2776,
+      "gongdeok": 1032
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      17,
+      9
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-20",
+       "line": "환대커피워크는 대흥역 근처에 위치하며, 친절한 서비스와 함께 베이컨 프렌치 토스트와 같은 디저트 조합이 추천됩니다.",
+       "full": "환대커피워크는 대흥역 근처에 위치하며, 친절한 서비스와 함께 베이컨 프렌치 토스트와 같은 디저트 조합이 추천됩니다.",
+       "sources": [
+        {
+         "title": "마포구 카페 소개",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/prmapo77/224501245924"
+        },
+        {
+         "title": "마포역 카페 추천 탁트커피로스터스, 커피 맛에 반한 감성 로스터리 카페",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/lucia_mono/224508080164"
+        },
+        {
+         "title": "마포 느좋 카페 인스타에서 유명한 환대커피워크 평일 저녁 웨이팅 후기 내돈내산 재방문 의향 있음!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/yangangang4/224491840385"
+        },
+        {
+         "title": "마포역 카페 프릳츠 도화점, 산미 좋아하는 사람한테 여기는 사랑임",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/variousjss/224513545747"
+        },
+        {
+         "title": "내돈내산 | 공덕역카페 마포역 카페 도화동 베이커리 카페 프릳츠 도화점 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/w5sel/224523283785"
+        },
+        {
+         "title": "[캐나다에서 서울여행]맛있고 친절하고 저렴하고 일찍열고 마포 베이커리 카페 추천 Bakery Namu",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/kelleyjeong/224494328741"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "42f19b86-16ff-4456-9133-9f8de7693178",
+     "name": "후엘고 (염리동)",
+     "slug": "후엘고-염리동-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.549047,
+     "lon": 126.9478881,
+     "address": "서울특별시 마포구 마포대로11길 118",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3366,
+      "gongdeok": 593
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      17,
+      16
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-13",
+       "line": "동네 골목에 아늑하게 자리 잡은 로스터리 카페입니다.",
+       "full": "후엘고 (염리동·마포역 인근)\n특징: 동네 골목에 아늑하게 자리 잡은 로스터리 카페입니다. 원본 원두 본연의 맛을 잘 살려내는 필터 커피와 콜드브루 다이브 등이 인기 메뉴입니다. 조용히 맛있는 커피를 즐기기 좋습니다.",
+       "sources": [
+        {
+         "title": "metizen.co.kr",
+         "domain": "metizen.co.kr",
+         "url": "https://metizen.co.kr/%EB%A1%9C%EC%BB%AC-%EC%BB%A4%ED%94%BC-%ED%8A%B8%EB%A6%BD-%EB%A7%88%ED%8F%AC%EA%B5%AC/"
+        },
+        {
+         "title": "pandarank.net",
+         "domain": "pandarank.net",
+         "url": "https://pandarank.net/contents/69362995372e44b08e8512b5"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/search?bKeywords=%EC%84%9C%EC%9A%B8%20%EB%94%94%EC%A0%80%ED%8A%B8&contentNo=35"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "whateverilike.tistory.com",
+         "url": "https://whateverilike.tistory.com/427"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "travelsoobak.tistory.com",
+         "url": "https://travelsoobak.tistory.com/2"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "cafeflex.tistory.com",
+         "url": "https://cafeflex.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC-%EA%B3%B5%EB%8D%95-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-5%EA%B3%B3"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "4631f69e-df1f-42fe-a61e-29dc4c843a60",
+     "name": "공덕 로스터리",
+     "slug": "공덕-로스터리-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5452271,
+     "lon": 126.9486942,
+     "address": "서울특별시 마포구 백범로31길 7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3550,
+      "gongdeok": 249
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      41
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-06",
+       "line": "따뜻한 우드톤 인테리어, 접근성 좋은 로스터리 · 편안하고 세련된 분위기에서 여유를 즐기고 싶은 분",
+       "full": "공덕로스터리 · 따뜻한 우드톤 인테리어, 접근성 좋은 로스터리 · 편안하고 세련된 분위기에서 여유를 즐기고 싶은 분",
+       "sources": [
+        {
+         "title": "퇴근 후 마포 북카페 채그로 방문 후기, 한강뷰 노을 맛집 책 읽기 좋은 카페추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/doong2mom2_/224454570359"
+        },
+        {
+         "title": "마포 느좋 카페 인스타에서 유명한 환대커피워크 평일 저녁 웨이팅 후기 내돈내산 재방문 의향 있음!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/yangangang4/224491840385"
+        },
+        {
+         "title": "[마포/공덕] 카페 프릳츠 도화점, 빈티지한 블루리본 한옥 감성 베이커리 카페 | 프릳츠 커피 컴퍼니 | 빵지순례",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/errrng/224487989551"
+        },
+        {
+         "title": "마포역 카페 스탠브루 | 출근길에 찾은 1,800원 아메리카노",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/hamuguna/224487399410"
+        },
+        {
+         "title": "마포 성산동 카페 잇푸쿠 일본 감성 신상 카페 커피 디저트 맛집 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/nyom_bara/224467233110"
+        },
+        {
+         "title": "마포 공덕역 느좋 분좋 카페 추천 ☕ 분위기 좋은 공덕로스터리",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/lovemin365/224479020503"
+        }
+       ],
+       "sources_total": 9
+      }
+     ]
+    },
+    {
+     "id": "e3c84269-c373-4429-a52f-b6e83345118d",
+     "name": "그로토 (공덕)",
+     "slug": "그로토-공덕-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5416875,
+     "lon": 126.951797,
+     "address": "서울특별시 마포구 새창로4길 9",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3947,
+      "gongdeok": 313
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      41
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-06",
+       "line": "공덕역 근처 지하에 위치한 아늑하고 감도 높은 핸드드립 전문 카페입니다.",
+       "full": "그로토 (공덕)\n특징: 공덕역 근처 지하에 위치한 아늑하고 감도 높은 핸드드립 전문 카페입니다. 차분하고 어두운 조명 속에서 원두를 선택해 깊이 있는 커피를 즐기기 좋습니다.",
+       "sources": [
+        {
+         "title": "jjimhaedum.com",
+         "domain": "jjimhaedum.com",
+         "url": "https://www.jjimhaedum.com/%EB%A7%88%ED%8F%AC%EA%B5%AC/%EC%B9%B4%ED%8E%98"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "cafeflex.tistory.com",
+         "url": "https://cafeflex.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-10%EA%B3%B3"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "little-cat.tistory.com",
+         "url": "https://little-cat.tistory.com/entry/%EB%A7%88%ED%8F%AC%EC%97%AD-%EC%B9%B4%ED%8E%98-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%88%9C%EC%9C%84-%EC%B6%94%EC%B2%9C"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "cafeflex.tistory.com",
+         "url": "https://cafeflex.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC-%EA%B3%B5%EB%8D%95-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-5%EA%B3%B3"
+        },
+        {
+         "title": "eyesmag.com",
+         "domain": "eyesmag.com",
+         "url": "https://www.eyesmag.com/posts/149600/dobomapo-11"
+        },
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=egwFPIWtCno"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
      "id": "4a18b137-58a5-4a0f-b9d6-18ce28e96165",
      "name": "도화아파트먼트 마포",
      "slug": "도화아파트먼트-마포-seoul-mapo",
@@ -6575,24 +8475,154 @@
      ]
     },
     {
-     "id": "b1cc5ac1-70de-4f43-9306-50a1e4050afd",
-     "name": "위트윈스 망원",
-     "slug": "위트윈스-망원-seoul-mapo",
+     "id": "15bac0da-32d1-4be1-acd7-ebc4f295f471",
+     "name": "미니멀비",
+     "slug": "미니멀비-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "GPT-6 Luna"
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5460737,
+     "lon": 126.9165677,
+     "address": "서울특별시 마포구 토정로 49-20",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1186,
+      "gongdeok": 3073
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "미니멀비\n미니멀비",
+       "sources": [
+        {
+         "title": "버터앤쉘터 연남점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1518148646?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "발코니가든",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1848488870?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "더블유오앤",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1270396816?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "카페 공명 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1403773455?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "앳더모먼트 연남",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1078186525?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "히포 브런치하우스",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1174025294?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "7e247f78-976b-48f9-8def-3435386727e7",
+     "name": "버블룸",
+     "slug": "버블룸-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5521654,
+     "lon": 126.9057873,
+     "address": "서울특별시 마포구 동교로 30",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 576,
+      "gongdeok": 4108
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      null
+     ],
+     "quotes": []
+    },
+    {
+     "id": "c4bac003-b9d9-488b-abea-a1d6531b1945",
+     "name": "베이커리 나무 (Bakery Namu)",
+     "slug": "베이커리-나무-bakery-namu-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
      ],
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5542562,
-     "lon": 126.9064977,
-     "address": "서울특별시 마포구 월드컵로13길 55-26",
+     "lat": 37.5511755,
+     "lon": 126.9073276,
+     "address": "서울특별시 마포구 포은로 40-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
-     "station_hint": "mangwon",
+     "station_hint": null,
      "dist_m": {
-      "mangwon": 396,
-      "gongdeok": 4102
+      "mangwon": 576,
+      "gongdeok": 3953
      },
      "weekly": [
       [
@@ -6619,55 +8649,65 @@
      ],
      "quotes": [
       {
-       "ai": "GPT-6 Luna",
+       "ai": "Naver AI Briefing",
        "week": "2026-12-20",
-       "line": "우드톤의 차분한 분위기에서 디저트와 커피를 먹고 싶을 때.",
-       "full": "위트윈스 망원 — 우드톤의 차분한 분위기에서 디저트와 커피를 먹고 싶을 때. 최근 매장 정보 기준 매일 운영하는 곳으로 소개돼요. (place.hongsi.io)",
+       "line": null,
+       "full": "베이커리 나무(Bakery Namu)는 아침 일찍 문을 열고 착한 가격에 크로아상과 커피를 즐길 수 있는 초가성비 카페입니다.",
        "sources": [
         {
-         "title": "커피냅로스터스 매장 안내 | 평택 HQ·연남·성수·제주",
-         "domain": "coffeenaproasters.com",
-         "url": "https://www.coffeenaproasters.com/logout.cm?back_url=LzUx"
+         "title": "마포구 카페 소개",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/prmapo77/224501245924"
         },
         {
-         "title": "Cafe | Perception",
-         "domain": "perception.kr",
-         "url": "https://www.perception.kr/Cafe"
+         "title": "마포역 카페 추천 탁트커피로스터스, 커피 맛에 반한 감성 로스터리 카페",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/lucia_mono/224508080164"
         },
         {
-         "title": "(망원동) 카페 공명 망원책빵은 옛 주택을 통째로 서점 겸 빵집으로 바꾼 곳입니다: alleymag.",
-         "domain": "alleymag.com",
-         "url": "https://alleymag.com/alley/mangwon-dong/life/taste/mangwon-gongmyeong/"
+         "title": "마포 느좋 카페 인스타에서 유명한 환대커피워크 평일 저녁 웨이팅 후기 내돈내산 재방문 의향 있음!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/yangangang4/224491840385"
         },
         {
-         "title": "위트윈스(witwins) · 서울 마포구 카페 - 홍시 플레이스",
-         "domain": "place.hongsi.io",
-         "url": "https://place.hongsi.io/p/762695bf-0358-4bdf-9739-d6bfd5969fc9"
+         "title": "마포역 카페 프릳츠 도화점, 산미 좋아하는 사람한테 여기는 사랑임",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/variousjss/224513545747"
+        },
+        {
+         "title": "내돈내산 | 공덕역카페 마포역 카페 도화동 베이커리 카페 프릳츠 도화점 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/w5sel/224523283785"
+        },
+        {
+         "title": "[캐나다에서 서울여행]맛있고 친절하고 저렴하고 일찍열고 마포 베이커리 카페 추천 Bakery Namu",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/kelleyjeong/224494328741"
         }
        ],
-       "sources_total": 4
+       "sources_total": 8
       }
      ]
     },
     {
-     "id": "50c525be-ecfa-419c-a918-f83214d75e70",
-     "name": "카페꼼마 합정점",
-     "slug": "카페꼼마-합정점-seoul-mapo",
+     "id": "7691a4ab-0c9f-4077-b3bc-f451e7f782e5",
+     "name": "비로소커피",
+     "slug": "비로소커피-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "Google AI Overviews"
+      "Gemini 3.5 Flash-Lite"
      ],
      "mentions_4w": 1,
-     "in_latest_week": false,
+     "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5519499,
-     "lon": 126.9067608,
-     "address": "서울특별시 마포구 포은로 49",
+     "lat": 37.5481238,
+     "lon": 126.9392092,
+     "address": "서울특별시 마포구 광성로6길 42",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
-      "mangwon": 534,
-      "gongdeok": 4019
+      "mangwon": 2655,
+      "gongdeok": 1145
      },
      "weekly": [
       [
@@ -6679,7 +8719,172 @@
        6
       ],
       [
+       0,
+       6
+      ],
+      [
        1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      41
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "공간이 편안하고 청결해 혼자만의 시간을 보내거나 조용히 대화를 나누기 좋습니다.",
+       "full": "비로소커피 (마포역 인근)\n특징: 조용하고 차분한 분위기 속에서 맛있는 커피와 디저트를 즐길 수 있는 로스터리 카페입니다.\n추천 포인트: 깔끔하고 전문적인 핸드드립 및 에스프레소 커피를 맛볼 수 있어 커피 애호가들에게 평이 좋습니다. 공간이 편안하고 청결해 혼자만의 시간을 보내거나 조용히 대화를 나누기 좋습니다.",
+       "sources": [
+        {
+         "title": "siksinhot.com",
+         "domain": "m.siksinhot.com",
+         "url": "https://m.siksinhot.com/search?bKeywords=%EB%94%94%EC%A0%80%ED%8A%B8%20%EB%A7%9B%EC%A7%91&contentNo=35"
+        },
+        {
+         "title": "esquirekorea.co.kr",
+         "domain": "esquirekorea.co.kr",
+         "url": "https://www.esquirekorea.co.kr/article/70147"
+        },
+        {
+         "title": "visitseoul.net",
+         "domain": "korean.visitseoul.net",
+         "url": "https://korean.visitseoul.net/entertainment/checkgrow/KOPpr4e29"
+        },
+        {
+         "title": "datepop.co.kr",
+         "domain": "datepop.co.kr",
+         "url": "https://datepop.co.kr/hotspot/12?category=6"
+        },
+        {
+         "title": "autoreserve.com",
+         "domain": "autoreserve.com",
+         "url": "https://autoreserve.com/ko/kr/seoul/mapo-station/cafe"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "163a6c46-b3f1-40cc-b905-dd73bce63902",
+     "name": "비전스트롤",
+     "slug": "비전스트롤-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5572092,
+     "lon": 126.903574,
+     "address": "서울특별시 마포구 망원로 61",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 646,
+      "gongdeok": 4444
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      41
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-06",
+       "line": "특유의 자유롭고 힙한 분위기가 매력적입니다.",
+       "full": "비전스트롤 (합정)\n특징: 진한 초콜릿 타르트(버터 소금 케이크 등)와 맛있는 커피로 유명한 합정·상수 인근의 핫플입니다. 특유의 자유롭고 힙한 분위기가 매력적입니다.",
+       "sources": [
+        {
+         "title": "jjimhaedum.com",
+         "domain": "jjimhaedum.com",
+         "url": "https://www.jjimhaedum.com/%EB%A7%88%ED%8F%AC%EA%B5%AC/%EC%B9%B4%ED%8E%98"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "cafeflex.tistory.com",
+         "url": "https://cafeflex.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-10%EA%B3%B3"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "little-cat.tistory.com",
+         "url": "https://little-cat.tistory.com/entry/%EB%A7%88%ED%8F%AC%EC%97%AD-%EC%B9%B4%ED%8E%98-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%88%9C%EC%9C%84-%EC%B6%94%EC%B2%9C"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "cafeflex.tistory.com",
+         "url": "https://cafeflex.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC-%EA%B3%B5%EB%8D%95-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-5%EA%B3%B3"
+        },
+        {
+         "title": "eyesmag.com",
+         "domain": "eyesmag.com",
+         "url": "https://www.eyesmag.com/posts/149600/dobomapo-11"
+        },
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=egwFPIWtCno"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "2dd20d63-540d-4895-8e2d-e35acd5672dc",
+     "name": "비파티세리 공덕점",
+     "slug": "비파티세리-공덕점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5486265,
+     "lon": 126.9550743,
+     "address": "서울특별시 마포구 마포대로14길 4",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3995,
+      "gongdeok": 565
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
        6
       ],
       [
@@ -6695,27 +8900,592 @@
      "quotes": [
       {
        "ai": "Google AI Overviews",
-       "week": "2026-12-20",
-       "line": "책장과 라운지, 테라스 공간이 어우러져 오래 머물기 좋고 흑임자 크림 라떼 같은 시그니처 메뉴가 유명해요.",
-       "full": "카페꼼마 합정점: 책장과 라운지, 테라스 공간이 어우러져 오래 머물기 좋고 흑임자 크림 라떼 같은 시그니처 메뉴가 유명해요. 공간 구성과 좌석 분위기는 카페 꼼마 합정 방문 후기 aecma4LbFe2SwbkP25musQ0_33 에서 미리 감을 잡을 수 있습니다.",
+       "week": "2026-12-06",
+       "line": "인기 디저트인 퀸아망은 대기 줄이 생길 수 있으니 넉넉히 방문하는 편이 좋습니다.",
+       "full": "비파티세리 공덕점: 개방감 있는 인테리어와 퀸아망 등 페이스트리, 커피를 함께 즐기기 좋은 공덕동 카페입니다. 가격대는 보통 1만~2만 원 수준입니다.\n주소: 서울특별시 마포구 공덕동 마포대로14길 4\n영업시간: 월~금 09:00–20:00 / 토~일 09:00–22:00\n특징: 인기 디저트인 퀸아망은 대기 줄이 생길 수 있으니 넉넉히 방문하는 편이 좋습니다.",
        "sources": [
         {
-         "title": "마포 | 홍대 합정 카페 추천 책읽기 좋은 카페 - 네이버 블로그",
-         "domain": "m.blog.naver.com",
-         "url": "https://m.blog.naver.com/PostView.naver?blogId=mmxjoo1006&logNo=223482847669"
+         "title": "서울 마포역 카페 추천 5곳 1. 커피 제이아이비 늦은 오후에 들르기 좋은 편안한 무드의 로스 ...",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/p/DR8zrySCZtj/"
         },
         {
-         "title": "[마포 북카페/ 한강 뷰 카페/ 서울 북카페 추천/ 한강뷰 북카페/ 마포 북카페 추천] 채그로",
-         "domain": "m.blog.naver.com",
-         "url": "https://m.blog.naver.com/PostView.naver?blogId=juyean123&logNo=222285144913"
+         "title": "마포역 카페 맛집 Top100 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EB%A7%88%ED%8F%AC%EC%97%AD-%EC%B9%B4%ED%8E%98"
         },
         {
-         "title": "마포역 카페 도화아파트먼트 마포: 24시간 무인운영 카공하기 좋은 곳 - 네이버 블로그",
+         "title": "서울 마포역 카페 추천 5곳",
+         "domain": "contents.premium.naver.com",
+         "url": "https://contents.premium.naver.com/cafeflex/cafe/contents/251207141800410do"
+        },
+        {
+         "title": "서울 마포 카페 가볼만한곳 추천 10곳 - 네이버 블로그",
          "domain": "m.blog.naver.com",
-         "url": "https://m.blog.naver.com/PostView.naver?blogId=muk_jerry&logNo=224343649964"
+         "url": "https://m.blog.naver.com/seongsyeon/222997109882"
         }
        ],
-       "sources_total": 3
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "3c91a2ee-b0e5-4082-aa48-2d71cca4eb7c",
+     "name": "썬마이야르",
+     "slug": "썬마이야르-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5473141,
+     "lon": 126.9416315,
+     "address": "서울특별시 마포구 대흥로 82",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 2886,
+      "gongdeok": 914
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      41
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "공간 & 메뉴: 대흥역·경의선숲길 인근에서 치아바타, 스프, 크루아상, 커피를 곁들이며 차분히 쉬기 좋습니다.",
+       "full": "썬마이야르 (서울특별시 마포구 대흥로 82)\n공간 & 메뉴: 대흥역·경의선숲길 인근에서 치아바타, 스프, 크루아상, 커피를 곁들이며 차분히 쉬기 좋습니다.",
+       "sources": [
+        {
+         "title": "서울 마포역 카페 추천 5곳",
+         "domain": "contents.premium.naver.com",
+         "url": "https://contents.premium.naver.com/cafeflex/cafe/contents/251207141800410do"
+        },
+        {
+         "title": "서울 마포 카페 가볼만한곳 추천 10곳 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/seongsyeon/222997109882"
+        },
+        {
+         "title": "마포/대흥 좋아하는 카페 BEST4 추천 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/yissoee/223511137517"
+        },
+        {
+         "title": "마포역 카페 맛집 Top100 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EB%A7%88%ED%8F%AC%EC%97%AD-%EC%B9%B4%ED%8E%98"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "9587a47d-e2a8-4416-afd4-3090feee8e1a",
+     "name": "엔엘커피",
+     "slug": "엔엘커피-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5521292,
+     "lon": 126.9056176,
+     "address": "서울특별시 마포구 동교로 28",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 590,
+      "gongdeok": 4121
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-27",
+       "line": "망원역에서 걸어갈 만한 2층 카페예요.",
+       "full": "엔엘커피 · 망원동 — 비교적 차분하게 앉아 커피와 케이크를 즐기고 싶을 때. 망원역에서 걸어갈 만한 2층 카페예요. (diningcode.com)",
+       "sources": [
+        {
+         "title": "커피냅로스터스 - 연남동 커피, 카페 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=kUJFZasl3gO3"
+        },
+        {
+         "title": "Cafe | Perception",
+         "domain": "perception.kr",
+         "url": "https://www.perception.kr/Cafe"
+        },
+        {
+         "title": "산예 - 연남동 카페, 피자설기 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=HDe5dpfr3XeJ"
+        },
+        {
+         "title": "엔엘커피 - 망원동 커피, 약과 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=fxqGQKshEfxB"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "e12c6278-67f8-44fc-8aaa-19c40f5053e6",
+     "name": "커피 제이아이비",
+     "slug": "커피-제이아이비-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5417204,
+     "lon": 126.944691,
+     "address": "서울특별시 마포구 큰우물로4길 5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3379,
+      "gongdeok": 663
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      9
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "공간 & 메뉴: 단정하고 편안한 분위기의 소규모 로스터리로, 깔끔하고 산미 있는 커피를 즐기기 좋습니다.",
+       "full": "커피 제이아이비 (서울특별시 마포구 용강동 19-2)\n공간 & 메뉴: 단정하고 편안한 분위기의 소규모 로스터리로, 깔끔하고 산미 있는 커피를 즐기기 좋습니다.",
+       "sources": [
+        {
+         "title": "서울 마포역 카페 추천 5곳",
+         "domain": "contents.premium.naver.com",
+         "url": "https://contents.premium.naver.com/cafeflex/cafe/contents/251207141800410do"
+        },
+        {
+         "title": "서울 마포 카페 가볼만한곳 추천 10곳 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/seongsyeon/222997109882"
+        },
+        {
+         "title": "마포/대흥 좋아하는 카페 BEST4 추천 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/yissoee/223511137517"
+        },
+        {
+         "title": "마포역 카페 맛집 Top100 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EB%A7%88%ED%8F%AC%EC%97%AD-%EC%B9%B4%ED%8E%98"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "459f368b-d35b-4c17-900a-cf194d46c131",
+     "name": "코코로카라",
+     "slug": "코코로카라-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5597989,
+     "lon": 126.9209551,
+     "address": "서울특별시 마포구 연남로1길 41",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1021,
+      "gongdeok": 3176
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      41
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-06",
+       "line": "떠먹는 푸딩과 아기자기한 디저트로 유명한 디저트 맛집입니다.",
+       "full": "코코로카라 (연남동)\n특징: 떠먹는 푸딩과 아기자기한 디저트로 유명한 디저트 맛집입니다. 달콤하고 부드러운 디저트를 좋아하신다면 꼭 들러볼 만한 곳입니다.",
+       "sources": [
+        {
+         "title": "jjimhaedum.com",
+         "domain": "jjimhaedum.com",
+         "url": "https://www.jjimhaedum.com/%EB%A7%88%ED%8F%AC%EA%B5%AC/%EC%B9%B4%ED%8E%98"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "cafeflex.tistory.com",
+         "url": "https://cafeflex.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-10%EA%B3%B3"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "little-cat.tistory.com",
+         "url": "https://little-cat.tistory.com/entry/%EB%A7%88%ED%8F%AC%EC%97%AD-%EC%B9%B4%ED%8E%98-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%EC%88%9C%EC%9C%84-%EC%B6%94%EC%B2%9C"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "cafeflex.tistory.com",
+         "url": "https://cafeflex.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC-%EA%B3%B5%EB%8D%95-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-5%EA%B3%B3"
+        },
+        {
+         "title": "eyesmag.com",
+         "domain": "eyesmag.com",
+         "url": "https://www.eyesmag.com/posts/149600/dobomapo-11"
+        },
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=egwFPIWtCno"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "4dfafed8-1a3c-419b-a598-45653acc31d0",
+     "name": "코페아 신드롬",
+     "slug": "코페아-신드롬-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5649246,
+     "lon": 126.9071521,
+     "address": "서울특별시 마포구 새터산길 1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1076,
+      "gongdeok": 4512
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      16
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-06",
+       "line": "강배전과 융드립 커피의 진수를 경험할 수 있는 곳 · 깊고 묵직한 풍미의 스페셜티 커피를 선호하는 분",
+       "full": "코페아 신드롬 · 강배전과 융드립 커피의 진수를 경험할 수 있는 곳 · 깊고 묵직한 풍미의 스페셜티 커피를 선호하는 분",
+       "sources": [
+        {
+         "title": "퇴근 후 마포 북카페 채그로 방문 후기, 한강뷰 노을 맛집 책 읽기 좋은 카페추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/doong2mom2_/224454570359"
+        },
+        {
+         "title": "마포 느좋 카페 인스타에서 유명한 환대커피워크 평일 저녁 웨이팅 후기 내돈내산 재방문 의향 있음!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/yangangang4/224491840385"
+        },
+        {
+         "title": "[마포/공덕] 카페 프릳츠 도화점, 빈티지한 블루리본 한옥 감성 베이커리 카페 | 프릳츠 커피 컴퍼니 | 빵지순례",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/errrng/224487989551"
+        },
+        {
+         "title": "마포역 카페 스탠브루 | 출근길에 찾은 1,800원 아메리카노",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/hamuguna/224487399410"
+        },
+        {
+         "title": "마포 성산동 카페 잇푸쿠 일본 감성 신상 카페 커피 디저트 맛집 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/nyom_bara/224467233110"
+        },
+        {
+         "title": "마포 공덕역 느좋 분좋 카페 추천 ☕ 분위기 좋은 공덕로스터리",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/lovemin365/224479020503"
+        }
+       ],
+       "sources_total": 9
+      }
+     ]
+    },
+    {
+     "id": "eb360c8b-eb92-45b0-81a2-8ac4cb482ce8",
+     "name": "포트레이트 커피바",
+     "slug": "포트레이트-커피바-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5565358,
+     "lon": 126.9065061,
+     "address": "서울특별시 마포구 포은로8길 32",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 377,
+      "gongdeok": 4175
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      41
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "망원시장 근처에 있고, 개성있는 음료와 디저트에 쾌적하고 넓은 공간을 갖췄다고 해요.",
+       "full": "포트레이트 커피바: 망원시장 근처에 있고, 개성있는 음료와 디저트에 쾌적하고 넓은 공간을 갖췄다고 해요. 영업시간은 11:00~22:00예요.",
+       "sources": [
+        {
+         "title": "2026년 마포구 완벽 가이드 추천| Trip Moments - 트립닷컴",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/destination-mapo-gu-2016462-comprehensive-guides-993136/"
+        },
+        {
+         "title": "2026 서울 카페 추천 Best 7",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/blog/seoul-cafe-guide/"
+        },
+        {
+         "title": "서울 마포구 카페 추천 BEST 5",
+         "domain": "plus.happyuj.com",
+         "url": "https://plus.happyuj.com/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-best-5-%EC%9C%84%EC%B9%98-%EC%A3%BC%EC%B0%A8-%EC%98%81%EC%97%85%EC%8B%9C%EA%B0%84-%EC%99%84%EB%B2%BD-%EA%B0%80/"
+        },
+        {
+         "title": "🌳망원시장 인근 힙하고 자유로운 분위기의 ...",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/detail/seoul-234-131596264/"
+        },
+        {
+         "title": "서울 마포맛집 카페/커피숍 BEST 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/3723"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "cfdac7de-d14e-4307-8247-99ecda5edec3",
+     "name": "허그하우스",
+     "slug": "허그하우스-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5468368,
+     "lon": 126.9420053,
+     "address": "서울특별시 마포구 대흥로 80-34",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 2934,
+      "gongdeok": 865
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      34,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "허그하우스: 경의선숲길 앞 카페 겸 와인 바로, 낮엔 커피·디저트·브런치, 저녁엔 와인 분위기로 전환돼요 (월요일 휴무).",
+       "sources": [
+        {
+         "title": "서울 마포역 카페 추천 5곳",
+         "domain": "contents.premium.naver.com",
+         "url": "https://contents.premium.naver.com/cafeflex/cafe/contents/251207141800410do"
+        },
+        {
+         "title": "다음에 비 오면 우리 여기 가자! #채그로 #한강뷰카페 #마포역카페 #공덕카페 #북카페추천",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/reel/Dgrb0T2vdCC/"
+        },
+        {
+         "title": "예슬의 마포구 커피 트립 TOP 6 - 함께하면 더 맛있는 즐거움",
+         "domain": "metizen.co.kr",
+         "url": "https://metizen.co.kr/%EB%A1%9C%EC%BB%AC-%EC%BB%A4%ED%94%BC-%ED%8A%B8%EB%A6%BD-%EB%A7%88%ED%8F%AC%EA%B5%AC/"
+        },
+        {
+         "title": "마포역 카페 맛집 Top100",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EB%A7%88%ED%8F%AC%EC%97%AD-%EC%B9%B4%ED%8E%98"
+        },
+        {
+         "title": "서울 마포 공덕 카페 추천 5곳",
+         "domain": "cafeflex.tistory.com",
+         "url": "https://cafeflex.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC-%EA%B3%B5%EB%8D%95-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-5%EA%B3%B3"
+        },
+        {
+         "title": "마포에서 가장 예쁜 벚꽃뷰 카페 마포에서 가장 예쁜 벚꽃 뷰를 즐길 수 있는 신상 카페 & 와인 ...",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/reel/DWi9AE8j6qL/"
+        }
+       ],
+       "sources_total": 7
       }
      ]
     }
@@ -7636,11 +10406,15 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5444523,
+     "lon": 126.9488305,
+     "address": "서울특별시 마포구 백범로 170",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3590,
+      "gongdeok": 223
+     },
      "weekly": [
       [
        1,
@@ -8140,11 +10914,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5474454,
+     "lon": 126.953106,
+     "address": "서울특별시 마포구 마포대로 143",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3854,
+      "gongdeok": 364
+     },
      "weekly": [
       [
        1,
@@ -8346,11 +11124,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5497577,
+     "lon": 126.9150472,
+     "address": "서울특별시 마포구 양화로 56",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 762,
+      "gongdeok": 3255
+     },
      "weekly": [
       [
        1,
@@ -8832,11 +11614,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5466569,
+     "lon": 126.913127,
+     "address": "서울특별시 마포구 성지길 45",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 1024,
+      "gongdeok": 3379
+     },
      "weekly": [
       [
        1,
@@ -9058,11 +11844,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5445344,
+     "lon": 126.9513652,
+     "address": "서울특별시 마포구 마포대로 100",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3798,
+      "gongdeok": 6
+     },
      "weekly": [
       [
        1,
@@ -9286,11 +12076,15 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5556583,
+     "lon": 126.902184,
+     "address": "서울특별시 마포구 망원로4길 23",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 744,
+      "gongdeok": 4510
+     },
      "weekly": [
       [
        1,
@@ -9549,6 +12343,481 @@
         }
        ],
        "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "d035da2d-0dff-45e4-ad46-9411fdd31360",
+     "name": "시즈널블로썸",
+     "slug": "시즈널블로썸-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5419906,
+     "lon": 126.9445211,
+     "address": "서울특별시 마포구 큰우물로 52",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3352,
+      "gongdeok": 664
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      21,
+      21
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "후기 중에는 허브꽃과 귀여운 꽃들이 좋은곳이라는 평이 있습니다.",
+       "full": "시즈널블로썸 (용강동, 마포역 근처)\n큰우물로 52에 위치한 꽃집으로 다양한 꽃과 꽃다발을 예약받고 있다고 소개되어 있습니다.\n가격대는 꽃다발 한송이/S/M/L대표 10,000원~, 꽃바구니는 50,000원부터입니다.\n후기 중에는 허브꽃과 귀여운 꽃들이 좋은곳이라는 평이 있습니다.\n대형 바구니는 예약 주문을 권장합니다.",
+       "sources": [
+        {
+         "title": "시즈널블로썸",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%A6%88%EB%84%90%EB%B8%94%EB%A1%9C%EC%8D%B8-%EB%8F%99%EB%84%A4%EC%97%85%EC%B2%B4-%EC%8B%9C%EC%A6%88%EB%84%90%EB%B8%94%EB%A1%9C%EC%8D%B8-1796461/"
+        },
+        {
+         "title": "세연이네꽃방",
+         "domain": "facebook.com",
+         "url": "https://www.facebook.com/sysflowerkr/"
+        },
+        {
+         "title": "서울특별시 꽃배달 마포구 꽃배달, 서울특별시 ...",
+         "domain": "flower119.co.kr",
+         "url": "https://www.flower119.co.kr/shops/640"
+        }
+       ],
+       "sources_total": 3
+      }
+     ]
+    },
+    {
+     "id": "a7c33e18-c248-41fc-ae77-9b76e693a27b",
+     "name": "지수화풍",
+     "slug": "지수화풍-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5445344,
+     "lon": 126.9513652,
+     "address": "서울특별시 마포구 마포대로 100",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3798,
+      "gongdeok": 6
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      21,
+      13
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-13",
+       "line": "차분하고 고급스러운 분위기의 꽃선물을 찾으실 때 좋습니다.",
+       "full": "지수화풍 (공덕역 인근)\n특징: 공덕역 근처에서 오랜 기간 사랑받아온 꽃집으로, 일반 꽃다발·꽃바구니뿐만 아니라 감각적인 반려 식물, 관엽식물, 동서양란 등 초록이들도 다양하게 다루는 곳입니다. 차분하고 고급스러운 분위기의 꽃선물을 찾으실 때 좋습니다.",
+       "sources": [
+        {
+         "title": "kakao.com",
+         "domain": "pf.kakao.com",
+         "url": "https://pf.kakao.com/_xhzEFG"
+        },
+        {
+         "title": "kakao.com",
+         "domain": "pf.kakao.com",
+         "url": "https://pf.kakao.com/_InrwC"
+        },
+        {
+         "title": "jisuhwapoong.co.kr",
+         "domain": "jisuhwapoong.co.kr",
+         "url": "https://jisuhwapoong.co.kr/"
+        },
+        {
+         "title": "theflorist.co.kr",
+         "domain": "theflorist.co.kr",
+         "url": "https://www.theflorist.co.kr/flower/%EB%B0%A9%EA%B8%88%EC%A0%84/%EB%A7%88%ED%8F%AC%EA%BD%83%EC%A7%91_a.html"
+        },
+        {
+         "title": "myflora.co.kr",
+         "domain": "mapo.myflora.co.kr",
+         "url": "https://mapo.myflora.co.kr/"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "c4858364-6219-4aea-b01a-1aa5c0341b1b",
+     "name": "디플리에",
+     "slug": "디플리에-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5519592,
+     "lon": 126.9193338,
+     "address": "서울특별시 마포구 잔다리로 40",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 870,
+      "gongdeok": 2943
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      40
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "디플리에\n디플리에",
+       "sources": [
+        {
+         "title": "플랜트랩",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1806627005?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "플로라운지 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1615776345?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "리틀블룸",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2076097483?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "플랜트랩 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2023368542?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "리라플라워 합정역점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1146573058?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "어프리시티플라워스튜디오",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2085500514?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "57d7a8ad-d041-4c55-80d4-86250c8fcbdc",
+     "name": "라뷰플라워",
+     "slug": "라뷰플라워-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5578132,
+     "lon": 126.9040486,
+     "address": "서울특별시 마포구 월드컵로25길 68",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 628,
+      "gongdeok": 4426
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "라뷰플라워\n라뷰플라워",
+       "sources": [
+        {
+         "title": "헤라플레르",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/38703993?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "리틀블룸",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2076097483?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "플랜트랩 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2023368542?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "로랑 홍대본점 합정역꽃집",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/32862733?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "어프리시티플라워스튜디오",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2085500514?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "라뷰플라워",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1453400266?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "1cdbb22b-9132-49c1-98eb-3dd8c362878b",
+     "name": "리사파크",
+     "slug": "리사파크-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.539623,
+     "lon": 126.9491054,
+     "address": "서울특별시 마포구 도화2길 20",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 3832,
+      "gongdeok": 576
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": "도화동 골목 쪽 꽃·식물 공간으로, 예약 주문이나 클래스·작업 문의를 받고 있습니다.",
+       "full": "리사파크 — 도화동 골목 쪽 꽃·식물 공간으로, 예약 주문이나 클래스·작업 문의를 받고 있습니다.\n주소: 서울 마포구 도화2길 20 1층",
+       "sources": [
+        {
+         "title": "공덕꽃집 | 마포꽃집 | 마포구꽃집 | 데일리플레르 (@daily_fleur) • Threads, Say more",
+         "domain": "threads.com",
+         "url": "https://www.threads.com/@daily_fleur"
+        },
+        {
+         "title": "데일리플레르",
+         "domain": "pf.kakao.com",
+         "url": "https://pf.kakao.com/_InrwC"
+        },
+        {
+         "title": "마포역 꽃집 추천! 도화동 꽃집 온담 후기 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/havehavenjj/224176007417"
+        },
+        {
+         "title": "공덕꽃집, 마포역꽃집, 마포역식물가게 리사파크 (@lisapark_co)",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/lisapark_co/"
+        },
+        {
+         "title": "개화기 꽃집 | 마포 공덕 꽃다발",
+         "domain": "floweringstage.co.kr",
+         "url": "https://floweringstage.co.kr/"
+        },
+        {
+         "title": "에덴화원",
+         "domain": "ehden-flower.com",
+         "url": "https://ehden-flower.com/"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "6fd861a8-59d5-4008-934d-177d482ff251",
+     "name": "식물상점",
+     "slug": "식물상점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5537704,
+     "lon": 126.9073584,
+     "address": "서울특별시 마포구 월드컵로11길 67",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 356,
+      "gongdeok": 4014
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      37,
+      40
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-06",
+       "line": "월드컵로11길 67.",
+       "full": "식물상점 — 망원동\n월드컵로11길 67. 후기에는 원하는 색감이나 분위기를 요청해 꽃다발을 맡긴 경험, 가벼운 다발부터 선물용까지 괜찮았다는 평이 있어요. (polle.com)",
+       "sources": [
+        {
+         "title": "디자인바이데이즈 | 서울특별시 마포구 망원동 | 꽃집 | 당근 동네 업체",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B0%94%EC%9D%B4%EB%8D%B0%EC%9D%B4%EC%A6%88-svpbij73pd7j/"
+        },
+        {
+         "title": "식물상점 - 망원동 꽃집 | 뽈레 Polle",
+         "domain": "polle.com",
+         "url": "https://polle.com/place/25UJGR/%EC%8B%9D%EB%AC%BC%EC%83%81%EC%A0%90"
+        },
+        {
+         "title": "플로르연 | 서울특별시 마포구 연남동 | 꽃집 | 당근 동네 업체",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%ED%94%8C%EB%A1%9C%EB%A5%B4%EC%97%B0-a2twzbt8xe9a/"
+        }
+       ],
+       "sources_total": 3
       }
      ]
     },
@@ -10470,15 +13739,11 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.538514,
-     "lon": 126.9472166,
-     "address": "서울특별시 마포구 삼개로 20",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3746,
-      "gongdeok": 757
-     },
      "weekly": [
       [
        1,
@@ -10630,15 +13895,11 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.54107,
-     "lon": 126.9412856,
-     "address": "서울특별시 마포구 토정로32길 4",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3152,
-      "gongdeok": 966
-     },
      "weekly": [
       [
        0,
@@ -12468,11 +15729,15 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5562055,
+     "lon": 126.910445,
+     "address": "서울특별시 마포구 월드컵로 80",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 64,
+      "gongdeok": 3835
+     },
      "weekly": [
       [
        1,
@@ -12539,24 +15804,24 @@
      ]
     },
     {
-     "id": "b079efba-b51b-4de4-914b-8415d587cfc6",
-     "name": "네이브핏 망원점",
-     "slug": "네이브핏-망원점-seoul-mapo",
+     "id": "0b3bce11-4c0c-4ff0-b559-9d8f52b629ae",
+     "name": "바디앤짐 성산점",
+     "slug": "바디앤짐-성산점-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "Claude Haiku 5.5"
+      "Google AI Overviews"
      ],
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5556542,
-     "lon": 126.9082614,
-     "address": "서울특별시 마포구 월드컵로13길 34",
+     "lat": 37.5630203,
+     "lon": 126.9149416,
+     "address": "서울특별시 마포구 월드컵북로16길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
-     "station_hint": "mangwon",
+     "station_hint": null,
      "dist_m": {
-      "mangwon": 209,
-      "gongdeok": 3997
+      "mangwon": 904,
+      "gongdeok": 3815
      },
      "weekly": [
       [
@@ -12564,11 +15829,71 @@
        5
       ],
       [
+       1,
+       6
+      ],
+      [
        0,
        6
       ],
       [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      18
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": "머신 사용법 QR 안내와 어메니티, 체계적인 PT 코칭 후기가 돋보이는 곳이에요.",
+       "full": "바디앤짐 성산점 헬스&PT: 평점 5.0/5. 머신 사용법 QR 안내와 어메니티, 체계적인 PT 코칭 후기가 돋보이는 곳이에요. 바디앤짐 성산점 상세 페이지 에서 확인해 보세요.",
+       "sources": [
+        {
+         "title": "마포헬스장 가격비교 - 다짐(多Gym)",
+         "domain": "da-gym.co.kr",
+         "url": "https://www.da-gym.co.kr/search-result/%EB%A7%88%ED%8F%AC%ED%97%AC%EC%8A%A4%EC%9E%A5"
+        }
+       ],
+       "sources_total": 1
+      }
+     ]
+    },
+    {
+     "id": "79715984-ea8f-4d5e-8e2c-98ac5653adca",
+     "name": "밸런스랩근골격운동센터",
+     "slug": "밸런스랩근골격운동센터-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5416339,
+     "lon": 126.9531096,
+     "address": "서울특별시 마포구 새창로 30",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 4056,
+      "gongdeok": 352
+     },
+     "weekly": [
+      [
        1,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
        6
       ],
       [
@@ -12583,33 +15908,43 @@
      ],
      "quotes": [
       {
-       "ai": "Claude Haiku 5.5",
-       "week": "2026-12-20",
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-06",
        "line": null,
-       "full": "합정 로얄짐 2호점(리뷰 59개, 평점 5점), 성산 JC휘트니스(리뷰 52개, 평점 5점), 망원 네이브핏(리뷰 26개, 평점 4.9점) 등이 있습니다.",
+       "full": "체형 교정이나 재활 목적이라면, 밸런스랩근골격운동센터와 같이 전문 트레이너가 자세 평가를 기반으로 1:1 맞춤 운동을 지도하는 곳을 고려해 볼 수 있습니다.",
        "sources": [
         {
-         "title": "휘트니스엠 마포점 - 마포구 도화동 헬스 PT 가격정보",
-         "domain": "woondoc.com",
-         "url": "https://www.woondoc.com/centerdetail/14271"
+         "title": "마포구청 헬스장 바디앤짐 ! 새롭게 리모델링한 쾌적한 시설과 12개월+PT 6회 39만원~~~!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/hmjgreat/224486220564"
         },
         {
-         "title": "부티짐",
-         "domain": "daangn.com",
-         "url": "https://www.daangn.com/kr/local-profile/%EB%B6%80%ED%8B%B0%EC%A7%90-38bhgp3dgnf3/"
+         "title": "마포구청 바디앤짐 헬스장 ! 11월 무료입장?!! 초보자 무료 가이드 트레이닝까지!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/hmjgreat/224486201013"
         },
         {
-         "title": "생활의 달인 헬스장 덕후 김용연｜서울 이색 헬스장 ...",
-         "domain": "tv.make2t.kr",
-         "url": "https://tv.make2t.kr/2026/07/life-master-seoul-unique-gym-guide.html"
+         "title": "마포역 헬스장, 버핏클럽하우스에서 헬스·러닝·사우나｜피트니스 1년 월 약 49,917원",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/lemyung/224501648225"
         },
         {
-         "title": "마포역 헬스장 추천 4곳 - 인포하이브",
-         "domain": "infohive.co.kr",
-         "url": "https://infohive.co.kr/entry/%EB%A7%88%ED%8F%AC%EC%97%AD-%ED%97%AC%EC%8A%A4%EC%9E%A5-%EC%B6%94%EC%B2%9C-4%EA%B3%B3/"
+         "title": "마포 망원역 헬스장 여성전문 휘트니스피플 우먼 PT 리얼 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/haklimsa_log/224497215506"
+        },
+        {
+         "title": "마포 호텔식 헬스장 버핏그라운드 마포점 롱텀 후기 | 11월 1년권 특가 599,000원",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/thnk2much/224496419701"
+        },
+        {
+         "title": "마포 헬스장 추천! 헬스 1년 583,000원으로 마포 1호점부터 2호점까지, 두 지점을 모두 이용하세요!",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/fitnessm2/224467584951"
         }
        ],
-       "sources_total": 4
+       "sources_total": 7
       }
      ]
     }
@@ -14214,11 +17549,15 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5584943,
+     "lon": 126.9237407,
+     "address": "서울특별시 마포구 양화로19길 24",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 1198,
+      "gongdeok": 2891
+     },
      "weekly": [
       [
        1,
@@ -14528,11 +17867,15 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5489481,
+     "lon": 126.9168135,
+     "address": "서울특별시 마포구 양화로6길 45",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 923,
+      "gongdeok": 3086
+     },
      "weekly": [
       [
        1,
@@ -14950,15 +18293,11 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5434899,
-     "lon": 126.9529048,
-     "address": "서울특별시 마포구 백범로 199",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3965,
-      "gongdeok": 175
-     },
      "weekly": [
       [
        1,
@@ -15357,11 +18696,15 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5410655,
+     "lon": 126.951028,
+     "address": "서울특별시 마포구 도화4길 19",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3913,
+      "gongdeok": 381
+     },
      "weekly": [
       [
        1,
@@ -15655,24 +18998,24 @@
      ]
     },
     {
-     "id": "78887478-2d9b-41c4-af33-792bf08fbe2b",
-     "name": "디샛 홍대점",
-     "slug": "디샛-홍대점-seoul-mapo",
+     "id": "b2be410a-0e9f-46c8-ba03-b8acc611fe52",
+     "name": "궁서채 공덕점",
+     "slug": "궁서채-공덕점-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "Google AI Overviews"
+      "Naver AI Briefing"
      ],
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5497596,
-     "lon": 126.9177066,
-     "address": "서울특별시 마포구 독막로3길 28-17",
+     "lat": 37.5456714,
+     "lon": 126.9555513,
+     "address": "서울특별시 마포구 만리재옛길 20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
-     "station_hint": null,
+     "station_hint": "gongdeok",
      "dist_m": {
-      "mangwon": 904,
-      "gongdeok": 3024
+      "mangwon": 4113,
+      "gongdeok": 392
      },
      "weekly": [
       [
@@ -15680,11 +19023,11 @@
        6
       ],
       [
-       0,
+       1,
        6
       ],
       [
-       1,
+       0,
        6
       ],
       [
@@ -15699,19 +19042,50 @@
      ],
      "quotes": [
       {
-       "ai": "Google AI Overviews",
-       "week": "2026-12-20",
-       "line": null,
-       "full": "디샛홍대점 | 합정·홍대 | 월~토 10:00~20:00 | 5.0 (433) | 탈색·컬러·복구 중심, 예약제 권장",
-       "sources": [],
-       "sources_total": 0
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-13",
+       "line": "궁서채 공덕점은 1인 미용실로, 손상모에 대한 꼼꼼한 진단과 함께 자연스러운 일반펌 시술을 제공하며 가성비가 좋다는 평가가 있습니다.",
+       "full": "궁서채 공덕점은 1인 미용실로, 손상모에 대한 꼼꼼한 진단과 함께 자연스러운 일반펌 시술을 제공하며 가성비가 좋다는 평가가 있습니다.",
+       "sources": [
+        {
+         "title": "마포공덕 미용실ㅣ애매하게 말해도 찰떡같이 잘러준 이철 헤어커커 마포공덕역점에서 커트하고 온 솔직후기 by.....",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/peacemakeryj/224513945504"
+        },
+        {
+         "title": "공덕동 미용실, 얼굴형에 맞춰 완성하는 자연스러운 슬릭컷｜준오헤어 마포공덕점 민정 디자이너",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/chomiz_/224513562322"
+        },
+        {
+         "title": "공덕역 미용실 추천 카이정헤어 마포공덕역점 히피펌 내돈내산후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/childcare_town/224479687176"
+        },
+        {
+         "title": "마포구 마포동 단발 미용실 추천 안내",
+         "domain": "mihairseoul4.xn--hu5b25br5l.com",
+         "url": "https://mihairseoul4.xn--hu5b25br5l.com/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%A7%88%ED%8F%AC%EB%8F%99-%EB%8B%A8%EB%B0%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4"
+        },
+        {
+         "title": "서울 마포구 남성전문미용실 추천 BEST 5 | 위치 | 요금 | 이용방법 | 주차 총정리",
+         "domain": "bizinko.com",
+         "url": "https://bizinko.com/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%82%A8%EC%84%B1%EC%A0%84%EB%AC%B8%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C-best-5-%EC%9C%84%EC%B9%98-%EC%9A%94%EA%B8%88-%EC%9D%B4%EC%9A%A9/"
+        },
+        {
+         "title": "공덕동1인미용실 궁서채 공덕점 손상모 일반펌 추천 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/pdh723/224510026990"
+        }
+       ],
+       "sources_total": 7
       }
      ]
     },
     {
-     "id": "f85acee3-b6c7-4720-8745-c26be48699f0",
-     "name": "로윈헤어 마포공덕점",
-     "slug": "로윈헤어-마포공덕점-seoul-mapo",
+     "id": "b342380b-4f0b-4701-b717-29ae448abfb1",
+     "name": "더 부띠끄 합정점",
+     "slug": "더-부띠끄-합정점-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
       "Claude Haiku 5.5"
@@ -15719,14 +19093,94 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5415518,
-     "lon": 126.9504732,
-     "address": "서울특별시 마포구 도화길 42-1",
+     "lat": 37.5491648,
+     "lon": 126.9175715,
+     "address": "서울특별시 마포구 독막로3길 24-11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
-     "station_hint": "gongdeok",
+     "station_hint": null,
      "dist_m": {
-      "mangwon": 3847,
-      "gongdeok": 335
+      "mangwon": 946,
+      "gongdeok": 3024
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      32
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "블로그 정리글에서는 준오헤어 홍대입구역점, 라플라헤어 아현역점, 더 부띠끄 합정점, 맨드살롱 합정점도 거론됩니다.",
+       "sources": [
+        {
+         "title": "하루헤어, 2026 마포구 우수 미용실로 선정...천연 ...",
+         "domain": "besttimes.co.kr",
+         "url": "https://www.besttimes.co.kr/17263"
+        },
+        {
+         "title": "보보헤어 마포점",
+         "domain": "mamedene.com",
+         "url": "https://mamedene.com/shops/2590"
+        },
+        {
+         "title": "서울 마포구 헤어샵 추천 BEST 5",
+         "domain": "info.koramdeo.biz",
+         "url": "https://info.koramdeo.biz/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%ED%97%A4%EC%96%B4%EC%83%B5-%EC%B6%94%EC%B2%9C-best-5-%ED%99%8D%EB%8C%80-%EC%97%B0%EB%82%A8%EB%8F%99-%EB%AF%B8%EC%9A%A9%EC%8B%A4-%ED%9B%84%EA%B8%B0/"
+        },
+        {
+         "title": "헤어# 엣지",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%ED%97%A4%EC%96%B4-%EC%97%A3%EC%A7%80-dyf5g19vtgr1/"
+        },
+        {
+         "title": "서울특별시 마포구 서교동 이웃들이 자주 가는 ...",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/?in=%EC%84%9C%EA%B5%90%EB%8F%99-230&search=%EB%AF%B8%EC%9A%A9%EC%8B%A4"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "90e9df3a-6b21-4bb3-925b-b4784dcf6a89",
+     "name": "더크라운헤어 서교점",
+     "slug": "더크라운헤어-서교점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5539734,
+     "lon": 126.9137183,
+     "address": "서울특별시 마포구 동교로12안길 24",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 330,
+      "gongdeok": 3482
      },
      "weekly": [
       [
@@ -15738,7 +19192,82 @@
        6
       ],
       [
+       0,
+       6
+      ],
+      [
        1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "추천 시술: 맨즈 헤어(애즈펌, 가일펌, 다운펌), 숏컷 및 레이어드 펌",
+       "full": "더크라운헤어 서교점\n특징: 합정역 인근의 프리미엄 헤어살롱으로, 카카오헤어샵 등 예약 플랫폼에서 수많은 긍정적 리뷰(평점 4.9 이상)를 보유하고 있는 인기 매장입니다.\n추천 시술: 맨즈 헤어(애즈펌, 가일펌, 다운펌), 숏컷 및 레이어드 펌",
+       "sources": [
+        {
+         "title": "wisehair.kr",
+         "domain": "wisehair.kr",
+         "url": "https://wisehair.kr/pages/dowha"
+        },
+        {
+         "title": "ssalonpick.com",
+         "domain": "ssalonpick.com",
+         "url": "https://ssalonpick.com/area/seoul-mapo/hair"
+        },
+        {
+         "title": "mamedene.com",
+         "domain": "mamedene.com",
+         "url": "https://mamedene.com/shops/2443"
+        },
+        {
+         "title": "mamedene.com",
+         "domain": "mamedene.com",
+         "url": "https://mamedene.com/shops/17748"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "6bef8318-a679-4af0-b799-079957114880",
+     "name": "로위 합정점",
+     "slug": "로위-합정점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5502538,
+     "lon": 126.9158162,
+     "address": "서울특별시 마포구 양화로 64",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 754,
+      "gongdeok": 3199
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
        6
       ],
       [
@@ -15749,24 +19278,199 @@
      "trend": null,
      "place": [
       30,
-      19
+      32
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "로위 합정점\n로위 합정점",
+       "sources": [
+        {
+         "title": "무제헤어 홍대본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1758639757?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "준오헤어 상암DMC점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1951856277?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "HiNEE HAiR",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2047146197?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "헤어더뷰 홍대점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1096956427?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "차심 홍대 플래그십점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2097835345?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "템드헤어룸 합정역점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1351747204?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 21
+      }
+     ]
+    },
+    {
+     "id": "5b1d875b-e580-43a0-a148-7ebcf8ad0d30",
+     "name": "묵일재",
+     "slug": "묵일재-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5494806,
+     "lon": 126.9181709,
+     "address": "서울특별시 마포구 양화로6길 57-24",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 955,
+      "gongdeok": 2978
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      32
+     ],
+     "quotes": []
+    },
+    {
+     "id": "1ea61beb-b796-4f15-9ac8-bcdb6f825a61",
+     "name": "블랙쉽바버샵",
+     "slug": "블랙쉽바버샵-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.551618,
+     "lon": 126.9086172,
+     "address": "서울특별시 마포구 포은로2나길 11",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 482,
+      "gongdeok": 3851
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      32
+     ],
+     "quotes": []
+    },
+    {
+     "id": "d91c08ad-c901-44e9-a03a-00762502de9e",
+     "name": "샵꽁뜨 홍대합정역점",
+     "slug": "샵꽁뜨-홍대합정역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5471355,
+     "lon": 126.9145862,
+     "address": "서울특별시 마포구 독막로2길 31",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1009,
+      "gongdeok": 3255
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      null
      ],
      "quotes": [
       {
        "ai": "Claude Haiku 5.5",
-       "week": "2026-12-20",
+       "week": "2026-12-27",
        "line": null,
-       "full": "가격대를 원하시면 로윈헤어 같은 곳, 시술 퀄리티를 원하시면 이가자헤어비스 같은 곳을 고려해 볼 수 있습니다.",
+       "full": "샵꽁뜨 홍대합정역점, 박승철헤어스튜디오 교보합정점, 제오헤어 합정역점 등이 등록되어 있습니다.",
        "sources": [
         {
-         "title": "하루헤어, 2026 마포구 우수 미용실로 선정...천연 ...",
-         "domain": "besttimes.co.kr",
-         "url": "https://www.besttimes.co.kr/17263"
+         "title": "준오헤어 합정메세나폴리스점",
+         "domain": "hongdaehairsalon.co.kr",
+         "url": "https://www.hongdaehairsalon.co.kr/ko"
         },
         {
-         "title": "미용실 추천 (공덕역 ~ 마포역)",
-         "domain": "daangn.com",
-         "url": "https://www.daangn.com/kr/community/%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C-%EA%B3%B5%EB%8D%95%EC%97%AD-%EB%A7%88%ED%8F%AC%EC%97%AD-5rxfoodo893q/"
+         "title": "홍대/합정 OU 헤어 디자인 미용실",
+         "domain": "trazy.com",
+         "url": "https://www.trazy.com/ko/experience/detail/ou-hair-salon-hongdae-hapjeong"
         }
        ],
        "sources_total": 2
@@ -15774,24 +19478,184 @@
      ]
     },
     {
-     "id": "5f390f83-831b-45b6-af7e-3a69b9a2f5bc",
-     "name": "온도살롱 신촌",
-     "slug": "온도살롱-신촌-seoul-mapo",
+     "id": "3aa3abaf-dbe8-4a7e-ae15-11286b1f6e48",
+     "name": "안다미로헤어 마포점",
+     "slug": "안다미로헤어-마포점-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "Claude Haiku 5.5"
+      "Naver AI Tab"
      ],
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5502718,
-     "lon": 126.9466085,
-     "address": "서울특별시 마포구 숭문길 98",
+     "lat": 37.5412056,
+     "lon": 126.9422247,
+     "address": "서울특별시 마포구 토정로 295",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
      "dist_m": {
-      "mangwon": 3228,
-      "gongdeok": 768
+      "mangwon": 3215,
+      "gongdeok": 884
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      32
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-06",
+       "line": null,
+       "full": "안다미로헤어 마포점\n안다미로헤어 마포점",
+       "sources": [
+        {
+         "title": "준오헤어 홍대서교타워점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2086643974?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "차심 홍대 플래그십점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2097835345?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "미용실 새벽",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/36084433?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "무제헤어 홍대본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1758639757?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "박승철헤어스투디오 마포점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/32692782?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "안다미로헤어 마포점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/37700083?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 12
+      }
+     ]
+    },
+    {
+     "id": "1568393d-d474-4641-ab1b-473ca5eef366",
+     "name": "어몽헤어 홍대합정점",
+     "slug": "어몽헤어-홍대합정점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5523166,
+     "lon": 126.9150783,
+     "address": "서울특별시 마포구 양화로11길 31",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 540,
+      "gongdeok": 3315
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": "서울 마포구 서교동 양화로11길 31 1, 2층에 있으며, 톤다운·애쉬 계열 염색이나 부스스함 잡는 매직 계열 후기가 눈에 띕니다.",
+       "full": "어몽헤어 홍대합정점: 서울 마포구 서교동 양화로11길 31 1, 2층에 있으며, 톤다운·애쉬 계열 염색이나 부스스함 잡는 매직 계열 후기가 눈에 띕니다.",
+       "sources": [
+        {
+         "title": "Director's Cut",
+         "domain": "fresha.com",
+         "url": "https://www.fresha.com/book-now/junohair-mapoharrington-jqdvxr35/services?lid=2754788&oiid=sv%3A25804531&pId=2665000"
+        },
+        {
+         "title": "Haircut",
+         "domain": "fresha.com",
+         "url": "https://www.fresha.com/book-now/junohair-mapogongdeok-pas9p64k/services?lid=2860873&oiid=sv%3A26123561&pId=2766226"
+        },
+        {
+         "title": "홍대·합정 미용실, 홍대입구역에서 상수까지 어디서 자를까 - 모하지",
+         "domain": "mohazi.net",
+         "url": "https://mohazi.net/magazine/hongdae-hapjeong-sangsu-hair-salons/"
+        },
+        {
+         "title": "마포구 미용실 베스트 추천 top 10",
+         "domain": "hotel-iu.tistory.com",
+         "url": "https://hotel-iu.tistory.com/8594"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "2320f3ae-a098-4f2b-9343-052613994fc9",
+     "name": "에이바헤어 마포역점",
+     "slug": "에이바헤어-마포역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5408664,
+     "lon": 126.9489574,
+     "address": "서울특별시 마포구 도화길 27",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3758,
+      "gongdeok": 454
      },
      "weekly": [
       [
@@ -15818,20 +19682,170 @@
      ],
      "quotes": [
       {
-       "ai": "Claude Haiku 5.5",
+       "ai": "Gemini 3.5 Flash-Lite",
        "week": "2026-12-20",
-       "line": null,
-       "full": "한 글에서는 로윈헤어(보그헤어 로윈마포공덕점)를 저렴한 편이라고 언급했고, 온도살롱 신촌을 최고라고 추천하는 댓글도 있습니다.",
+       "line": "추천 시술: 염색, 매직 세팅, 베이직 펌",
+       "full": "에이바헤어 마포역점\n특징: 가성비와 트렌디함을 모두 잡기 좋은 대중적인 헤어샵으로, 마포역 도화동 먹자골목 인근에 있어 찾기 쉽습니다. 네이버 예약을 통한 다양한 할인 이벤트가 자주 진행되는 편입니다.\n추천 시술: 염색, 매직 세팅, 베이직 펌",
        "sources": [
         {
-         "title": "하루헤어, 2026 마포구 우수 미용실로 선정...천연 ...",
-         "domain": "besttimes.co.kr",
-         "url": "https://www.besttimes.co.kr/17263"
+         "title": "everysearch.kr",
+         "domain": "everysearch.kr",
+         "url": "https://everysearch.kr/station/5-2529/hair-salon"
         },
         {
-         "title": "미용실 추천 (공덕역 ~ 마포역)",
-         "domain": "daangn.com",
-         "url": "https://www.daangn.com/kr/community/%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C-%EA%B3%B5%EB%8D%95%EC%97%AD-%EB%A7%88%ED%8F%AC%EC%97%AD-5rxfoodo893q/"
+         "title": "tistory.com",
+         "domain": "hotel-iu.tistory.com",
+         "url": "https://hotel-iu.tistory.com/7349"
+        }
+       ],
+       "sources_total": 2
+      }
+     ]
+    },
+    {
+     "id": "084da6e4-785b-4359-99e2-595b19a3feb6",
+     "name": "유즈맨즈헤어",
+     "slug": "유즈맨즈헤어-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5507679,
+     "lon": 126.9165512,
+     "address": "서울특별시 마포구 양화로 72",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 753,
+      "gongdeok": 3147
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "남성 전문 미용실을 찾는 경우, '무드먼트 홍대점', '유즈맨즈헤어', '젠트서울' 등이 마포구 지역에서 언급되었습니다.",
+       "sources": [
+        {
+         "title": "미용실 새벽 (마포): GenRank.com 순위",
+         "domain": "genrank.com",
+         "url": "https://www.genrank.com/ko-kr/e/%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%83%88%EB%B2%BD-seoul-mapo"
+        },
+        {
+         "title": "마포 미용실 추천해 줘 | GenRank.com",
+         "domain": "genrank.com",
+         "url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--seoul-mapo"
+        },
+        {
+         "title": "공덕 미용실 태슬컷 추천, 층이 많아도 길이를 살릴 수 있을까요?｜준오헤어 마포공덕점 민정 디자이너",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/junohairmapo/224522918895"
+        },
+        {
+         "title": "(손상모 고민이라면 여기!) 연남동 1인 미용실 치키헤어에서 모발 클리닉 받은 솔직 후기｜서울 마포구 홍대 미용....",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/immagerit/224525365133"
+        },
+        {
+         "title": "마포구 마포동 단발 미용실 추천 안내",
+         "domain": "mihairseoul4.xn--hu5b25br5l.com",
+         "url": "https://mihairseoul4.xn--hu5b25br5l.com/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%A7%88%ED%8F%AC%EB%8F%99-%EB%8B%A8%EB%B0%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4"
+        },
+        {
+         "title": "서울 마포구 남성전문미용실 추천 BEST 5 | 위치 | 요금 | 이용방법 | 주차 총정리",
+         "domain": "bizinko.com",
+         "url": "https://bizinko.com/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%82%A8%EC%84%B1%EC%A0%84%EB%AC%B8%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C-best-5-%EC%9C%84%EC%B9%98-%EC%9A%94%EA%B8%88-%EC%9D%B4%EC%9A%A9/"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "c461557e-21e1-4b8a-b099-6434a648d19f",
+     "name": "이철헤어커커 서교점",
+     "slug": "이철헤어커커-서교점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.549624,
+     "lon": 126.9170278,
+     "address": "서울특별시 마포구 독막로3길 27",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 876,
+      "gongdeok": 3080
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      30,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "홍대입구 쪽에는 헤어더뷰 홍대입구역점, 에이바헤어 홍대상수역점, 이철헤어커커 서교점 등이 있습니다.",
+       "sources": [
+        {
+         "title": "준오헤어 합정메세나폴리스점",
+         "domain": "hongdaehairsalon.co.kr",
+         "url": "https://www.hongdaehairsalon.co.kr/ko"
+        },
+        {
+         "title": "홍대/합정 OU 헤어 디자인 미용실",
+         "domain": "trazy.com",
+         "url": "https://www.trazy.com/ko/experience/detail/ou-hair-salon-hongdae-hapjeong"
         }
        ],
        "sources_total": 2
@@ -17572,15 +21586,11 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5429652,
-     "lon": 126.947881,
-     "address": "서울특별시 마포구 독막로 320",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3574,
-      "gongdeok": 350
-     },
      "weekly": [
       [
        0,
@@ -18457,6 +22467,171 @@
      "quotes": []
     },
     {
+     "id": "d8b0809a-9d77-4b05-a162-acc940ff3028",
+     "name": "당근테라피",
+     "slug": "당근테라피-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5495724,
+     "lon": 126.9206717,
+     "address": "서울특별시 마포구 어울마당로 49",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1114,
+      "gongdeok": 2764
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      36,
+      38
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "당근테라피 (서교동)\n특징: 홍대·상수역 인근에서 평점 높게 유지되고 있는 스웨디시 및 건식 전문 테라피 샵입니다.",
+       "sources": [
+        {
+         "title": "makangs.com",
+         "domain": "makangs.com",
+         "url": "https://www.makangs.com/region/%EA%B5%AD%EB%82%B4/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC/%EB%A7%88%EC%82%AC%EC%A7%80-%EB%82%A8%EC%84%B1%EC%A0%84%EC%9A%A9"
+        },
+        {
+         "title": "vipgunma.com",
+         "domain": "vipgunma.com",
+         "url": "https://vipgunma.com/bbs/board.php?bo_table=gm_1&idx=16&ctg=1&sfl=&sca2=&sfl2=wr_9&sca3=%EB%A7%88%ED%8F%AC%EC%97%AD/%EA%B3%B5%EB%8D%95/%EC%B6%A9%EC%A0%95/%EA%B4%91%ED%9D%A5%EC%B0%BD/%EC%95%A0%EC%98%A4%EA%B0%9C"
+        },
+        {
+         "title": "vipgunma.com",
+         "domain": "vipgunma.com",
+         "url": "https://vipgunma.com/today/seoul/mapo/all"
+        },
+        {
+         "title": "msgmon.com",
+         "domain": "msgmon.com",
+         "url": "https://msgmon.com/stores/bukseoul-mapo/aroma"
+        },
+        {
+         "title": "mazzang.info",
+         "domain": "mazzang.info",
+         "url": "https://www.mazzang.info/bbs/board.php?bo_table=shop_loc_ad&wr_id=512"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "f7bcf06a-3e43-4215-acbf-c0b18f2be6c0",
+     "name": "레푸스 망원역점",
+     "slug": "레푸스-망원역점-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5567631,
+     "lon": 126.9091655,
+     "address": "서울특별시 마포구 월드컵로 89",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": "mangwon",
+     "dist_m": {
+      "mangwon": 179,
+      "gongdeok": 3963
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      36,
+      38
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "망원동에서는 레푸스 망원역점, 도화동에서는 명손체형힐링마사지와 JD스파가 후보입니다.",
+       "sources": [
+        {
+         "title": "카시아타이마사지 홍대본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1339447872?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "다온테라피 마사지",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/34842848?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "더하노이풋앤바디 마포 프레스티지자이점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1876373866?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "행복 마사지",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/32278511?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "더풋샵마사지 홍대입구역점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1001701115?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "레푸스 망원역점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2011614195?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
      "id": "22ab71b9-3ba4-4988-a611-2f8689cf1cb6",
      "name": "율뷰티앤힐링",
      "slug": "율뷰티앤힐링-seoul-mapo",
@@ -18533,6 +22708,76 @@
         }
        ],
        "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "ced2a01b-83fb-4c4c-81be-39311bf11be6",
+     "name": "홍대안마원",
+     "slug": "홍대안마원-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5589138,
+     "lon": 126.9177984,
+     "address": "서울특별시 마포구 월드컵북로 52",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 729,
+      "gongdeok": 3366
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      36,
+      15
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-13",
+       "line": "연남동에서 지압·맞춤 관리를 원하면 — 홍대안마원",
+       "full": "연남동에서 지압·맞춤 관리를 원하면 — 홍대안마원",
+       "sources": [
+        {
+         "title": "참손길지압마사지힐링센터 | 합정점",
+         "domain": "chamsongil.com",
+         "url": "https://www.chamsongil.com/branch-hapjeong"
+        },
+        {
+         "title": "홍대안마원 | 서울특별시 마포구 연남동 | 마사지 | 당근 동네 업체",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%ED%99%8D%EB%8C%80%EC%95%88%EB%A7%88%EC%9B%90-7nhr7m9w4pfx/?q=%EC%84%B1%EC%82%B0%EC%A0%9C1%EB%8F%99+%EC%8A%A4%ED%8C%8C"
+        },
+        {
+         "title": "더하노이풋앤바디 공덕롯데캐슬프레지던트점 — 공덕역 마사지 | 메뉴·가격·후기 15편 · Superchart",
+         "domain": "superchart.com",
+         "url": "https://superchart.com/ko/stores/the-hanoi-foot-and-body-gongdeok-lotte-castle-president/"
+        }
+       ],
+       "sources_total": 3
       }
      ]
     }
@@ -18997,11 +23242,15 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5396052,
+     "lon": 126.9496259,
+     "address": "서울특별시 마포구 도화길 28",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "gongdeok",
+     "dist_m": {
+      "mangwon": 3873,
+      "gongdeok": 563
+     },
      "weekly": [
       [
        2,
@@ -19255,15 +23504,11 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5424711,
-     "lon": 126.9513213,
-     "address": "서울특별시 마포구 새창로 11",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 3875,
-      "gongdeok": 224
-     },
      "weekly": [
       [
        0,
@@ -19778,11 +24023,15 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5483365,
+     "lon": 126.9183871,
+     "address": "서울특별시 마포구 양화로6길 78",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 1062,
+      "gongdeok": 2938
+     },
      "weekly": [
       [
        1,
@@ -19878,15 +24127,11 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5412706,
-     "lon": 126.9463207,
-     "address": "서울특별시 마포구 큰우물로 75",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 3529,
-      "gongdeok": 570
-     },
      "weekly": [
       [
        1,
@@ -20268,11 +24513,15 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5418758,
+     "lon": 126.9497715,
+     "address": "서울특별시 마포구 마포대로 78",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "mangwon": 3775,
+      "gongdeok": 322
+     },
      "weekly": [
       [
        1,
@@ -21080,15 +25329,11 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5448511,
-     "lon": 126.9547258,
-     "address": "서울특별시 마포구 만리재로 31",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": "gongdeok",
-     "dist_m": {
-      "mangwon": 4069,
-      "gongdeok": 300
-     },
      "weekly": [
       [
        0,
@@ -21317,15 +25562,11 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5587822,
-     "lon": 126.9230387,
-     "address": "서울특별시 마포구 동교로27길 8",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "mangwon": 1148,
-      "gongdeok": 2960
-     },
      "weekly": [
       [
        0,
@@ -21473,24 +25714,24 @@
      ]
     },
     {
-     "id": "1f3d62ce-2385-4e04-98c4-d32afd3f0560",
-     "name": "이움필라테스&플라잉요가 공덕",
-     "slug": "이움필라테스-플라잉요가-공덕-seoul-mapo",
+     "id": "b968d61e-6629-49c1-baa6-347463c46d69",
+     "name": "1312바레",
+     "slug": "1312바레-seoul-mapo",
      "models_agreeing": 1,
      "model_names": [
-      "Naver AI Tab"
+      "Claude Haiku 5.5"
      ],
      "mentions_4w": 1,
-     "in_latest_week": false,
+     "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5456876,
-     "lon": 126.9511494,
-     "address": "서울특별시 마포구 마포대로 115-12",
+     "lat": 37.54062,
+     "lon": 126.9421912,
+     "address": "서울특별시 마포구 토정로 298",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
-     "station_hint": "gongdeok",
+     "station_hint": null,
      "dist_m": {
-      "mangwon": 3740,
-      "gongdeok": 135
+      "mangwon": 3246,
+      "gongdeok": 915
      },
      "weekly": [
       [
@@ -21502,7 +25743,252 @@
        6
       ],
       [
+       0,
+       6
+      ],
+      [
        1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "블로그 목록 형태의 자료에는 스웻타임 필라테스&PT 마포점, 페블필라테스 마포공덕점, 1312바레, 고운바디 필라테스 스튜디오, 옌 필라테스 마포점 등이 소개되어 있습니다.",
+       "sources": [
+        {
+         "title": "필라테스원",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4%EC%9B%90-rkwempg69onh/"
+        },
+        {
+         "title": "회원 후기 — 리본필라테스",
+         "domain": "rebornpilates.com",
+         "url": "https://rebornpilates.com/review/?bmode=view&idx=138834122"
+        },
+        {
+         "title": "메디컬필라테스 마마 마포공덕점",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%EB%A9%94%EB%94%94%EC%BB%AC%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%EB%A7%88%EB%A7%88-%EB%A7%88%ED%8F%AC%EA%B3%B5%EB%8D%95%EC%A0%90-3mnyubwzo5qs/"
+        },
+        {
+         "title": "서울 마포구 용강동 필라테스 저렴한 곳 추천 TOP ...",
+         "domain": "a01.heidi-strawser.com",
+         "url": "https://a01.heidi-strawser.com/%EC%84%9C%EC%9A%B8-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%9A%A9%EA%B0%95%EB%8F%99-%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%EC%A0%80%EB%A0%B4%ED%95%9C-%EA%B3%B3-%EC%B6%94%EC%B2%9C-top-5%EA%B3%B3/"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "5b94bb74-266f-4cce-a497-b080840441a8",
+     "name": "루트필라테스 스튜디오",
+     "slug": "루트필라테스-스튜디오-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5580611,
+     "lon": 126.8987855,
+     "address": "서울특별시 마포구 방울내로 26",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1078,
+      "gongdeok": 4875
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": "망원동(방울내로 26) 일대의 1:1·2:1 위주 프라이빗 스튜디오입니다.",
+       "full": "루트필라테스스튜디오: 망원동(방울내로 26) 일대의 1:1·2:1 위주 프라이빗 스튜디오입니다.",
+       "sources": [
+        {
+         "title": "마마 필라테스(Medical Pilates MaMa)",
+         "domain": "medicalpilatesmama.com",
+         "url": "https://medicalpilatesmama.com/"
+        },
+        {
+         "title": "바디멀티기구필라테스 마포구청점",
+         "domain": "pf.kakao.com",
+         "url": "https://pf.kakao.com/_Wbtgxb"
+        },
+        {
+         "title": "루트 필라테스 스튜디오 - 카카오톡채널",
+         "domain": "pf.kakao.com",
+         "url": "https://pf.kakao.com/_ksuxdG"
+        },
+        {
+         "title": "마포 필라테스 추천, 어디를 봐야 하나…아현·애오개 감성기구 ...",
+         "domain": "therapynews.co.kr",
+         "url": "https://www.therapynews.co.kr/news/articleView.html?idxno=5625"
+        },
+        {
+         "title": "마포구청역 필라테스 추천, 바디마인드 필라테스 | 1:1 개인레슨 후기 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/sayheeze/223303063092"
+        },
+        {
+         "title": "용필라테스: 마포·공덕 성장기·산전산후·50·60대 필라테스",
+         "domain": "yongpila.com",
+         "url": "https://www.yongpila.com/"
+        }
+       ],
+       "sources_total": 9
+      }
+     ]
+    },
+    {
+     "id": "c7bd6756-99b4-4bcd-b2d0-74fff16eea45",
+     "name": "에끌필라테스 (대흥동)",
+     "slug": "에끌필라테스-대흥동-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.546936,
+     "lon": 126.9421637,
+     "address": "서울특별시 마포구 백범로16길 16",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 2944,
+      "gongdeok": 855
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      31,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-27",
+       "line": "에끌필라테스 (대흥동): 대흥역 인근에서 깔끔한 시설과 세심한 그룹/개인 레슨으로 평이 좋은 곳입니다.",
+       "full": "에끌필라테스 (대흥동): 대흥역 인근에서 깔끔한 시설과 세심한 그룹/개인 레슨으로 평이 좋은 곳입니다.",
+       "sources": [
+        {
+         "title": "therapynews.co.kr",
+         "domain": "therapynews.co.kr",
+         "url": "https://www.therapynews.co.kr/news/articleView.html?idxno=5618"
+        },
+        {
+         "title": "yongpila.com",
+         "domain": "yongpila.com",
+         "url": "https://www.yongpila.com/"
+        },
+        {
+         "title": "yongpila.com",
+         "domain": "yongpila.com",
+         "url": "https://www.yongpila.com/programs/posture"
+        },
+        {
+         "title": "medicalpilatesmama.com",
+         "domain": "medicalpilatesmama.com",
+         "url": "https://medicalpilatesmama.com/?page_id=349"
+        },
+        {
+         "title": "da-gym.co.kr",
+         "domain": "da-gym.co.kr",
+         "url": "https://www.da-gym.co.kr/search-result/%EB%A7%88%ED%8F%AC%EA%B5%AC%EA%B8%B0%EA%B5%AC%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4"
+        },
+        {
+         "title": "woondoc.com",
+         "domain": "woondoc.com",
+         "url": "https://www.woondoc.com/centerdetail/10484"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "882ee719-9121-4134-b852-ff887ecea332",
+     "name": "원더웰 필라테스 스튜디오",
+     "slug": "원더웰-필라테스-스튜디오-seoul-mapo",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5587822,
+     "lon": 126.9230387,
+     "address": "서울특별시 마포구 동교로27길 8",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "mangwon": 1148,
+      "gongdeok": 2960
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
        6
       ],
       [
@@ -21517,43 +26003,33 @@
      ],
      "quotes": [
       {
-       "ai": "Naver AI Tab",
-       "week": "2026-12-20",
-       "line": null,
-       "full": "이움필라테스&플라잉요가 공덕\n이움필라테스&플라잉요가 공덕",
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-06",
+       "line": "홍대입구 — 원더웰 필라테스 스튜디오: 최대 4명 소그룹이나 바레 수업을 원할 때 후보예요.",
+       "full": "홍대입구 — 원더웰 필라테스 스튜디오: 최대 4명 소그룹이나 바레 수업을 원할 때 후보예요.",
        "sources": [
         {
-         "title": "리본필라테스 합정&교육협회",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1460748580?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+         "title": "결 필라테스 공덕 - 필라테스",
+         "domain": "obud.co",
+         "url": "https://www.obud.co/place/kyul-pilates"
         },
         {
-         "title": "메디컬필라테스 마마 마포공덕점",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/36604692?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+         "title": "필라마인드 마포공덕점 | 서울특별시 마포구 도화동 | 필라테스 | 당근 동네 업체",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%ED%95%84%EB%9D%BC%EB%A7%88%EC%9D%B8%EB%93%9C-%EB%A7%88%ED%8F%AC%EA%B3%B5%EB%8D%95%EC%A0%90-rexwac6ork32/?q=%EC%B2%AD%EC%95%94%EB%8F%99+%ED%97%AC%EC%8A%A4"
         },
         {
-         "title": "이움필라테스&플라잉요가 공덕",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1997416116?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+         "title": "원더웰 필라테스 스튜디오 홍대점 - 마포구 동교동 헬스 PT 가격정보",
+         "domain": "woondoc.com",
+         "url": "https://www.woondoc.com/centerdetail/16933"
         },
         {
-         "title": "피어리 필라테스 홍대점",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1935879895?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "에스짐 헬스&PT&필라테스 공덕역점",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/1212292009?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
-        },
-        {
-         "title": "포지티브 바레 합정",
-         "domain": "map.naver.com",
-         "url": "https://map.naver.com/p/entry/place/2025512513?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+         "title": "초보운동 PT 필라테스 망원 | 서울특별시 마포구 망원동 | 필라테스 | 당근 동네 업체",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/local-profile/%EC%B4%88%EB%B3%B4%EC%9A%B4%EB%8F%99-pt-%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%EB%A7%9D%EC%9B%90-ryo3ed5zugue/?q=%EC%A4%91%EB%8F%99+pt"
         }
        ],
-       "sources_total": 20
+       "sources_total": 4
       }
      ]
     },

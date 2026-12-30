@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A station opens only with 5 or more location-checked shops for each purpose.
+"""A station opens only with 5 or more located shops for each purpose.
 Reads the data files in data/; no key needed. Run: python3 scripts/test_stations.py"""
 import json
 import os
@@ -27,13 +27,13 @@ class Stations(unittest.TestCase):
                     self.assertGreaterEqual(len(ids), 5, (station, purpose))
                     self.assertEqual(len(ids), len(set(ids)), (station, purpose))
 
-    def test_locations_are_the_checked_ones(self):
-        checked = {s["id"]: (s["lat"], s["lon"]) for s in read("verified-coords.json")["shops"]}
+    def test_locations_are_the_saved_ones(self):
+        saved = {s["id"]: (s["lat"], s["lon"]) for s in read("verified-coords.json")["shops"]}
         for conf in REGIONS.values():
             for c in read(conf["file"])["categories"]:
                 for s in c["shops"]:
                     if s["lat"]:
-                        self.assertEqual((s["lat"], s["lon"]), checked[s["id"]], s["name"])
+                        self.assertEqual((s["lat"], s["lon"]), saved[s["id"]], s["name"])
 
     def test_pages_and_files_match(self):
         self.assertEqual(build_pages.FILES, [c["file"] for c in REGIONS.values()])
