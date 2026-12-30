@@ -58,14 +58,30 @@ serves one snapshot per GenRank district, which GenRank's API rules allow storin
 GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py
 ```
 
+GenRank API paths used (base `https://www.genrank.com/api/v2`):
+
+| Path | Used for |
+|---|---|
+| `GET /models?language=ko` | the 6 AIs that are measured |
+| `GET /questions/{leaf}--{district}/results?language=ko` | shops, mentions per AI over 4 weeks, the answers and the pages they cite |
+| the same path with `&week=YYYY-MM-DD` | weekly counts and quotes for earlier weeks |
+
+Seven leaves (`places-dining`, `places-cafes`, `services-events-florists`,
+`services-fitness-gyms`, `services-beauty-hair`, `services-beauty-spa`,
+`services-fitness-yoga`) in four districts (`seoul-mapo`, `seoul-seongdong`,
+`seoul-seodaemun`, `seoul-gangnam`).
+
 The key is read only from the environment and never written to disk or
-committed. Shop locations come from `data/verified-coords.json`: 197 shops
-within 1.2 km of the five stations, taken from the public dataset
-소상공인시장진흥공단 상가(상권)정보 (2026-09-30). Each road-name address was compared
-with the one Kakao Map shows for the same shop name, and only matches were kept; the
-coordinates themselves are from the public dataset. The
-script applies the file on every refresh; `--coords-only` applies it without a
-GenRank key. Shops without verified coordinates show no distance — distances are never
+committed. Shop locations come from `data/verified-coords.json`: 427 shops
+within 1.2 km of the five stations, matched by name to one public file,
+소상공인시장진흥공단 상가(상권)정보 (2026-09-30). No map service is used to find or check
+them. A shop gets a location only when the file has exactly one address in the district
+for the same full name (branch included) and a fitting trade; the rules are in
+`scripts/locate.py`. The file can be out of date, so a shop may have moved or closed.
+Every refresh applies the saved locations, and `--coords-only` applies them without a
+GenRank key. To match all shops again, download the file from
+[data.go.kr](https://www.data.go.kr/data/15083033/fileData.do) and add
+`--places=서울.csv`. Shops without a location show no distance — distances are never
 invented. Walking time (TMAP) is planned; until a TMAP key is provisioned,
 the site shows straight-line distance (직선거리) where coordinates exist
 and map links everywhere. Per TMAP terms, TMAP results are never stored in
@@ -84,7 +100,8 @@ To add or refresh this for the shops already in the snapshot (same shops, same w
 ```bash
 GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
 python3 scripts/test_evidence.py   # tests, no key needed
-python3 scripts/test_stations.py   # every station has 5+ checked shops per purpose
+python3 scripts/test_stations.py   # every station has 5+ located shops per purpose
+python3 scripts/test_locate.py     # the location matching rules
 ```
 
 ## Pages

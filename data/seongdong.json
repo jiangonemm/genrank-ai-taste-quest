@@ -2,7 +2,7 @@
  "source": "GenRank.com",
  "region": "seoul-seongdong",
  "region_label": "성수",
- "fetched_at": "2026-12-28T13:06:35Z",
+ "fetched_at": "2026-12-30T04:41:38Z",
  "panel": [
   "GPT-6 Luna",
   "Naver AI Briefing",
@@ -45,8 +45,8 @@
      "mentions_4w": 12,
      "in_latest_week": true,
      "rarity": "consensus",
-     "lat": 37.5428651011028,
-     "lon": 127.054359341285,
+     "lat": 37.5428651,
+     "lon": 127.0543593,
      "address": "서울특별시 성동구 연무장길 45",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -483,8 +483,8 @@
      "mentions_4w": 7,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5399269635726,
-     "lon": 127.056235496251,
+     "lat": 37.539927,
+     "lon": 127.0562355,
      "address": "서울특별시 성동구 뚝섬로9길 20",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -1587,8 +1587,8 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5451361187607,
-     "lon": 127.053263360021,
+     "lat": 37.5451361,
+     "lon": 127.0532634,
      "address": "서울특별시 성동구 아차산로 82",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -1752,8 +1752,8 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.540808641221,
-     "lon": 127.058906527086,
+     "lat": 37.5408086,
+     "lon": 127.0589065,
      "address": "서울특별시 성동구 뚝섬로17가길 49",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -1836,11 +1836,14 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5448395,
+     "lon": 127.0515658,
+     "address": "서울특별시 성동구 연무장3길 9-14",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 389
+     },
      "weekly": [
       [
        1,
@@ -2065,8 +2068,8 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5439298962767,
-     "lon": 127.05072780893,
+     "lat": 37.5439299,
+     "lon": 127.0507278,
      "address": "서울특별시 성동구 연무장길 9-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -2744,11 +2747,14 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5485189,
+     "lon": 127.043398,
+     "address": "서울특별시 성동구 왕십리로11길 7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 1191
+     },
      "weekly": [
       [
        0,
@@ -2946,8 +2952,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5434206451245,
-     "lon": 127.060673802663,
+     "lat": 37.5434206,
+     "lon": 127.0606738,
      "address": "서울특별시 성동구 아차산로13길 2",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "seongsu",
@@ -3086,8 +3092,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.543924877238,
-     "lon": 127.061307884465,
+     "lat": 37.5439249,
+     "lon": 127.0613079,
      "address": "서울특별시 성동구 성수이로22길 37",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -3436,8 +3442,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5428564941071,
-     "lon": 127.053476731411,
+     "lat": 37.5428565,
+     "lon": 127.0534767,
      "address": "서울특별시 성동구 연무장길 38",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -3510,6 +3516,85 @@
      ]
     },
     {
+     "id": "1901a0c0-dfb0-47b9-b73d-5221b7f94b89",
+     "name": "소인수서울",
+     "slug": "소인수서울-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5496898,
+     "lon": 127.0445642,
+     "address": "서울특별시 성동구 왕십리로 136",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 1154
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      24,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": "곱창구이와 곱창전골로 회식에 많이 찾습니다.",
+       "full": "소인수서울: 곱창구이와 곱창전골로 회식에 많이 찾습니다.",
+       "sources": [
+        {
+         "title": "성수 맛집 베스트 15",
+         "domain": "suggestravel.com",
+         "url": "https://suggestravel.com/%EC%84%B1%EC%88%98-%EB%A7%9B%EC%A7%91/"
+        },
+        {
+         "title": "성수 맛집 추천 8곳 — 성수역과 뚝섬역 어느 쪽에서 ...",
+         "domain": "tasteguide.kr",
+         "url": "https://tasteguide.kr/blog/seongsu-restaurants/"
+        },
+        {
+         "title": "성수 야식 맛집 2026 여름밤 탐방기, 꼭 가봐야 할 ...",
+         "domain": "miritravel.co.kr",
+         "url": "https://miritravel.co.kr/seongsu-night-eats/"
+        },
+        {
+         "title": "성수동 맛집 추천 요즘 가볼 만한 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11312"
+        },
+        {
+         "title": "성수 맛집 추천, 지금 가보기 좋은 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12008"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
      "id": "24c7d0ad-e30a-481c-b265-de7f6bd95883",
      "name": "실비옥",
      "slug": "실비옥-seoul-seongdong",
@@ -3520,8 +3605,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5435030491516,
-     "lon": 127.058059982356,
+     "lat": 37.543503,
+     "lon": 127.05806,
      "address": "서울특별시 성동구 아차산로 126",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -3594,6 +3679,691 @@
      ]
     },
     {
+     "id": "2c7b6a8f-f533-4373-aab8-692f711065d4",
+     "name": "코노미스시 성수",
+     "slug": "코노미스시-성수-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5412776,
+     "lon": 127.0580809,
+     "address": "서울특별시 성동구 뚝섬로13길 36",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 412
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      24,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "코노미스시 성수: 접시 색으로 가격을 확인하는 회전초밥집입니다.",
+       "sources": [
+        {
+         "title": "성수 맛집 베스트 15",
+         "domain": "suggestravel.com",
+         "url": "https://suggestravel.com/%EC%84%B1%EC%88%98-%EB%A7%9B%EC%A7%91/"
+        },
+        {
+         "title": "성수 맛집 추천 8곳 — 성수역과 뚝섬역 어느 쪽에서 ...",
+         "domain": "tasteguide.kr",
+         "url": "https://tasteguide.kr/blog/seongsu-restaurants/"
+        },
+        {
+         "title": "성수 야식 맛집 2026 여름밤 탐방기, 꼭 가봐야 할 ...",
+         "domain": "miritravel.co.kr",
+         "url": "https://miritravel.co.kr/seongsu-night-eats/"
+        },
+        {
+         "title": "성수동 맛집 추천 요즘 가볼 만한 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11312"
+        },
+        {
+         "title": "성수 맛집 추천, 지금 가보기 좋은 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12008"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "a84a7955-0221-4d11-9d0e-a7840ec0d082",
+     "name": "고로고로 성수",
+     "slug": "고로고로-성수-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5446817,
+     "lon": 127.0613538,
+     "address": "서울특별시 성동구 아차산로13길 16",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 476
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "고로고로 성수\n고로고로 성수",
+       "sources": [
+        {
+         "title": "성수 담린",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2020387835?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "킷포우",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1767479620?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오르노 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2061717486?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "스케줄 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1481829719?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "고로고로 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1838211811?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "기러기둥지 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1067843337?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "b274f590-edd6-4d7e-a096-bb583fe28f81",
+     "name": "고집132 성수본점",
+     "slug": "고집132-성수본점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.546545,
+     "lon": 127.0452866,
+     "address": "서울특별시 성동구 왕십리로8길 5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 966
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": "서울숲 근처라 동선 잡기 좋고, 제주숙성 특삼겹과 덩어리 항정이 대표 메뉴입니다.",
+       "full": "고집132 성수본점: 132시간 초저온 숙성 제주 돼지고기를 직원이 직접 구워주는 곳이에요. 서울숲 근처라 동선 잡기 좋고, 제주숙성 특삼겹과 덩어리 항정이 대표 메뉴입니다.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "e4272262-a7ef-4b18-a2bf-52c384add2b7",
+     "name": "그리노",
+     "slug": "그리노-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5480714,
+     "lon": 127.0575656,
+     "address": "서울특별시 성동구 성수이로 147",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 413
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "성수 최고의 뇨끼 맛집이라고 불리는 곳입니다.",
+       "full": "그리노: 성수 최고의 뇨끼 맛집이라고 불리는 곳입니다.",
+       "sources": [
+        {
+         "title": "성수동 맛집 베스트 실패 없는 TOP 4",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11296"
+        },
+        {
+         "title": "성수동 데이트 맛집 분위기·메뉴별 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11311"
+        },
+        {
+         "title": "성수동 맛집 - 가성비로 유명한 식당 추천",
+         "domain": "tiktok.com",
+         "url": "https://www.tiktok.com/@ofs.mag/video/7373269398141832456"
+        },
+        {
+         "title": "성수 맛집 추천 성수동·서울숲에서 바로 고르는 ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16870"
+        },
+        {
+         "title": "성수동 맛집 추천 요즘 가볼 만한 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11312"
+        },
+        {
+         "title": "성수동 맛집 지금 가기 좋은 추천 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/6619"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "514851c7-b06e-4a03-bf09-e7c13c0ba0d7",
+     "name": "남영동양문",
+     "slug": "남영동양문-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5402789,
+     "lon": 127.0551043,
+     "address": "서울특별시 성동구 성수이로 51",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 484
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": "불판에 구워 먹는 생소갈비 위주로 식사와 술자리를 같이 하기 좋은 편이에요.",
+       "full": "남영동양문: 불판에 구워 먹는 생소갈비 위주로 식사와 술자리를 같이 하기 좋은 편이에요.",
+       "sources": [
+        {
+         "title": "성수동 맛집 리스트 14곳, 현지인이 직접 다녀온 성수 맛집총정리 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jilhong2/224417860845"
+        },
+        {
+         "title": "[성수동에 있다는 찐맛집 36곳 대공개 ] 비쥬얼만 봐도 맛있는곳들로 정리했어 분위기마저 좋다고,,@@맛보러 고고",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/p/CnGGdi1vYY_/"
+        },
+        {
+         "title": "성수역 맛집 Top100",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EC%84%B1%EC%88%98%EC%97%AD"
+        },
+        {
+         "title": "성수 맛집 추천",
+         "domain": "sikdorakuniv.com",
+         "url": "https://sikdorakuniv.com/108"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "4d68b691-f114-465a-ac7c-1ad15d394976",
+     "name": "대낚식당",
+     "slug": "대낚식당-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5415583,
+     "lon": 127.0551844,
+     "address": "서울특별시 성동구 성수이로7가길 15",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 343
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "대낚식당 성수직영점: 한우대창덮밥(10,000원)과 곱도리탕(29,000원)으로 알려진 곳이에요(매일 11:30–22:00).",
+       "sources": [
+        {
+         "title": "성수동 맛집 리스트 14곳, 현지인이 직접 다녀온 성수 맛집총정리 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jilhong2/224417860845"
+        },
+        {
+         "title": "[성수동에 있다는 찐맛집 36곳 대공개 ] 비쥬얼만 봐도 맛있는곳들로 정리했어 분위기마저 좋다고,,@@맛보러 고고",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/p/CnGGdi1vYY_/"
+        },
+        {
+         "title": "성수역 맛집 Top100",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/rank/%EC%84%B1%EC%88%98%EC%97%AD"
+        },
+        {
+         "title": "성수 맛집 추천",
+         "domain": "sikdorakuniv.com",
+         "url": "https://sikdorakuniv.com/108"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "27f34f25-bc8e-428b-bdd5-73852943dd9a",
+     "name": "대성갈비",
+     "slug": "대성갈비-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5461203,
+     "lon": 127.0484435,
+     "address": "서울특별시 성동구 상원1길 26",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 685
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-06",
+       "line": "고기 먹고 싶을 때: 대성갈비 — 성수의 오래된 돼지갈비집으로 알려져 있어요.",
+       "full": "고기 먹고 싶을 때: 대성갈비 — 성수의 오래된 돼지갈비집으로 알려져 있어요.",
+       "sources": [
+        {
+         "title": "성수 맛집 10곳 | 방송맛집저장소",
+         "domain": "tvmatzip.co.kr",
+         "url": "https://tvmatzip.co.kr/guide/seoul/seongsu/"
+        },
+        {
+         "title": "모하지 - 성수동에서 밥 먹고 싶을 때, 한식 맛집 7곳",
+         "domain": "mohazi.net",
+         "url": "https://mohazi.net/magazine/seongsu-korean-meals-seven-restaurants/"
+        },
+        {
+         "title": "성수다락 - 성수 오므라이스, 가츠산도 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=wvVRBGEF8K3a"
+        },
+        {
+         "title": "성수 맛집 19곳 (2026년 12월)",
+         "domain": "koreaplate.com",
+         "url": "https://koreaplate.com/ko/best/seongsu/"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "22f2f683-dd15-4ffb-8597-f12befd2f8c9",
+     "name": "더타코부스 성수점",
+     "slug": "더타코부스-성수점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5431531,
+     "lon": 127.0550837,
+     "address": "서울특별시 성동구 연무장7가길 5-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 177
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": "모임·회식과 주류 페어링에 맞다고 합니다.",
+       "full": "더타코부스 성수점: 모임·회식과 주류 페어링에 맞다고 합니다.",
+       "sources": [
+        {
+         "title": "성수 맛집 베스트 15",
+         "domain": "suggestravel.com",
+         "url": "https://suggestravel.com/%EC%84%B1%EC%88%98-%EB%A7%9B%EC%A7%91/"
+        },
+        {
+         "title": "성수 맛집 추천 8곳 — 성수역과 뚝섬역 어느 쪽에서 ...",
+         "domain": "tasteguide.kr",
+         "url": "https://tasteguide.kr/blog/seongsu-restaurants/"
+        },
+        {
+         "title": "성수 야식 맛집 2026 여름밤 탐방기, 꼭 가봐야 할 ...",
+         "domain": "miritravel.co.kr",
+         "url": "https://miritravel.co.kr/seongsu-night-eats/"
+        },
+        {
+         "title": "성수동 맛집 추천 요즘 가볼 만한 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11312"
+        },
+        {
+         "title": "성수 맛집 추천, 지금 가보기 좋은 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/12008"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "2fca823b-47d8-4dab-929a-a31f2b9b5c7b",
+     "name": "돈벼락맛집",
+     "slug": "돈벼락맛집-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5461471,
+     "lon": 127.0490659,
+     "address": "서울특별시 성동구 상원길 24",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 632
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-13",
+       "line": "솥뚜껑 삼겹살과 가마솥밥이 특징입니다.",
+       "full": "돈벼락맛집: 솥뚜껑 삼겹살과 가마솥밥이 특징입니다.",
+       "sources": [
+        {
+         "title": "성수동 맛집 베스트 실패 없는 TOP 4",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11296"
+        },
+        {
+         "title": "성수동 데이트 맛집 분위기·메뉴별 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11311"
+        },
+        {
+         "title": "성수동 맛집 - 가성비로 유명한 식당 추천",
+         "domain": "tiktok.com",
+         "url": "https://www.tiktok.com/@ofs.mag/video/7373269398141832456"
+        },
+        {
+         "title": "성수 맛집 추천 성수동·서울숲에서 바로 고르는 ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16870"
+        },
+        {
+         "title": "성수동 맛집 추천 요즘 가볼 만한 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11312"
+        },
+        {
+         "title": "성수동 맛집 지금 가기 좋은 추천 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/6619"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
      "id": "c256f861-869b-4a45-b99a-0b70cf47ab45",
      "name": "따우전드 성수점",
      "slug": "따우전드-성수점-seoul-seongdong",
@@ -3604,8 +4374,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5446418646063,
-     "lon": 127.05030961041,
+     "lat": 37.5446419,
+     "lon": 127.0503096,
      "address": "서울특별시 성동구 연무장1길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -3674,6 +4444,849 @@
         }
        ],
        "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "6f9a5cf3-3b3a-4203-a9c7-219cf4adba84",
+     "name": "버티샌드위치하우스",
+     "slug": "버티샌드위치하우스-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5407629,
+     "lon": 127.0602077,
+     "address": "서울특별시 성동구 뚝섬로17길 31-22",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 566
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "양식/파스타 · 화덕피자, 파스타, 오므라이스 등 캐주얼한 양식 · 다로베, 성수다락, 버티샌드위치하우스",
+       "sources": [
+        {
+         "title": "성수 맛집 총정리 - 동선별 정리",
+         "domain": "cafe.naver.com",
+         "url": "https://cafe.naver.com/loyaltylife/354587?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haS1icmllZmluZw.eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiYXJ0aWNsZUlkIjozNTQ1ODcsImNhZmVVcmwiOiJsb3lhbHR5bGlmZSIsImlzc3VlZEF0IjoxNzk4MzEyODcyNzY4fQ.yXePnaKm9bhUB-d6zvEzlY7uSvk3AhT0caZGGcj27kU&tc=naver_search_aib"
+        },
+        {
+         "title": "서울 성수역 맛집, 남영돈 성수점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/pudding051/224517410620"
+        },
+        {
+         "title": "성수 주민이 추천해준 맛집 달맞이광장바베큐 | 성수 모임장소 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/onepage_log/224498904761"
+        },
+        {
+         "title": "성수동 데이트 모임 어디 가지? 2030 성수동 맛집 추천 TOP 7",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/psychiatry27/224500302453"
+        },
+        {
+         "title": "성수 맛집 추천해주세요",
+         "domain": "kin.naver.com",
+         "url": "https://kin.naver.com/qna/detail.naver?dirId=80208&docId=496401931&answerNo=2"
+        },
+        {
+         "title": "모츠라멘 2단계 땀나게 매운 멘츠루 성수점 성수역 3번출구 맛집 시오라멘",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/andy317/224509815280"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "28998d61-6cc0-4b31-9166-4fe6efb44af3",
+     "name": "성수장",
+     "slug": "성수장-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5447728,
+     "lon": 127.0593396,
+     "address": "서울특별시 성동구 아차산로11길 11",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 299
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-20",
+       "line": "성수동에서 중식당을 하나만 고른다면 많이 꼽히는 곳으로, 간짜장과 탕수육이 대표 메뉴입니다.",
+       "full": "성수장: 성수동에서 중식당을 하나만 고른다면 많이 꼽히는 곳으로, 간짜장과 탕수육이 대표 메뉴입니다.",
+       "sources": [
+        {
+         "title": "성수동 맛집 베스트 실패 없는 TOP 4",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11296"
+        },
+        {
+         "title": "성수동 맛집 추천 요즘 가볼 만한 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11312"
+        },
+        {
+         "title": "성수 가볼만한곳·핫플 21곳, 팝업·창고형 카페",
+         "domain": "hotplekorea.com",
+         "url": "https://hotplekorea.com/ko/area/seongsu/"
+        },
+        {
+         "title": "성수동 맛집 지금 가기 좋은 추천 TOP 6",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/6619"
+        },
+        {
+         "title": "성수 맛집 추천 성수동·서울숲에서 바로 고르는 ...",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/16870"
+        },
+        {
+         "title": "성수동 데이트 맛집 분위기·메뉴별 TOP 5",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/11311"
+        }
+       ],
+       "sources_total": 9
+      }
+     ]
+    },
+    {
+     "id": "44c875b7-94ec-452f-99f8-b084a46fa18e",
+     "name": "스시도쿠 더성수",
+     "slug": "스시도쿠-더성수-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5477171,
+     "lon": 127.0430693,
+     "address": "서울특별시 성동구 서울숲6길 13",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 1189
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-20",
+       "line": "대표 메뉴: 숙성 초밥 코스 및 정식",
+       "full": "스시도쿠 더성수\n대표 메뉴: 숙성 초밥 코스 및 정식\n특징: 신선한 네타(재료)와 입에서 살살 녹는 식감으로 평점이 매우 높은 초밥 맛집입니다. 대접받는 느낌을 주는 깔끔한 상차림이 특징입니다.",
+       "sources": [
+        {
+         "title": "insight.co.kr",
+         "domain": "insight.co.kr",
+         "url": "https://www.insight.co.kr/news/537675"
+        },
+        {
+         "title": "trip.com",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/poi-seongsu-dong-cafe-street-149608604-restaurants-993134/"
+        },
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/watch?v=76GzfOo_m2A"
+        },
+        {
+         "title": "suggestravel.com",
+         "domain": "suggestravel.com",
+         "url": "https://suggestravel.com/%EC%84%B1%EC%88%98-%EB%A7%9B%EC%A7%91/"
+        },
+        {
+         "title": "siksinhot.com",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/14364"
+        },
+        {
+         "title": "seoul.go.kr",
+         "domain": "mediahub.seoul.go.kr",
+         "url": "https://mediahub.seoul.go.kr/archives/1501430"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "1f9710ab-d5c4-4707-8d20-091485fff062",
+     "name": "심퍼티쿠시 성수점",
+     "slug": "심퍼티쿠시-성수점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5476803,
+     "lon": 127.0451062,
+     "address": "서울특별시 성동구 아차산로 6",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 1017
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": "누디트 서울숲에 자리한 이탈리안·유러피안 기반 퓨전 레스토랑이에요.",
+       "full": "심퍼티쿠시 성수점 : 누디트 서울숲에 자리한 이탈리안·유러피안 기반 퓨전 레스토랑이에요. 우대갈비 리조또(39,000원), 스테이크 세트 등 분위기 내기 좋은 구성입니다.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "c70b14d7-56ac-484c-aa12-1d5d600edc2a",
+     "name": "오근내7닭갈비",
+     "slug": "오근내7닭갈비-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5463912,
+     "lon": 127.0658816,
+     "address": "서울특별시 성동구 아차산로17길 48",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 897
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "오근내7닭갈비\n오근내7닭갈비",
+       "sources": [
+        {
+         "title": "오르노 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2061717486?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오밀 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1154437933?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "성수 담린",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2020387835?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "멘츠루 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1415434463?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오근내7닭갈비",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1689555137?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오르노 성수점",
+         "domain": "m.place.naver.com",
+         "url": "https://m.place.naver.com/place/2061717486/home?entry=pai"
+        }
+       ],
+       "sources_total": 10
+      }
+     ]
+    },
+    {
+     "id": "56eb2161-50bf-49d2-bb13-a93d5e5fb6ac",
+     "name": "오밀 성수",
+     "slug": "오밀-성수-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5487397,
+     "lon": 127.0542731,
+     "address": "서울특별시 성동구 아차산로5길 37-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 486
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "오밀 성수\n오밀 성수",
+       "sources": [
+        {
+         "title": "오르노 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2061717486?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오밀 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1154437933?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "성수 담린",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2020387835?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "멘츠루 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1415434463?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오근내7닭갈비",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1689555137?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오르노 성수점",
+         "domain": "m.place.naver.com",
+         "url": "https://m.place.naver.com/place/2061717486/home?entry=pai"
+        }
+       ],
+       "sources_total": 10
+      }
+     ]
+    },
+    {
+     "id": "81b0e514-e4c6-4031-89fc-915a1f45a7a6",
+     "name": "정선부뚜막",
+     "slug": "정선부뚜막-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5475279,
+     "lon": 127.0430353,
+     "address": "서울특별시 성동구 서울숲6길 14",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 1186
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "한식/밥집 · 정선부뚜막 · 코다리조림, 김치찜, 곤드레밥 등 깔끔한 밥집",
+       "sources": [
+        {
+         "title": "성수 맛집 총정리 - 동선별 정리",
+         "domain": "cafe.naver.com",
+         "url": "https://cafe.naver.com/loyaltylife/354587?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haS1icmllZmluZw.eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiYXJ0aWNsZUlkIjozNTQ1ODcsImNhZmVVcmwiOiJsb3lhbHR5bGlmZSIsImlzc3VlZEF0IjoxNzk3NzA4MDI4NjQ1fQ.LV809AJHZZOSOWdFiBA3YzPnBjLcUZfzCzUh8Q_O8H8&tc=naver_search_aib"
+        },
+        {
+         "title": "서울 성수역 맛집, 남영돈 성수점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/pudding051/224517410620"
+        },
+        {
+         "title": "성수 주민이 추천해준 맛집 달맞이광장바베큐 | 성수 모임장소 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/onepage_log/224498904761"
+        },
+        {
+         "title": "[성수] 성수 데이트로 방문한 뚝섬역 맛집 추천 I 샤론 성수 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jenna0406_/224523280106"
+        },
+        {
+         "title": "[성수/뚝섬 맛집] 이태리국시 성수 — 숯불대창돌솥파스타 & 반계마늘돌솥리조토 솔직 후기 (영업시간·메뉴·가....",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/belife91/224522989903"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "f86e078d-47a5-45bc-9bc3-7aedc8e4e574",
+     "name": "킷포우",
+     "slug": "킷포우-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5478839,
+     "lon": 127.0537972,
+     "address": "서울특별시 성동구 성수일로12길 26",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 414
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "성수동에서는 성수 담린의 고등어 감자 솥밥, 킷포우의 고등어봉초밥과 사시미, 오르노 성수점의 스테이크와 파스타를 추천해요.",
+       "sources": [
+        {
+         "title": "성수 담린",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2020387835?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "킷포우",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1767479620?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "오르노 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2061717486?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "스케줄 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1481829719?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "고로고로 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1838211811?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "기러기둥지 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1067843337?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "a22af4b3-37a4-4005-9abd-15e4c48cb809",
+     "name": "페레힐",
+     "slug": "페레힐-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.54346,
+     "lon": 127.0538279,
+     "address": "서울특별시 성동구 연무장길 37-22",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 226
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": []
+    },
+    {
+     "id": "827db4f1-c68e-447b-8809-44e3cbbd7c89",
+     "name": "핫쵸 성수점",
+     "slug": "핫쵸-성수점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5464734,
+     "lon": 127.0440418,
+     "address": "서울특별시 성동구 왕십리로5길 9-20",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 1072
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-13",
+       "line": "정통 일본식 오코노미야끼와 야끼소바를 현지 분위기 가득한 공간에서 즐길 수 있는 핫플레이스입니다.",
+       "full": "핫쵸 성수점\n특징: 정통 일본식 오코노미야끼와 야끼소바를 현지 분위기 가득한 공간에서 즐길 수 있는 핫플레이스입니다.",
+       "sources": [
+        {
+         "title": "tistory.com",
+         "domain": "memoriers.tistory.com",
+         "url": "https://memoriers.tistory.com/entry/%EC%84%B1%EC%88%98%EC%97%AD-%EB%A7%9B%EC%A7%91-TOP10%EF%BD%9C%EC%84%B1%EC%88%98%EB%8F%99%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%EB%A7%8E%EC%9D%B4-%EC%B0%BE%EB%8A%94-%EC%9D%B8%EA%B8%B0-%EB%A7%9B%EC%A7%91-%EC%A0%95%EB%A6%AC"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "korealiving-1.tistory.com",
+         "url": "https://korealiving-1.tistory.com/33"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "spogg.tistory.com",
+         "url": "https://spogg.tistory.com/26"
+        },
+        {
+         "title": "seongsudonggorilla.com",
+         "domain": "m.seongsudonggorilla.com",
+         "url": "https://m.seongsudonggorilla.com/article/501"
+        },
+        {
+         "title": "greenharmony11.com",
+         "domain": "sun1.greenharmony11.com",
+         "url": "https://sun1.greenharmony11.com/entry/%EC%84%9C%EC%9A%B8-%EC%84%B1%EC%88%98%EB%8F%99-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-10-%ED%95%AB%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%B4%9D%EC%A0%95%EB%A6%AC-2025"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "28214009-ee82-41c6-9ba5-3af2e6484020",
+     "name": "행복한식당",
+     "slug": "행복한식당-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.546638,
+     "lon": 127.0591148,
+     "address": "서울특별시 성동구 아차산로9길 30",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 360
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      50,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": null,
+       "full": "고기/구이 · 삼겹살, 목살, 돼지갈비 등 다양한 고기 메뉴 제공 · 남영돈 성수점, 꿉당 성수, 행복한식당",
+       "sources": [
+        {
+         "title": "성수 맛집 총정리 - 동선별 정리",
+         "domain": "cafe.naver.com",
+         "url": "https://cafe.naver.com/loyaltylife/354587?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haS1icmllZmluZw.eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiYXJ0aWNsZUlkIjozNTQ1ODcsImNhZmVVcmwiOiJsb3lhbHR5bGlmZSIsImlzc3VlZEF0IjoxNzk4MzEyODcyNzY4fQ.yXePnaKm9bhUB-d6zvEzlY7uSvk3AhT0caZGGcj27kU&tc=naver_search_aib"
+        },
+        {
+         "title": "서울 성수역 맛집, 남영돈 성수점",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/pudding051/224517410620"
+        },
+        {
+         "title": "성수 주민이 추천해준 맛집 달맞이광장바베큐 | 성수 모임장소 추천",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/onepage_log/224498904761"
+        },
+        {
+         "title": "성수동 데이트 모임 어디 가지? 2030 성수동 맛집 추천 TOP 7",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/psychiatry27/224500302453"
+        },
+        {
+         "title": "성수 맛집 추천해주세요",
+         "domain": "kin.naver.com",
+         "url": "https://kin.naver.com/qna/detail.naver?dirId=80208&docId=496401931&answerNo=2"
+        },
+        {
+         "title": "모츠라멘 2단계 땀나게 매운 멘츠루 성수점 성수역 3번출구 맛집 시오라멘",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/andy317/224509815280"
+        }
+       ],
+       "sources_total": 8
       }
      ]
     }
@@ -4470,8 +6083,8 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5446418646063,
-     "lon": 127.05030961041,
+     "lat": 37.5446419,
+     "lon": 127.0503096,
      "address": "서울특별시 성동구 연무장1길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -4594,14 +6207,11 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5467302451909,
-     "lon": 127.054667680302,
-     "address": "서울특별시 성동구 아차산로7길 17-1",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 265
-     },
      "weekly": [
       [
        1,
@@ -4819,8 +6429,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.543031027162,
-     "lon": 127.045499458425,
+     "lat": 37.543031,
+     "lon": 127.0454995,
      "address": "서울특별시 성동구 왕십리로 66-33",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -5129,8 +6739,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5465593730143,
-     "lon": 127.053977280083,
+     "lat": 37.5465594,
+     "lon": 127.0539773,
      "address": "서울특별시 성동구 성수일로10길 33",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -5456,8 +7066,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5486078975895,
-     "lon": 127.046306305424,
+     "lat": 37.5486079,
+     "lon": 127.0463063,
      "address": "서울특별시 성동구 왕십리로14길 23",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -6069,8 +7679,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5432701887117,
-     "lon": 127.055140404459,
+     "lat": 37.5432702,
+     "lon": 127.0551404,
      "address": "서울특별시 성동구 연무장5가길 22-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -6304,11 +7914,14 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.542262,
+     "lon": 127.053069,
+     "address": "서울특별시 성동구 성수일로4길 35-11",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 363
+     },
      "weekly": [
       [
        0,
@@ -6623,8 +8236,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5388365592999,
-     "lon": 127.056642010989,
+     "lat": 37.5388366,
+     "lon": 127.056642,
      "address": "서울특별시 성동구 뚝섬로7길 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -6702,8 +8315,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5442892765774,
-     "lon": 127.053047760222,
+     "lat": 37.5442893,
+     "lon": 127.0530478,
      "address": "서울특별시 성동구 연무장5길 14",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -6771,6 +8384,90 @@
      ]
     },
     {
+     "id": "a023363a-2764-4300-b6fe-bc764eb8fd97",
+     "name": "카페 마트리",
+     "slug": "카페-마트리-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5474198,
+     "lon": 127.0429447,
+     "address": "서울특별시 성동구 서울숲4길 17",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 1190
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      19,
+      17
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "카페 마트리\n카페 마트리",
+       "sources": [
+        {
+         "title": "라에비뉴 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1199055314?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "브루크 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1085945481?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "삼옥",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1297713401?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "카페 마트리",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1018269766?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "터틀힙 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1559904682?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "본노엘 성수본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/36237493?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
      "id": "a1d7a63a-38be-4d04-9bae-337a9cdb242e",
      "name": "하이라인 (Highline)",
      "slug": "하이라인-highline-seoul-seongdong",
@@ -6781,8 +8478,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5390648321518,
-     "lon": 127.049943787664,
+     "lat": 37.5390648,
+     "lon": 127.0499438,
      "address": "서울특별시 성동구 성덕정9길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -6813,6 +8510,727 @@
       6
      ],
      "quotes": []
+    },
+    {
+     "id": "3ed666e4-8066-4600-9f57-3a153d02a585",
+     "name": "뉴요크",
+     "slug": "뉴요크-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5386757,
+     "lon": 127.0538698,
+     "address": "서울특별시 성동구 성덕정15길 12",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 682
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      42
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-06",
+       "line": "디저트를 좋아한다면 생딸기 머랭롤을 선보이는 뉴요크도 추천해요.",
+       "full": "디저트를 좋아한다면 생딸기 머랭롤을 선보이는 뉴요크도 추천해요.",
+       "sources": [
+        {
+         "title": "브루크 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1085945481?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "클래식 해례커피 성수본점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1870682567?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "뉴요크",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2091882564?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "아쿠아산타 성수카페",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1517487358?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "삼옥",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1297713401?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "웨스턴챕터",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1653885354?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 18
+      }
+     ]
+    },
+    {
+     "id": "3ab7d46e-e6c0-425d-8aa6-168f2dd3b810",
+     "name": "리사르커피 성수점",
+     "slug": "리사르커피-성수점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5478839,
+     "lon": 127.0537972,
+     "address": "서울특별시 성동구 성수일로12길 26",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 414
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      42
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": "리사르커피 성수점도 목록에 자주 오르는 곳입니다.",
+       "full": "리사르커피 성수점도 목록에 자주 오르는 곳입니다. 리사르커피 성수점",
+       "sources": [
+        {
+         "title": "성수 카페 추천, 현지 후기 기반 TOP 4",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/14582"
+        },
+        {
+         "title": "성수 카페 추천 — 목적·분위기별 - 오늘의 카페",
+         "domain": "cafe.ambitstock.com",
+         "url": "https://cafe.ambitstock.com/seongsu/"
+        },
+        {
+         "title": "\"성수동 핫플 정복!\"...반드시 가봐야 할 성수동 카페 ...",
+         "domain": "v.daum.net",
+         "url": "https://v.daum.net/v/fzmvSZWA7G"
+        },
+        {
+         "title": "셀럽들이 다녀간 성수동 핫플 카페 4",
+         "domain": "marieclairekorea.com",
+         "url": "https://www.marieclairekorea.com/newnew/2025/03/seongsu-cafe/"
+        },
+        {
+         "title": "성수 카페 투어 : 분위기, 맛, 감성까지 겸비한 성수 ...",
+         "domain": "v.daum.net",
+         "url": "https://v.daum.net/v/PjjW6xo9MR"
+        },
+        {
+         "title": "2026 성수동 카페거리",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/poi-seongsu-dong-cafe-street-149608604/"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
+    },
+    {
+     "id": "5ca24cab-dcc7-4864-b7f1-e18cf1ffb4b6",
+     "name": "북극의열대어",
+     "slug": "북극의열대어-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5491361,
+     "lon": 127.0543639,
+     "address": "서울특별시 성동구 광나루로4가길 12-7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 526
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      42
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-20",
+       "line": "빈티지하고 따뜻한 우드 톤, 핸드드립 커피와 디저트 · 감성적인 분위기에서 핸드드립 커피를 선호하는 분",
+       "full": "북극의열대어 · 빈티지하고 따뜻한 우드 톤, 핸드드립 커피와 디저트 · 감성적인 분위기에서 핸드드립 커피를 선호하는 분",
+       "sources": [
+        {
+         "title": "성수 카페 사운드프로바이더 I 고양이와 재즈가 머무는 2층 아지트",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/dh2619/224512502262"
+        },
+        {
+         "title": "성수동디저트카페 카페비앤에스, 넓고 아기자기한 분위기에서 즐기는 카페",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jieeun923/224523271042"
+        },
+        {
+         "title": "더 하우스 오브 테라로사 서울 후기｜성수 400평 대형 카페",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/souviendrai/224518586014"
+        },
+        {
+         "title": "[성수] 성수동 크리스마스 카페 추천 따우전드 성수점 웨이팅부터 트리 포토존까지",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/flybyseia/224520782183"
+        },
+        {
+         "title": "[성수카페] 라떼아트 달인집, 아이스라떼도 맛있을까? (로앤엄, 디카페인, 메뉴, 가격)",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/goingdol_/224523365322"
+        },
+        {
+         "title": "성수동 카페 추천 북극의열대어 핸드드립과 디저트가 맛있는 성수 감성 카페",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/asusual-/224516697260"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "64e8f432-e6ec-47f4-8b6f-bc7e12df155d",
+     "name": "성수율 카페",
+     "slug": "성수율-카페-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5403035,
+     "lon": 127.0600489,
+     "address": "서울특별시 성동구 성수이로16길 31",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 597
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      42
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": "벽돌 테라스와 넉넉한 공간감이 특징이라 여럿이 가기 편합니다.",
+       "full": "성수율 카페: 벽돌 테라스와 넉넉한 공간감이 특징이라 여럿이 가기 편합니다.",
+       "sources": [
+        {
+         "title": "포토그래퍼의 【공간 탐닉】 on Instagram: \"새롭게 업데이트된 성수동 카페 9곳을 소개합니다 ...",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/p/C-z30P8Sh3U/"
+        },
+        {
+         "title": "성수 카페 추천｜직접 가본 솔직후기 모음 4곳 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/szerok/224175562927?viewType=pc"
+        },
+        {
+         "title": "성수 카페 추천 10곳 | 성수동 감성 카페부터 핫플 카페까지",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/doosb12/224217597008"
+        }
+       ],
+       "sources_total": 3
+      }
+     ]
+    },
+    {
+     "id": "05f2c69a-2d2c-4760-88a6-60d30b3900e1",
+     "name": "카페비앤에스",
+     "slug": "카페비앤에스-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5458769,
+     "lon": 127.0487715,
+     "address": "서울특별시 성동구 상원길 19",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 650
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      42
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-20",
+       "line": "넓고 아기자기한 공간, 친절한 응대, 디저트와 음료 즐기기 좋음 · 친구와의 여유로운 시간, 넓은 공간 선호자",
+       "full": "카페비앤에스 · 넓고 아기자기한 공간, 친절한 응대, 디저트와 음료 즐기기 좋음 · 친구와의 여유로운 시간, 넓은 공간 선호자",
+       "sources": [
+        {
+         "title": "성수 카페 사운드프로바이더 I 고양이와 재즈가 머무는 2층 아지트",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/dh2619/224512502262"
+        },
+        {
+         "title": "성수동디저트카페 카페비앤에스, 넓고 아기자기한 분위기에서 즐기는 카페",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jieeun923/224523271042"
+        },
+        {
+         "title": "더 하우스 오브 테라로사 서울 후기｜성수 400평 대형 카페",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/souviendrai/224518586014"
+        },
+        {
+         "title": "[성수] 성수동 크리스마스 카페 추천 따우전드 성수점 웨이팅부터 트리 포토존까지",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/flybyseia/224520782183"
+        },
+        {
+         "title": "[성수카페] 라떼아트 달인집, 아이스라떼도 맛있을까? (로앤엄, 디카페인, 메뉴, 가격)",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/goingdol_/224523365322"
+        },
+        {
+         "title": "성수동 카페 추천 북극의열대어 핸드드립과 디저트가 맛있는 성수 감성 카페",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/asusual-/224516697260"
+        }
+       ],
+       "sources_total": 7
+      }
+     ]
+    },
+    {
+     "id": "b9cace26-2d81-42fc-852d-c9002ad7152f",
+     "name": "코코카이",
+     "slug": "코코카이-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5431088,
+     "lon": 127.0534769,
+     "address": "서울특별시 성동구 연무장길 35",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 273
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": "플라워 작업실을 겸한 와인바로, 저녁 모임에 어울립니다.",
+       "full": "코코카이: 플라워 작업실을 겸한 와인바로, 저녁 모임에 어울립니다.",
+       "sources": [
+        {
+         "title": "2026년 성수동 카페거리 어트랙션 추천| Trip Moments - 트립닷컴",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/theme/poi-seongsu-dong-cafe-street-149608604-attraction-993137/"
+        },
+        {
+         "title": "성수 카페·베이커리 14곳: 성수역 소금빵·베이글...",
+         "domain": "yourfriendinkorea.com",
+         "url": "https://www.yourfriendinkorea.com/ko/posts/seongsu-cafes-bakeries-guide"
+        },
+        {
+         "title": "성수 - 인더스트리얼 감성과 창조적 에너지의 만남",
+         "domain": "letseoul.com",
+         "url": "https://letseoul.com/ko/neighborhoods/seongsu"
+        },
+        {
+         "title": "\"성수동 핫플 정복!\"...반드시 가봐야 할 성수동 카페 ...",
+         "domain": "v.daum.net",
+         "url": "https://v.daum.net/v/fzmvSZWA7G"
+        },
+        {
+         "title": "성수동 핫한 카페 BEST 10: 셀럽 인증부터 트렌디한 ...",
+         "domain": "ko.accio.com",
+         "url": "https://ko.accio.com/business/%ED%95%AB%ED%95%9C%EC%B9%B4%ED%8E%98%EC%84%B1%EC%88%98%EB%8F%99"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "3cdd14f3-46bf-439a-90b9-81a208d0a333",
+     "name": "퍼프아웃",
+     "slug": "퍼프아웃-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5413855,
+     "lon": 127.0585223,
+     "address": "서울특별시 성동구 연무장길 84",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 421
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      42
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "퍼프아웃: 평일 오전 8시부터 열어서 이른 시간 방문하기 편해요.",
+       "sources": [
+        {
+         "title": "서울 성수 카페 추천 5곳 #성수동카페 #성수카페추천 #성수동핫플",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/shorts/gf8mItyVYf4"
+        },
+        {
+         "title": "조용히 새해를 시작하기 좋은 성수 카페 5 2026년을 차분히 계획하고 싶다면 ...",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/p/DS_m2VZE5e7/"
+        },
+        {
+         "title": "성수 카페 추천｜직접 가본 솔직후기 모음 4곳 : 네이버 블로그",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/szerok/224175562927?viewType=pc"
+        },
+        {
+         "title": "서울 성수 카페 가볼만한곳 추천 7곳 : 네이버 블로그",
+         "domain": "m.blog.naver.com",
+         "url": "https://m.blog.naver.com/seongsyeon/223151126519"
+        },
+        {
+         "title": "성수 늦게까지 하는 카페 5곳 총정리. 밤 12시까지 이용가능! 삼옥, 파머스 ...",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/PostView.nhn?blogId=seongsudonggorilla&logNo=224219801727&redirect=Dlog&widgetTypeCall=true"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "a0762592-6f23-48a5-baa5-9cecd125d122",
+     "name": "포어플랜",
+     "slug": "포어플랜-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.548202,
+     "lon": 127.0475395,
+     "address": "서울특별시 성동구 왕십리로14길 30-11",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 845
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      42
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-20",
+       "line": "건축 사무실 같은 독특한 인테리어와 디저트가 매력적이에요.",
+       "full": "포어플랜 — 건축 사무실 같은 독특한 인테리어와 디저트가 매력적이에요. 왕십리로14길 30-11. (diningcode.com)",
+       "sources": [
+        {
+         "title": "성수동 대림창고 갤러리 카페 | 복합문화공간 명소 | 서울 공식 관광정보 웹사이트",
+         "domain": "korean.visitseoul.net",
+         "url": "https://korean.visitseoul.net/restaurants/daelimchanggo/KOPf8jiyc"
+        },
+        {
+         "title": "포어플랜 - 뚝섬역 위스키바, 카페 맛집 - 다이닝코드",
+         "domain": "diningcode.com",
+         "url": "https://www.diningcode.com/profile.php?rid=iStzyTXmRpS4"
+        },
+        {
+         "title": "다시 성수동 | 서울 공식 관광정보 웹사이트",
+         "domain": "korean.visitseoul.net",
+         "url": "https://korean.visitseoul.net/editorspicks/%EB%8B%A4%EC%8B%9C-%EC%84%B1%EC%88%98%EB%8F%99_/31554"
+        },
+        {
+         "title": "시정종합월간지 서울사랑",
+         "domain": "love.seoul.go.kr",
+         "url": "https://love.seoul.go.kr/articles/10330?tr_code=snews"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "93f9d1dc-c43c-466e-9224-364b4f6ea38c",
+     "name": "프롤라",
+     "slug": "프롤라-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5412491,
+     "lon": 127.0609323,
+     "address": "서울특별시 성동구 연무장17길 5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 574
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      38,
+      42
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": "노랑, 빨강, 초록 등 원색적인 컬러로 꾸며진 공간이고, 에스프레소 티라미수가 대표 메뉴입니다.",
+       "full": "프롤라: 노랑, 빨강, 초록 등 원색적인 컬러로 꾸며진 공간이고, 에스프레소 티라미수가 대표 메뉴입니다.",
+       "sources": [
+        {
+         "title": "성수 카페 추천, 현지 후기 기반 TOP 4",
+         "domain": "siksinhot.com",
+         "url": "https://www.siksinhot.com/theme/magazine/14582"
+        },
+        {
+         "title": "성수 카페 추천 — 목적·분위기별 - 오늘의 카페",
+         "domain": "cafe.ambitstock.com",
+         "url": "https://cafe.ambitstock.com/seongsu/"
+        },
+        {
+         "title": "\"성수동 핫플 정복!\"...반드시 가봐야 할 성수동 카페 ...",
+         "domain": "v.daum.net",
+         "url": "https://v.daum.net/v/fzmvSZWA7G"
+        },
+        {
+         "title": "셀럽들이 다녀간 성수동 핫플 카페 4",
+         "domain": "marieclairekorea.com",
+         "url": "https://www.marieclairekorea.com/newnew/2025/03/seongsu-cafe/"
+        },
+        {
+         "title": "성수 카페 투어 : 분위기, 맛, 감성까지 겸비한 성수 ...",
+         "domain": "v.daum.net",
+         "url": "https://v.daum.net/v/PjjW6xo9MR"
+        },
+        {
+         "title": "2026 성수동 카페거리",
+         "domain": "kr.trip.com",
+         "url": "https://kr.trip.com/moments/poi-seongsu-dong-cafe-street-149608604/"
+        }
+       ],
+       "sources_total": 8
+      }
+     ]
     }
    ],
    "weeks": [
@@ -6845,8 +9263,8 @@
      "mentions_4w": 15,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5453515384802,
-     "lon": 127.055051410979,
+     "lat": 37.5453515,
+     "lon": 127.0550514,
      "address": "서울특별시 성동구 성수일로8길 42",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -7729,11 +10147,14 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5386836,
+     "lon": 127.056144,
+     "address": "서울특별시 성동구 뚝섬로 409",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 656
+     },
      "weekly": [
       [
        1,
@@ -7835,8 +10256,8 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5459861682998,
-     "lon": 127.045852047493,
+     "lat": 37.5459862,
+     "lon": 127.045852,
      "address": "서울특별시 성동구 왕십리로4길 13",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8009,8 +10430,8 @@
      "mentions_4w": 4,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5487689997684,
-     "lon": 127.048977057805,
+     "lat": 37.548769,
+     "lon": 127.0489771,
      "address": "서울특별시 성동구 상원6길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8170,8 +10591,8 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5421107958326,
-     "lon": 127.048542719923,
+     "lat": 37.5421108,
+     "lon": 127.0485427,
      "address": "서울특별시 성동구 성수일로3길 2",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8269,8 +10690,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5440907755774,
-     "lon": 127.053669978542,
+     "lat": 37.5440908,
+     "lon": 127.05367,
      "address": "서울특별시 성동구 연무장5가길 7",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8610,11 +11031,14 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5385695,
+     "lon": 127.049389,
+     "address": "서울특별시 성동구 성덕정9길 1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 885
+     },
      "weekly": [
       [
        0,
@@ -8651,11 +11075,14 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5474198,
+     "lon": 127.0429447,
+     "address": "서울특별시 성동구 서울숲4길 17",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 1190
+     },
      "weekly": [
       [
        0,
@@ -8727,8 +11154,8 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5488472910422,
-     "lon": 127.055314257592,
+     "lat": 37.5488473,
+     "lon": 127.0553143,
      "address": "서울특별시 성동구 광나루로4가길 29",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -8949,11 +11376,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5463473,
+     "lon": 127.0440191,
+     "address": "서울특별시 성동구 서울숲2길 47",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 1071
+     },
      "weekly": [
       [
        1,
@@ -9319,8 +11749,8 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5479062097201,
-     "lon": 127.063359376174,
+     "lat": 37.5479062,
+     "lon": 127.0633594,
      "address": "서울특별시 성동구 광나루로 302",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -9398,8 +11828,8 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.53966558193,
-     "lon": 127.056427654075,
+     "lat": 37.5396656,
+     "lon": 127.0564277,
      "address": "서울특별시 성동구 뚝섬로9길 16",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -9531,6 +11961,356 @@
        "sources_total": 4
       }
      ]
+    },
+    {
+     "id": "4c46235a-0bdd-4f92-9af5-d8b6da7bf1db",
+     "name": "코롤스 성수동꽃집",
+     "slug": "코롤스-성수동꽃집-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5447482,
+     "lon": 127.0542362,
+     "address": "서울특별시 성동구 아차산로 92",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 153
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      21,
+      22
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-13",
+       "line": null,
+       "full": "코롤스 성수동꽃집\n코롤스 성수동꽃집",
+       "sources": [
+        {
+         "title": "필로시코스 포레앙쥬",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2077195995?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "꽃향기플라워",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/32839901?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "바인딩가든",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1830040613?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "일로브",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1206942777?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "피어레스플라워",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1684911587?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "코롤스 성수동꽃집",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1896051614?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 20
+      }
+     ]
+    },
+    {
+     "id": "e1eaf108-c10a-4c6d-8d7a-8b579b1601fd",
+     "name": "구자미 플라워 (Kuzami Flower)",
+     "slug": "구자미-플라워-kuzami-flower-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5386836,
+     "lon": 127.056144,
+     "address": "서울특별시 성동구 뚝섬로 409",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 656
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      31
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-20",
+       "line": "성수동에서 센스 있고 감각적인 꽃다발로 매우 유명한 곳입니다.",
+       "full": "구자미 플라워 (Kuzami Flower)\n특징: 성수동에서 센스 있고 감각적인 꽃다발로 매우 유명한 곳입니다. 채도 높고 화려한 색감은 물론, 흔하지 않은 유니크한 꽃들을 조화롭게 믹스해 주는 것으로 유명합니다. 특별한 날 주인공을 만들어 주고 싶을 때나 여자친구 선물용으로 추천합니다.",
+       "sources": [
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/shorts/k5wqAyJVZsY"
+        },
+        {
+         "title": "seongsudonggorilla.com",
+         "domain": "seongsudonggorilla.com",
+         "url": "https://www.seongsudonggorilla.com/article/316"
+        }
+       ],
+       "sources_total": 2
+      }
+     ]
+    },
+    {
+     "id": "b0c4e493-f5d5-482d-a553-e08a3413cd57",
+     "name": "노블레스",
+     "slug": "노블레스-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.54646,
+     "lon": 127.0544751,
+     "address": "서울특별시 성동구 아차산로7길 15-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 247
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      22
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "같은 목록에는 피르츠플라워, 노블레스, 착한화원, 워터멜론플라워, 성수역 호랭이꽃집 등도 올라와 있습니다.",
+       "sources": [
+        {
+         "title": "성수동꽃집 비브레ᄑ...",
+         "domain": "instagram.com",
+         "url": "https://www.instagram.com/vivreflower/"
+        },
+        {
+         "title": "성수동 꽃집 추천! 근처 꽃 배달 서비스 55곳 - 클룩 ...",
+         "domain": "slatstory.com",
+         "url": "https://slatstory.com/%EC%84%B1%EC%88%98%EB%8F%99-%EA%BD%83%EC%A7%91-%EC%B6%94%EC%B2%9C-%EA%B7%BC%EC%B2%98-%EA%BD%83-%EB%B0%B0%EB%8B%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-55%EA%B3%B3/"
+        },
+        {
+         "title": "성수 꽃배달",
+         "domain": "lesfleurs.co.kr",
+         "url": "https://lesfleurs.co.kr/delivery/seongsu"
+        }
+       ],
+       "sources_total": 3
+      }
+     ]
+    },
+    {
+     "id": "989a8551-5197-42e2-8764-b1fa82a55d4e",
+     "name": "쁠라와",
+     "slug": "쁠라와-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5484247,
+     "lon": 127.0534354,
+     "address": "서울특별시 성동구 성수일로12길 19-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 482
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-27",
+       "line": "흔한 꽃다발보다 색다른 꽃 선물이나 꽃 장식을 찾는다면 눈여겨볼 만해요.",
+       "full": "쁠라와 — 흔한 꽃다발보다 색다른 꽃 선물이나 꽃 장식을 찾는다면 눈여겨볼 만해요. 성수일로12길 19-1에 있어요. (marieclairekorea.com)",
+       "sources": [
+        {
+         "title": "비브레플라워",
+         "domain": "placeview.co.kr",
+         "url": "https://www.placeview.co.kr/id/OTEzNDU0ODI5"
+        },
+        {
+         "title": "카카오톡채널 - 피어레스플라워",
+         "domain": "pf.kakao.com",
+         "url": "https://pf.kakao.com/_tqxlVG"
+        },
+        {
+         "title": "5월 가정의 달을 위한 플라워 숍 4ㅣ마리끌레르 – 마리끌레르 코리아 | MarieclaireKorea",
+         "domain": "marieclairekorea.com",
+         "url": "https://www.marieclairekorea.com/culture/lifestyle/2025/04/flower-shop/"
+        }
+       ],
+       "sources_total": 3
+      }
+     ]
+    },
+    {
+     "id": "c0ac1618-fa5b-4948-88de-9b06f79a8cac",
+     "name": "틸테이블",
+     "slug": "틸테이블-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5439089,
+     "lon": 127.0572229,
+     "address": "서울특별시 성동구 아차산로 120",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 134
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      31
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-20",
+       "line": "집안 분위기를 바꿀 초록이를 찾고 있다면 들러보기 좋습니다.",
+       "full": "틸테이블\n특징: 성수역 인근에 위치해 접근성이 좋고, 통창으로 들어오는 자연광 아래 싱그러운 반려 식물과 플랜테리어 아이디어를 얻기 좋은 공간입니다. 집안 분위기를 바꿀 초록이를 찾고 있다면 들러보기 좋습니다.",
+       "sources": [
+        {
+         "title": "youtube.com",
+         "domain": "youtube.com",
+         "url": "https://www.youtube.com/shorts/k5wqAyJVZsY"
+        },
+        {
+         "title": "seongsudonggorilla.com",
+         "domain": "seongsudonggorilla.com",
+         "url": "https://www.seongsudonggorilla.com/article/316"
+        }
+       ],
+       "sources_total": 2
+      }
+     ]
     }
    ],
    "weeks": [
@@ -9565,8 +12345,8 @@
      "mentions_4w": 19,
      "in_latest_week": true,
      "rarity": "consensus",
-     "lat": 37.5452343716836,
-     "lon": 127.055130535353,
+     "lat": 37.5452344,
+     "lon": 127.0551305,
      "address": "서울특별시 성동구 아차산로 97",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "seongsu",
@@ -9688,11 +12468,14 @@
      "mentions_4w": 16,
      "in_latest_week": true,
      "rarity": "consensus",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.547924,
+     "lon": 127.0441332,
+     "address": "서울특별시 성동구 왕십리로 115",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 1107
+     },
      "weekly": [
       [
        4,
@@ -10353,8 +13136,8 @@
      "mentions_4w": 10,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5385129749127,
-     "lon": 127.055001123905,
+     "lat": 37.538513,
+     "lon": 127.0550011,
      "address": "서울특별시 성동구 뚝섬로 400",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -10473,8 +13256,8 @@
      "mentions_4w": 9,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.545143319715,
-     "lon": 127.05713336076,
+     "lat": 37.5451433,
+     "lon": 127.0571334,
      "address": "서울특별시 성동구 성수이로 113",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "seongsu",
@@ -10744,8 +13527,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5483732296742,
-     "lon": 127.047335940395,
+     "lat": 37.5483732,
+     "lon": 127.0473359,
      "address": "서울특별시 성동구 왕십리로14길 30-3",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -11153,11 +13936,14 @@
      "mentions_4w": 3,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5501303,
+     "lon": 127.0471107,
+     "address": "서울특별시 성동구 상원길 63",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 995
+     },
      "weekly": [
       [
        0,
@@ -11817,14 +14603,11 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.541390236703,
-     "lon": 127.047953861854,
-     "address": "서울특별시 성동구 성수일로1길 3",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
-     "dist_m": {
-      "seongsu": 790
-     },
      "weekly": [
       [
        2,
@@ -11928,8 +14711,8 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.545757003736,
-     "lon": 127.055017761538,
+     "lat": 37.545757,
+     "lon": 127.0550178,
      "address": "서울특별시 성동구 성수일로8길 39-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -12398,11 +15181,14 @@
      "mentions_4w": 7,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5487702,
+     "lon": 127.0459103,
+     "address": "서울특별시 성동구 왕십리로14길 19-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 1001
+     },
      "weekly": [
       [
        3,
@@ -12845,8 +15631,8 @@
      "mentions_4w": 6,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5466163096921,
-     "lon": 127.04726693342,
+     "lat": 37.5466163,
+     "lon": 127.0472669,
      "address": "서울특별시 성동구 상원1길 35",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -12984,8 +15770,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5472910644659,
-     "lon": 127.04968900522,
+     "lat": 37.5472911,
+     "lon": 127.049689,
      "address": "서울특별시 성동구 상원4길 9",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -13138,8 +15924,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5418450489517,
-     "lon": 127.058386839693,
+     "lat": 37.541845,
+     "lon": 127.0583868,
      "address": "서울특별시 성동구 연무장13길 4",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": "seongsu",
@@ -13223,11 +16009,14 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5445877,
+     "lon": 127.0505019,
+     "address": "서울특별시 성동구 연무장1길 8-5",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 481
+     },
      "weekly": [
       [
        1,
@@ -13656,8 +16445,8 @@
      "mentions_4w": 3,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": 37.5472553129785,
-     "lon": 127.048998699622,
+     "lat": 37.5472553,
+     "lon": 127.0489987,
      "address": "서울특별시 성동구 상원4길 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -14046,11 +16835,14 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5411965,
+     "lon": 127.0579564,
+     "address": "서울특별시 성동구 뚝섬로13길 34",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 415
+     },
      "weekly": [
       [
        0,
@@ -14496,11 +17288,14 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5442893,
+     "lon": 127.0530478,
+     "address": "서울특별시 성동구 연무장5길 14",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 259
+     },
      "weekly": [
       [
        0,
@@ -14658,11 +17453,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.541845,
+     "lon": 127.0583868,
+     "address": "서울특별시 성동구 연무장13길 4",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 372
+     },
      "weekly": [
       [
        1,
@@ -14813,11 +17611,14 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.546265,
+     "lon": 127.0469612,
+     "address": "서울특별시 성동구 왕십리로8길 19-6",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 815
+     },
      "weekly": [
       [
        0,
@@ -14877,6 +17678,538 @@
        "sources_total": 5
       }
      ]
+    },
+    {
+     "id": "8ea24d47-81ed-49b7-afcb-03c9dd9ed848",
+     "name": "박준뷰티랩 성수퍼퓸점",
+     "slug": "박준뷰티랩-성수퍼퓸점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Briefing"
+     ],
+     "mentions_4w": 2,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5400854,
+     "lon": 127.0635791,
+     "address": "서울특별시 광진구 동일로18길 11",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 837
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      20,
+      30
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Briefing",
+       "week": "2026-12-27",
+       "line": "모발 집중 영양 클리닉, 안마의자 케어 · 프라이빗한 공간에서 머릿결 관리를 받고 싶은 분",
+       "full": "박준뷰티랩 성수퍼퓸점 · 모발 집중 영양 클리닉, 안마의자 케어 · 프라이빗한 공간에서 머릿결 관리를 받고 싶은 분",
+       "sources": [
+        {
+         "title": "성수 미용실 추천｜모어온헤어 성수점 레이어드컷 내돈내산 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/choupring/224526146165"
+        },
+        {
+         "title": "성수·건대 미용실 추천 박준뷰티랩 성수퍼퓸점 안마의자 클리닉 솔직후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/bomie050112/224516391074"
+        },
+        {
+         "title": "[성수] 온야드 | 베오 디자이너 테슬컷 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/jjigaebbigae/224523807004"
+        },
+        {
+         "title": "온야드 성수점 | 성수 미용실 레이어드컷 솔직후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/fennecfox2e/224497874389"
+        },
+        {
+         "title": "성수동 미용실 어디 갈까? 온야드 성수연무장점 온설팅 커트 후기",
+         "domain": "blog.naver.com",
+         "url": "https://blog.naver.com/qodn9124/224521932364"
+        },
+        {
+         "title": "성수 미용실 GenRank.com 순위",
+         "domain": "genrank.com",
+         "url": "https://www.genrank.com/ko-kr/c/services-beauty-hair/r/seoul-seongdong"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "a02c77ad-6bad-4598-9d13-3ed3a1ad5dad",
+     "name": "로위 성수점",
+     "slug": "로위-성수점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Naver AI Tab"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5447482,
+     "lon": 127.0542362,
+     "address": "서울특별시 성동구 아차산로 92",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 153
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      30
+     ],
+     "quotes": [
+      {
+       "ai": "Naver AI Tab",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "로위 성수점\n로위 성수점",
+       "sources": [
+        {
+         "title": "성수에뜰",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1086254966?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "위에뜰헤어 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1012300998?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "아르결 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1228884836?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "온야드 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1324904244?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "로위 성수점",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/1062812228?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        },
+        {
+         "title": "차심 성수",
+         "domain": "map.naver.com",
+         "url": "https://map.naver.com/p/entry/place/2019378305?entry=pai&placePath=%2Fhome%3Fentry%3Dpai"
+        }
+       ],
+       "sources_total": 16
+      }
+     ]
+    },
+    {
+     "id": "e9e10283-0d26-4627-9802-dc1886ab139f",
+     "name": "사부작",
+     "slug": "사부작-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5364207,
+     "lon": 127.0590162,
+     "address": "서울특별시 성동구 성덕정길 142",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 947
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-27",
+       "line": "사부작 맨즈헤어 성수동점: 남자머리만 하다 죽어야 할 거 같아서 차린 남자머리 전문매장이라는 곳이에요.",
+       "full": "사부작 맨즈헤어 성수동점: 남자머리만 하다 죽어야 할 거 같아서 차린 남자머리 전문매장이라는 곳이에요. 다만 주차가 매우 협소하니 예약 시 사전에 꼭 연락해야 하고, 원하는 스타일 사진을 가져가서 상담받는 걸 권장하고 있어요.",
+       "sources": [
+        {
+         "title": "트렌드의 성지! 떠오르는 성수동 헤어숍 추천 ...",
+         "domain": "marieclairekorea.com",
+         "url": "https://www.marieclairekorea.com/beauty/2023/07/new-hairshopmaps-in-seongsu/"
+        },
+        {
+         "title": "성동구에서 핫한 성수동미용실, 가성비 최고에 ...",
+         "domain": "wisehair.kr",
+         "url": "https://wisehair.kr/pages/sungsu"
+        },
+        {
+         "title": "리안헤어 성수역점",
+         "domain": "mamedene.com",
+         "url": "https://mamedene.com/shops/3256"
+        },
+        {
+         "title": "성수동 미용실 추천해주세요!",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/community/%EC%84%B1%EC%88%98%EB%8F%99-%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94-9i2o6ce8y38m/"
+        },
+        {
+         "title": "사부작 맨즈헤어 성수동점",
+         "domain": "mamedene.com",
+         "url": "https://mamedene.com/shops/12418"
+        }
+       ],
+       "sources_total": 5
+      }
+     ]
+    },
+    {
+     "id": "fe79aa06-54ba-43ea-a763-2bf077ed627d",
+     "name": "성수살롱",
+     "slug": "성수살롱-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Gemini 3.5 Flash-Lite"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5460208,
+     "lon": 127.0493826,
+     "address": "서울특별시 성동구 상원2길 3",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 602
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      21
+     ],
+     "quotes": [
+      {
+       "ai": "Gemini 3.5 Flash-Lite",
+       "week": "2026-12-06",
+       "line": "단골 비율이 매우 높습니다.",
+       "full": "성수살롱\n특징: 뚝섬역 인근에 위치한 1인 미용실로, 상담부터 샴푸, 마무리까지 모든 과정을 원장님이 직접 전담합니다.\n추천: 대형 프랜차이즈의 어수선함보다 프라이빗하고 차분한 분위기에서 내 모발 상태를 정확히 기억해 주는 전담 디자이너를 원하시는 분들께 안성맞춤입니다. 단골 비율이 매우 높습니다.",
+       "sources": [
+        {
+         "title": "marieclairekorea.com",
+         "domain": "marieclairekorea.com",
+         "url": "https://www.marieclairekorea.com/beauty/2023/07/new-hairshopmaps-in-seongsu/"
+        },
+        {
+         "title": "klook.com",
+         "domain": "klook.com",
+         "url": "https://www.klook.com/ko/destination/p50001571-seongsu-dong/13-beauty-salon/"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "hotel-iu.tistory.com",
+         "url": "https://hotel-iu.tistory.com/7354"
+        },
+        {
+         "title": "seongsusalon.com",
+         "domain": "seongsusalon.com",
+         "url": "https://seongsusalon.com/"
+        },
+        {
+         "title": "tistory.com",
+         "domain": "hotel-iu.tistory.com",
+         "url": "https://hotel-iu.tistory.com/7144"
+        },
+        {
+         "title": "missyusa.com",
+         "domain": "mobile.missyusa.com",
+         "url": "https://mobile.missyusa.com/mainpage/boards/board_read.asp?idx=6986755&id=talk39&ref=59016&step=1&level=0"
+        }
+       ],
+       "sources_total": 6
+      }
+     ]
+    },
+    {
+     "id": "7c136291-d674-487d-bca8-298dde7a9af4",
+     "name": "아이디헤어 서울숲점",
+     "slug": "아이디헤어-서울숲점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Google AI Overviews"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.541896,
+     "lon": 127.0449783,
+     "address": "서울특별시 성동구 왕십리로 50",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 1013
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      30
+     ],
+     "quotes": [
+      {
+       "ai": "Google AI Overviews",
+       "week": "2026-12-20",
+       "line": null,
+       "full": "아이디헤어 서울숲점\n특징. 주차가 어려운 성수동에서 최대 3시간 무료 주차 를 지원해 자차 이용 시 가장 편리하며, 아이비리그컷·가일컷부터 단발펌까지 전담 디자이너가 세분화되어 있습니다.",
+       "sources": [],
+       "sources_total": 0
+      }
+     ]
+    },
+    {
+     "id": "17f735af-07b0-4771-9a25-0cf55e3eb0ba",
+     "name": "오클리먼33바버샵 성수점",
+     "slug": "오클리먼33바버샵-성수점-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "Claude Haiku 5.5"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": false,
+     "rarity": "hidden",
+     "lat": 37.5440908,
+     "lon": 127.05367,
+     "address": "서울특별시 성동구 연무장5가길 7",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 209
+     },
+     "weekly": [
+      [
+       1,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      30
+     ],
+     "quotes": [
+      {
+       "ai": "Claude Haiku 5.5",
+       "week": "2026-12-06",
+       "line": "면도와 눈썹 정리까지 꼼꼼했다는 평입니다.",
+       "full": "오클리먼33 바버샵 성수점: 성수역 4번 출구 인근에 있고, 한 후기에서는 나이에 비해 젊은 스타일로 잘 해 줘서 칭찬을 들었다고 합니다. 면도와 눈썹 정리까지 꼼꼼했다는 평입니다.",
+       "sources": [
+        {
+         "title": "뚝섬역 미용실 봄맞이 중단발 C컬·S컬 믹스 ...",
+         "domain": "superchart.com",
+         "url": "https://superchart.com/ko/@daily-orders-seoul/seongsu-spring-layered-perm-medium-bob/"
+        },
+        {
+         "title": "[서울 / 뚝섬역 미용실 추천] 중단발 C컬펌 ...",
+         "domain": "su-world.com",
+         "url": "https://su-world.com/entry/%EC%84%9C%EC%9A%B8-%EB%9A%9D%EC%84%AC%EC%97%AD-%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C-%EC%A4%91%EB%8B%A8%EB%B0%9C-C%EC%BB%AC%ED%8E%8C-%EB%A9%94%EC%9D%B4%EC%9B%90%ED%97%A4%EC%96%B4-%EC%84%B1%EC%88%98%EC%A0%90-%EB%AF%BC%EC%88%98%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88-%ED%9B%84%EA%B8%B0"
+        },
+        {
+         "title": "성수동 미용실 추천해주세요!",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/community/%EC%84%B1%EC%88%98%EB%8F%99-%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C%ED%95%B4%EC%A3%BC%EC%84%B8%EC%9A%94-9i2o6ce8y38m/"
+        },
+        {
+         "title": "성수동 남자 미용실 추천",
+         "domain": "daangn.com",
+         "url": "https://www.daangn.com/kr/community/%EC%84%B1%EC%88%98%EB%8F%99-%EB%82%A8%EC%9E%90-%EB%AF%B8%EC%9A%A9%EC%8B%A4-%EC%B6%94%EC%B2%9C-mjbqu7uer9qy/"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
+    },
+    {
+     "id": "19705110-a84a-4ed2-89b4-c2d7f8e0df5e",
+     "name": "위아크 맨즈헤어 성수",
+     "slug": "위아크-맨즈헤어-성수-seoul-seongdong",
+     "models_agreeing": 1,
+     "model_names": [
+      "GPT-6 Luna"
+     ],
+     "mentions_4w": 1,
+     "in_latest_week": true,
+     "rarity": "hidden",
+     "lat": 37.5487702,
+     "lon": 127.0459103,
+     "address": "서울특별시 성동구 왕십리로14길 19-1",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "station_hint": null,
+     "dist_m": {
+      "seongsu": 1001
+     },
+     "weekly": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "trend": null,
+     "place": [
+      32,
+      null
+     ],
+     "quotes": [
+      {
+       "ai": "GPT-6 Luna",
+       "week": "2026-12-27",
+       "line": "남자 머리 → 위아크 맨즈헤어 성수: 남성 커트·펌 위주로 찾을 때 후보로 보기 좋아요.",
+       "full": "남자 머리 → 위아크 맨즈헤어 성수: 남성 커트·펌 위주로 찾을 때 후보로 보기 좋아요.",
+       "sources": [
+        {
+         "title": "아르결 성수점 (성수) 미용실 예약 · MAKEDOL",
+         "domain": "makedol.com",
+         "url": "https://www.makedol.com/ko/salons/prospects/c81a421a-a493-4748-bac1-6c915301ff0a?category=hair"
+        },
+        {
+         "title": "와이오유 성수점 (성수) 미용실 예약 · MAKEDOL",
+         "domain": "makedol.com",
+         "url": "https://www.makedol.com/ko/salons/you-seongsu?category=headspa"
+        },
+        {
+         "title": "퍼스트뮤사이 성수 — 서울 성동구 성수동 미용실 · 평점 4.90, 시술 사진 5장, 영업시간, 네이버 예약 | 한콕 전국",
+         "domain": "daejeon.ferrorium.com",
+         "url": "https://daejeon.ferrorium.com/p/hair/1402365498"
+        },
+        {
+         "title": "서울 성동구 성수1가2동 미용실 63곳 추천 — 시술 사진과 가격, 영업시간, 네이버 예약 (2026년 12월) | 한콕 전국",
+         "domain": "daejeon.ferrorium.com",
+         "url": "https://daejeon.ferrorium.com/1120066000/hair"
+        }
+       ],
+       "sources_total": 4
+      }
+     ]
     }
    ],
    "weeks": [
@@ -14909,8 +18242,8 @@
      "mentions_4w": 12,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.5462172559301,
-     "lon": 127.053399920511,
+     "lat": 37.5462173,
+     "lon": 127.0533999,
      "address": "서울특별시 성동구 성수일로10길 32",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -15320,8 +18653,8 @@
      "mentions_4w": 8,
      "in_latest_week": true,
      "rarity": "steady",
-     "lat": 37.544704382831,
-     "lon": 127.05158832771,
+     "lat": 37.5447044,
+     "lon": 127.0515883,
      "address": "서울특별시 성동구 연무장3길 9-8",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -15478,8 +18811,8 @@
      "mentions_4w": 7,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5428645960516,
-     "lon": 127.055445622414,
+     "lat": 37.5428646,
+     "lon": 127.0554456,
      "address": "서울특별시 성동구 연무장7가길 10-1",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -15969,8 +19302,8 @@
      "mentions_4w": 5,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": 37.5472189178092,
-     "lon": 127.0498473826,
+     "lat": 37.5472189,
+     "lon": 127.0498474,
      "address": "서울특별시 성동구 상원4길 11",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -16774,8 +20107,8 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5458403563836,
-     "lon": 127.049925675831,
+     "lat": 37.5458404,
+     "lon": 127.0499257,
      "address": "서울특별시 성동구 성수일로 59",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -17082,8 +20415,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5451458128845,
-     "lon": 127.051724421224,
+     "lat": 37.5451458,
+     "lon": 127.0517244,
      "address": "서울특별시 성동구 연무장3길 17",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -17887,11 +21220,14 @@
      "mentions_4w": 12,
      "in_latest_week": true,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.547924,
+     "lon": 127.0441332,
+     "address": "서울특별시 성동구 왕십리로 115",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 1107
+     },
      "weekly": [
       [
        3,
@@ -19066,11 +22402,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "contested",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.547924,
+     "lon": 127.0441332,
+     "address": "서울특별시 성동구 왕십리로 115",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 1107
+     },
      "weekly": [
       [
        0,
@@ -19297,11 +22636,14 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": null,
-     "lon": null,
-     "address": null,
-     "coord_source": null,
+     "lat": 37.5468245,
+     "lon": 127.0448907,
+     "address": "서울특별시 성동구 왕십리로 104",
+     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
+     "dist_m": {
+      "seongsu": 1007
+     },
      "weekly": [
       [
        1,
@@ -19419,8 +22761,8 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5421445195398,
-     "lon": 127.053883574528,
+     "lat": 37.5421445,
+     "lon": 127.0538836,
      "address": "서울특별시 성동구 성수일로4길 46",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19544,8 +22886,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5421386499669,
-     "lon": 127.046494664541,
+     "lat": 37.5421386,
+     "lon": 127.0464947,
      "address": "서울특별시 성동구 뚝섬로1길 10",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19780,8 +23122,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.544945507554,
-     "lon": 127.056284528796,
+     "lat": 37.5449455,
+     "lon": 127.0562845,
      "address": "서울특별시 성동구 아차산로 107",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
@@ -19859,8 +23201,8 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5472553129785,
-     "lon": 127.048998699622,
+     "lat": 37.5472553,
+     "lon": 127.0489987,
      "address": "서울특별시 성동구 상원4길 6",
      "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
      "station_hint": null,
