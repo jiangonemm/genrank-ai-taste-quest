@@ -13,7 +13,8 @@ SOURCE_URL = "https://www.data.go.kr/data/15083033/fileData.do"
 KEEP_M = 1200  # farther shops are never drawn as near ones
 MIN_NAME = 3
 # The AI answers give another address for these than the public file does
-SKIP = {"0387576a-b8a5-4790-bcaf-646c4aad80d3": "에덴화원"}
+SKIP = {"0387576a-b8a5-4790-bcaf-646c4aad80d3": "에덴화원",
+        "3c0aa8d1-f908-44a9-ab85-c2087f7b0cef": "필라테스이즘 (강남구청점)"}
 # GenRank asks about 마포, 성수, 신촌 and 강남; these are the 구 their shops are in
 DISTRICTS = {
     "seoul-mapo": ("마포구",),
@@ -92,4 +93,14 @@ def locate(rows, region, categories, stations, distance):
             found.setdefault(shop["id"], {
                 "id": shop["id"], "name": shop["name"], "region": region, "category": cat["label"],
                 "address": address, "lat": lat, "lon": lon})
-    return [v for k, v in found.items() if k not in clash]
+    # GenRank can list one shop under two spellings, such as 을밀대 and 을밀대 (마포본점).
+    # Only the one more AIs named gets the location, so the same shop is never drawn twice.
+    said = {s["id"]: (s["models_agreeing"], s.get("mentions_4w", 0)) for c in categories for s in c["shops"]}
+    best = {}
+    for k, v in found.items():
+        if k in clash:
+            continue
+        same = (v["category"], v["address"], norm(v["name"]))
+        if same not in best or said[k] > said[best[same]["id"]]:
+            best[same] = v
+    return list(best.values())

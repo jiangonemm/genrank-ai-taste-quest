@@ -115,10 +115,11 @@ booking as an AI answer states them).
   as an estimate (추정).
 - Region granularity is district (for example 마포구), so some cards are farther than
   a walk when the near pool is thin; the UI discloses pool size and scope.
-- 427 shops have a location: 134 near 망원역 and 공덕역, 103 near 성수역, 103 near 신촌역,
-  87 near 강남역. They were matched by name only, so some addresses may be out of date. In a
+- 423 shops have a location: 133 near 망원역 and 공덕역, 102 near 성수역, 102 near 신촌역,
+  86 near 강남역. A shop listed under two spellings counts once. They were matched by name only, so some addresses may be out of date. In a
   check on 2026-12-30, 21 of the matched shops also had an address in GenRank's AI answers:
-  20 were the same, and the other one is left out (`SKIP` in `scripts/locate.py`). New shops
+  20 were the same, and the other one is left out (`SKIP` in `scripts/locate.py`), as is a branch that had been
+  given the address of another branch. New shops
   get a location when `fetch_data.py` runs with `--places`.
 - Rarity reflects AI mentions, not quality, sales, or reviews.
 

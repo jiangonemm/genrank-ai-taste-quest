@@ -34,6 +34,12 @@ class Locate(unittest.TestCase):
         self.assertEqual(run([row("가나", "마포구 가나로 1")], "가나"), [])
         self.assertEqual(run([row("가나식당", "마포구 가나로 1")], "가나식당", ais=0), [])
 
+    def test_one_shop_under_two_spellings(self):
+        cats = [{"label": "맛집", "shops": [{"id": "a", "name": "가나식당", "models_agreeing": 1},
+                                          {"id": "b", "name": "가나식당 (본점)", "models_agreeing": 2}]}]
+        found = locate.locate({"마포구": [row("가나식당", "마포구 가나로 1")]}, "seoul-mapo", cats, ST, haversine_m)
+        self.assertEqual([s["id"] for s in found], ["b"])
+
     def test_every_district_and_trade_has_a_rule(self):
         self.assertEqual(set(locate.DISTRICTS), set(REGIONS))
         self.assertEqual(set(locate.TRADES), {label for label, _ in LEAVES.values()})

@@ -3202,10 +3202,10 @@
      "mentions_4w": 2,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5474962,
-     "lon": 126.9456147,
-     "address": "서울특별시 마포구 숭문길 22-3",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
      "weekly": [
       [
@@ -3271,10 +3271,6 @@
        "sources_total": 6
       }
      ],
-     "dist_m": {
-      "mangwon": 3215,
-      "gongdeok": 607
-     },
      "food": "평양냉면"
     },
     {

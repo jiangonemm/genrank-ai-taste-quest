@@ -12090,10 +12090,10 @@
      "mentions_4w": 1,
      "in_latest_week": false,
      "rarity": "hidden",
-     "lat": 37.5386836,
-     "lon": 127.056144,
-     "address": "서울특별시 성동구 뚝섬로 409",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
      "weekly": [
       [
@@ -12138,10 +12138,7 @@
        ],
        "sources_total": 2
       }
-     ],
-     "dist_m": {
-      "seongsu": 656
-     }
+     ]
     },
     {
      "id": "b0c4e493-f5d5-482d-a553-e08a3413cd57",

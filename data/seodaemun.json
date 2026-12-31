@@ -9715,10 +9715,10 @@
      "mentions_4w": 1,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.5582598,
-     "lon": 126.9388275,
-     "address": "서울특별시 서대문구 명물길 36-3",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
      "weekly": [
       [
@@ -9778,10 +9778,7 @@
        ],
        "sources_total": 5
       }
-     ],
-     "dist_m": {
-      "sinchon": 386
-     }
+     ]
     },
     {
      "id": "f17a76b1-65d5-497a-a859-f97d38857a3f",

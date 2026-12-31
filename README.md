@@ -73,7 +73,7 @@ Seven leaves (`places-dining`, `places-cafes`, `services-events-florists`,
 `seoul-seodaemun`, `seoul-gangnam`).
 
 The key is read only from the environment and never written to disk or
-committed. Shop locations come from `data/verified-coords.json`: 427 shops
+committed. Shop locations come from `data/verified-coords.json`: 423 shops
 within 1.2 km of the five stations, matched by name to one public file,
 소상공인시장진흥공단 상가(상권)정보 (2026-09-30). No map service is used to find or check
 them. A shop gets a location only when the file has exactly one address in the district

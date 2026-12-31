@@ -230,15 +230,6 @@
    "lon": 126.9478041
   },
   {
-   "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
-   "name": "을밀대",
-   "region": "seoul-mapo",
-   "category": "맛집",
-   "address": "서울특별시 마포구 숭문길 22-3",
-   "lat": 37.5474962,
-   "lon": 126.9456147
-  },
-  {
    "id": "70505729-b2d3-4ecf-95cd-7db0491846c9",
    "name": "고반식당블랙 마포본점",
    "region": "seoul-mapo",
@@ -1796,15 +1787,6 @@
    "lon": 127.0485427
   },
   {
-   "id": "e1eaf108-c10a-4c6d-8d7a-8b579b1601fd",
-   "name": "구자미 플라워 (Kuzami Flower)",
-   "region": "seoul-seongdong",
-   "category": "꽃집",
-   "address": "서울특별시 성동구 뚝섬로 409",
-   "lat": 37.5386836,
-   "lon": 127.056144
-  },
-  {
    "id": "e37dedf5-ef30-424e-a933-7444e49914d5",
    "name": "꽃보배 스튜디오",
    "region": "seoul-seongdong",
@@ -2532,15 +2514,6 @@
    "address": "서울특별시 서대문구 연세로7안길 34-4",
    "lat": 37.5582668,
    "lon": 126.9350587
-  },
-  {
-   "id": "12372e25-1cd6-44dd-b2ed-7b611cd2c1ed",
-   "name": "포티드 (POTED)",
-   "region": "seoul-seodaemun",
-   "category": "카페",
-   "address": "서울특별시 서대문구 명물길 36-3",
-   "lat": 37.5582598,
-   "lon": 126.9388275
   },
   {
    "id": "3779d4f1-aaf7-4789-b0a9-bfd04965e322",
@@ -3747,15 +3720,6 @@
    "address": "서울특별시 강남구 테헤란로8길 22",
    "lat": 37.4974178,
    "lon": 127.0315962
-  },
-  {
-   "id": "3c0aa8d1-f908-44a9-ab85-c2087f7b0cef",
-   "name": "필라테스이즘 (강남구청점)",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서초구 강남대로51길 10",
-   "lat": 37.4912735,
-   "lon": 127.0292755
   },
   {
    "id": "9d1156a3-8baf-4df6-8f52-4bb436c69f74",

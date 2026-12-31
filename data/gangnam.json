@@ -19319,45 +19319,6 @@
      ],
      "quotes": [
       {
-       "ai": "Gemini 3.5 Flash-Lite",
-       "week": "2026-12-27",
-       "line": "강남구청역 부근에 위치해 있으며, 개인 맞춤형 레슨과 소그룹 레슨이 조화롭게 운영되는 곳입니다.",
-       "full": "필라테스이즘 (강남구청점)\n특징: 강남구청역 부근에 위치해 있으며, 개인 맞춤형 레슨과 소그룹 레슨이 조화롭게 운영되는 곳입니다.\n추천 대상: 기초 초급자부터 상급자까지 단계별로 무리 없이 실력을 키우고 싶으신 분.",
-       "sources": [
-        {
-         "title": "myteatime.kr",
-         "domain": "myteatime.kr",
-         "url": "https://myteatime.kr/health-workout/?bmode=view&idx=164632154"
-        },
-        {
-         "title": "cheolm.in",
-         "domain": "i.cheolm.in",
-         "url": "https://i.cheolm.in/aicheck/rank/gangnam-pilates/"
-        },
-        {
-         "title": "kakao.com",
-         "domain": "pf.kakao.com",
-         "url": "https://pf.kakao.com/_xfxbQLb"
-        },
-        {
-         "title": "rebornpilates.com",
-         "domain": "rebornpilates.com",
-         "url": "https://rebornpilates.com/samseong.html"
-        },
-        {
-         "title": "centreal.co.kr",
-         "domain": "centreal.co.kr",
-         "url": "https://www.centreal.co.kr/kor/store/facilities.php?branch=5"
-        },
-        {
-         "title": "toegeungil.com",
-         "domain": "toegeungil.com",
-         "url": "https://toegeungil.com/gangnam-afterwork-pilates/"
-        }
-       ],
-       "sources_total": 8
-      },
-      {
        "ai": "Google AI Overviews",
        "week": "2026-12-27",
        "line": "필라테스이즘 강남역점: 4:1·2:1·1:1 수업과 함께 맨즈 필라테스, 재활·체형 교정 등 선택지가 넓습니다.",
@@ -21860,10 +21821,10 @@
      "mentions_4w": 2,
      "in_latest_week": true,
      "rarity": "hidden",
-     "lat": 37.4912735,
-     "lon": 127.0292755,
-     "address": "서울특별시 서초구 강남대로51길 10",
-     "coord_source": "소상공인시장진흥공단_상가(상권)정보_20260930",
+     "lat": null,
+     "lon": null,
+     "address": null,
+     "coord_source": null,
      "station_hint": null,
      "weekly": [
       [
@@ -21913,10 +21874,7 @@
        ],
        "sources_total": 3
       }
-     ],
-     "dist_m": {
-      "gangnam": 756
-     }
+     ]
     },
     {
      "id": "2a81ffe8-a02d-4d20-8f1e-46d0b08b6505",
