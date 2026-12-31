@@ -23,8 +23,10 @@ you a course you can actually walk:
    so (AI 답변 기준). "AI 답변 원문" shows each AI's passage and the pages that answer cited.
 3. Keep it, or draw again. A shop that went by does not come back, unless you have seen them all and choose to
    shuffle them back in. Any step can be
-   skipped, and you can stop after any ticket. Shops an AI gave a reason for come out before those only named. With a time set, only shops that still fit it come out, and the page asks
-   whether you want one more when time is left.
+   skipped, and you can stop after any ticket. The more AIs named a shop, the likelier it is to come out:
+   among the shops on the way, one named by 4 AIs is 4 times as likely as one named by a single AI. A shop that
+   the AI answers say is closed today does not come out. With a time set, only shops that still fit it come out,
+   and the page asks whether you want one more when time is left.
 4. Get a course of 1 to 4 places on one ticket, with a rough total time, Kakao Map
    walking directions and a copyable summary with a link back. Any one place can be changed later.
 

@@ -22,9 +22,13 @@ you like, and walk a first course around an unfamiliar neighborhood.
   skipped. So can the place to go, and the visitor can stop after any kept ticket. A
   course has 1 to 4 places. Shops with 0 AI surfaces on record are not drawn,
   and a shop listed under two spellings is one ticket.
+- **Closing days:** a shop that the AI answers say is closed today (Seoul time) does not come
+  out. Opening hours are not in the data, so the ticket asks the visitor to check them.
 - **Close together:** each draw is random among the shops that add the least walking to the
   course. For somewhere to go, the kind is chosen first and every kind within reach has the
-  same chance. Shops with an AI sentence come before those that were only named. An optional extra stop never adds more than 700 m. If one leg would still take
+  same chance. Within that group the draw is weighted by how many of the 6 AI surfaces named the
+  shop: 4 AIs = 4 times the chance of 1 AI. Shops a single AI only named, without a reason, come
+  last. An optional extra stop never adds more than 700 m. If one leg would still take
   over 30 minutes, the ticket says so and suggests drawing again.
 - **Time (optional):** 3 hours or half a day (5 hours). Only shops that keep the course inside
   the time come out. Minutes per place are our own rough estimates (`MIN` in `index.html`);
