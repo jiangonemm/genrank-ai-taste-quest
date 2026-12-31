@@ -230,15 +230,6 @@
    "lon": 126.9478041
   },
   {
-   "id": "6cde6e29-93b4-4307-a1e7-b350f1ff6588",
-   "name": "을밀대",
-   "region": "seoul-mapo",
-   "category": "맛집",
-   "address": "서울특별시 마포구 숭문길 22-3",
-   "lat": 37.5474962,
-   "lon": 126.9456147
-  },
-  {
    "id": "70505729-b2d3-4ecf-95cd-7db0491846c9",
    "name": "고반식당블랙 마포본점",
    "region": "seoul-mapo",
@@ -761,87 +752,6 @@
    "lon": 126.9445211
   },
   {
-   "id": "07b9c37c-1f08-436b-91c5-d8e6c844d9e9",
-   "name": "휘트니스피플 우먼 홍대점",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 양화로 164",
-   "lat": 37.5565394,
-   "lon": 126.9240596
-  },
-  {
-   "id": "1e67aab3-36d4-4608-86ca-96a941c873cc",
-   "name": "바디앤짐 마포구청역점",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 월드컵로 155",
-   "lat": 37.5613819,
-   "lon": 126.9049268
-  },
-  {
-   "id": "90b50bad-173e-46f5-aa24-6ecd08b52751",
-   "name": "어라운드짐 망원역점",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 월드컵로 73",
-   "lat": 37.5554215,
-   "lon": 126.9103554
-  },
-  {
-   "id": "f0369b9b-59a1-4108-b524-19ddb32cf634",
-   "name": "버핏그라운드 마포",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 토정로 282",
-   "lat": 37.5415653,
-   "lon": 126.9407534
-  },
-  {
-   "id": "0b3bce11-4c0c-4ff0-b559-9d8f52b629ae",
-   "name": "바디앤짐 성산점",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 월드컵북로16길 11",
-   "lat": 37.5630203,
-   "lon": 126.9149416
-  },
-  {
-   "id": "595156b7-bfff-484b-bd21-3925588525a4",
-   "name": "짐피오 헬스&PT 마포구청점",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 방울내로 79",
-   "lat": 37.5607145,
-   "lon": 126.9040788
-  },
-  {
-   "id": "79715984-ea8f-4d5e-8e2c-98ac5653adca",
-   "name": "밸런스랩근골격운동센터",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 새창로 30",
-   "lat": 37.5416339,
-   "lon": 126.9531096
-  },
-  {
-   "id": "dcb590a2-5c0f-47ff-82de-d117c08b3c17",
-   "name": "휘트니스피플 우먼 망원역점",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 월드컵로 80",
-   "lat": 37.5562055,
-   "lon": 126.910445
-  },
-  {
-   "id": "e37d0f8b-cf1b-47a4-930e-4598b8d55001",
-   "name": "부티짐",
-   "region": "seoul-mapo",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 포은로 75",
-   "lat": 37.5538501,
-   "lon": 126.9055702
-  },
-  {
    "id": "084da6e4-785b-4359-99e2-595b19a3feb6",
    "name": "유즈맨즈헤어",
    "region": "seoul-mapo",
@@ -1101,114 +1011,6 @@
    "address": "서울특별시 마포구 월드컵로 89",
    "lat": 37.5567631,
    "lon": 126.9091655
-  },
-  {
-   "id": "5b94bb74-266f-4cce-a497-b080840441a8",
-   "name": "루트필라테스 스튜디오",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 방울내로 26",
-   "lat": 37.5580611,
-   "lon": 126.8987855
-  },
-  {
-   "id": "608f6bbc-30e8-4a63-9463-1cb010ad1d88",
-   "name": "메디앤컬필라테스 마포역점",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 토정로 298",
-   "lat": 37.54062,
-   "lon": 126.9421912
-  },
-  {
-   "id": "9ec39843-2321-4e17-a238-f2b85a532adf",
-   "name": "필라마인드 마포공덕점",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 도화길 28",
-   "lat": 37.5396052,
-   "lon": 126.9496259
-  },
-  {
-   "id": "b13cbd42-08ab-4952-8dab-465bebb2630f",
-   "name": "리본필라테스 합정&교육협회",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 양화로 78-19",
-   "lat": 37.5511834,
-   "lon": 126.9179653
-  },
-  {
-   "id": "b968d61e-6629-49c1-baa6-347463c46d69",
-   "name": "1312바레",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 토정로 298",
-   "lat": 37.54062,
-   "lon": 126.9421912
-  },
-  {
-   "id": "c7bd6756-99b4-4bcd-b2d0-74fff16eea45",
-   "name": "에끌필라테스 (대흥동)",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 백범로16길 16",
-   "lat": 37.546936,
-   "lon": 126.9421637
-  },
-  {
-   "id": "4ee85f81-e18e-4ad7-825b-39aa08fdc94a",
-   "name": "뉴얼라인 필라테스 마포점",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 토정로31길 55-10",
-   "lat": 37.5434679,
-   "lon": 126.9437392
-  },
-  {
-   "id": "882ee719-9121-4134-b852-ff887ecea332",
-   "name": "원더웰 필라테스 스튜디오",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 동교로27길 8",
-   "lat": 37.5587822,
-   "lon": 126.9230387
-  },
-  {
-   "id": "9ba524be-d0e9-4470-b585-9c89aaec6712",
-   "name": "필라테스케밍 마포점",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 마포대로 68",
-   "lat": 37.5414611,
-   "lon": 126.9491607
-  },
-  {
-   "id": "a1e5c12c-2dd8-4188-b12a-e0c021edf9d9",
-   "name": "포에이치필라테스",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 만리재옛길 37",
-   "lat": 37.5474015,
-   "lon": 126.9561161
-  },
-  {
-   "id": "ba7a6941-8cdc-4443-9c88-46792aaa7eed",
-   "name": "결 필라테스",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 마포대로 78",
-   "lat": 37.5418758,
-   "lon": 126.9497715
-  },
-  {
-   "id": "c7a82d6d-2135-4757-8686-db52c8c2c157",
-   "name": "제니필라테스",
-   "region": "seoul-mapo",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 양화로6길 78",
-   "lat": 37.5483365,
-   "lon": 126.9183871
   },
   {
    "id": "1901a0c0-dfb0-47b9-b73d-5221b7f94b89",
@@ -1796,15 +1598,6 @@
    "lon": 127.0485427
   },
   {
-   "id": "e1eaf108-c10a-4c6d-8d7a-8b579b1601fd",
-   "name": "구자미 플라워 (Kuzami Flower)",
-   "region": "seoul-seongdong",
-   "category": "꽃집",
-   "address": "서울특별시 성동구 뚝섬로 409",
-   "lat": 37.5386836,
-   "lon": 127.056144
-  },
-  {
    "id": "e37dedf5-ef30-424e-a933-7444e49914d5",
    "name": "꽃보배 스튜디오",
    "region": "seoul-seongdong",
@@ -1812,60 +1605,6 @@
    "address": "서울특별시 성동구 서울숲2길 47",
    "lat": 37.5463473,
    "lon": 127.0440191
-  },
-  {
-   "id": "03c50ec6-b8c4-4a24-80f5-a1c295dc032a",
-   "name": "쓰리짐",
-   "region": "seoul-seongdong",
-   "category": "헬스장",
-   "address": "서울특별시 성동구 왕십리로14길 30-3",
-   "lat": 37.5483732,
-   "lon": 127.0473359
-  },
-  {
-   "id": "1d254014-8473-47df-800c-05fe4df026c5",
-   "name": "빌드업피트니스 PT 성수역점",
-   "region": "seoul-seongdong",
-   "category": "헬스장",
-   "address": "서울특별시 성동구 아차산로 97",
-   "lat": 37.5452344,
-   "lon": 127.0551305
-  },
-  {
-   "id": "23a28ed7-ad2e-4f7b-919a-ad7100d2b2ff",
-   "name": "짐퍼스트헬스&골프 성수점",
-   "region": "seoul-seongdong",
-   "category": "헬스장",
-   "address": "서울특별시 성동구 상원길 63",
-   "lat": 37.5501303,
-   "lon": 127.0471107
-  },
-  {
-   "id": "a8824ef1-be50-49a5-8aea-8312f89b04ca",
-   "name": "빅브로짐 성수점",
-   "region": "seoul-seongdong",
-   "category": "헬스장",
-   "address": "서울특별시 성동구 왕십리로 115",
-   "lat": 37.547924,
-   "lon": 127.0441332
-  },
-  {
-   "id": "c1a91de8-2d96-45d5-929d-6f0de7182463",
-   "name": "데일리피트니스 PT 성수점",
-   "region": "seoul-seongdong",
-   "category": "헬스장",
-   "address": "서울특별시 성동구 뚝섬로 400",
-   "lat": 37.538513,
-   "lon": 127.0550011
-  },
-  {
-   "id": "ee818565-216d-4ae5-84b9-25dc5f9b85e6",
-   "name": "짐타임 성수역점",
-   "region": "seoul-seongdong",
-   "category": "헬스장",
-   "address": "서울특별시 성동구 성수이로 113",
-   "lat": 37.5451433,
-   "lon": 127.0571334
   },
   {
    "id": "19705110-a84a-4ed2-89b4-c2d7f8e0df5e",
@@ -2082,60 +1821,6 @@
    "address": "서울특별시 성동구 연무장3길 17",
    "lat": 37.5451458,
    "lon": 127.0517244
-  },
-  {
-   "id": "7a03c3a5-58e4-4fec-b3eb-0138b965f5ed",
-   "name": "비비필라테스",
-   "region": "seoul-seongdong",
-   "category": "필라테스·요가",
-   "address": "서울특별시 성동구 왕십리로 115",
-   "lat": 37.547924,
-   "lon": 127.0441332
-  },
-  {
-   "id": "f0e50b18-0dd8-418d-b0d0-c34a0abd0f76",
-   "name": "리유필라테스 (RE:YOU PILATES)",
-   "region": "seoul-seongdong",
-   "category": "필라테스·요가",
-   "address": "서울특별시 성동구 성수일로4길 46",
-   "lat": 37.5421445,
-   "lon": 127.0538836
-  },
-  {
-   "id": "2cfa7ce4-80f4-4abf-9712-e7106f01dd13",
-   "name": "벨로체필라테스",
-   "region": "seoul-seongdong",
-   "category": "필라테스·요가",
-   "address": "서울특별시 성동구 뚝섬로1길 10",
-   "lat": 37.5421386,
-   "lon": 127.0464947
-  },
-  {
-   "id": "4cfc5216-1636-4ed8-a196-788198695fed",
-   "name": "로시필라테스",
-   "region": "seoul-seongdong",
-   "category": "필라테스·요가",
-   "address": "서울특별시 성동구 왕십리로 104",
-   "lat": 37.5468245,
-   "lon": 127.0448907
-  },
-  {
-   "id": "6a4d88ab-8ab3-4521-9f3e-259fcb6e161d",
-   "name": "핏앤주 필라테스 스튜디오",
-   "region": "seoul-seongdong",
-   "category": "필라테스·요가",
-   "address": "서울특별시 성동구 아차산로 107",
-   "lat": 37.5449455,
-   "lon": 127.0562845
-  },
-  {
-   "id": "d1cdd7f5-8953-4879-8e93-c7588a66ff7b",
-   "name": "하우스틸츠",
-   "region": "seoul-seongdong",
-   "category": "필라테스·요가",
-   "address": "서울특별시 성동구 상원4길 6",
-   "lat": 37.5472553,
-   "lon": 127.0489987
   },
   {
    "id": "10903d0a-7a8d-4948-abed-633d71daa4b5",
@@ -2534,15 +2219,6 @@
    "lon": 126.9350587
   },
   {
-   "id": "12372e25-1cd6-44dd-b2ed-7b611cd2c1ed",
-   "name": "포티드 (POTED)",
-   "region": "seoul-seodaemun",
-   "category": "카페",
-   "address": "서울특별시 서대문구 명물길 36-3",
-   "lat": 37.5582598,
-   "lon": 126.9388275
-  },
-  {
    "id": "3779d4f1-aaf7-4789-b0a9-bfd04965e322",
    "name": "에이닐",
    "region": "seoul-seodaemun",
@@ -2795,42 +2471,6 @@
    "lon": 126.9366317
   },
   {
-   "id": "70ec17cc-8c04-4129-b80f-44ccb331f820",
-   "name": "에이블짐 신촌점",
-   "region": "seoul-seodaemun",
-   "category": "헬스장",
-   "address": "서울특별시 마포구 신촌로 134",
-   "lat": 37.5559181,
-   "lon": 126.9404704
-  },
-  {
-   "id": "c60215e8-6e52-4ef3-8e4c-3369f9cf1572",
-   "name": "크로스핏 런신촌",
-   "region": "seoul-seodaemun",
-   "category": "헬스장",
-   "address": "서울특별시 서대문구 연세로9길 37",
-   "lat": 37.5585369,
-   "lon": 126.9345831
-  },
-  {
-   "id": "cc3d5612-b275-4298-9e6f-f361a172779d",
-   "name": "오늘부터핏 PT",
-   "region": "seoul-seodaemun",
-   "category": "헬스장",
-   "address": "서울특별시 서대문구 이화여대2길 10",
-   "lat": 37.5572724,
-   "lon": 126.946479
-  },
-  {
-   "id": "dc0ac0f1-b6a9-455a-a321-86c80de46a9a",
-   "name": "클라우드짐",
-   "region": "seoul-seodaemun",
-   "category": "헬스장",
-   "address": "서울특별시 서대문구 신촌로 13",
-   "lat": 37.5584072,
-   "lon": 126.9285395
-  },
-  {
    "id": "0cddf8c8-f1b0-40fc-98d1-782346674b05",
    "name": "카이정헤어 연세신촌점",
    "region": "seoul-seodaemun",
@@ -3009,60 +2649,6 @@
    "address": "서울특별시 서대문구 연세로5길 38",
    "lat": 37.5561316,
    "lon": 126.9352529
-  },
-  {
-   "id": "17277752-c9aa-42cb-9a87-1624e2d1bf8b",
-   "name": "리프롬핏",
-   "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서대문구 이화여대길 79",
-   "lat": 37.5590463,
-   "lon": 126.9439991
-  },
-  {
-   "id": "1a7d02b8-34d3-4b9a-9000-c2682e0dd466",
-   "name": "초월필라테스",
-   "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 신촌로 160",
-   "lat": 37.55637,
-   "lon": 126.94339
-  },
-  {
-   "id": "48ba633d-6719-496e-b0e7-02a697e28556",
-   "name": "라온필라테스 신촌점",
-   "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서대문구 연세로5길 26",
-   "lat": 37.5565822,
-   "lon": 126.9354336
-  },
-  {
-   "id": "67784e9f-ee48-40ef-9aa7-28f40431de74",
-   "name": "벨릭스 필라테스",
-   "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 광성로 41",
-   "lat": 37.549907,
-   "lon": 126.9376574
-  },
-  {
-   "id": "9dad71e8-4643-4871-9de2-bb8a7c4cfeb1",
-   "name": "바른몸 재활필라테스",
-   "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서대문구 이화여대5길 35",
-   "lat": 37.5581271,
-   "lon": 126.9437621
-  },
-  {
-   "id": "20b0e529-43d5-426d-8527-c2a4d26eb3d5",
-   "name": "신촌무인필라테스",
-   "region": "seoul-seodaemun",
-   "category": "필라테스·요가",
-   "address": "서울특별시 마포구 백범로 13",
-   "lat": 37.5534478,
-   "lon": 126.937496
   },
   {
    "id": "07eff7d8-624d-4c75-bf00-c9d19a52741e",
@@ -3551,69 +3137,6 @@
    "lon": 127.0339591
   },
   {
-   "id": "161c329a-5992-4a32-80cd-085076aed0ac",
-   "name": "휴메이크 휘트니스 강남점",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "address": "서울특별시 서초구 강남대로 327",
-   "lat": 37.4920753,
-   "lon": 127.029796
-  },
-  {
-   "id": "adf7364e-d65e-4cb2-9ee2-8e5edd37483e",
-   "name": "드림팩토리짐",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "address": "서울특별시 강남구 논현로 513",
-   "lat": 37.5024262,
-   "lon": 127.0358506
-  },
-  {
-   "id": "d9dce62f-df2a-47a2-930d-38e0e0acec4d",
-   "name": "애니타임 피트니스 역삼점",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "address": "서울특별시 강남구 논현로 406",
-   "lat": 37.4965235,
-   "lon": 127.0392968
-  },
-  {
-   "id": "1615a5c5-d36f-4b33-b7df-4495e69e3dcd",
-   "name": "버핏그라운드 역삼GFC",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "address": "서울특별시 강남구 테헤란로 152",
-   "lat": 37.5000203,
-   "lon": 127.0365053
-  },
-  {
-   "id": "23265de2-c17f-488a-9b3a-ec854db85c31",
-   "name": "화이트짐 강남점",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "address": "서울특별시 강남구 도곡로3길 19",
-   "lat": 37.4913718,
-   "lon": 127.0325095
-  },
-  {
-   "id": "346bd01d-13c8-40b8-a4ea-50f548ffbe09",
-   "name": "저스트짐",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "address": "서울특별시 강남구 역삼로8길 15",
-   "lat": 37.4930922,
-   "lon": 127.0341725
-  },
-  {
-   "id": "4fac9a6a-e873-4357-b9fb-8b1a19275e3a",
-   "name": "에이블짐 강남역점",
-   "region": "seoul-gangnam",
-   "category": "헬스장",
-   "address": "서울특별시 강남구 강남대로 382",
-   "lat": 37.4970491,
-   "lon": 127.0286219
-  },
-  {
    "id": "1f94d8cd-e868-4fc3-a11d-d45947c7eff2",
    "name": "헤어더뷰 강남점",
    "region": "seoul-gangnam",
@@ -3729,123 +3252,6 @@
    "address": "서울특별시 서초구 사임당로 158",
    "lat": 37.4918507,
    "lon": 127.0271725
-  },
-  {
-   "id": "05f7bd3a-3e56-4845-b9ae-db1c3305d5ed",
-   "name": "캐나다필라테스",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 강남구 강남대로94길 86",
-   "lat": 37.5006517,
-   "lon": 127.0341534
-  },
-  {
-   "id": "1b47d217-cfd5-4afe-b6ae-aa066c68fbf7",
-   "name": "플랭크 필라테스",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 강남구 테헤란로8길 22",
-   "lat": 37.4974178,
-   "lon": 127.0315962
-  },
-  {
-   "id": "3c0aa8d1-f908-44a9-ab85-c2087f7b0cef",
-   "name": "필라테스이즘 (강남구청점)",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서초구 강남대로51길 10",
-   "lat": 37.4912735,
-   "lon": 127.0292755
-  },
-  {
-   "id": "9d1156a3-8baf-4df6-8f52-4bb436c69f74",
-   "name": "윤앤필라테스",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서초구 사임당로 143",
-   "lat": 37.4918511,
-   "lon": 127.0252276
-  },
-  {
-   "id": "da471c27-b68f-45c8-935f-a1edc0e82daf",
-   "name": "필라테스이즘",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서초구 강남대로51길 10",
-   "lat": 37.4912735,
-   "lon": 127.0292755
-  },
-  {
-   "id": "e9d8fc9d-f32a-412e-9284-5f34147c8ecf",
-   "name": "리앳필라테스",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서초구 사임당로 178",
-   "lat": 37.4921295,
-   "lon": 127.0290949
-  },
-  {
-   "id": "0fe57eed-df59-446e-98fc-265c5c837d4d",
-   "name": "도아 필라테스",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서초구 강남대로55길 9-11",
-   "lat": 37.4950851,
-   "lon": 127.027773
-  },
-  {
-   "id": "11987496-2ed5-49ba-9236-5a99b161f7b6",
-   "name": "유어바레 강남본점",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 강남구 강남대로116길 34",
-   "lat": 37.5066993,
-   "lon": 127.0267933
-  },
-  {
-   "id": "158a653d-ac85-4c5b-94bb-afddcec312d1",
-   "name": "르망필라테스",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 강남구 테헤란로33길 7",
-   "lat": 37.5022989,
-   "lon": 127.0392772
-  },
-  {
-   "id": "52c7ecd2-3ab4-466d-9391-a94b1093a69e",
-   "name": "고마워, 필라테스 (강남점)",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 서초구 사임당로 175",
-   "lat": 37.4929856,
-   "lon": 127.0286768
-  },
-  {
-   "id": "7c89fb63-438f-4706-8061-354a11bd4a18",
-   "name": "리디파인 필라테스 & PT 스튜디오",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 강남구 도곡로25길 31",
-   "lat": 37.49473,
-   "lon": 127.0406302
-  },
-  {
-   "id": "d4949fcd-a074-4239-887a-7faf8724b102",
-   "name": "지혜로운 필라테스",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 강남구 논현로85길 11",
-   "lat": 37.4990022,
-   "lon": 127.0364596
-  },
-  {
-   "id": "fd5b073b-d4e6-478f-9dd3-577b1fc16c2e",
-   "name": "이너모션필라테스&PT",
-   "region": "seoul-gangnam",
-   "category": "필라테스·요가",
-   "address": "서울특별시 강남구 도곡로 120",
-   "lat": 37.4898308,
-   "lon": 127.0335491
   }
  ]
 }

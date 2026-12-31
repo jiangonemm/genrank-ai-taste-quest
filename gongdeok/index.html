@@ -7,14 +7,14 @@
 <meta name="theme-color" content="#dadde1">
 <!-- page:head -->
 <title>공덕역 오늘의 첫 코스 — 맛집·카페·갈 곳</title>
-<meta name="description" content="공덕역이 처음인데 시간이 빈다면. AI가 언급한 역 근처 맛집·카페·꽃집·헬스장·미용실·마사지·필라테스 중에서 티켓을 뽑아 3시간이나 반나절 코스를 만들어 보세요. 출처: GenRank.com">
+<meta name="description" content="공덕역이 처음인데 시간이 빈다면. AI가 언급한 역 근처 맛집·카페·꽃집·미용실·마사지 중에서 티켓을 뽑아 3시간이나 반나절 코스를 만들어 보세요. 출처: GenRank.com">
 <link rel="canonical" href="https://jiangonemm.github.io/genrank-ai-taste-quest/gongdeok/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="우리 동네 첫 코스">
 <meta property="og:url" content="https://jiangonemm.github.io/genrank-ai-taste-quest/gongdeok/">
 <meta property="og:title" content="공덕역 오늘의 첫 코스 — 맛집·카페·갈 곳">
-<meta property="og:description" content="공덕역이 처음인데 시간이 빈다면. AI가 언급한 역 근처 맛집·카페·꽃집·헬스장·미용실·마사지·필라테스 중에서 티켓을 뽑아 3시간이나 반나절 코스를 만들어 보세요. 출처: GenRank.com">
+<meta property="og:description" content="공덕역이 처음인데 시간이 빈다면. AI가 언급한 역 근처 맛집·카페·꽃집·미용실·마사지 중에서 티켓을 뽑아 3시간이나 반나절 코스를 만들어 보세요. 출처: GenRank.com">
 <meta property="og:image" content="https://jiangonemm.github.io/genrank-ai-taste-quest/og/gongdeok.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -110,10 +110,8 @@ h1{font-size:clamp(36px,11vw,44px);line-height:1.04}
 .c-dining{--pa:#ffa347;--in:#3a1d0d;--sp:#e4501a;--hi:#fdeccb}
 .c-cafe{--pa:#b3dac8;--in:#12352b;--sp:#2c6b57;--hi:#eaf5e6}
 .c-flower{--pa:#f8b9c1;--in:#4a1626;--sp:#ea6c7e;--hi:#ffe9e4}
-.c-gym{--pa:#afcfe6;--in:#132d44;--sp:#3673a6;--hi:#e8f3f9}
 .c-hair{--pa:#f8d66f;--in:#3f2a08;--sp:#d1602f;--hi:#fff3cb}
 .c-spa{--pa:#a9d9d5;--in:#0e3a3b;--sp:#2a8585;--hi:#e6f6f1}
-.c-yoga{--pa:#f9bfa8;--in:#4e1b10;--sp:#d75238;--hi:#ffecdf}
 
 /* 고르기 */
 .title{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin:2px 2px 0}
@@ -194,8 +192,8 @@ h2:focus{outline:none}
 .stops .s3 strong{font-size:12px;-webkit-line-clamp:3}
 .stops .u{font-size:11px;line-height:1.15;letter-spacing:-.06em}
 @media(min-width:360px){.stops .u{white-space:nowrap}}
-.stops div{grid-column:1/-1;display:flex;align-items:center;gap:6px;padding-left:3px;font-size:12px;line-height:1.25}
-.stops .art{position:static;flex:none;width:22px;height:20px}.stops div span{letter-spacing:-.04em}
+.stops div{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;padding-left:3px;font-size:11.5px;line-height:1.25}
+.stops div span{letter-spacing:-.05em}.stops .ai{font-weight:800}
 @media(min-width:360px){.stops div span{white-space:nowrap}}
 .stops.four a{gap:2px 6px;padding:3px 0}.stops.four strong{font-size:13px}.stops.four .s3 strong{font-size:11.5px;-webkit-line-clamp:2}
 .course .cap{margin:7px 14px 12px;font-size:11.5px;color:#5a5346}
@@ -275,10 +273,8 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
 <symbol id="a-dining" viewBox="0 0 120 106" overflow="visible"><path class="fs" d="M8 50h104c0 27-19 44-52 44S8 77 8 50zM42 94h36l-3 8H45z"/><ellipse class="fh" cx="60" cy="50" rx="52" ry="13"/><circle cx="42" cy="48" r="9" fill="#fff"/><circle class="fs" cx="42" cy="48" r="4.6"/><path fill="url(#ht)" d="M78 92c22-6 33-21 34-42H94c0 20-6 33-16 42zM62 60c20 1 40-3 49-10 0 7-25 13-51 13z"/><path class="ln" transform="translate(-1.6 -1.2)" d="M8 50h104c0 27-19 44-52 44S8 77 8 50zM8 50c0-17 104-17 104 0 0 17-104 17-104 0M60 46c6-6 12 5 18-1s10 3 16-1M58 53c6-6 12 5 18-1s10 3 16-1M66 40 110 8M73 42 118 14M43 94l3 8h29l3-8M18 68c26 9 58 9 84 0M34 28c-6-9 7-11 1-21M50 26c-6-9 7-11 1-21"/></symbol>
 <symbol id="a-cafe" viewBox="0 0 120 106" overflow="visible"><ellipse class="fh" cx="54" cy="92" rx="48" ry="9"/><path class="fs" d="M16 36h74c0 32-10 54-37 54S16 68 16 36z"/><ellipse class="fh" cx="53" cy="36" rx="37" ry="10"/><ellipse class="fi" cx="53" cy="37" rx="29" ry="6.6"/><path fill="url(#ht)" d="M66 88c17-6 24-26 24-52H74c0 24-1 42-8 52z"/><path class="ln" transform="translate(-1.6 -1.2)" d="M16 36c0 32 10 54 37 54s37-22 37-54M16 36c0-13 74-13 74 0s-74 13-74 0M89 45c22-7 26 27-7 28M6 92c0 12 96 12 96 0 0-4-10-7-22-8M6 92c0-4 10-7 20-8M44 20c-6-8 7-10 1-18M60 20c-6-8 7-10 1-18"/></symbol>
 <symbol id="a-flower" viewBox="0 0 120 106" overflow="visible"><path class="fh" d="M36 58h48l-8 44H44z"/><path class="ln" style="stroke-width:3" d="M60 58V34M42 58 30 40M78 58l12-18"/><path class="fs" d="M46 8c5 3 9 6 14 0 5 6 9 3 14 0 3 17-3 28-14 28S43 25 46 8zM14 22c5 2 8 4 12-3 6 5 9 2 14-2 4 15 0 26-10 27S14 36 14 22zM80 17c5 4 8 7 14 2 4 7 7 5 12 3 0 14-6 23-16 22S76 32 80 17z"/><path fill="url(#ht)" d="M64 35c8-3 12-13 10-27l-7 4c1 10 0 18-3 23zM32 43c7-3 10-13 8-26l-7 4c1 10 0 16-1 22zM94 43c8-3 12-11 12-21l-7 2c0 9-2 14-5 19zM70 102h6l8-44H74z"/><path class="ln" transform="translate(-1.6 -1.2)" d="M36 58h48l-8 44H44zM46 8c5 3 9 6 14 0 5 6 9 3 14 0 3 17-3 28-14 28S43 25 46 8zM14 22c5 2 8 4 12-3 6 5 9 2 14-2 4 15 0 26-10 27S14 36 14 22zM80 17c5 4 8 7 14 2 4 7 7 5 12 3 0 14-6 23-16 22S76 32 80 17zM56 56c-4-14-16-14-20-11 1 7 8 13 20 11zM66 56c3-13 13-15 19-13 0 8-7 14-19 13zM40 72h40"/></symbol>
-<symbol id="a-gym" viewBox="0 0 120 106" overflow="visible"><path class="fh" d="M40 40c-6-34 46-34 40 0l-9 3c4-22-26-22-22 0z"/><path class="fs" d="M60 36c26 0 40 18 40 38 0 12-6 21-13 26H33c-7-5-13-14-13-26 0-20 14-38 40-38z"/><circle class="fh" cx="56" cy="70" r="15"/><path fill="url(#ht)" d="M80 42c13 7 20 19 20 32 0 12-6 21-13 26H72c14-12 18-36 8-58z"/><path class="ln" transform="translate(-1.6 -1.2)" d="M60 36c26 0 40 18 40 38 0 12-6 21-13 26H33c-7-5-13-14-13-26 0-20 14-38 40-38zM40 41c-7-35 47-35 40 0M49 38c-3-20 25-20 22 0M41 70a15 15 0 1 0 30 0 15 15 0 1 0-30 0M8 52l-6-4M10 40l-3-7M110 52l7-4M108 40l4-7"/></symbol>
 <symbol id="a-hair" viewBox="0 0 120 106" overflow="visible"><path class="fh" d="M54 56 92 4l6 5-32 56zM64 56 28 4l-7 4 32 57z"/><path class="fs" fill-rule="evenodd" d="M54 62c10 9 5 36-14 36S20 70 36 66c7-2 9-3 13-8zm-15 12c-9 2-7 15 1 15s11-13-1-15zM64 62c-10 9-5 36 14 36s20-28 4-32c-7-2-9-3-13-8zm15 12c9 2 7 15-1 15s-11-13 1-15z"/><path fill="url(#ht)" d="M72 62 98 9l-6-5-8 11zM88 68c12 8 6 30-10 30-4 0-7-1-9-3 14 0 22-12 19-27z"/><circle class="fi" cx="59" cy="58" r="3.4"/><path class="ln" transform="translate(-1.6 -1.2)" d="M54 56 92 4l6 5-32 56M64 56 28 4l-7 4 32 57M54 62c10 9 5 36-14 36S20 70 36 66c7-2 9-3 13-8M39 74c-9 2-7 15 1 15s11-13-1-15zM64 62c-10 9-5 36 14 36s20-28 4-32c-7-2-9-3-13-8M79 74c9 2 7 15-1 15s-11-13 1-15z"/></symbol>
 <symbol id="a-spa" viewBox="0 0 120 106" overflow="visible"><path class="fs" d="M8 88c0-12 20-16 48-16s50 5 50 16-20 14-50 14S8 100 8 88z"/><path class="fh" d="M24 62c0-9 14-12 34-12s34 4 34 12-14 11-34 11-34-3-34-11z"/><path class="fs" d="M36 42c0-7 9-10 22-10s23 3 23 10-9 9-23 9-22-2-22-9z"/><path class="fh" d="M57 30C40 26 40 12 42 6c10 2 16 10 16 24 0-14 8-22 18-24 2 8 0 21-19 24z"/><path fill="url(#ht)" d="M72 101c22-1 34-5 34-13 0-7-8-11-22-14 8 10 4 21-12 27zM70 72c14-1 22-4 22-10 0-5-5-8-14-10 5 8 2 15-8 20zM66 51c10-1 15-4 15-9 0-4-4-7-10-9 3 7 1 13-5 18z"/><path class="ln" transform="translate(-1.6 -1.2)" d="M8 88c0-12 20-16 48-16s50 5 50 16-20 14-50 14S8 100 8 88zM24 62c0-9 14-12 34-12s34 4 34 12-14 11-34 11-34-3-34-11zM36 42c0-7 9-10 22-10s23 3 23 10-9 9-23 9-22-2-22-9zM57 30C40 26 40 12 42 6c10 2 16 10 16 24 0-14 8-22 18-24 2 8 0 21-19 24z"/></symbol>
-<symbol id="a-yoga" viewBox="0 0 120 106" overflow="visible"><path class="fh" d="M14 90h98v10H26z"/><path class="fs" d="M22 62h62c12 0 20 8 20 19s-8 19-20 19H22z"/><ellipse class="fh" cx="22" cy="81" rx="15" ry="19"/><circle class="fs" cx="78" cy="32" r="27"/><path fill="url(#ht)" d="M88 7c14 5 20 18 16 32-3 11-13 20-26 20-6 0-10-1-14-4 22-3 32-24 24-48zM60 100h24c12 0 20-8 20-19 0-4-1-7-3-10-6 16-20 25-41 29z"/><path class="ln" transform="translate(-1.6 -1.2)" d="M22 62h62c12 0 20 8 20 19s-8 19-20 19H22M7 81a15 19 0 1 0 30 0 15 19 0 1 0-30 0M14 81a8 11 0 1 0 16 0c0-6-8-7-8 0M84 100h30M51 32a27 27 0 1 0 54 0 27 27 0 1 0-54 0M60 20c5-6 10-8 16-8"/></symbol>
 </defs></svg>
 
 <main class="app" id="app" data-phase="slot">
@@ -298,7 +294,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
     <div class="print">
       <button class="pull" id="pull" disabled><span class="knob" aria-hidden="true"></span><span><span id="pullText">티켓 뽑기</span><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span></button>
       <!-- page:fact -->
-<p class="slotnote fine"><b>AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요. <i class="nb">그럼, 뽑아.</i></b>최근 4주 마포·성수·신촌·강남 맛집 이름 465개 기준<br><span class="nb">품질 순위는 아니에요.</span> 출처: GenRank.com</p>
+<p class="slotnote fine"><b>AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요. <i class="nb">그럼, 뽑아.</i></b>마포·성수·신촌·강남 맛집 답변에 나온 이름 465개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>
 <!-- /page:fact -->
     </div>
   </section>
@@ -324,9 +320,9 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
 <!-- page:near -->
 <section class="near" id="near"><h2>공덕역 근처, AI가 언급한 가게</h2>
 <p>역에서 직선 1km 안에 있고 위치를 확인한 가게예요. <span class="nb">측정 주 2026-12-27</span></p>
-<details><summary>65곳 모두 보기</summary>
+<details><summary>54곳 모두 보기</summary>
 <h3>맛집</h3>
-<ul><li>마포유가궁중족발 <span>171m · AI 6개 중 1개</span></li><li>두껍삼 마포직영점 <span>240m · AI 6개 중 2개</span></li><li>굴다리식당 <span>267m · AI 6개 중 3개</span></li><li>비보피자 공덕점 <span>275m · AI 6개 중 1개</span></li><li>오목집 마포점 <span>301m · AI 6개 중 1개</span></li><li>마포갈매기 본점 <span>315m · AI 6개 중 2개</span></li><li>장수갈매기 <span>318m · AI 6개 중 1개</span></li><li>우월소곱창 마포직영점 <span>321m · AI 6개 중 2개</span></li><li>진대감 마포점 <span>362m · AI 6개 중 1개</span></li><li>월화식당 <span>444m · AI 6개 중 1개</span></li><li>고기꾼김춘배 공덕직영점 <span>498m · AI 6개 중 1개</span></li><li>마포원조떡볶이 <span>513m · AI 6개 중 1개</span></li><li>김막회 <span>536m · AI 6개 중 1개</span></li><li>고반식당블랙 마포본점 <span>565m · AI 6개 중 1개</span></li><li>더센다이 <span>570m · AI 6개 중 1개</span></li><li>궁전갈비 <span>578m · AI 6개 중 1개</span></li><li>서산꽃게 <span>592m · AI 6개 중 1개</span></li><li>양심장어 마포점 <span>604m · AI 6개 중 1개</span></li><li>을밀대 (마포본점) <span>607m · AI 6개 중 2개</span></li><li>을밀대 <span>607m · AI 6개 중 1개</span></li><li>김태완 스시 마포 본점 <span>618m · AI 6개 중 1개</span></li><li>오르노 마포본점 <span>660m · AI 6개 중 1개</span></li><li>산고을 <span>713m · AI 6개 중 1개</span></li><li>황금콩밭 <span>863m · AI 6개 중 1개</span></li><li>모연 마포본점 <span>874m · AI 6개 중 2개</span></li><li>마포1946 마포직영점 <span>889m · AI 6개 중 1개</span></li><li>청기와타운 마포점 <span>924m · AI 6개 중 1개</span></li></ul>
+<ul><li>마포유가궁중족발 <span>171m · AI 6개 중 1개</span></li><li>두껍삼 마포직영점 <span>240m · AI 6개 중 2개</span></li><li>굴다리식당 <span>267m · AI 6개 중 3개</span></li><li>비보피자 공덕점 <span>275m · AI 6개 중 1개</span></li><li>오목집 마포점 <span>301m · AI 6개 중 1개</span></li><li>마포갈매기 본점 <span>315m · AI 6개 중 2개</span></li><li>장수갈매기 <span>318m · AI 6개 중 1개</span></li><li>우월소곱창 마포직영점 <span>321m · AI 6개 중 2개</span></li><li>진대감 마포점 <span>362m · AI 6개 중 1개</span></li><li>월화식당 <span>444m · AI 6개 중 1개</span></li><li>고기꾼김춘배 공덕직영점 <span>498m · AI 6개 중 1개</span></li><li>마포원조떡볶이 <span>513m · AI 6개 중 1개</span></li><li>김막회 <span>536m · AI 6개 중 1개</span></li><li>고반식당블랙 마포본점 <span>565m · AI 6개 중 1개</span></li><li>더센다이 <span>570m · AI 6개 중 1개</span></li><li>궁전갈비 <span>578m · AI 6개 중 1개</span></li><li>서산꽃게 <span>592m · AI 6개 중 1개</span></li><li>양심장어 마포점 <span>604m · AI 6개 중 1개</span></li><li>을밀대 (마포본점) <span>607m · AI 6개 중 2개</span></li><li>김태완 스시 마포 본점 <span>618m · AI 6개 중 1개</span></li><li>오르노 마포본점 <span>660m · AI 6개 중 1개</span></li><li>산고을 <span>713m · AI 6개 중 1개</span></li><li>황금콩밭 <span>863m · AI 6개 중 1개</span></li><li>모연 마포본점 <span>874m · AI 6개 중 2개</span></li><li>마포1946 마포직영점 <span>889m · AI 6개 중 1개</span></li><li>청기와타운 마포점 <span>924m · AI 6개 중 1개</span></li></ul>
 <p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 마포옥, 월화식당 마포본점, 진미식당</p>
 <a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 맛집 추천해 줘’ 보기</a>
 <h3>카페</h3>
@@ -337,22 +333,14 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
 <ul><li>개화기 <span>6m · AI 6개 중 1개</span></li><li>지수화풍 <span>6m · AI 6개 중 1개</span></li><li>소호앤노호 마포점 <span>223m · AI 6개 중 1개</span></li><li>에머렌틴 플라워 <span>364m · AI 6개 중 2개</span></li><li>미림플라워 <span>399m · AI 6개 중 1개</span></li><li>리사파크 <span>576m · AI 6개 중 1개</span></li><li>시즈널블로썸 <span>664m · AI 6개 중 1개</span></li></ul>
 <p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 데일리플레르, 플로라운지 홍대점, 은촌플라워 합정역 꽃집</p>
 <a href="https://www.genrank.com/ko-kr/q/services-events-florists--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 꽃집 추천해 줘’ 보기</a>
-<h3>헬스장</h3>
-<ul><li>밸런스랩근골격운동센터 <span>352m · AI 6개 중 1개</span></li><li>버핏그라운드 마포 <span>990m · AI 6개 중 3개</span></li></ul>
-<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 휘트니스엠 마포점, 머슬마인드짐 마포공덕점, 에이블짐 홍대입구역점</p>
-<a href="https://www.genrank.com/ko-kr/q/services-fitness-gyms--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 헬스장 추천해 줘’ 보기</a>
 <h3>미용실</h3>
 <ul><li>카이정헤어 마포공덕역점 <span>79m · AI 6개 중 2개</span></li><li>차홍룸 공덕점 <span>250m · AI 6개 중 3개</span></li><li>봄헤어샾 <span>381m · AI 6개 중 1개</span></li><li>궁서채 공덕점 <span>392m · AI 6개 중 1개</span></li><li>에이바헤어 마포역점 <span>454m · AI 6개 중 1개</span></li><li>박승철헤어스투디오 마포점 <span>627m · AI 6개 중 2개</span></li><li>안다미로헤어 마포점 <span>884m · AI 6개 중 1개</span></li></ul>
-<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 준오헤어 마포공덕점, 무제헤어 홍대본점, 네이버 예약</p>
+<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 준오헤어 마포공덕점, 무제헤어 홍대본점, 보그헤어 로윈마포공덕점</p>
 <a href="https://www.genrank.com/ko-kr/q/services-beauty-hair--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 미용실 추천해 줘’ 보기</a>
 <h3>마사지·스파</h3>
 <ul><li>율뷰티앤힐링 <span>79m · AI 6개 중 1개</span></li><li>테라피하라 <span>757m · AI 6개 중 2개</span></li><li>돌체 파 니엔테 <span>854m · AI 6개 중 2개</span></li></ul>
 <p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 글린타이, 더하노이풋앤바디 공덕롯데캐슬프레지던트점, 어스니스파 마포공덕점</p>
 <a href="https://www.genrank.com/ko-kr/q/services-beauty-spa--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 마사지 잘하는 곳 추천해 줘’ 보기</a>
-<h3>필라테스·요가</h3>
-<ul><li>결 필라테스 <span>322m · AI 6개 중 2개</span></li><li>필라테스케밍 마포점 <span>388m · AI 6개 중 2개</span></li><li>포에이치필라테스 <span>530m · AI 6개 중 1개</span></li><li>필라마인드 마포공덕점 <span>563m · AI 6개 중 2개</span></li><li>뉴얼라인 필라테스 마포점 <span>681m · AI 6개 중 2개</span></li><li>에끌필라테스 (대흥동) <span>855m · AI 6개 중 1개</span></li><li>메디앤컬필라테스 마포역점 <span>915m · AI 6개 중 1개</span></li><li>1312바레 <span>915m · AI 6개 중 1개</span></li></ul>
-<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 메디컬필라테스 마마 마포공덕점, 핏인라이프 마포공덕점, 피어리 필라테스 홍대점</p>
-<a href="https://www.genrank.com/ko-kr/q/services-fitness-yoga--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 필라테스 추천해 줘’ 보기</a>
 </details>
 <nav aria-label="다른 코스"><a href="../mangwon/">망원역</a><a href="../seongsu/">성수역</a><a href="../sinchon/">신촌역</a><a href="../gangnam/">강남역</a></nav>
 </section>
@@ -385,14 +373,14 @@ let swap=null, fromDone=false; // the slot being changed in a course, and whethe
 let hours=0; // free time, if the visitor sets one: 3, or 5 for 반나절. 0 = no limit
 let fresh=null; // id of the ticket that just came out; only this one plays the reveal
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const ART={'places-dining':'dining','places-cafes':'cafe','services-events-florists':'flower','services-fitness-gyms':'gym','services-beauty-hair':'hair','services-beauty-spa':'spa','services-fitness-yoga':'yoga'};
+const ART={'places-dining':'dining','places-cafes':'cafe','services-events-florists':'flower','services-beauty-hair':'hair','services-beauty-spa':'spa'};
 
 /* ---------- drawing rules ---------- */
 const NEAR_M=1000; // straight-line metres from the station
 const DETOUR_M=700; // extra straight-line metres one stop may add, about 14 minutes on foot. Farther only when nothing nearer is left
 const FREE={3:'3시간',5:'반나절'}, NAME={eat:'맛집',cafe:'카페',go:'갈 곳'};
 // Minutes at each kind of place: our own rough estimates, not data from the shops
-const MIN={'places-dining':60,'places-cafes':45,'services-events-florists':15,'services-fitness-gyms':90,'services-beauty-hair':90,'services-beauty-spa':75,'services-fitness-yoga':60};
+const MIN={'places-dining':60,'places-cafes':45,'services-events-florists':15,'services-beauty-hair':90,'services-beauty-spa':75};
 const kind=s=>s.leaf==='places-dining'?'eat':s.leaf==='places-cafes'?'cafe':'go';
 const kindOf=slot=>slot==='go2'?'go':slot;
 const isNear=s=>!!(s.dist_m&&s.dist_m[station]<=NEAR_M);
@@ -716,8 +704,8 @@ function renderRoute(){
   const wk=sel.flatMap(s=>DATA.categories.find(c=>c.leaf===s.leaf).weeks||[s.week]).sort(), from=wk[0], to=wk[wk.length-1], short=w=>w.slice(5).replace('-','.'), weeks=`${from} ~ ${to}`, {code,en}=PLACES[station];
   const no=`${code}-${two(count)}`; // station, tickets drawn
   $('#route').innerHTML=`<div class="course"><div class="p"><h2>${head.map(esc).join('<br>')}</h2><p class="en" aria-hidden="true">${en}<br>Neighborhood<br>First Course</p>
-    <div class="map">${courseMap(sel)}<ol class="stops${sel.length>3?' four':''}">${sel.map((s,i)=>`<li class="c-${ART[s.leaf]}${s.name.length>9||s.name.split(' ').some(w=>w.length>5)?' s3':''}"><a href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${i+1}번 ${esc(s.name)} 지도에서 보기"><b>${i+1}</b><strong>${esc(s.name)}</strong><div>${art(s)}<span>머물기 ${MIN[s.leaf]}분</span></div></a></li>`).join('')}</ol></div>
-    <p class="cap">약도예요. 영업시간과 예약은 지도에서 확인해 주세요.${sel.filter(s=>s.note).map(s=>`<br><b>${esc(s.name)} ${esc(s.note)}</b> (AI 답변 기준)`).join('')}</p>
+    <div class="map">${courseMap(sel)}<ol class="stops${sel.length>3?' four':''}">${sel.map((s,i)=>`<li class="c-${ART[s.leaf]}${s.name.length>9||s.name.split(' ').some(w=>w.length>5)?' s3':''}"><a href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${i+1}번 ${esc(s.name)} 지도에서 보기"><b>${i+1}</b><strong>${esc(s.name)}</strong><div><span class="ai">AI ${s.models_agreeing}/6</span> <span>머물기 ${MIN[s.leaf]}분</span></div></a></li>`).join('')}</ol></div>
+    <p class="cap">AI ${sel[0].models_agreeing}/6은 AI 6개 중 ${sel[0].models_agreeing}개가 언급했다는 뜻이에요.<br>약도예요. 영업시간과 예약은 지도에서 확인해 주세요.${sel.filter(s=>s.note).map(s=>`<br><b>${esc(s.name)} ${esc(s.note)}</b> (AI 답변 기준)`).join('')}</p>
     <div class="stub"><strong>모두 ${about}</strong><p>걷는 시간 포함</p><p><span class="nb">NO. ${no}</span></p><p>출처: GenRank.com</p>
       <svg class="stamp" viewBox="0 0 116 116" fill="none" stroke="currentColor" role="img" aria-label="측정 주 ${weeks}"><circle cx="58" cy="58" r="54" stroke-width="2.600"/><circle cx="58" cy="58" r="49" stroke-width="1"/><path d="M12 44h92M12 74h92" stroke-width="1.500"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="58" y="33" font-size="12.500" font-weight="700">측정 주</text><text x="58" y="64.800" font-size="15" font-weight="800">${short(from)}–${short(to)}</text><text x="58" y="90" font-size="12.500" font-weight="700">첫 코스</text><text x="58" y="102" font-size="9" font-weight="800">///</text></g></svg></div></div></div>`;
   copyValue=`${title} (모두 ${about}, 걷는 시간 포함)\n${sel.map((s,i)=>`${i+1}. [${s.food||s.cat}] ${s.name} — ${i?'앞 가게':'역'}에서 약 ${metresText(legMetres(sel,s))}(도보 ${onFoot(sel,s)}분), 머물기 ${MIN[s.leaf]}분, AI 6개 중 ${s.models_agreeing}개 언급${s.note?`\n   ${s.note} (AI 답변 기준)`:''}\n   지도: ${mapUrl(s)}`).join('\n')}\n\n걸리는 시간은 어림값이에요. 가기 전에 영업시간과 예약을 확인해 주세요.\n측정 주 ${weeks} · 출처: GenRank.com\n나도 뽑기: ${pageUrl()}`;

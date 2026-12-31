@@ -26,10 +26,8 @@ TRADES = {
     "맛집": lambda r: r[BIG] == "음식",
     "카페": lambda r: r[BIG] == "음식" or "제과" in r[SMALL],
     "꽃집": lambda r: "식물" in r[MID] or "꽃" in r[SMALL],
-    "헬스장": lambda r: r[BIG] in ("예술·스포츠", "교육"),
     "미용실": lambda r: "미용" in r[MID],
     "마사지·스파": lambda r: r[BIG] in ("수리·개인", "보건의료"),
-    "필라테스·요가": lambda r: r[BIG] in ("예술·스포츠", "교육"),
 }
 
 
@@ -92,4 +90,14 @@ def locate(rows, region, categories, stations, distance):
             found.setdefault(shop["id"], {
                 "id": shop["id"], "name": shop["name"], "region": region, "category": cat["label"],
                 "address": address, "lat": lat, "lon": lon})
-    return [v for k, v in found.items() if k not in clash]
+    # GenRank can list one shop under two spellings, such as 을밀대 and 을밀대 (마포본점).
+    # Only the one more AIs named gets the location, so the same shop is never drawn twice.
+    said = {s["id"]: (s["models_agreeing"], s.get("mentions_4w", 0)) for c in categories for s in c["shops"]}
+    best = {}
+    for k, v in found.items():
+        if k in clash:
+            continue
+        same = (v["category"], v["address"], norm(v["name"]))
+        if same not in best or said[k] > said[best[same]["id"]]:
+            best[same] = v
+    return list(best.values())

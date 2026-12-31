@@ -45,10 +45,8 @@ LEAVES = {  # leaf key -> (label, purpose)
     "places-dining": ("맛집", "today"),
     "places-cafes": ("카페", "today"),
     "services-events-florists": ("꽃집", "today"),
-    "services-fitness-gyms": ("헬스장", "care"),
     "services-beauty-hair": ("미용실", "care"),
     "services-beauty-spa": ("마사지·스파", "care"),
-    "services-fitness-yoga": ("필라테스·요가", "care"),
 }
 TOP_N = 30          # most-mentioned shops kept per leaf, besides those with a location
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")

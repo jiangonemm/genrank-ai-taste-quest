@@ -16,8 +16,8 @@ you like, and walk a first course around an unfamiliar neighborhood.
   level, not station level, so station proximity is derived: a shop counts
   as "near" when its location in the public shop file is within 1000 m straight-line of
   the station. Only shops with a location are drawn.
-- **Draw:** one ticket at a time, in the order eat → cafe → somewhere to go (florist, gym,
-  hair, spa, pilates/yoga). The visitor keeps it or draws again; a shop that went by
+- **Draw:** one ticket at a time, in the order eat → cafe → somewhere to go (florist,
+  hair, spa). The visitor keeps it or draws again; a shop that went by
   stays out until the visitor asks to shuffle it back in. Eating or the cafe can be
   skipped. So can the place to go, and the visitor can stop after any kept ticket. A
   course has 1 to 4 places. Shops with 0 AI surfaces on record are not drawn,
@@ -52,10 +52,9 @@ you like, and walk a first course around an unfamiliar neighborhood.
 ## Data flow
 
 `fetch_data.py` (key from environment only) calls:
-`GET /models`, and `GET /questions/{leaf}--{district}/results` for 7 leaves
+`GET /models`, and `GET /questions/{leaf}--{district}/results` for 5 leaves
 (places-dining, places-cafes, services-events-florists,
-services-fitness-gyms, services-beauty-hair, services-beauty-spa,
-services-fitness-yoga). Per-entity `cells_4w` gives mentions per AI surface;
+services-beauty-hair, services-beauty-spa). Per-entity `cells_4w` gives mentions per AI surface;
 `models_agreeing` = surfaces with mentions > 0. Coordinates come only from
 `data/verified-coords.json`, applied at the end of every refresh; shops not in the file
 have no location. `scripts/locate.py` fills that file from the public shop file by exact
@@ -106,18 +105,12 @@ booking as an AI answer states them).
 - GenRank has no coordinates, addresses, opening hours, or prices. Opening
   status is never promised; map links let users verify. Distances appear
   only for shops with a location. Each is from the stop before it, estimated from the
-  straight line (× 1.3) and marked 약 (about) on screen. Walking time via TMAP is
-  planned but needs a provisioned TMAP app key; the fallback shipped first.
-  TMAP terms constraint: TMAP results must not be stored, and stored results
-  may not be used beyond 24 hours — walking times must never be cached into
-  the weekly static snapshot; they must be computed live per session. If a
-  TMAP call fails, the UI may show only a walking-time estimate, labelled
-  as an estimate (추정).
+  straight line (× 1.3) and marked 약 (about) on screen. No route service is used.
 - Region granularity is district (for example 마포구), so some cards are farther than
   a walk when the near pool is thin; the UI discloses pool size and scope.
-- 427 shops have a location: 134 near 망원역 and 공덕역, 103 near 성수역, 103 near 신촌역,
-  87 near 강남역. They were matched by name only, so some addresses may be out of date. In a
-  check on 2026-12-30, 21 of the matched shops also had an address in GenRank's AI answers:
+- 361 shops have a location: 112 near 망원역 and 공덕역, 90 near 성수역, 92 near 신촌역,
+  67 near 강남역. A shop listed under two spellings counts once. They were matched by name only, so some addresses may be out of date. In a
+  check on 2026-12-30, when gyms and pilates were still included, 21 of the matched shops also had an address in GenRank's AI answers:
   20 were the same, and the other one is left out (`SKIP` in `scripts/locate.py`). New shops
   get a location when `fetch_data.py` runs with `--places`.
 - Rarity reflects AI mentions, not quality, sales, or reviews.
@@ -127,10 +120,10 @@ booking as an AI answer states them).
 | Check | Method | Expected |
 |---|---|---|
 | Snapshot loads | local HTTP server + fetch | 200, JSON parses |
-| First screen playable | load page | empty slot, red button enabled |
+| First screen playable | load page | empty slot, orange button enabled |
 | Station change | station sign | asks first if tickets are kept; a slow load can be cancelled |
 | Time change | time keys | tickets stay if they fit, otherwise it asks |
-| One ticket at a time | red button | one shop; a double tap draws one |
+| One ticket at a time | orange button | one shop; a double tap draws one |
 | Course | keep eat, cafe, go | course ticket + copy button |
 | Change one place | 한 곳만 바꾸기 | only that place changes |
 | Refresh / back | on every screen | same tickets, same screen |
