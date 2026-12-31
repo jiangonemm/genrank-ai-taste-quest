@@ -18,6 +18,10 @@ FILES = ["snapshot.json", "seongdong.json", "seodaemun.json", "gangnam.json"]
 ALT = "우리 동네 첫 코스 티켓"
 
 
+# Booking and map apps that GenRank lists as if they were shops
+NOT_SHOPS = {"네이버 예약", "네이버 지도", "카카오맵", "캐치테이블", "테이블링"}
+
+
 def near_shops(cat, station, cats):
     """Shops the page can draw: a location within NEAR_M, mentioned by an AI.
     A shop named under two questions counts once, as in shops() in index.html."""
@@ -122,7 +126,7 @@ def main():
         for c, shops in p["groups"]:
             items = "".join(f"<li>{e(s['name'])} <span>{s['dist_m'][p['station']]:,}m · AI 6개 중 {s['models_agreeing']}개</span></li>"
                             for s in shops)
-            lost = sorted((s for s in c["shops"] if not s["lat"] and s["mentions_4w"] > 2), key=lambda s: -s["mentions_4w"])[:3]
+            lost = sorted((s for s in c["shops"] if not s["lat"] and s["mentions_4w"] > 2 and s["name"] not in NOT_SHOPS), key=lambda s: -s["mentions_4w"])[:3]
             lost = f'<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: {e(", ".join(s["name"] for s in lost))}</p>\n' if lost else ""
             blocks.append(f'<h3>{e(c["label"])}</h3>\n<ul>{items}</ul>\n' + lost +
                           f'<a href="{e(c["genrank_url"])}" target="_blank" rel="noopener">GenRank에서 ‘{e(c["question"])}’ 보기</a>')
