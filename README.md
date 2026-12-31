@@ -21,7 +21,8 @@ you a course you can actually walk:
    in the last 4 weeks, one sentence an AI wrote about it and how often it was
    mentioned. If an answer says the shop closes on a day or needs booking, the ticket says
    so (AI 답변 기준). "AI 답변 원문" shows each AI's passage and the pages that answer cited.
-3. Keep it, or draw again. A shop that went by does not come back. Any step can be
+3. Keep it, or draw again. A shop that went by does not come back, unless you have seen them all and choose to
+   shuffle them back in. Any step can be
    skipped, and you can stop after any ticket. Shops an AI gave a reason for come out before those only named. With a time set, only shops that still fit it come out, and the page asks
    whether you want one more when time is left.
 4. Get a course of 1 to 4 places on one ticket, with a rough total time, Kakao Map
