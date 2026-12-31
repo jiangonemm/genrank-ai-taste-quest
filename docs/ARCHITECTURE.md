@@ -106,13 +106,7 @@ booking as an AI answer states them).
 - GenRank has no coordinates, addresses, opening hours, or prices. Opening
   status is never promised; map links let users verify. Distances appear
   only for shops with a location. Each is from the stop before it, estimated from the
-  straight line (× 1.3) and marked 약 (about) on screen. Walking time via TMAP is
-  planned but needs a provisioned TMAP app key; the fallback shipped first.
-  TMAP terms constraint: TMAP results must not be stored, and stored results
-  may not be used beyond 24 hours — walking times must never be cached into
-  the weekly static snapshot; they must be computed live per session. If a
-  TMAP call fails, the UI may show only a walking-time estimate, labelled
-  as an estimate (추정).
+  straight line (× 1.3) and marked 약 (about) on screen. No route service is used.
 - Region granularity is district (for example 마포구), so some cards are farther than
   a walk when the near pool is thin; the UI discloses pool size and scope.
 - 427 shops have a location: 134 near 망원역 and 공덕역, 103 near 성수역, 103 near 신촌역,
@@ -127,10 +121,10 @@ booking as an AI answer states them).
 | Check | Method | Expected |
 |---|---|---|
 | Snapshot loads | local HTTP server + fetch | 200, JSON parses |
-| First screen playable | load page | empty slot, red button enabled |
+| First screen playable | load page | empty slot, orange button enabled |
 | Station change | station sign | asks first if tickets are kept; a slow load can be cancelled |
 | Time change | time keys | tickets stay if they fit, otherwise it asks |
-| One ticket at a time | red button | one shop; a double tap draws one |
+| One ticket at a time | orange button | one shop; a double tap draws one |
 | Course | keep eat, cafe, go | course ticket + copy button |
 | Change one place | 한 곳만 바꾸기 | only that place changes |
 | Refresh / back | on every screen | same tickets, same screen |

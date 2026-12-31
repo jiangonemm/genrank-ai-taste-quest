@@ -13,7 +13,7 @@ you a course you can actually walk:
 
 1. Pick a station (망원역 Mangwon, 공덕역 Gongdeok, 성수역 Seongsu, 신촌역 Sinchon or
    강남역 Gangnam). If you like, say how long you have: 3 hours or half a day.
-2. Press the red button. One ticket comes out at a time: a place to eat, then a cafe,
+2. Press the orange button. One ticket comes out at a time: a place to eat, then a cafe,
    then somewhere to go (florist, gym, hair salon, massage/spa or pilates/yoga).
    A place to eat says what it serves (족발, 돈가스, 라멘), read from the AI answers, the
    shop's name or the public shop file (`data/food-types.json`).
@@ -83,11 +83,8 @@ Every refresh applies the saved locations, and `--coords-only` applies them with
 GenRank key. To match all shops again, download the file from
 [data.go.kr](https://www.data.go.kr/data/15083033/fileData.do) and add
 `--places=서울.csv`. Shops without a location show no distance — distances are never
-invented. Walking time (TMAP) is planned; until a TMAP key is provisioned,
-the site shows a rough distance and walking time for each leg, always from the stop
-before it (straight line × 1.3, 67 m a minute, marked 약), and map links everywhere. Per TMAP terms, TMAP results are never stored in
-the weekly snapshot (no use beyond 24 hours); walking times will be
-computed live, and on TMAP failure only a labelled estimate is shown.
+invented. The site shows a rough distance and walking time for each leg, always from the
+stop before it (straight line × 1.3, 67 m a minute, marked 약), and map links everywhere.
 
 ### What the AIs said
 
