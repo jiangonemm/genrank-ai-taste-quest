@@ -348,7 +348,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
 
   <footer>
     <p id="source">출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a></p>
-    <p>‘AI 2/6’은 최근 4주 동안 AI 6개(ChatGPT·Claude·Gemini·Google AI Overviews·Naver AI Briefing·Naver AI Tab) 중 2개가 언급했다는 뜻이에요.</p>
+    <p>‘AI 2/6’은 최근 4주 동안 AI 6개(ChatGPT·Claude·Gemini·Google AI Overviews·Naver AI Briefing·Naver AI Tab) 중 2개가 언급했다는 뜻이에요. 여러 AI가 언급한 가게일수록 잘 나와요.</p>
     <p>위치를 확인한 가게만 나와요. 거리와 걷는 시간은 직선거리로, 머무는 시간은 가게 종류별로 어림잡았어요. 위치 출처: 소상공인시장진흥공단 상가(상권)정보(2026년 9월 30일)</p>
   </footer>
 </main>
@@ -405,6 +405,9 @@ function shops(){
     if(!list.some(o=>o.leaf===s.leaf&&plain(o)===plain(s)&&haversineM(o,s)<50)) list.push(s);
   shops.of=DATA; return shops.list=list;
 }
+// Closed today by the AI answers ("월요일 휴무", "월·화요일 휴무", "주말 휴무"), on Seoul's calendar. Such a shop does not come out today.
+const today=()=>'일월화수목금토'[new Date(Date.now()+9*36e5).getUTCDay()];
+const closed=(s,d=today())=>{ const m=/([월화수목금토일·]+)요일 휴무|주말 휴무/.exec(s.note||''); return !!m&&(m[1]||'토일').includes(d); };
 // The course so far, in walking order. `extra` puts other tickets in their slots, to try them out.
 const course=(extra={})=>SLOTS.map(k=>k in extra?extra[k]:got[k]).filter(Boolean);
 // Straight-line metres from the station through every place
@@ -429,18 +432,20 @@ function fits(slot,s){
   const max=hours*60, sel=course({[slot]:s}); if(minutes(sel)>max) return false;
   const later=SLOTS.filter(k=>k!==slot&&!got[k]&&!skipped.has(kindOf(k))).map(kindOf);
   if(sel.length>1||!later.length) return true;
-  return shops().some(o=>o.id!==s.id&&isNear(o)&&later.includes(kind(o))&&!(kind(o)==='go'&&o.leaf===s.leaf)&&minutes([s,o])<=max);
+  return shops().some(o=>o.id!==s.id&&isNear(o)&&!closed(o)&&later.includes(kind(o))&&!(kind(o)==='go'&&o.leaf===s.leaf)&&minutes([s,o])<=max);
 }
 // What can come out for a slot. A shop that went by stays out, and the two places to go are of different kinds.
 function candidates(slot,{all=wide.has(kindOf(slot)),again=false}={}){
   const k=kindOf(slot), other=got[slot==='go'?'go2':'go'], used=new Set([...course(),drawn[slot]].filter(Boolean).map(s=>s.id));
-  return shops().filter(s=>kind(s)===k&&(all||isNear(s))&&!used.has(s.id)&&(again||!passed.has(s.id))
+  return shops().filter(s=>kind(s)===k&&!closed(s)&&(all||isNear(s))&&!used.has(s.id)&&(again||!passed.has(s.id))
     &&!(k==='go'&&other&&other.leaf===s.leaf)&&fits(slot,s)&&(all||!isExtra(slot)||adds(slot,s)<=DETOUR_M)); // an optional stop is never worth a long walk
 }
 const adds=(slot,s)=>metres(course({[slot]:s}))-metres(course({[slot]:null}));
 // Random among the shops on the way: those that add the least walking to the course.
-// Shops an AI gave a reason for come before the ones that were only named.
-const told=s=>(s.quotes||[]).some(q=>q.line);
+// Shops that several AIs named, or one AI gave a reason for, come before those a single AI only named.
+const told=s=>s.models_agreeing>1||(s.quotes||[]).some(q=>q.line);
+// Among the shops that can come out, one named by 4 AIs is 4 times as likely as one named by a single AI.
+const byAIs=list=>{ let r=Math.random()*list.reduce((t,s)=>t+s.models_agreeing,0); return list.find(s=>(r-=s.models_agreeing)<0)||list[list.length-1]; };
 function pick(slot,cands){
   const add=new Map(cands.map(s=>[s,adds(slot,s)])), any=a=>a[Math.random()*a.length|0];
   const reach=list=>Math.max(DETOUR_M,Math.min(...list.map(s=>add.get(s)))+200), within=(list,m)=>list.filter(s=>add.get(s)<=m);
@@ -451,7 +456,7 @@ function pick(slot,cands){
   }
   if(from.some(told)) from=from.filter(told);
   const by=from.map(s=>add.get(s)).sort((a,b)=>a-b);
-  return any(within(from,Math.max(by[Math.min(4,by.length-1)],by[0]+200)));
+  return byAIs(within(from,Math.max(by[Math.min(4,by.length-1)],by[0]+200)));
 }
 // The slot to draw next, or null when the course is complete. Without a time, eat + cafe + one place is complete.
 function next(){
@@ -598,6 +603,7 @@ function restore(){
     const back=m=>Object.fromEntries(Object.entries(m).map(([k,id])=>{ const s=shops().find(s=>s.id===id); if(!s||!SLOTS.includes(k)||kind(s)!==kindOf(k)) throw 0; return [k,s]; }));
     const g=back(o.got), d=back(o.drawn), sets=[o.skipped,o.passed,o.wide].map(a=>new Set(a));
     got=g; drawn=d; [skipped,passed,wide]=sets; count=+o.count||0; swap=g[o.swap]?o.swap:null; fromDone=!!o.fromDone; hours=FREE[o.hours]?o.hours:0;
+    for(const k of Object.keys(drawn)) if(closed(drawn[k])){ delete drawn[k]; if(swap===k){ swap=null; fromDone=false; } } // drawn on another day, closed today
     return true;
   }catch(e){ return false; }
 }
