@@ -131,14 +131,16 @@ python3 -m http.server 8000
 
 Per contest rules:
 
-- **Muse**: first version of the fetch script, game logic and UI.
+- **Muse**: first version of the fetch script, game logic and UI; the demo video's
+  narration voice.
 - **Claude Code**: the current ticket-machine UI, the quotes, weekly counts and closing-day notes
   (`scripts/evidence.py`), matching shop locations, changes to the draw rules, bug fixes,
-  tests, and drafts of the text on the pages.
-- **GPT**: discussion of the idea.
+  tests, drafts of the text on the pages, and the demo video's editing and background music.
+- **GPT**: discussion of the idea and review of the demo video script.
+- **ElevenLabs**: sound effects in the demo video.
 
-The team chose the theme, the draw rules and the visual direction, and reviewed
-the data choices.
+The team made the UI mockup, chose the theme, the draw rules and the visual
+direction, and reviewed the data choices.
 
 Source: GenRank.com
 
