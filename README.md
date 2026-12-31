@@ -14,7 +14,7 @@ you a course you can actually walk:
 1. Pick a station (망원역 Mangwon, 공덕역 Gongdeok, 성수역 Seongsu, 신촌역 Sinchon or
    강남역 Gangnam). If you like, say how long you have: 3 hours or half a day.
 2. Press the orange button. One ticket comes out at a time: a place to eat, then a cafe,
-   then somewhere to go (florist, gym, hair salon, massage/spa or pilates/yoga).
+   then somewhere to go (florist, hair salon or massage/spa).
    A place to eat says what it serves (족발, 돈가스, 라멘), read from the AI answers, the
    shop's name or the public shop file (`data/food-types.json`).
    Each ticket shows how many of the 6 AI surfaces GenRank measures mentioned the shop
@@ -67,13 +67,12 @@ GenRank API paths used (base `https://www.genrank.com/api/v2`):
 | `GET /questions/{leaf}--{district}/results?language=ko` | shops, mentions per AI over 4 weeks, the answers and the pages they cite |
 | the same path with `&week=YYYY-MM-DD` | weekly counts and quotes for earlier weeks |
 
-Seven leaves (`places-dining`, `places-cafes`, `services-events-florists`,
-`services-fitness-gyms`, `services-beauty-hair`, `services-beauty-spa`,
-`services-fitness-yoga`) in four districts (`seoul-mapo`, `seoul-seongdong`,
+Five leaves (`places-dining`, `places-cafes`, `services-events-florists`,
+`services-beauty-hair`, `services-beauty-spa`) in four districts (`seoul-mapo`, `seoul-seongdong`,
 `seoul-seodaemun`, `seoul-gangnam`).
 
 The key is read only from the environment and never written to disk or
-committed. Shop locations come from `data/verified-coords.json`: 423 shops
+committed. Shop locations come from `data/verified-coords.json`: 361 shops
 within 1.2 km of the five stations, matched by name to one public file,
 소상공인시장진흥공단 상가(상권)정보 (2026-09-30). No map service is used to find or check
 them. A shop gets a location only when the file has exactly one address in the district
@@ -145,7 +144,7 @@ Source: GenRank.com
 
 A pocket ticket machine. Brushed steel is the page, a dot-matrix sign shows the
 station, and tickets slide out of the slot one at a time. Ticket
-color means category (one color per category, seven in total); orange means "press
+color means category (one color per category, five in total); orange means "press
 this", and a black check means "kept". The kept tickets become one course ticket
 stamped with the measurement week. Its map is a sketch (약도), not to scale: the stops keep
 their rough direction from each other, and each stretch says how far it is from the stop

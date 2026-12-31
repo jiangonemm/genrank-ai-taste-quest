@@ -13,8 +13,7 @@ SOURCE_URL = "https://www.data.go.kr/data/15083033/fileData.do"
 KEEP_M = 1200  # farther shops are never drawn as near ones
 MIN_NAME = 3
 # The AI answers give another address for these than the public file does
-SKIP = {"0387576a-b8a5-4790-bcaf-646c4aad80d3": "에덴화원",
-        "3c0aa8d1-f908-44a9-ab85-c2087f7b0cef": "필라테스이즘 (강남구청점)"}
+SKIP = {"0387576a-b8a5-4790-bcaf-646c4aad80d3": "에덴화원"}
 # GenRank asks about 마포, 성수, 신촌 and 강남; these are the 구 their shops are in
 DISTRICTS = {
     "seoul-mapo": ("마포구",),
@@ -27,10 +26,8 @@ TRADES = {
     "맛집": lambda r: r[BIG] == "음식",
     "카페": lambda r: r[BIG] == "음식" or "제과" in r[SMALL],
     "꽃집": lambda r: "식물" in r[MID] or "꽃" in r[SMALL],
-    "헬스장": lambda r: r[BIG] in ("예술·스포츠", "교육"),
     "미용실": lambda r: "미용" in r[MID],
     "마사지·스파": lambda r: r[BIG] in ("수리·개인", "보건의료"),
-    "필라테스·요가": lambda r: r[BIG] in ("예술·스포츠", "교육"),
 }
 
 

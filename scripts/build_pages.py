@@ -75,7 +75,7 @@ def finding(districts):
     said = ("AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요." if not n else f"AI 6개가 다 같이 꼽은 맛집은 {n}곳뿐이에요.")
     where = "·".join(d["region_label"] for d in districts)
     return (f'<p class="slotnote fine"><b>{said} <i class="nb">그럼, 뽑아.</i></b>'
-            f'최근 4주 {where} 맛집 이름 {total}개 기준<br><span class="nb">품질 순위는 아니에요.</span> 출처: GenRank.com</p>')
+            f'{where} 맛집 답변에 나온 이름 {total}개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>')
 
 
 def main():
