@@ -28,6 +28,10 @@ you a course you can actually walk:
 4. Get a course of 1 to 4 places on one ticket, with a rough total time, Kakao Map
    walking directions and a copyable summary with a link back. Any one place can be changed later.
    On a phone the copy button is 공유하기 and opens the phone's share sheet with the same text.
+   The text ends with a link that opens this same ticket (`?t=` + measuring week + the first 8
+   characters of each shop id). Whoever opens it sees the ticket and a 나도 뽑기 button; their own
+   course in that tab is left alone. A link from another week, or one that no longer matches
+   the shops, opens the station page with a line saying the ticket cannot be shown.
    The ticket links each category on it to its GenRank page, and a line under it offers the
    other four stations.
 
@@ -116,6 +120,9 @@ and then run:
 ```bash
 python3 scripts/build_pages.py
 ```
+
+Each station page also states, above its shop list, how many of those shops three or more AIs
+named.
 
 The line on the first screen about places all six AIs named, and the evidence that opens
 under it (근거 보기: names per dining question, the most AIs that named one place, the
