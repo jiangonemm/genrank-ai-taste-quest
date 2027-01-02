@@ -758,7 +758,7 @@ function openShared(t){
   const g={};
   for(const part of parts){
     const k=SLOTS.find(k=>LETTER[k]===part[0]), hit=shops().filter(s=>s.id.startsWith(part.slice(1)));
-    if(!k||k in g||part.length!==9||hit.length!==1||kind(hit[0])!==kindOf(k)) return false;
+    if(!k||k in g||part.length!==9||hit.length!==1||kind(hit[0])!==kindOf(k)||Object.values(g).includes(hit[0])) return false; // one shop, one stop
     g[k]=hit[0];
   }
   if(g.go2&&!g.go) return false;
@@ -811,8 +811,8 @@ load(station).then(d=>{
   DATA=d;
   renderControls();
   const shared=new URLSearchParams(location.search).get('t');
-  if(shared&&openShared(shared)){ renderControls(); history.replaceState({p:'done'},''); show('done',false); return; }
-  if(shared){ $('#stale').hidden=false; history.replaceState(history.state,'',pageUrl()); }
+  if(shared!==null&&openShared(shared)){ renderControls(); history.replaceState({p:'done'},''); show('done',false); return; }
+  if(shared!==null){ $('#stale').hidden=false; history.replaceState(history.state,'',pageUrl()); }
   if(restore()){ renderControls(); render(); show(history.state.p,false); }
   else { reset(); try{ const h=+sessionStorage.getItem('first-course:hours'); hours=FREE[h]?h:0; }catch(e){} renderControls(); history.replaceState({p:'slot'},''); render(); }
 }).catch(e=>{
