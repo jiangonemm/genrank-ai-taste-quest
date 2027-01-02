@@ -44,7 +44,7 @@ class Questions(unittest.TestCase):
             self.assertEqual(one(r"<h1>(.*?)</h1>", page), c["question"])
             top = max(s["models_agreeing"] for s in shops)
             fact = one(r'class="fact">(.*?)</p>', page)
-            self.assertIn("AI 6개가 모두 언급한" if top == 6 else f"6개 중 많아야 {top}개예요", fact)
+            self.assertIn("최근 4주 동안 AI 6개가 저마다 한 번 이상 언급한" if top == 6 else f"최근 4주 동안 이 목록의 한 이름을 언급한 AI는 6개 중 많아야 {top}개예요", fact)
             self.assertEqual(sorted(one(r'class="most">(.*?)</p>', page).split(", ")), sorted(s["name"] for s in shops if s["models_agreeing"] == top), slug)
             n = c["entities_total"]
             self.assertIn(f"이름 {n}개 중 {len(shops)}개<br>" if n > len(shops) else f"이름 {len(shops)}개<br>", page)

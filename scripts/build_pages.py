@@ -145,8 +145,8 @@ def question_pages(districts, e):
             return f'{d["stations"][near]["name"]} {s["dist_m"][near]:,}m'
         items = "\n".join(f'<li><b>{e(s["name"])}</b><span>AI {s["models_agreeing"]}/{ais} · {s["mentions_4w"]}번 언급 · {e(where(s))}</span></li>' for s in rows)
         span = f"답변에 나온 이름 {total}개 중 {len(rows)}개" if total > len(rows) else f"답변에 나온 이름 {len(rows)}개"
-        fact = (f"이 목록에는 AI {ais}개가 모두 언급한 이름이 있어요." if top == ais
-                else f"이 목록에서 한 이름을 같이 언급한 AI는 {ais}개 중 많아야 {top}개예요.")
+        fact = (f"최근 {len(c['weeks'])}주 동안 AI {ais}개가 저마다 한 번 이상 언급한 이름이 있어요." if top == ais
+                else f"최근 {len(c['weeks'])}주 동안 이 목록의 한 이름을 언급한 AI는 {ais}개 중 많아야 {top}개예요.")
         draw = "".join(f'<a href="../../{k}/">{e(st["name"])}에서 뽑기</a>' for k, st in d["stations"].items())
         write(f'q/{q["slug"]}/', f'{c["question"]} — AI {ais}개의 답',
               f'‘{c["question"]}’에 AI {ais}개가 4주 동안 언급한 {c["label"]} 이름 {len(rows)}개. AI 수, 언급 횟수, 역에서의 거리까지. 출처: GenRank.com',

@@ -594,6 +594,7 @@ function restore(){
     const back=m=>Object.fromEntries(Object.entries(m).map(([k,id])=>{ const s=shops().find(s=>s.id===id); if(!s||!SLOTS.includes(k)||kind(s)!==kindOf(k)) throw 0; return [k,s]; }));
     const g=back(o.got), d=back(o.drawn), sets=[o.skipped,o.passed,o.wide].map(a=>new Set(a));
     got=g; drawn=d; [skipped,passed,wide]=sets; count=+o.count||0; swap=g[o.swap]?o.swap:null; fromDone=!!o.fromDone; hours=FREE[o.hours]?o.hours:0;
+    if(hours&&minutes(course())>hours*60) hours=0; // kept from before the walk back was counted: keep the shops, drop the promise
     return true;
   }catch(e){ return false; }
 }
