@@ -35,7 +35,7 @@ you a course you can actually walk:
    shuffle them back in. Any step can be
    skipped, and you can stop after any ticket. Shops an AI gave a reason for come out before those only named. With a time set, only shops that still fit it come out, and the page asks
    whether you want one more when time is left.
-4. Get a course of 1 to 4 places on one ticket, with a rough total time, Kakao Map
+4. Get a course of 1 to 4 places on one ticket, with a rough total time (the walk back to the station included), Kakao Map
    walking directions and a copyable summary with a link back. Any one place can be changed later.
    On a phone the copy button is 공유하기 and opens the phone's share sheet with the same text.
    The text ends with a link that opens this same ticket (`?t=` + measuring week + the first 8
@@ -117,6 +117,7 @@ GENRANK_API_KEY=grk_... python3 scripts/fetch_data.py --evidence-only
 python3 scripts/test_evidence.py   # tests, no key needed
 python3 scripts/test_stations.py   # every station has enough located shops of each kind
 python3 scripts/test_locate.py     # the location matching rules
+python3 scripts/test_questions.py  # question pages match data/, every link lands
 ```
 
 ## Pages
@@ -124,11 +125,18 @@ python3 scripts/test_locate.py     # the location matching rules
 Each station has its own address, title, description, preview image
 and shop list in the HTML: `/mangwon/`, `/gongdeok/`, `/seongsu/`,
 `/sinchon/`, `/gangnam/`. The older `care/` addresses forward to the station page.
-All of them are generated from `index.html`, so edit only that file
-and then run:
+All of them are generated from `index.html`.
+
+Each of the 20 GenRank questions (4 districts × 5 kinds) has its own address too, `/q/<GenRank
+slug>/`, and `/q/` lists them. A question page shows the most AIs that named one place and
+which places, then every name the snapshot keeps: how many AIs, how often in 4 weeks, and
+the nearest station, or 위치 미확인. Booking and map apps are left out. These pages need no
+JavaScript; their template is in `scripts/build_pages.py`.
+
+After editing `index.html` or the template, run:
 
 ```bash
-python3 scripts/build_pages.py
+python3 scripts/build_pages.py   # station pages, q/ question pages and sitemap.xml
 ```
 
 Each station page also states, above its shop list, how many of those shops three or more AIs
