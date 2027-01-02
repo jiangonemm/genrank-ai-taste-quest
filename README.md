@@ -5,6 +5,16 @@ first walk around an unfamiliar station neighborhood in Seoul.
 
 **Live site:** https://jiangonemm.github.io/genrank-ai-taste-quest/
 
+## 한눈에 보기
+
+- **무엇인가요** · 처음 내린 서울 지하철역에서 시간이 빌 때, 역을 고르고 티켓을 한 장씩 뽑아 걸어서 갈 코스(맛집 → 카페 → 갈 곳)를 만드는 웹 게임이에요.
+- **GenRank 데이터를 어떻게 쓰나요** · GenRank.com API에서 최근 4주 AI 답변을 가져와, 가게마다 AI 6개 중 몇 개가 언급했는지와 AI가 쓴 추천 이유를 티켓에 그대로 보여 줘요. 여기에 공공 상가 정보로 위치를 확인해, 역에서 직선 1km 안에 있는 가게만 뽑혀요.
+- **데이터에서 찾은 사실** · 네 지역 맛집 답변에 나온 이름은 465개(113+105+95+152)인데, AI 6개가 모두 꼽은 곳은 없었어요(지역별 최고 4·5·3·3개). 측정 주 2026-12-06 ~ 2026-12-27.
+- **직접 확인하기** · 첫 화면의 ‘근거 보기’를 펼치면 지역별 숫자와 GenRank 원문 링크가 나와요. 저장소에서는 `data/{snapshot,seongdong,seodaemun,gangnam}.json`의 `places-dining` 항목과 `scripts/build_pages.py`의 `finding()`으로 같은 숫자를 다시 셀 수 있어요.
+- **실행** · 저장소 루트에서 `python3 -m http.server 8000`을 실행하고 `http://localhost:8000/`을 열면 돼요. 저장된 데이터로 동작해서 API 키가 필요 없어요.
+- **AI 도구** · Muse, Claude Code, GPT, Codex, ElevenLabs. 무엇에 썼는지는 아래 [AI tools disclosure](#ai-tools-disclosure)에 있어요.
+- 출처: GenRank.com
+
 ## Concept
 
 You just moved, or you got off at a station you have never visited. Search
@@ -148,6 +158,8 @@ Per contest rules:
   (`scripts/evidence.py`), matching shop locations, changes to the draw rules, bug fixes,
   tests, drafts of the text on the pages, and the demo video's editing and background music.
 - **GPT**: discussion of the idea and review of the demo video script.
+- **Codex**: independent review of changes before they were proposed (it checks the
+  stated pass conditions and reports what fails); it does not write the product code.
 - **ElevenLabs**: sound effects in the demo video.
 
 The team made the UI mockup, chose the theme, the draw rules and the visual
