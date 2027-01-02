@@ -694,9 +694,15 @@ function renderRoute(){
   $('#else').innerHTML='<span>다른 역에서도 뽑기</span>'+Object.keys(PLACES).filter(k=>k!==station).map(k=>`<a href="${ROOT+k}/">${esc(PLACES[k].name)}</a>`).join('');
   copyValue=`${title} (모두 ${about}, 걷는 시간 포함)\n${sel.map((s,i)=>`${i+1}. [${s.food||s.cat}] ${s.name} — ${i?'앞 가게':'역'}에서 약 ${metresText(legMetres(sel,s))}(도보 ${onFoot(sel,s)}분), 머물기 ${MIN[s.leaf]}분, AI 6개 중 ${s.models_agreeing}개 언급${s.note?`\n   ${s.note} (AI 답변 기준)`:''}\n   지도: ${mapUrl(s)}`).join('\n')}\n\n걸리는 시간은 어림값이에요. 가기 전에 영업시간과 예약을 확인해 주세요.\n측정 주 ${weeks} · 출처: GenRank.com\n나도 뽑기: ${pageUrl()}`;
 }
+// A phone opens its own share sheet (KakaoTalk, messages) with the same text; elsewhere the button copies it.
+const CAN_SHARE=!!navigator.share&&matchMedia('(pointer:coarse)').matches, COPY_LABEL=CAN_SHARE?'공유하기':'코스 복사';
+$('#copyBtn').querySelector('span').textContent=COPY_LABEL;
+if(CAN_SHARE) $('#copyBtn').querySelector('path').setAttribute('d','M10 13V3M6 7l4-4 4 4M4 11v6h12v-6');
 $('#copyBtn').onclick=function(){
   const t=this.querySelector('span');
-  copyText(copyValue).then(ok=>{t.textContent=ok?'복사했어요':'복사 실패';clearTimeout(this.t);this.t=setTimeout(()=>t.textContent='코스 복사',2000);});
+  const copy=()=>copyText(copyValue).then(ok=>{t.textContent=ok?'복사했어요':'복사 실패';clearTimeout(this.t);this.t=setTimeout(()=>t.textContent=COPY_LABEL,2000);});
+  if(CAN_SHARE) navigator.share({text:copyValue}).catch(e=>{ if(!e||e.name!=='AbortError') copy(); }); // closing the sheet is not a failure
+  else copy();
 };
 // Kakao Map walking directions through all the stops. Needs a location for every shop;
 // otherwise offer the shops one by one.

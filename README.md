@@ -27,6 +27,7 @@ you a course you can actually walk:
    whether you want one more when time is left.
 4. Get a course of 1 to 4 places on one ticket, with a rough total time, Kakao Map
    walking directions and a copyable summary with a link back. Any one place can be changed later.
+   On a phone the copy button is 공유하기 and opens the phone's share sheet with the same text.
    The ticket links each category on it to its GenRank page, and a line under it offers the
    other four stations.
 
