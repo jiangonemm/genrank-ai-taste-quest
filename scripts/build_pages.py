@@ -83,8 +83,8 @@ def finding(districts):
     return (f'<p class="slotnote fine"><b>{said} <i class="nb">그럼, 뽑아.</i></b>'
             f'{where} 맛집 답변에 나온 이름 {total}개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>\n'
             f'<details class="proof"><summary>근거 보기</summary><ul>{"".join(rows)}</ul>'
-            f'<p>‘최고’는 한 가게를 언급한 AI가 가장 많았을 때의 수예요. 많이 언급된 가게부터 {"·".join(kept)}곳을 확인했어요. '
-            f'나머지 이름은 4주 동안 언급이 {ais}번보다 적어서 AI {ais}개가 모두 꼽았을 수 없어요. '
+            f'<p>‘최고’는 한 가게를 언급한 AI가 최대 몇 개였는지를 보여 줘요. 많이 언급된 가게부터 {"·".join(kept)}곳을 확인했어요. '
+            f'나머지 가게는 4주 동안 {ais - 1}번 이하로 언급됐어요. 그래서 AI {ais}개가 모두 언급한 가게는 없어요. '
             f'<span class="nb">측정 주 {min(weeks)} ~ {max(weeks)}</span></p></details>')
 
 
@@ -137,7 +137,7 @@ def main():
             items = "".join(f"<li>{e(s['name'])} <span>{s['dist_m'][p['station']]:,}m · AI 6개 중 {s['models_agreeing']}개</span></li>"
                             for s in shops)
             lost = sorted((s for s in c["shops"] if not s["lat"] and s["mentions_4w"] > 2 and s["name"] not in NOT_SHOPS), key=lambda s: -s["mentions_4w"])[:3]
-            lost = f'<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: {e(", ".join(s["name"] for s in lost))}</p>\n' if lost else ""
+            lost = f'<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에서 빠진 가게: {e(", ".join(s["name"] for s in lost))}</p>\n' if lost else ""
             blocks.append(f'<h3>{e(c["label"])}</h3>\n<ul>{items}</ul>\n' + lost +
                           f'<a href="{e(c["genrank_url"])}" target="_blank" rel="noopener">GenRank에서 ‘{e(c["question"])}’ 보기</a>')
         # One fact of this station's own, countable in the list below it.
