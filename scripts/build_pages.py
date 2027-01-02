@@ -140,8 +140,13 @@ def main():
             lost = f'<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: {e(", ".join(s["name"] for s in lost))}</p>\n' if lost else ""
             blocks.append(f'<h3>{e(c["label"])}</h3>\n<ul>{items}</ul>\n' + lost +
                           f'<a href="{e(c["genrank_url"])}" target="_blank" rel="noopener">GenRank에서 ‘{e(c["question"])}’ 보기</a>')
+        # One fact of this station's own, countable in the list below it.
+        three = sum(s["models_agreeing"] >= 3 for _, shops in p["groups"] for s in shops)
+        fact = (f'이 {p["count"]}곳 가운데 AI 셋 이상이 같이 언급한 가게는 '
+                + (f'{three}곳이에요.' if three else '한 곳도 없어요.'))
         near = (f'<section class="near" id="near"><h2>{e(p["name"])} 근처, AI가 언급한 가게</h2>\n'
-                f'<p>역에서 직선 1km 안에 있고 위치를 확인한 가게예요. <span class="nb">측정 주 {p["weeks"]}</span></p>\n'
+                f'<p>역에서 직선 1km 안에 있고 위치를 확인한 가게 {p["count"]}곳이에요. <span class="nb">측정 주 {p["weeks"]}</span></p>\n'
+                f'<p class="lead">{fact}</p>\n'
                 f'<details><summary>{p["count"]}곳 모두 보기</summary>\n' + "\n".join(blocks) + "\n</details>\n"
                 + links(root, p) + "\n</section>")
         doc = put(home, "page:head", head(p["title"], p["desc"], p["path"], p["path"].strip("/").replace("/", "-")))
