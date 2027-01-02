@@ -66,16 +66,26 @@ def finding(districts):
     a shop every AI named has at least as many mentions as there are AIs.
     The total counts names, not shops: AIs write some shops in two ways."""
     n = total = 0
+    rows, kept, weeks = [], [], set()
     for d in districts:
         cat = next(c for c in d["categories"] if c["leaf"] == "places-dining")
         ais, by = len(d["panel"]), sorted((s["mentions_4w"] for s in cat["shops"]), reverse=True)
         assert cat["entities_total"] <= len(by) or by[29] < ais, "a shop left out could be named by every AI"
         n += sum(s["models_agreeing"] == ais for s in cat["shops"])
         total += cat["entities_total"]
+        top = max(s["models_agreeing"] for s in cat["shops"])
+        rows.append(f'<li><a href="{html.escape(cat["genrank_url"])}" target="_blank" rel="noopener">{html.escape(cat["question"])}</a>'
+                    f'<span>이름 {cat["entities_total"]}개 · 최고 AI {top}/{ais}</span></li>')
+        kept.append(str(len(cat["shops"])))
+        weeks.update(cat["weeks"])
     said = ("AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요." if not n else f"AI 6개가 다 같이 꼽은 맛집은 {n}곳뿐이에요.")
     where = "·".join(d["region_label"] for d in districts)
     return (f'<p class="slotnote fine"><b>{said} <i class="nb">그럼, 뽑아.</i></b>'
-            f'{where} 맛집 답변에 나온 이름 {total}개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>')
+            f'{where} 맛집 답변에 나온 이름 {total}개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>\n'
+            f'<details class="proof"><summary>근거 보기</summary><ul>{"".join(rows)}</ul>'
+            f'<p>‘최고’는 한 가게를 언급한 AI가 가장 많았을 때의 수예요. 많이 언급된 가게부터 {"·".join(kept)}곳을 확인했어요. '
+            f'나머지 이름은 4주 동안 언급이 {ais}번보다 적어서 AI {ais}개가 모두 꼽았을 수 없어요. '
+            f'<span class="nb">측정 주 {min(weeks)} ~ {max(weeks)}</span></p></details>')
 
 
 def main():

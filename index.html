@@ -98,6 +98,7 @@ h1{font-size:clamp(36px,11vw,44px);line-height:1.04}
 .pull>span:last-child{display:flex;align-items:center;gap:5px;justify-self:end;white-space:nowrap;font-size:16px;font-weight:900;letter-spacing:-.04em;padding:8px 0 8px 10px;border-left:1.5px solid #7d858a}
 .pull.w>span:last-child{font-size:15px;gap:2px;padding-left:7px}
 .pull:disabled{cursor:default;opacity:.55}
+.proof{text-align:center;font-size:12.5px;line-height:1.5;color:var(--sub)}.proof summary{display:inline-flex;align-items:center;min-height:40px;color:var(--ink);font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer;list-style:none}.proof summary::-webkit-details-marker{display:none}.proof ul{list-style:none;padding:0;text-align:left}.proof li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #b4babe}.proof li span{flex:none}.proof a{color:var(--ink);font-weight:800}.proof p{margin:8px 0 4px;text-align:left}
 .slotnote{text-align:center;margin-top:14px}.slotnote b{display:block;margin-bottom:5px;font-size:14.5px;font-weight:800;line-height:1.4;letter-spacing:-.03em;color:var(--ink)}.app.timed .slotnote b i{display:none}.slotnote i{font-style:normal}
 
 /* 표 */
@@ -294,6 +295,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
       <button class="pull" id="pull" disabled><span class="knob" aria-hidden="true"></span><span><span id="pullText">티켓 뽑기</span><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span></button>
       <!-- page:fact -->
 <p class="slotnote fine"><b>AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요. <i class="nb">그럼, 뽑아.</i></b>마포·성수·신촌·강남 맛집 답변에 나온 이름 465개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>
+<details class="proof"><summary>근거 보기</summary><ul><li><a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-mapo" target="_blank" rel="noopener">마포 맛집 추천해 줘</a><span>이름 113개 · 최고 AI 4/6</span></li><li><a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-seongdong" target="_blank" rel="noopener">성수 맛집 추천해 줘</a><span>이름 105개 · 최고 AI 5/6</span></li><li><a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-seodaemun" target="_blank" rel="noopener">신촌 맛집 추천해 줘</a><span>이름 95개 · 최고 AI 3/6</span></li><li><a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-gangnam" target="_blank" rel="noopener">강남 맛집 추천해 줘</a><span>이름 152개 · 최고 AI 3/6</span></li></ul><p>‘최고’는 한 가게를 언급한 AI가 가장 많았을 때의 수예요. 많이 언급된 가게부터 60·54·61·56곳을 확인했어요. 나머지 이름은 4주 동안 언급이 6번보다 적어서 AI 6개가 모두 꼽았을 수 없어요. <span class="nb">측정 주 2026-12-06 ~ 2026-12-27</span></p></details>
 <!-- /page:fact -->
     </div>
   </section>
