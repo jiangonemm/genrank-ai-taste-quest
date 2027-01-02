@@ -99,6 +99,7 @@ h1{font-size:clamp(36px,11vw,44px);line-height:1.04}
 .pull>span:last-child{display:flex;align-items:center;gap:5px;justify-self:end;white-space:nowrap;font-size:16px;font-weight:900;letter-spacing:-.04em;padding:8px 0 8px 10px;border-left:1.5px solid #7d858a}
 .pull.w>span:last-child{font-size:15px;gap:2px;padding-left:7px}
 .pull:disabled{cursor:default;opacity:.55}
+.proof{text-align:center;font-size:12.5px;line-height:1.5;color:var(--sub)}.proof summary{display:inline-flex;align-items:center;min-height:40px;color:var(--ink);font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer;list-style:none}.proof summary::-webkit-details-marker{display:none}.proof ul{list-style:none;padding:0;text-align:left}.proof li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #b4babe}.proof li span{flex:none}.proof a{color:var(--ink);font-weight:800}.proof p{margin:8px 0 4px;text-align:left}
 .slotnote{text-align:center;margin-top:14px}.slotnote b{display:block;margin-bottom:5px;font-size:14.5px;font-weight:800;line-height:1.4;letter-spacing:-.03em;color:var(--ink)}.app.timed .slotnote b i{display:none}.slotnote i{font-style:normal}
 
 /* 표 */
@@ -197,6 +198,7 @@ h2:focus{outline:none}
 @media(min-width:360px){.stops div span{white-space:nowrap}}
 .stops.four a{gap:2px 6px;padding:3px 0}.stops.four strong{font-size:13px}.stops.four .s3 strong{font-size:11.5px;-webkit-line-clamp:2}
 .course .cap{margin:7px 14px 12px;font-size:11.5px;color:#5a5346}
+.course .cap a{color:inherit;font-weight:800;text-decoration:underline;text-underline-offset:2px}
 .stub{position:relative;height:132px;padding:18px 16px 0;border-top:0}
 .stub::before{content:"";position:absolute;left:12px;right:12px;top:-2px;height:4px;background:radial-gradient(circle at 2px 2px,#8c8475 0 1.5px,#0000 1.8px) 0 0/8px 4px}
 .stub strong{display:block;font-size:16px;font-weight:900;letter-spacing:-.04em}
@@ -205,6 +207,16 @@ h2:focus{outline:none}
 .stamp{position:absolute;right:12px;top:10px;width:112px;height:112px;transform:rotate(-9deg);color:#d63a22;mix-blend-mode:multiply;animation:stamp .3s .5s cubic-bezier(.3,1.5,.6,1) both}
 @keyframes stamp{from{transform:rotate(-20deg) scale(1.7);opacity:0}}
 .more{display:flex;justify-content:center;gap:24px}
+/* a ticket opened from someone's link: look, open the map, pass it on, or draw your own */
+.guest{display:none}
+.app[data-guest] p.guest{display:block;margin:12px 2px 10px;font-size:14px;font-weight:800}
+.app[data-guest] a.guest{display:flex;margin-top:14px;text-decoration:none}
+.app[data-guest] .more,.app[data-guest] .done .back,.app[data-guest] .machine{display:none}
+@media(min-width:900px){.app[data-guest]:not([data-phase=slot]){display:block;max-width:440px}}
+.stale{margin:14px 2px 0;padding:10px 12px;border-radius:10px;background:#eceae5;font-size:13px;font-weight:700;line-height:1.45}
+.else{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 16px;margin-top:10px;padding-top:6px;border-top:1px solid #b4babe;font-size:14px;color:var(--sub)}
+.else span{flex:0 0 100%;text-align:center;padding-top:10px;font-size:12.5px}
+.else a{padding:10px 0 12px;color:var(--ink);font-weight:800}
 
 dialog{border:0;border-radius:16px;padding:24px 20px 20px;width:min(343px,calc(100vw - 32px));margin:auto;color:var(--ink);background:#eceef0;box-shadow:inset 0 1px 0 #fff,0 0 0 1px #8d9598,0 20px 40px rgba(20,28,34,.4)}
 dialog::backdrop{background:rgba(23,24,26,.5)}
@@ -237,6 +249,7 @@ dialog .btn+.btn{margin-top:12px}
 .say li a{display:block;padding:10px 0;font-size:13px;font-weight:600;line-height:1.4}.say li small{display:block;color:var(--sub)}
 .near{margin:32px 2px 0;font-size:14px;color:var(--sub)}
 .near h2{font-size:20px;color:var(--ink)}
+.near .lead{margin:4px 0;color:var(--ink);font-weight:800}
 .near h3{font-size:15px;color:var(--ink);margin-top:14px}
 .near ul{list-style:none;padding:0}
 .near li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #b4babe;color:var(--ink)}
@@ -260,7 +273,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
  .app footer{grid-column:1/-1}
  .bar{position:static;background:none}
 }
-@media(max-width:359px){.mouth .tk .art{width:46px;height:41px;top:20px}.map{grid-template-columns:1fr}.map>svg{max-width:230px;justify-self:center}.stops{padding-left:0;border-left:0}.app{padding-left:18px;padding-right:18px}.bar{margin-left:-18px;margin-right:-18px;padding-left:16px;padding-right:16px}.stack .t{width:88px}.stack .m{left:164px}.stack .v:nth-of-type(4){left:154px!important}.stack .art{right:26px;width:52px;height:46px;top:16px}.btn.k{font-size:16px}.pull>span:last-child{font-size:14px}.pull.w>span:last-child{font-size:13px;gap:0;padding-left:5px}.pull.w .ic{width:15px}.stub{padding-left:12px}.stub p{font-size:10.5px}.course .en{display:none}.led .now{padding-left:8px}}
+@media(max-width:359px){.mouth .tk .art{width:46px;height:41px;top:20px}.map{grid-template-columns:1fr}.map>svg{max-width:230px;justify-self:center}.stops{padding-left:0;border-left:0}.app{padding-left:18px;padding-right:18px}.bar{margin-left:-18px;margin-right:-18px;padding-left:16px;padding-right:16px}.stack .t{width:88px}.stack .t b,.stack .t.s2 b{font-size:15px}.stack .t.s3 b{font-size:12.5px;line-height:1.15}.stack .m{left:164px}.stack .v:nth-of-type(4){left:154px!important}.stack .art{right:26px;width:52px;height:46px;top:16px}.btn.k{font-size:16px}.pull>span:last-child{font-size:14px}.pull.w>span:last-child{font-size:13px;gap:0;padding-left:5px}.pull.w .ic{width:15px}.stub{padding-left:12px}.stub p{font-size:10.5px}.course .en{display:none}.led .now{padding-left:8px}}
 /* text enlarged a lot on a phone */
 @media(max-width:259px){.title h2{font-size:22px}.stack .t{width:auto;right:12px}.stack .p .art,.stack .p .m,.stack .p .v:nth-of-type(4){display:none}.bar{flex-direction:column;gap:8px;position:static}.bar .btn{flex:none;width:100%}.facts,.acts{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
@@ -287,6 +300,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
       <div class="slot"></div><p class="hint" id="hint">가게를 불러오는 중이에요</p>
 
     </div>
+    <p class="stale" id="stale" role="status" hidden>받은 티켓을 지금은 볼 수 없어요. 측정 주가 바뀌었거나 주소가 잘렸을 수 있어요. 이 역에서 새로 뽑아 보세요.</p>
     <div class="keys" id="hours" role="group" aria-label="비는 시간, 안 골라도 돼요">
       <button class="key" data-h="3" data-k="h-3" aria-pressed="false">3시간만 있어요</button>
       <button class="key" data-h="5" data-k="h-5" aria-pressed="false">반나절 있어요</button>
@@ -295,6 +309,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
       <button class="pull" id="pull" disabled><span class="knob" aria-hidden="true"></span><span><span id="pullText">티켓 뽑기</span><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span></button>
       <!-- page:fact -->
 <p class="slotnote fine"><b>AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요. <i class="nb">그럼, 뽑아.</i></b>마포·성수·신촌·강남 맛집 답변에 나온 이름 465개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>
+<details class="proof"><summary>근거 보기</summary><ul><li><a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-mapo" target="_blank" rel="noopener">마포 맛집 추천해 줘</a><span>이름 113개 · 최고 AI 4/6</span></li><li><a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-seongdong" target="_blank" rel="noopener">성수 맛집 추천해 줘</a><span>이름 105개 · 최고 AI 5/6</span></li><li><a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-seodaemun" target="_blank" rel="noopener">신촌 맛집 추천해 줘</a><span>이름 95개 · 최고 AI 3/6</span></li><li><a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-gangnam" target="_blank" rel="noopener">강남 맛집 추천해 줘</a><span>이름 152개 · 최고 AI 3/6</span></li></ul><p>‘최고’는 한 가게를 언급한 AI가 최대 몇 개였는지를 보여 줘요. 많이 언급된 가게부터 60·54·61·56곳을 확인했어요. 나머지 가게는 4주 동안 5번 이하로 언급됐어요. 그래서 AI 6개가 모두 언급한 가게는 없어요. <span class="nb">측정 주 2026-12-06 ~ 2026-12-27</span></p></details>
 <!-- /page:fact -->
     </div>
   </section>
@@ -312,34 +327,38 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
 
   <section class="done" aria-live="polite">
     <div class="head"><button class="back" data-act="pick" aria-label="다시 고르기"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4 6 10l6 6"/></svg>다시 고르기</button><span class="step" data-n="03" aria-hidden="true"><i></i></span></div>
+    <p class="guest" id="guestNote">친구가 뽑은 코스예요.</p>
     <div id="route"></div>
     <div class="bar"><button class="btn" id="copyBtn"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 7h10v10H7zM13 7V3H3v10h4"/></svg><span>코스 복사</span></button><button class="btn k" id="openMap"><svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18c4-4.500 6-7.400 6-10a6 6 0 1 0-12 0c0 2.600 2 5.500 6 10zM10 10.200a2.200 2.200 0 1 0 0-4.400 2.200 2.200 0 0 0 0 4.400z"/></svg>지도에서 열기</button></div>
     <div class="more"><button class="txt" data-act="change">한 곳만 바꾸기</button><button class="txt" data-act="restart">새로 뽑기</button></div>
+    <a class="btn guest" id="mine" href="./">나도 뽑기</a>
+    <nav class="else" id="else" aria-label="다른 역에서도 뽑기"></nav>
   </section>
 
 <!-- page:near -->
 <section class="near" id="near"><h2>망원역 근처, AI가 언급한 가게</h2>
-<p>역에서 직선 1km 안에 있고 위치를 확인한 가게예요. <span class="nb">측정 주 2026-12-27</span></p>
+<p>역에서 직선 1km 안에 있고 위치를 확인한 가게 44곳이에요. <span class="nb">측정 주 2026-12-27</span></p>
+<p class="lead">이 44곳 가운데 AI 셋 이상이 같이 언급한 가게는 한 곳도 없어요.</p>
 <details><summary>44곳 모두 보기</summary>
 <h3>맛집</h3>
 <ul><li>목포식당 <span>302m · AI 6개 중 1개</span></li><li>대패상회 <span>363m · AI 6개 중 1개</span></li><li>우이락 망원본점 <span>419m · AI 6개 중 1개</span></li><li>옥동식 <span>478m · AI 6개 중 1개</span></li><li>리파인 망원 <span>490m · AI 6개 중 1개</span></li><li>핏제리아오 합정역점 <span>592m · AI 6개 중 1개</span></li><li>합정옥 <span>674m · AI 6개 중 1개</span></li><li>제주은희네해장국 <span>685m · AI 6개 중 1개</span></li><li>황제정육식당 망원점 <span>695m · AI 6개 중 1개</span></li><li>청와옥 합정역직영점 <span>762m · AI 6개 중 1개</span></li><li>일등식당 <span>778m · AI 6개 중 2개</span></li><li>호계 합정본점 <span>948m · AI 6개 중 1개</span></li><li>중화복춘 골드 <span>962m · AI 6개 중 1개</span></li></ul>
-<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 마포옥, 월화식당 마포본점, 진미식당</p>
+<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에서 빠진 가게: 마포옥, 월화식당 마포본점, 진미식당</p>
 <a href="https://www.genrank.com/ko-kr/q/places-dining--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 맛집 추천해 줘’ 보기</a>
 <h3>카페</h3>
 <ul><li>공명 망원책빵 <span>168m · AI 6개 중 1개</span></li><li>포트레이트 커피바 <span>377m · AI 6개 중 1개</span></li><li>버블룸 <span>576m · AI 6개 중 1개</span></li><li>베이커리 나무 (Bakery Namu) <span>576m · AI 6개 중 1개</span></li><li>엔엘커피 <span>590m · AI 6개 중 1개</span></li><li>비전스트롤 <span>646m · AI 6개 중 1개</span></li><li>콘피 합정점 <span>740m · AI 6개 중 1개</span></li><li>더 윈드 <span>869m · AI 6개 중 1개</span></li></ul>
-<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 프릳츠 도화점, 채그로, 만월다방 한강점</p>
+<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에서 빠진 가게: 프릳츠 도화점, 채그로, 만월다방 한강점</p>
 <a href="https://www.genrank.com/ko-kr/q/places-cafes--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 카페 추천해 줘’ 보기</a>
 <h3>꽃집</h3>
 <ul><li>식물상점 <span>356m · AI 6개 중 1개</span></li><li>수빈플라워 <span>470m · AI 6개 중 1개</span></li><li>이나꽃 <span>509m · AI 6개 중 1개</span></li><li>라뷰플라워 <span>628m · AI 6개 중 1개</span></li><li>디자인바이데이즈 <span>744m · AI 6개 중 1개</span></li><li>로랑 홍대본점 <span>762m · AI 6개 중 1개</span></li><li>디플리에 <span>870m · AI 6개 중 1개</span></li><li>리틀블룸 <span>923m · AI 6개 중 2개</span></li></ul>
-<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 데일리플레르, 플로라운지 홍대점, 은촌플라워 합정역 꽃집</p>
+<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에서 빠진 가게: 데일리플레르, 플로라운지 홍대점, 은촌플라워 합정역 꽃집</p>
 <a href="https://www.genrank.com/ko-kr/q/services-events-florists--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 꽃집 추천해 줘’ 보기</a>
 <h3>미용실</h3>
 <ul><li>더크라운헤어 서교점 <span>330m · AI 6개 중 1개</span></li><li>블랙쉽바버샵 <span>482m · AI 6개 중 1개</span></li><li>어몽헤어 홍대합정점 <span>540m · AI 6개 중 1개</span></li><li>유즈맨즈헤어 <span>753m · AI 6개 중 1개</span></li><li>로위 합정점 <span>754m · AI 6개 중 1개</span></li><li>템드헤어룸 합정역점 <span>781m · AI 6개 중 2개</span></li><li>아리쉬 합정뮤즈점 <span>787m · AI 6개 중 1개</span></li><li>모어온헤어 합정점 <span>855m · AI 6개 중 2개</span></li><li>이철헤어커커 서교점 <span>876m · AI 6개 중 1개</span></li><li>맨드살롱 합정점 <span>923m · AI 6개 중 2개</span></li><li>더 부띠끄 합정점 <span>946m · AI 6개 중 1개</span></li><li>묵일재 <span>955m · AI 6개 중 1개</span></li><li>하루헤어 <span>971m · AI 6개 중 1개</span></li></ul>
-<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 준오헤어 마포공덕점, 무제헤어 홍대본점, 보그헤어 로윈마포공덕점</p>
+<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에서 빠진 가게: 준오헤어 마포공덕점, 무제헤어 홍대본점, 보그헤어 로윈마포공덕점</p>
 <a href="https://www.genrank.com/ko-kr/q/services-beauty-hair--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 미용실 추천해 줘’ 보기</a>
 <h3>마사지·스파</h3>
 <ul><li>레푸스 망원역점 <span>179m · AI 6개 중 1개</span></li><li>홍대안마원 <span>729m · AI 6개 중 1개</span></li></ul>
-<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: 글린타이, 더하노이풋앤바디 공덕롯데캐슬프레지던트점, 어스니스파 마포공덕점</p>
+<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에서 빠진 가게: 글린타이, 더하노이풋앤바디 공덕롯데캐슬프레지던트점, 어스니스파 마포공덕점</p>
 <a href="https://www.genrank.com/ko-kr/q/services-beauty-spa--seoul-mapo" target="_blank" rel="noopener">GenRank에서 ‘마포 마사지 잘하는 곳 추천해 줘’ 보기</a>
 </details>
 <nav aria-label="다른 코스"><a href="../gongdeok/">공덕역</a><a href="../seongsu/">성수역</a><a href="../sinchon/">신촌역</a><a href="../gangnam/">강남역</a></nav>
@@ -348,7 +367,7 @@ html,body{overflow-x:clip} /* on both: body alone hands it to the viewport, and 
 
   <footer>
     <p id="source">출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a></p>
-    <p>‘AI 2/6’은 최근 4주 동안 AI 6개(ChatGPT·Claude·Gemini·Google AI Overviews·Naver AI Briefing·Naver AI Tab) 중 2개가 언급했다는 뜻이에요.</p>
+    <p>‘AI 2/6’은 최근 4주 동안 AI 6개(ChatGPT·Claude·Gemini·구글 AI 개요·네이버 AI 브리핑·네이버 AI탭) 중 2개가 언급했다는 뜻이에요.</p>
     <p>위치를 확인한 가게만 나와요. 거리와 걷는 시간은 직선거리로, 머무는 시간은 가게 종류별로 어림잡았어요. 위치 출처: 소상공인시장진흥공단 상가(상권)정보(2026년 9월 30일)</p>
   </footer>
 </main>
@@ -478,7 +497,7 @@ function runOut(slot,go){
   const k=kindOf(slot), ways=[];
   if(candidates(slot,{again:true}).length) ways.push([`지나간 ${NAME[k]} 다시 섞기`,()=>{ for(const s of shops()) if(kind(s)===k) passed.delete(s.id); go(); },true]);
   if(!wide.has(k)&&candidates(slot,{all:true}).length) ways.push([`${DATA.region_label} 전체에서 뽑기`,()=>{ wide.add(k); go(); },!ways.length]);
-  ask(hours?'시간 안에 갈 수 있는 곳은 다 봤어요':`${stationName()} 근처 ${NAME[k]}${k==='go'?'은':k==='eat'?'은':'는'} 다 봤어요`,ways.length>1||ways.length&&!ways[0][0].startsWith('지나간')?`${DATA.region_label} 전체에서 뽑으면 역에서 멀 수 있어요.`:'',ways);
+  ask(`${hours?'시간 안에':'지금은'} 더 뽑을 ${NAME[k]}${k==='cafe'?'가':'이'} 없어요`,ways.length>1||ways.length&&!ways[0][0].startsWith('지나간')?`${DATA.region_label} 전체에서 뽑으면 역에서 멀 수 있어요.`:'',ways);
 }
 // A ticket on the table goes back in when the time or the course around it changed and it no longer fits.
 function settle(){ for(const k of Object.keys(drawn)) if(k!==swap&&(got[k]||skipped.has(kindOf(k)))||!fits(k,drawn[k])||k==='go2'&&got.go&&got.go.leaf===drawn[k].leaf) delete drawn[k]; }
@@ -523,7 +542,7 @@ function showTalk(s){
   const by=new Map((s.quotes||[]).map(q=>[q.ai,q])), cat=DATA.categories.find(c=>c.leaf===s.leaf), weeks=cat.weeks||[];
   const rows=DATA.panel.map(n=>({n,on:s.model_names.includes(n),q:by.get(n)})).sort((a,b)=>(b.on-a.on)||(!!b.q-!!a.q));
   $('#talkTitle').textContent=s.name;
-  $('#talkBody').innerHTML=`<p>${by.size?`‘${esc(cat.question)}’에 대한 답변이에요. AI가 쓴 말이라 틀릴 수 있어요.`:`‘${esc(cat.question)}’에 이 가게를 언급한 AI예요.`}</p>
+  $('#talkBody').innerHTML=`<p>${by.size?`‘${esc(cat.question)}’에 대한 답변이에요. AI가 쓴 말이라 틀릴 수 있어요.`:`‘${esc(cat.question)}’라는 질문에 답할 때 이 가게를 언급한 AI예요.`}</p>
     ${s.weekly&&s.weekly.some(Boolean)?`<div class="flow">${s.weekly.map((w,i)=>`<div>${w?`<b>${w[0]}개</b><i style="height:${2+w[0]/6*30}px"></i>`:'<span>측정 없음</span>'}<span>${weekText(weeks[i]).slice(0,-2)}</span></div>`).join('')}</div><p>주마다 언급한 AI 수예요. 모두 ${s.mentions_4w}번 언급됐어요.</p>`:''}
     ${rows.map(({n,on,q})=>`<section class="say"><h3><i${on?' class="on"':''}></i>${aiName(n)}<span>${q?weekText(q.week):on?'언급했어요':'최근 4주 언급 없음'}</span></h3>${q?`<q>${esc(q.full)}</q>${q.sources.length?`<details><summary>이 답변이 인용한 페이지 ${q.sources_total}개</summary><ul>${q.sources.map(c=>`<li><a href="${esc(c.url)}" target="_blank" rel="noopener nofollow">${esc(c.title)}<small>${esc(c.domain)}</small></a></li>`).join('')}</ul>${q.sources_total>q.sources.length?`<p class="fine">외 ${q.sources_total-q.sources.length}개</p>`:''}</details>`:''}`:''}</section>`).join('')}
     <a class="txt" href="${esc(cat.genrank_url)}" target="_blank" rel="noopener">GenRank.com에서 전체 답변 보기</a><p class="fine">측정 주 ${cat.week_start} · 출처: GenRank.com</p>`;
@@ -590,6 +609,7 @@ const saveKey=()=>`first-course:5:${station}`; // 5: one ticket at a time
 const weeksOf=()=>[...new Set(DATA.categories.map(c=>c.week_start))].join(', ');
 const idsOf=o=>Object.fromEntries(Object.entries(o).map(([k,s])=>[k,s.id]));
 function save(){
+  if(guest) return; // someone else's ticket is only being looked at
   try{ sessionStorage.setItem(saveKey(),JSON.stringify({week:weeksOf(),got:idsOf(got),drawn:idsOf(drawn),skipped:[...skipped],passed:[...passed],wide:[...wide],count,swap,fromDone,hours})); sessionStorage.setItem('first-course:hours',hours); }catch(e){} // storage can be blocked; the page still works
 }
 function restore(){
@@ -705,14 +725,21 @@ function renderRoute(){
   const no=`${code}-${two(count)}`; // station, tickets drawn
   $('#route').innerHTML=`<div class="course"><div class="p"><h2>${head.map(esc).join('<br>')}</h2><p class="en" aria-hidden="true">${en}<br>Neighborhood<br>First Course</p>
     <div class="map">${courseMap(sel)}<ol class="stops${sel.length>3?' four':''}">${sel.map((s,i)=>`<li class="c-${ART[s.leaf]}${s.name.length>9||s.name.split(' ').some(w=>w.length>5)?' s3':''}"><a href="${mapUrl(s)}" target="_blank" rel="noopener" aria-label="${i+1}번 ${esc(s.name)} 지도에서 보기"><b>${i+1}</b><strong>${esc(s.name)}</strong><div><span class="ai">AI ${s.models_agreeing}/6</span> <span>머물기 ${MIN[s.leaf]}분</span></div></a></li>`).join('')}</ol></div>
-    <p class="cap">AI ${sel[0].models_agreeing}/6은 AI 6개 중 ${sel[0].models_agreeing}개가 언급했다는 뜻이에요.<br>약도예요. 영업시간과 예약은 지도에서 확인해 주세요.${sel.filter(s=>s.note).map(s=>`<br><b>${esc(s.name)} ${esc(s.note)}</b> (AI 답변 기준)`).join('')}</p>
+    <p class="cap">AI ${sel[0].models_agreeing}/6은 AI 6개 중 ${sel[0].models_agreeing}개가 언급했다는 뜻이에요. <span class="nb">GenRank에서 보기:</span> ${[...new Set(sel.map(s=>s.leaf))].map(l=>DATA.categories.find(c=>c.leaf===l)).map(c=>`<a href="${esc(c.genrank_url)}" target="_blank" rel="noopener">${esc(c.label)}</a>`).join(' · ')}<br>약도예요. 영업시간과 예약은 지도에서 확인해 주세요.${sel.filter(s=>s.note).map(s=>`<br><b>${esc(s.name)} ${esc(s.note)}</b> (AI 답변 기준)`).join('')}</p>
     <div class="stub"><strong>모두 ${about}</strong><p>걷는 시간 포함</p><p><span class="nb">NO. ${no}</span></p><p>출처: GenRank.com</p>
       <svg class="stamp" viewBox="0 0 116 116" fill="none" stroke="currentColor" role="img" aria-label="측정 주 ${weeks}"><circle cx="58" cy="58" r="54" stroke-width="2.600"/><circle cx="58" cy="58" r="49" stroke-width="1"/><path d="M12 44h92M12 74h92" stroke-width="1.500"/><g fill="currentColor" stroke="none" text-anchor="middle"><text x="58" y="33" font-size="12.500" font-weight="700">측정 주</text><text x="58" y="64.800" font-size="15" font-weight="800">${short(from)}–${short(to)}</text><text x="58" y="90" font-size="12.500" font-weight="700">첫 코스</text><text x="58" y="102" font-size="9" font-weight="800">///</text></g></svg></div></div></div>`;
-  copyValue=`${title} (모두 ${about}, 걷는 시간 포함)\n${sel.map((s,i)=>`${i+1}. [${s.food||s.cat}] ${s.name} — ${i?'앞 가게':'역'}에서 약 ${metresText(legMetres(sel,s))}(도보 ${onFoot(sel,s)}분), 머물기 ${MIN[s.leaf]}분, AI 6개 중 ${s.models_agreeing}개 언급${s.note?`\n   ${s.note} (AI 답변 기준)`:''}\n   지도: ${mapUrl(s)}`).join('\n')}\n\n걸리는 시간은 어림값이에요. 가기 전에 영업시간과 예약을 확인해 주세요.\n측정 주 ${weeks} · 출처: GenRank.com\n나도 뽑기: ${pageUrl()}`;
+  $('#else').innerHTML='<span>다른 역에서도 뽑기</span>'+Object.keys(PLACES).filter(k=>k!==station).map(k=>`<a href="${ROOT+k}/">${esc(PLACES[k].name)}</a>`).join('');
+  copyValue=`${title} (모두 ${about}, 걷는 시간 포함)\n${sel.map((s,i)=>`${i+1}. [${s.food||s.cat}] ${s.name} — ${i?'앞 가게':'역'}에서 약 ${metresText(legMetres(sel,s))}(도보 ${onFoot(sel,s)}분), 머물기 ${MIN[s.leaf]}분, AI 6개 중 ${s.models_agreeing}개 언급${s.note?`\n   ${s.note} (AI 답변 기준)`:''}\n   지도: ${mapUrl(s)}`).join('\n')}\n\n걸리는 시간은 어림값이에요. 가기 전에 영업시간과 예약을 확인해 주세요.\n측정 주 ${weeks} · 출처: GenRank.com\n이 코스 보기: ${shareUrl()}`;
 }
+// A phone opens its own share sheet (KakaoTalk, messages) with the same text; elsewhere the button copies it.
+const CAN_SHARE=!!navigator.share&&matchMedia('(pointer:coarse)').matches, COPY_LABEL=CAN_SHARE?'공유하기':'코스 복사';
+$('#copyBtn').querySelector('span').textContent=COPY_LABEL;
+if(CAN_SHARE) $('#copyBtn').querySelector('path').setAttribute('d','M10 13V3M6 7l4-4 4 4M4 11v6h12v-6');
 $('#copyBtn').onclick=function(){
   const t=this.querySelector('span');
-  copyText(copyValue).then(ok=>{t.textContent=ok?'복사했어요':'복사 실패';clearTimeout(this.t);this.t=setTimeout(()=>t.textContent='코스 복사',2000);});
+  const copy=()=>copyText(copyValue).then(ok=>{t.textContent=ok?'복사했어요':'복사 실패';clearTimeout(this.t);this.t=setTimeout(()=>t.textContent=COPY_LABEL,2000);});
+  if(CAN_SHARE) navigator.share({text:copyValue}).catch(e=>{ if(!e||e.name!=='AbortError') copy(); }); // closing the sheet is not a failure
+  else copy();
 };
 // Kakao Map walking directions through all the stops. Needs a location for every shop;
 // otherwise offer the shops one by one.
@@ -746,6 +773,24 @@ function renderControls(){
 }
 // After a change of station, take over that page's address, title and shop list.
 const pageUrl=()=>ROOT+station+'/';
+// A link that opens this finished ticket for someone else: the measuring week, then slot letter + first 8 of each shop id.
+const LETTER={eat:'e',cafe:'c',go:'g',go2:'h'}, weekKey=()=>weeksOf().replace(/\D/g,'');
+const shareUrl=()=>pageUrl()+'?t='+weekKey()+SLOTS.filter(k=>got[k]).map(k=>'-'+LETTER[k]+got[k].id.slice(0,8)).join('');
+// Opened from such a link: show that ticket without touching this tab's own course. false: another week or a shop no longer listed.
+let guest=false;
+function openShared(t){
+  const [wk,...parts]=t.split('-'); if(wk!==weekKey()||!parts.length||parts.length>SLOTS.length) return false;
+  const g={};
+  for(const part of parts){
+    const k=SLOTS.find(k=>LETTER[k]===part[0]), hit=shops().filter(s=>s.id.startsWith(part.slice(1)));
+    if(!k||k in g||part.length!==9||hit.length!==1||kind(hit[0])!==kindOf(k)||Object.values(g).includes(hit[0])) return false; // one shop, one stop
+    g[k]=hit[0];
+  }
+  if(g.go2&&!g.go) return false;
+  reset(); hours=0; got=g; count=parts.length; guest=true; $('#app').dataset.guest='';
+  $('#mine').href=pageUrl();
+  return true;
+}
 function syncPage(){
   const url=pageUrl(); moved=true; history.replaceState(history.state,'',url);
   fetch(url).then(r=>{if(!r.ok)throw new Error('page '+r.status);return r.text();}).then(t=>{
@@ -790,6 +835,9 @@ if(!(history.state&&history.state.p)) history.replaceState({p:'slot'},''); // a 
 load(station).then(d=>{
   DATA=d;
   renderControls();
+  const shared=new URLSearchParams(location.search).get('t');
+  if(shared!==null&&openShared(shared)){ renderControls(); history.replaceState({p:'done'},''); show('done',false); return; }
+  if(shared!==null){ $('#stale').hidden=false; history.replaceState(history.state,'',pageUrl()); }
   if(restore()){ renderControls(); render(); show(history.state.p,false); }
   else { reset(); try{ const h=+sessionStorage.getItem('first-course:hours'); hours=FREE[h]?h:0; }catch(e){} renderControls(); history.replaceState({p:'slot'},''); render(); }
 }).catch(e=>{

@@ -66,16 +66,26 @@ def finding(districts):
     a shop every AI named has at least as many mentions as there are AIs.
     The total counts names, not shops: AIs write some shops in two ways."""
     n = total = 0
+    rows, kept, weeks = [], [], set()
     for d in districts:
         cat = next(c for c in d["categories"] if c["leaf"] == "places-dining")
         ais, by = len(d["panel"]), sorted((s["mentions_4w"] for s in cat["shops"]), reverse=True)
         assert cat["entities_total"] <= len(by) or by[29] < ais, "a shop left out could be named by every AI"
         n += sum(s["models_agreeing"] == ais for s in cat["shops"])
         total += cat["entities_total"]
+        top = max(s["models_agreeing"] for s in cat["shops"])
+        rows.append(f'<li><a href="{html.escape(cat["genrank_url"])}" target="_blank" rel="noopener">{html.escape(cat["question"])}</a>'
+                    f'<span>이름 {cat["entities_total"]}개 · 최고 AI {top}/{ais}</span></li>')
+        kept.append(str(len(cat["shops"])))
+        weeks.update(cat["weeks"])
     said = ("AI 6개가 다 같이 꼽은 맛집은 한 곳도 없어요." if not n else f"AI 6개가 다 같이 꼽은 맛집은 {n}곳뿐이에요.")
     where = "·".join(d["region_label"] for d in districts)
     return (f'<p class="slotnote fine"><b>{said} <i class="nb">그럼, 뽑아.</i></b>'
-            f'{where} 맛집 답변에 나온 이름 {total}개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>')
+            f'{where} 맛집 답변에 나온 이름 {total}개<br>최근 4주 기준. <span class="nb">품질 순위는 아니에요.</span> <span class="nb">출처: GenRank.com</span></p>\n'
+            f'<details class="proof"><summary>근거 보기</summary><ul>{"".join(rows)}</ul>'
+            f'<p>‘최고’는 한 가게를 언급한 AI가 최대 몇 개였는지를 보여 줘요. 많이 언급된 가게부터 {"·".join(kept)}곳을 확인했어요. '
+            f'나머지 가게는 4주 동안 {ais - 1}번 이하로 언급됐어요. 그래서 AI {ais}개가 모두 언급한 가게는 없어요. '
+            f'<span class="nb">측정 주 {min(weeks)} ~ {max(weeks)}</span></p></details>')
 
 
 def main():
@@ -127,11 +137,16 @@ def main():
             items = "".join(f"<li>{e(s['name'])} <span>{s['dist_m'][p['station']]:,}m · AI 6개 중 {s['models_agreeing']}개</span></li>"
                             for s in shops)
             lost = sorted((s for s in c["shops"] if not s["lat"] and s["mentions_4w"] > 2 and s["name"] not in NOT_SHOPS), key=lambda s: -s["mentions_4w"])[:3]
-            lost = f'<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에 없는 가게: {e(", ".join(s["name"] for s in lost))}</p>\n' if lost else ""
+            lost = f'<p>많이 언급됐지만 위치를 확인하지 못해 뽑기에서 빠진 가게: {e(", ".join(s["name"] for s in lost))}</p>\n' if lost else ""
             blocks.append(f'<h3>{e(c["label"])}</h3>\n<ul>{items}</ul>\n' + lost +
                           f'<a href="{e(c["genrank_url"])}" target="_blank" rel="noopener">GenRank에서 ‘{e(c["question"])}’ 보기</a>')
+        # One fact of this station's own, countable in the list below it.
+        three = sum(s["models_agreeing"] >= 3 for _, shops in p["groups"] for s in shops)
+        fact = (f'이 {p["count"]}곳 가운데 AI 셋 이상이 같이 언급한 가게는 '
+                + (f'{three}곳이에요.' if three else '한 곳도 없어요.'))
         near = (f'<section class="near" id="near"><h2>{e(p["name"])} 근처, AI가 언급한 가게</h2>\n'
-                f'<p>역에서 직선 1km 안에 있고 위치를 확인한 가게예요. <span class="nb">측정 주 {p["weeks"]}</span></p>\n'
+                f'<p>역에서 직선 1km 안에 있고 위치를 확인한 가게 {p["count"]}곳이에요. <span class="nb">측정 주 {p["weeks"]}</span></p>\n'
+                f'<p class="lead">{fact}</p>\n'
                 f'<details><summary>{p["count"]}곳 모두 보기</summary>\n' + "\n".join(blocks) + "\n</details>\n"
                 + links(root, p) + "\n</section>")
         doc = put(home, "page:head", head(p["title"], p["desc"], p["path"], p["path"].strip("/").replace("/", "-")))
