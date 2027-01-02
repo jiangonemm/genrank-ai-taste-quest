@@ -27,6 +27,8 @@ you a course you can actually walk:
    whether you want one more when time is left.
 4. Get a course of 1 to 4 places on one ticket, with a rough total time, Kakao Map
    walking directions and a copyable summary with a link back. Any one place can be changed later.
+   The ticket links each category on it to its GenRank page, and a line under it offers the
+   other four stations.
 
 ### Rarity is AI disagreement, not quality
 
@@ -113,6 +115,10 @@ and then run:
 ```bash
 python3 scripts/build_pages.py
 ```
+
+The line on the first screen about places all six AIs named, and the evidence that opens
+under it (근거 보기: names per dining question, the most AIs that named one place, the
+measuring weeks, a link to each GenRank page), are also written by this script from `data/`.
 
 `fetch_data.py` runs it after every refresh. Preview images are in `og/`; they name
 no shops, so a data refresh does not make them out of date.
